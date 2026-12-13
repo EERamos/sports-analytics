@@ -1,0 +1,6676 @@
+{
+ "meta": {
+  "season": 2026,
+  "season_type": "R (temporada regular)",
+  "first_game_date": "2026-03-25",
+  "last_game_date": "2026-09-27",
+  "games": 2429,
+  "retrieved": "2026-12-13",
+  "source": "Data: Baseball Savant / Statcast (MLB)",
+  "source_url": "https://baseballsavant.mlb.com/statcast_search",
+  "license": "Datos públicos de Statcast vía Baseball Savant; uso editorial con atribución.",
+  "definitions": {
+   "bbe": "Bola en juego con velocidad de salida registrada; excluye sac_bunt.",
+   "hard_hit": "Velocidad de salida >= 95 mph.",
+   "barrel": "launch_speed_angle == 6 (Statcast).",
+   "ba_slg_bip": "Hits/bases sobre turnos terminados en bola en juego (excluye ponches y BB por construcción).",
+   "xwoba": "Media de estimated_woba_using_speedangle (Statcast)."
+  },
+  "min_bbe_exported": 150
+ },
+ "total": {
+  "bbe": 123430,
+  "ab_bip": 122142,
+  "hits": 39761,
+  "total_bases": 65301,
+  "hr": 5570,
+  "avg_ev": 88.3,
+  "ba_bip": 0.326,
+  "slg_bip": 0.535,
+  "hr_rate": 0.0451,
+  "xwoba": 0.362,
+  "hard_hit": 48047,
+  "hard_hit_pct": 38.9,
+  "barrels": 9561,
+  "barrel_pct": 7.7
+ },
+ "max_ev": {
+  "ev": 119.0,
+  "player_raw": "Cruz, Oneil",
+  "date": "2026-04-16",
+  "event": "double"
+ },
+ "ev_bins": [
+  {
+   "label": "<70",
+   "bbe": 13819,
+   "ab_bip": 13816,
+   "hits": 3042,
+   "total_bases": 3209,
+   "hr": 0,
+   "avg_ev": 58.7,
+   "ba_bip": 0.22,
+   "slg_bip": 0.232,
+   "hr_rate": 0.0,
+   "xwoba": 0.192
+  },
+  {
+   "label": "70–75",
+   "bbe": 7378,
+   "ab_bip": 7368,
+   "hits": 1863,
+   "total_bases": 2043,
+   "hr": 1,
+   "avg_ev": 72.6,
+   "ba_bip": 0.253,
+   "slg_bip": 0.277,
+   "hr_rate": 0.0001,
+   "xwoba": 0.239
+  },
+  {
+   "label": "75–80",
+   "bbe": 9321,
+   "ab_bip": 9276,
+   "hits": 1991,
+   "total_bases": 2217,
+   "hr": 0,
+   "avg_ev": 77.5,
+   "ba_bip": 0.215,
+   "slg_bip": 0.239,
+   "hr_rate": 0.0,
+   "xwoba": 0.206
+  },
+  {
+   "label": "80–85",
+   "bbe": 11836,
+   "ab_bip": 11714,
+   "hits": 2334,
+   "total_bases": 2710,
+   "hr": 0,
+   "avg_ev": 82.5,
+   "ba_bip": 0.199,
+   "slg_bip": 0.231,
+   "hr_rate": 0.0,
+   "xwoba": 0.188
+  },
+  {
+   "label": "85–90",
+   "bbe": 14881,
+   "ab_bip": 14619,
+   "hits": 2944,
+   "total_bases": 3513,
+   "hr": 7,
+   "avg_ev": 87.5,
+   "ba_bip": 0.201,
+   "slg_bip": 0.24,
+   "hr_rate": 0.0005,
+   "xwoba": 0.189
+  },
+  {
+   "label": "90–95",
+   "bbe": 18148,
+   "ab_bip": 17832,
+   "hits": 4308,
+   "total_bases": 5590,
+   "hr": 105,
+   "avg_ev": 92.5,
+   "ba_bip": 0.242,
+   "slg_bip": 0.313,
+   "hr_rate": 0.0058,
+   "xwoba": 0.237
+  },
+  {
+   "label": "95–100",
+   "bbe": 19852,
+   "ab_bip": 19539,
+   "hits": 6849,
+   "total_bases": 11212,
+   "hr": 836,
+   "avg_ev": 97.5,
+   "ba_bip": 0.351,
+   "slg_bip": 0.574,
+   "hr_rate": 0.0421,
+   "xwoba": 0.388
+  },
+  {
+   "label": "100–105",
+   "bbe": 17716,
+   "ab_bip": 17539,
+   "hits": 9257,
+   "total_bases": 18765,
+   "hr": 2304,
+   "avg_ev": 102.3,
+   "ba_bip": 0.528,
+   "slg_bip": 1.07,
+   "hr_rate": 0.1301,
+   "xwoba": 0.658
+  },
+  {
+   "label": "105–110",
+   "bbe": 8794,
+   "ab_bip": 8758,
+   "hits": 5870,
+   "total_bases": 13087,
+   "hr": 1896,
+   "avg_ev": 107.0,
+   "ba_bip": 0.67,
+   "slg_bip": 1.494,
+   "hr_rate": 0.2156,
+   "xwoba": 0.892
+  },
+  {
+   "label": "110+",
+   "bbe": 1685,
+   "ab_bip": 1681,
+   "hits": 1303,
+   "total_bases": 2955,
+   "hr": 421,
+   "avg_ev": 111.7,
+   "ba_bip": 0.775,
+   "slg_bip": 1.758,
+   "hr_rate": 0.2499,
+   "xwoba": 1.052
+  }
+ ],
+ "angle_bins_hard_hit": [
+  {
+   "label": "<0°",
+   "bbe": 11168,
+   "ab_bip": 11168,
+   "hits": 2961,
+   "total_bases": 3194,
+   "hr": 1,
+   "avg_ev": 100.9,
+   "ba_bip": 0.265,
+   "slg_bip": 0.286,
+   "hr_rate": 0.0001,
+   "xwoba": 0.252
+  },
+  {
+   "label": "0–10°",
+   "bbe": 9268,
+   "ab_bip": 9268,
+   "hits": 5395,
+   "total_bases": 6126,
+   "hr": 1,
+   "avg_ev": 102.3,
+   "ba_bip": 0.582,
+   "slg_bip": 0.661,
+   "hr_rate": 0.0001,
+   "xwoba": 0.546
+  },
+  {
+   "label": "10–25°",
+   "bbe": 14585,
+   "ab_bip": 14361,
+   "hits": 9678,
+   "total_bases": 17339,
+   "hr": 1090,
+   "avg_ev": 102.3,
+   "ba_bip": 0.674,
+   "slg_bip": 1.207,
+   "hr_rate": 0.0747,
+   "xwoba": 0.786
+  },
+  {
+   "label": "25–35°",
+   "bbe": 7389,
+   "ab_bip": 7245,
+   "hits": 4282,
+   "total_bases": 15731,
+   "hr": 3521,
+   "avg_ev": 101.3,
+   "ba_bip": 0.591,
+   "slg_bip": 2.171,
+   "hr_rate": 0.4765,
+   "xwoba": 1.074
+  },
+  {
+   "label": "35°+",
+   "bbe": 5637,
+   "ab_bip": 5475,
+   "hits": 963,
+   "total_bases": 3629,
+   "hr": 844,
+   "avg_ev": 99.4,
+   "ba_bip": 0.176,
+   "slg_bip": 0.663,
+   "hr_rate": 0.1497,
+   "xwoba": 0.302
+  }
+ ],
+ "players": [
+  {
+   "player_id": "695578",
+   "name": "James Wood",
+   "team": "WSH",
+   "teams": [
+    "WSH"
+   ],
+   "bbe": 337,
+   "avg_ev": 95.4,
+   "max_ev": 116.3,
+   "hard_hit_pct": 59.1,
+   "barrels": 63,
+   "barrel_pct": 18.7,
+   "sweet_spot_pct": 38.9,
+   "ba_bip": 0.405,
+   "slg_bip": 0.772,
+   "hr": 30,
+   "xwoba": 0.533
+  },
+  {
+   "player_id": "682829",
+   "name": "Elly De La Cruz",
+   "team": "CIN",
+   "teams": [
+    "CIN"
+   ],
+   "bbe": 379,
+   "avg_ev": 94.7,
+   "max_ev": 117.4,
+   "hard_hit_pct": 54.9,
+   "barrels": 62,
+   "barrel_pct": 16.4,
+   "sweet_spot_pct": 38.8,
+   "ba_bip": 0.415,
+   "slg_bip": 0.761,
+   "hr": 30,
+   "xwoba": 0.489
+  },
+  {
+   "player_id": "670541",
+   "name": "Yordan Alvarez",
+   "team": "HOU",
+   "teams": [
+    "HOU"
+   ],
+   "bbe": 450,
+   "avg_ev": 94.4,
+   "max_ev": 118.5,
+   "hard_hit_pct": 54.0,
+   "barrels": 72,
+   "barrel_pct": 16.0,
+   "sweet_spot_pct": 41.6,
+   "ba_bip": 0.402,
+   "slg_bip": 0.766,
+   "hr": 42,
+   "xwoba": 0.508
+  },
+  {
+   "player_id": "665833",
+   "name": "Oneil Cruz",
+   "team": "PIT",
+   "teams": [
+    "PIT"
+   ],
+   "bbe": 227,
+   "avg_ev": 94.1,
+   "max_ev": 119.0,
+   "hard_hit_pct": 54.2,
+   "barrels": 35,
+   "barrel_pct": 15.4,
+   "sweet_spot_pct": 36.1,
+   "ba_bip": 0.454,
+   "slg_bip": 0.789,
+   "hr": 20,
+   "xwoba": 0.494
+  },
+  {
+   "player_id": "682987",
+   "name": "Spencer Jones",
+   "team": "NYY",
+   "teams": [
+    "NYY"
+   ],
+   "bbe": 157,
+   "avg_ev": 94.1,
+   "max_ev": 114.8,
+   "hard_hit_pct": 54.8,
+   "barrels": 25,
+   "barrel_pct": 15.9,
+   "sweet_spot_pct": 45.2,
+   "ba_bip": 0.41,
+   "slg_bip": 0.718,
+   "hr": 11,
+   "xwoba": 0.489
+  },
+  {
+   "player_id": "592450",
+   "name": "Aaron Judge",
+   "team": "NYY",
+   "teams": [
+    "NYY"
+   ],
+   "bbe": 153,
+   "avg_ev": 94.0,
+   "max_ev": 116.2,
+   "hard_hit_pct": 57.5,
+   "barrels": 32,
+   "barrel_pct": 20.9,
+   "sweet_spot_pct": 34.6,
+   "ba_bip": 0.375,
+   "slg_bip": 0.796,
+   "hr": 18,
+   "xwoba": 0.537
+  },
+  {
+   "player_id": "808959",
+   "name": "Munetaka Murakami",
+   "team": "CWS",
+   "teams": [
+    "CWS"
+   ],
+   "bbe": 257,
+   "avg_ev": 93.9,
+   "max_ev": 114.1,
+   "hard_hit_pct": 57.2,
+   "barrels": 53,
+   "barrel_pct": 20.6,
+   "sweet_spot_pct": 31.9,
+   "ba_bip": 0.367,
+   "slg_bip": 0.848,
+   "hr": 35,
+   "xwoba": 0.496
+  },
+  {
+   "player_id": "624413",
+   "name": "Pete Alonso",
+   "team": "BAL",
+   "teams": [
+    "BAL"
+   ],
+   "bbe": 437,
+   "avg_ev": 93.9,
+   "max_ev": 114.6,
+   "hard_hit_pct": 56.3,
+   "barrels": 67,
+   "barrel_pct": 15.3,
+   "sweet_spot_pct": 39.4,
+   "ba_bip": 0.37,
+   "slg_bip": 0.725,
+   "hr": 43,
+   "xwoba": 0.496
+  },
+  {
+   "player_id": "660271",
+   "name": "Shohei Ohtani",
+   "team": "LAD",
+   "teams": [
+    "LAD"
+   ],
+   "bbe": 372,
+   "avg_ev": 93.3,
+   "max_ev": 114.6,
+   "hard_hit_pct": 52.7,
+   "barrels": 61,
+   "barrel_pct": 16.4,
+   "sweet_spot_pct": 40.3,
+   "ba_bip": 0.39,
+   "slg_bip": 0.728,
+   "hr": 30,
+   "xwoba": 0.5
+  },
+  {
+   "player_id": "695506",
+   "name": "Jac Caglianone",
+   "team": "KC",
+   "teams": [
+    "KC"
+   ],
+   "bbe": 369,
+   "avg_ev": 93.3,
+   "max_ev": 116.1,
+   "hard_hit_pct": 54.7,
+   "barrels": 48,
+   "barrel_pct": 13.0,
+   "sweet_spot_pct": 36.0,
+   "ba_bip": 0.402,
+   "slg_bip": 0.688,
+   "hr": 23,
+   "xwoba": 0.462
+  },
+  {
+   "player_id": "669003",
+   "name": "Garrett Mitchell",
+   "team": "MIL",
+   "teams": [
+    "MIL"
+   ],
+   "bbe": 295,
+   "avg_ev": 93.2,
+   "max_ev": 115.5,
+   "hard_hit_pct": 53.2,
+   "barrels": 35,
+   "barrel_pct": 11.9,
+   "sweet_spot_pct": 33.2,
+   "ba_bip": 0.412,
+   "slg_bip": 0.653,
+   "hr": 11,
+   "xwoba": 0.478
+  },
+  {
+   "player_id": "701762",
+   "name": "Nick Kurtz",
+   "team": "ATH",
+   "teams": [
+    "ATH"
+   ],
+   "bbe": 211,
+   "avg_ev": 93.1,
+   "max_ev": 115.9,
+   "hard_hit_pct": 57.3,
+   "barrels": 38,
+   "barrel_pct": 18.0,
+   "sweet_spot_pct": 40.3,
+   "ba_bip": 0.427,
+   "slg_bip": 0.806,
+   "hr": 21,
+   "xwoba": 0.51
+  },
+  {
+   "player_id": "646240",
+   "name": "Rafael Devers",
+   "team": "SF",
+   "teams": [
+    "SF"
+   ],
+   "bbe": 400,
+   "avg_ev": 92.8,
+   "max_ev": 112.5,
+   "hard_hit_pct": 51.8,
+   "barrels": 50,
+   "barrel_pct": 12.5,
+   "sweet_spot_pct": 32.0,
+   "ba_bip": 0.364,
+   "slg_bip": 0.74,
+   "hr": 37,
+   "xwoba": 0.422
+  },
+  {
+   "player_id": "691406",
+   "name": "Junior Caminero",
+   "team": "TB",
+   "teams": [
+    "TB"
+   ],
+   "bbe": 490,
+   "avg_ev": 92.7,
+   "max_ev": 116.9,
+   "hard_hit_pct": 49.6,
+   "barrels": 64,
+   "barrel_pct": 13.1,
+   "sweet_spot_pct": 28.8,
+   "ba_bip": 0.349,
+   "slg_bip": 0.663,
+   "hr": 42,
+   "xwoba": 0.411
+  },
+  {
+   "player_id": "805811",
+   "name": "Bryce Eldridge",
+   "team": "SF",
+   "teams": [
+    "SF"
+   ],
+   "bbe": 269,
+   "avg_ev": 92.7,
+   "max_ev": 113.4,
+   "hard_hit_pct": 52.4,
+   "barrels": 31,
+   "barrel_pct": 11.5,
+   "sweet_spot_pct": 37.5,
+   "ba_bip": 0.391,
+   "slg_bip": 0.669,
+   "hr": 17,
+   "xwoba": 0.444
+  },
+  {
+   "player_id": "691023",
+   "name": "Jordan Walker",
+   "team": "STL",
+   "teams": [
+    "STL"
+   ],
+   "bbe": 439,
+   "avg_ev": 92.6,
+   "max_ev": 117.2,
+   "hard_hit_pct": 49.9,
+   "barrels": 58,
+   "barrel_pct": 13.2,
+   "sweet_spot_pct": 33.3,
+   "ba_bip": 0.376,
+   "slg_bip": 0.651,
+   "hr": 29,
+   "xwoba": 0.431
+  },
+  {
+   "player_id": "621566",
+   "name": "Matt Olson",
+   "team": "ATL",
+   "teams": [
+    "ATL"
+   ],
+   "bbe": 459,
+   "avg_ev": 92.5,
+   "max_ev": 111.6,
+   "hard_hit_pct": 52.1,
+   "barrels": 65,
+   "barrel_pct": 14.2,
+   "sweet_spot_pct": 33.1,
+   "ba_bip": 0.347,
+   "slg_bip": 0.693,
+   "hr": 41,
+   "xwoba": 0.435
+  },
+  {
+   "player_id": "669065",
+   "name": "Kyle Stowers",
+   "team": "MIA",
+   "teams": [
+    "MIA"
+   ],
+   "bbe": 288,
+   "avg_ev": 92.5,
+   "max_ev": 112.8,
+   "hard_hit_pct": 56.6,
+   "barrels": 37,
+   "barrel_pct": 12.8,
+   "sweet_spot_pct": 34.4,
+   "ba_bip": 0.374,
+   "slg_bip": 0.717,
+   "hr": 21,
+   "xwoba": 0.438
+  },
+  {
+   "player_id": "665487",
+   "name": "Fernando Tatis Jr.",
+   "team": "SD",
+   "teams": [
+    "SD"
+   ],
+   "bbe": 502,
+   "avg_ev": 92.4,
+   "max_ev": 115.7,
+   "hard_hit_pct": 54.0,
+   "barrels": 64,
+   "barrel_pct": 12.7,
+   "sweet_spot_pct": 33.7,
+   "ba_bip": 0.365,
+   "slg_bip": 0.593,
+   "hr": 25,
+   "xwoba": 0.435
+  },
+  {
+   "player_id": "656941",
+   "name": "Kyle Schwarber",
+   "team": "PHI",
+   "teams": [
+    "PHI"
+   ],
+   "bbe": 366,
+   "avg_ev": 92.3,
+   "max_ev": 116.8,
+   "hard_hit_pct": 49.5,
+   "barrels": 57,
+   "barrel_pct": 15.6,
+   "sweet_spot_pct": 39.1,
+   "ba_bip": 0.375,
+   "slg_bip": 0.811,
+   "hr": 45,
+   "xwoba": 0.486
+  },
+  {
+   "player_id": "665742",
+   "name": "Juan Soto",
+   "team": "NYM",
+   "teams": [
+    "NYM"
+   ],
+   "bbe": 335,
+   "avg_ev": 92.2,
+   "max_ev": 114.2,
+   "hard_hit_pct": 48.4,
+   "barrels": 47,
+   "barrel_pct": 14.0,
+   "sweet_spot_pct": 33.7,
+   "ba_bip": 0.324,
+   "slg_bip": 0.61,
+   "hr": 27,
+   "xwoba": 0.436
+  },
+  {
+   "player_id": "671218",
+   "name": "Heliot Ramos",
+   "team": "SF",
+   "teams": [
+    "NYY",
+    "SF"
+   ],
+   "bbe": 282,
+   "avg_ev": 92.2,
+   "max_ev": 112.2,
+   "hard_hit_pct": 48.9,
+   "barrels": 39,
+   "barrel_pct": 13.8,
+   "sweet_spot_pct": 35.1,
+   "ba_bip": 0.35,
+   "slg_bip": 0.589,
+   "hr": 13,
+   "xwoba": 0.425
+  },
+  {
+   "player_id": "677951",
+   "name": "Bobby Witt Jr.",
+   "team": "KC",
+   "teams": [
+    "KC"
+   ],
+   "bbe": 448,
+   "avg_ev": 92.2,
+   "max_ev": 117.2,
+   "hard_hit_pct": 50.9,
+   "barrels": 51,
+   "barrel_pct": 11.4,
+   "sweet_spot_pct": 39.1,
+   "ba_bip": 0.351,
+   "slg_bip": 0.552,
+   "hr": 18,
+   "xwoba": 0.428
+  },
+  {
+   "player_id": "666969",
+   "name": "Adolis García",
+   "team": "PHI",
+   "teams": [
+    "PHI"
+   ],
+   "bbe": 150,
+   "avg_ev": 92.1,
+   "max_ev": 112.1,
+   "hard_hit_pct": 48.0,
+   "barrels": 14,
+   "barrel_pct": 9.3,
+   "sweet_spot_pct": 38.7,
+   "ba_bip": 0.306,
+   "slg_bip": 0.517,
+   "hr": 7,
+   "xwoba": 0.39
+  },
+  {
+   "player_id": "641343",
+   "name": "Jake Bauers",
+   "team": "MIL",
+   "teams": [
+    "MIL"
+   ],
+   "bbe": 320,
+   "avg_ev": 92.1,
+   "max_ev": 114.8,
+   "hard_hit_pct": 52.5,
+   "barrels": 45,
+   "barrel_pct": 14.1,
+   "sweet_spot_pct": 40.0,
+   "ba_bip": 0.394,
+   "slg_bip": 0.719,
+   "hr": 26,
+   "xwoba": 0.454
+  },
+  {
+   "player_id": "607043",
+   "name": "Brandon Nimmo",
+   "team": "TEX",
+   "teams": [
+    "TEX"
+   ],
+   "bbe": 447,
+   "avg_ev": 92.1,
+   "max_ev": 110.6,
+   "hard_hit_pct": 50.6,
+   "barrels": 40,
+   "barrel_pct": 8.9,
+   "sweet_spot_pct": 36.7,
+   "ba_bip": 0.345,
+   "slg_bip": 0.54,
+   "hr": 14,
+   "xwoba": 0.406
+  },
+  {
+   "player_id": "676475",
+   "name": "Alec Burleson",
+   "team": "STL",
+   "teams": [
+    "STL"
+   ],
+   "bbe": 487,
+   "avg_ev": 91.9,
+   "max_ev": 112.0,
+   "hard_hit_pct": 50.1,
+   "barrels": 55,
+   "barrel_pct": 11.3,
+   "sweet_spot_pct": 35.9,
+   "ba_bip": 0.35,
+   "slg_bip": 0.592,
+   "hr": 26,
+   "xwoba": 0.428
+  },
+  {
+   "player_id": "700250",
+   "name": "Ben Rice",
+   "team": "NYY",
+   "teams": [
+    "NYY"
+   ],
+   "bbe": 414,
+   "avg_ev": 91.9,
+   "max_ev": 110.9,
+   "hard_hit_pct": 48.6,
+   "barrels": 59,
+   "barrel_pct": 14.3,
+   "sweet_spot_pct": 39.9,
+   "ba_bip": 0.367,
+   "slg_bip": 0.745,
+   "hr": 41,
+   "xwoba": 0.458
+  },
+  {
+   "player_id": "592626",
+   "name": "Joc Pederson",
+   "team": "TEX",
+   "teams": [
+    "TEX"
+   ],
+   "bbe": 275,
+   "avg_ev": 91.9,
+   "max_ev": 110.6,
+   "hard_hit_pct": 50.9,
+   "barrels": 31,
+   "barrel_pct": 11.3,
+   "sweet_spot_pct": 32.7,
+   "ba_bip": 0.324,
+   "slg_bip": 0.669,
+   "hr": 26,
+   "xwoba": 0.402
+  },
+  {
+   "player_id": "663457",
+   "name": "Lars Nootbaar",
+   "team": "STL",
+   "teams": [
+    "AZ",
+    "STL"
+   ],
+   "bbe": 216,
+   "avg_ev": 91.8,
+   "max_ev": 112.8,
+   "hard_hit_pct": 50.0,
+   "barrels": 22,
+   "barrel_pct": 10.2,
+   "sweet_spot_pct": 36.1,
+   "ba_bip": 0.313,
+   "slg_bip": 0.5,
+   "hr": 8,
+   "xwoba": 0.383
+  },
+  {
+   "player_id": "608369",
+   "name": "Corey Seager",
+   "team": "TEX",
+   "teams": [
+    "TEX"
+   ],
+   "bbe": 284,
+   "avg_ev": 91.7,
+   "max_ev": 110.3,
+   "hard_hit_pct": 48.9,
+   "barrels": 42,
+   "barrel_pct": 14.8,
+   "sweet_spot_pct": 37.7,
+   "ba_bip": 0.31,
+   "slg_bip": 0.58,
+   "hr": 20,
+   "xwoba": 0.421
+  },
+  {
+   "player_id": "682998",
+   "name": "Corbin Carroll",
+   "team": "AZ",
+   "teams": [
+    "AZ"
+   ],
+   "bbe": 434,
+   "avg_ev": 91.7,
+   "max_ev": 112.9,
+   "hard_hit_pct": 48.2,
+   "barrels": 53,
+   "barrel_pct": 12.2,
+   "sweet_spot_pct": 31.1,
+   "ba_bip": 0.324,
+   "slg_bip": 0.636,
+   "hr": 22,
+   "xwoba": 0.395
+  },
+  {
+   "player_id": "665019",
+   "name": "Kody Clemens",
+   "team": "MIN",
+   "teams": [
+    "MIN"
+   ],
+   "bbe": 405,
+   "avg_ev": 91.7,
+   "max_ev": 108.2,
+   "hard_hit_pct": 46.7,
+   "barrels": 46,
+   "barrel_pct": 11.4,
+   "sweet_spot_pct": 34.8,
+   "ba_bip": 0.313,
+   "slg_bip": 0.604,
+   "hr": 27,
+   "xwoba": 0.398
+  },
+  {
+   "player_id": "694192",
+   "name": "Jackson Chourio",
+   "team": "MIL",
+   "teams": [
+    "MIL"
+   ],
+   "bbe": 389,
+   "avg_ev": 91.6,
+   "max_ev": 113.3,
+   "hard_hit_pct": 47.0,
+   "barrels": 48,
+   "barrel_pct": 12.3,
+   "sweet_spot_pct": 34.2,
+   "ba_bip": 0.393,
+   "slg_bip": 0.656,
+   "hr": 25,
+   "xwoba": 0.423
+  },
+  {
+   "player_id": "686948",
+   "name": "Drake Baldwin",
+   "team": "ATL",
+   "teams": [
+    "ATL"
+   ],
+   "bbe": 419,
+   "avg_ev": 91.5,
+   "max_ev": 112.8,
+   "hard_hit_pct": 50.6,
+   "barrels": 54,
+   "barrel_pct": 12.9,
+   "sweet_spot_pct": 38.7,
+   "ba_bip": 0.374,
+   "slg_bip": 0.604,
+   "hr": 25,
+   "xwoba": 0.437
+  },
+  {
+   "player_id": "681715",
+   "name": "Heriberto Hernández",
+   "team": "MIA",
+   "teams": [
+    "MIA"
+   ],
+   "bbe": 315,
+   "avg_ev": 91.5,
+   "max_ev": 111.3,
+   "hard_hit_pct": 48.6,
+   "barrels": 40,
+   "barrel_pct": 12.7,
+   "sweet_spot_pct": 33.7,
+   "ba_bip": 0.325,
+   "slg_bip": 0.631,
+   "hr": 25,
+   "xwoba": 0.433
+  },
+  {
+   "player_id": "695600",
+   "name": "Carter Jensen",
+   "team": "KC",
+   "teams": [
+    "KC"
+   ],
+   "bbe": 363,
+   "avg_ev": 91.5,
+   "max_ev": 113.7,
+   "hard_hit_pct": 44.9,
+   "barrels": 46,
+   "barrel_pct": 12.7,
+   "sweet_spot_pct": 35.0,
+   "ba_bip": 0.354,
+   "slg_bip": 0.691,
+   "hr": 27,
+   "xwoba": 0.395
+  },
+  {
+   "player_id": "664034",
+   "name": "Ty France",
+   "team": "SD",
+   "teams": [
+    "SD"
+   ],
+   "bbe": 339,
+   "avg_ev": 91.5,
+   "max_ev": 109.6,
+   "hard_hit_pct": 47.5,
+   "barrels": 31,
+   "barrel_pct": 9.1,
+   "sweet_spot_pct": 41.3,
+   "ba_bip": 0.393,
+   "slg_bip": 0.668,
+   "hr": 21,
+   "xwoba": 0.375
+  },
+  {
+   "player_id": "596019",
+   "name": "Francisco Lindor",
+   "team": "NYM",
+   "teams": [
+    "NYM"
+   ],
+   "bbe": 322,
+   "avg_ev": 91.4,
+   "max_ev": 111.5,
+   "hard_hit_pct": 49.7,
+   "barrels": 29,
+   "barrel_pct": 9.0,
+   "sweet_spot_pct": 30.7,
+   "ba_bip": 0.292,
+   "slg_bip": 0.55,
+   "hr": 21,
+   "xwoba": 0.37
+  },
+  {
+   "player_id": "671277",
+   "name": "Luis García Jr.",
+   "team": "WSH",
+   "teams": [
+    "NYY",
+    "WSH"
+   ],
+   "bbe": 418,
+   "avg_ev": 91.3,
+   "max_ev": 114.0,
+   "hard_hit_pct": 46.4,
+   "barrels": 51,
+   "barrel_pct": 12.2,
+   "sweet_spot_pct": 35.2,
+   "ba_bip": 0.344,
+   "slg_bip": 0.647,
+   "hr": 30,
+   "xwoba": 0.398
+  },
+  {
+   "player_id": "677942",
+   "name": "Blaze Alexander",
+   "team": "BAL",
+   "teams": [
+    "BAL"
+   ],
+   "bbe": 195,
+   "avg_ev": 91.3,
+   "max_ev": 112.9,
+   "hard_hit_pct": 50.3,
+   "barrels": 13,
+   "barrel_pct": 6.7,
+   "sweet_spot_pct": 43.6,
+   "ba_bip": 0.402,
+   "slg_bip": 0.552,
+   "hr": 4,
+   "xwoba": 0.425
+  },
+  {
+   "player_id": "663586",
+   "name": "Austin Riley",
+   "team": "ATL",
+   "teams": [
+    "ATL"
+   ],
+   "bbe": 370,
+   "avg_ev": 91.3,
+   "max_ev": 112.2,
+   "hard_hit_pct": 44.3,
+   "barrels": 46,
+   "barrel_pct": 12.4,
+   "sweet_spot_pct": 34.9,
+   "ba_bip": 0.34,
+   "slg_bip": 0.564,
+   "hr": 19,
+   "xwoba": 0.398
+  },
+  {
+   "player_id": "701538",
+   "name": "Jackson Merrill",
+   "team": "SD",
+   "teams": [
+    "SD"
+   ],
+   "bbe": 455,
+   "avg_ev": 91.3,
+   "max_ev": 112.7,
+   "hard_hit_pct": 49.2,
+   "barrels": 57,
+   "barrel_pct": 12.5,
+   "sweet_spot_pct": 40.9,
+   "ba_bip": 0.345,
+   "slg_bip": 0.597,
+   "hr": 26,
+   "xwoba": 0.438
+  },
+  {
+   "player_id": "669127",
+   "name": "Shea Langeliers",
+   "team": "ATH",
+   "teams": [
+    "ATH"
+   ],
+   "bbe": 316,
+   "avg_ev": 91.3,
+   "max_ev": 114.4,
+   "hard_hit_pct": 43.0,
+   "barrels": 42,
+   "barrel_pct": 13.3,
+   "sweet_spot_pct": 38.6,
+   "ba_bip": 0.352,
+   "slg_bip": 0.638,
+   "hr": 23,
+   "xwoba": 0.43
+  },
+  {
+   "player_id": "800050",
+   "name": "Chase DeLauter",
+   "team": "CLE",
+   "teams": [
+    "CLE"
+   ],
+   "bbe": 414,
+   "avg_ev": 91.3,
+   "max_ev": 111.2,
+   "hard_hit_pct": 46.4,
+   "barrels": 26,
+   "barrel_pct": 6.3,
+   "sweet_spot_pct": 36.0,
+   "ba_bip": 0.345,
+   "slg_bip": 0.55,
+   "hr": 16,
+   "xwoba": 0.362
+  },
+  {
+   "player_id": "691723",
+   "name": "Coby Mayo",
+   "team": "BAL",
+   "teams": [
+    "BAL"
+   ],
+   "bbe": 275,
+   "avg_ev": 91.3,
+   "max_ev": 116.5,
+   "hard_hit_pct": 47.3,
+   "barrels": 37,
+   "barrel_pct": 13.5,
+   "sweet_spot_pct": 36.0,
+   "ba_bip": 0.343,
+   "slg_bip": 0.693,
+   "hr": 24,
+   "xwoba": 0.451
+  },
+  {
+   "player_id": "545341",
+   "name": "Randal Grichuk",
+   "team": "CWS",
+   "teams": [
+    "CWS",
+    "NYY"
+   ],
+   "bbe": 206,
+   "avg_ev": 91.3,
+   "max_ev": 113.6,
+   "hard_hit_pct": 50.0,
+   "barrels": 23,
+   "barrel_pct": 11.2,
+   "sweet_spot_pct": 39.8,
+   "ba_bip": 0.374,
+   "slg_bip": 0.739,
+   "hr": 15,
+   "xwoba": 0.416
+  },
+  {
+   "player_id": "666018",
+   "name": "Jonathan Aranda",
+   "team": "TB",
+   "teams": [
+    "TB"
+   ],
+   "bbe": 424,
+   "avg_ev": 91.1,
+   "max_ev": 111.4,
+   "hard_hit_pct": 46.0,
+   "barrels": 42,
+   "barrel_pct": 9.9,
+   "sweet_spot_pct": 39.6,
+   "ba_bip": 0.382,
+   "slg_bip": 0.606,
+   "hr": 22,
+   "xwoba": 0.407
+  },
+  {
+   "player_id": "665052",
+   "name": "Griffin Conine",
+   "team": "MIA",
+   "teams": [
+    "MIA"
+   ],
+   "bbe": 189,
+   "avg_ev": 91.1,
+   "max_ev": 115.0,
+   "hard_hit_pct": 49.2,
+   "barrels": 31,
+   "barrel_pct": 16.4,
+   "sweet_spot_pct": 40.7,
+   "ba_bip": 0.397,
+   "slg_bip": 0.741,
+   "hr": 19,
+   "xwoba": 0.483
+  },
+  {
+   "player_id": "686527",
+   "name": "Dominic Canzone",
+   "team": "SEA",
+   "teams": [
+    "SEA"
+   ],
+   "bbe": 370,
+   "avg_ev": 91.1,
+   "max_ev": 114.7,
+   "hard_hit_pct": 44.9,
+   "barrels": 45,
+   "barrel_pct": 12.2,
+   "sweet_spot_pct": 37.3,
+   "ba_bip": 0.343,
+   "slg_bip": 0.629,
+   "hr": 23,
+   "xwoba": 0.417
+  },
+  {
+   "player_id": "664040",
+   "name": "Brandon Lowe",
+   "team": "PIT",
+   "teams": [
+    "PIT"
+   ],
+   "bbe": 402,
+   "avg_ev": 91.0,
+   "max_ev": 111.1,
+   "hard_hit_pct": 45.8,
+   "barrels": 50,
+   "barrel_pct": 12.4,
+   "sweet_spot_pct": 36.1,
+   "ba_bip": 0.385,
+   "slg_bip": 0.729,
+   "hr": 35,
+   "xwoba": 0.428
+  },
+  {
+   "player_id": "650490",
+   "name": "Yandy Díaz",
+   "team": "TB",
+   "teams": [
+    "TB"
+   ],
+   "bbe": 520,
+   "avg_ev": 90.9,
+   "max_ev": 113.7,
+   "hard_hit_pct": 48.1,
+   "barrels": 37,
+   "barrel_pct": 7.1,
+   "sweet_spot_pct": 31.5,
+   "ba_bip": 0.35,
+   "slg_bip": 0.533,
+   "hr": 22,
+   "xwoba": 0.371
+  },
+  {
+   "player_id": "668804",
+   "name": "Bryan Reynolds",
+   "team": "PIT",
+   "teams": [
+    "PIT"
+   ],
+   "bbe": 436,
+   "avg_ev": 90.8,
+   "max_ev": 113.7,
+   "hard_hit_pct": 47.9,
+   "barrels": 49,
+   "barrel_pct": 11.2,
+   "sweet_spot_pct": 39.0,
+   "ba_bip": 0.358,
+   "slg_bip": 0.582,
+   "hr": 17,
+   "xwoba": 0.409
+  },
+  {
+   "player_id": "668227",
+   "name": "Randy Arozarena",
+   "team": "SEA",
+   "teams": [
+    "SEA"
+   ],
+   "bbe": 430,
+   "avg_ev": 90.8,
+   "max_ev": 113.0,
+   "hard_hit_pct": 43.5,
+   "barrels": 35,
+   "barrel_pct": 8.1,
+   "sweet_spot_pct": 37.2,
+   "ba_bip": 0.376,
+   "slg_bip": 0.648,
+   "hr": 26,
+   "xwoba": 0.388
+  },
+  {
+   "player_id": "682626",
+   "name": "Francisco Alvarez",
+   "team": "NYM",
+   "teams": [
+    "NYM"
+   ],
+   "bbe": 246,
+   "avg_ev": 90.8,
+   "max_ev": 113.7,
+   "hard_hit_pct": 48.0,
+   "barrels": 38,
+   "barrel_pct": 15.4,
+   "sweet_spot_pct": 33.7,
+   "ba_bip": 0.357,
+   "slg_bip": 0.611,
+   "hr": 16,
+   "xwoba": 0.426
+  },
+  {
+   "player_id": "663886",
+   "name": "Tyler Stephenson",
+   "team": "CIN",
+   "teams": [
+    "CIN"
+   ],
+   "bbe": 283,
+   "avg_ev": 90.8,
+   "max_ev": 109.1,
+   "hard_hit_pct": 44.9,
+   "barrels": 35,
+   "barrel_pct": 12.4,
+   "sweet_spot_pct": 41.7,
+   "ba_bip": 0.353,
+   "slg_bip": 0.594,
+   "hr": 15,
+   "xwoba": 0.405
+  },
+  {
+   "player_id": "691016",
+   "name": "Tyler Soderstrom",
+   "team": "ATH",
+   "teams": [
+    "ATH"
+   ],
+   "bbe": 305,
+   "avg_ev": 90.7,
+   "max_ev": 113.2,
+   "hard_hit_pct": 45.6,
+   "barrels": 29,
+   "barrel_pct": 9.5,
+   "sweet_spot_pct": 32.1,
+   "ba_bip": 0.319,
+   "slg_bip": 0.615,
+   "hr": 19,
+   "xwoba": 0.363
+  },
+  {
+   "player_id": "660821",
+   "name": "Jesús Sánchez",
+   "team": "TOR",
+   "teams": [
+    "AZ",
+    "TOR"
+   ],
+   "bbe": 213,
+   "avg_ev": 90.7,
+   "max_ev": 112.3,
+   "hard_hit_pct": 45.5,
+   "barrels": 23,
+   "barrel_pct": 10.8,
+   "sweet_spot_pct": 33.8,
+   "ba_bip": 0.346,
+   "slg_bip": 0.548,
+   "hr": 8,
+   "xwoba": 0.388
+  },
+  {
+   "player_id": "673962",
+   "name": "Josh Jung",
+   "team": "TEX",
+   "teams": [
+    "TEX"
+   ],
+   "bbe": 321,
+   "avg_ev": 90.7,
+   "max_ev": 110.1,
+   "hard_hit_pct": 49.2,
+   "barrels": 23,
+   "barrel_pct": 7.2,
+   "sweet_spot_pct": 42.1,
+   "ba_bip": 0.374,
+   "slg_bip": 0.579,
+   "hr": 12,
+   "xwoba": 0.387
+  },
+  {
+   "player_id": "663757",
+   "name": "Trent Grisham",
+   "team": "NYY",
+   "teams": [
+    "NYY"
+   ],
+   "bbe": 332,
+   "avg_ev": 90.6,
+   "max_ev": 111.6,
+   "hard_hit_pct": 45.5,
+   "barrels": 32,
+   "barrel_pct": 9.6,
+   "sweet_spot_pct": 37.7,
+   "ba_bip": 0.268,
+   "slg_bip": 0.503,
+   "hr": 18,
+   "xwoba": 0.361
+  },
+  {
+   "player_id": "664761",
+   "name": "Alec Bohm",
+   "team": "PHI",
+   "teams": [
+    "PHI"
+   ],
+   "bbe": 483,
+   "avg_ev": 90.6,
+   "max_ev": 109.4,
+   "hard_hit_pct": 43.9,
+   "barrels": 29,
+   "barrel_pct": 6.0,
+   "sweet_spot_pct": 35.8,
+   "ba_bip": 0.295,
+   "slg_bip": 0.454,
+   "hr": 15,
+   "xwoba": 0.344
+  },
+  {
+   "player_id": "672960",
+   "name": "Kazuma Okamoto",
+   "team": "TOR",
+   "teams": [
+    "TOR"
+   ],
+   "bbe": 388,
+   "avg_ev": 90.6,
+   "max_ev": 112.6,
+   "hard_hit_pct": 44.1,
+   "barrels": 51,
+   "barrel_pct": 13.1,
+   "sweet_spot_pct": 36.1,
+   "ba_bip": 0.343,
+   "slg_bip": 0.668,
+   "hr": 33,
+   "xwoba": 0.42
+  },
+  {
+   "player_id": "677588",
+   "name": "José Tena",
+   "team": "WSH",
+   "teams": [
+    "WSH"
+   ],
+   "bbe": 168,
+   "avg_ev": 90.6,
+   "max_ev": 114.0,
+   "hard_hit_pct": 46.4,
+   "barrels": 14,
+   "barrel_pct": 8.3,
+   "sweet_spot_pct": 31.5,
+   "ba_bip": 0.341,
+   "slg_bip": 0.569,
+   "hr": 7,
+   "xwoba": 0.374
+  },
+  {
+   "player_id": "703607",
+   "name": "Henry Bolte",
+   "team": "ATH",
+   "teams": [
+    "ATH"
+   ],
+   "bbe": 282,
+   "avg_ev": 90.6,
+   "max_ev": 115.1,
+   "hard_hit_pct": 48.9,
+   "barrels": 23,
+   "barrel_pct": 8.2,
+   "sweet_spot_pct": 29.1,
+   "ba_bip": 0.411,
+   "slg_bip": 0.6,
+   "hr": 11,
+   "xwoba": 0.394
+  },
+  {
+   "player_id": "701398",
+   "name": "Sal Stewart",
+   "team": "CIN",
+   "teams": [
+    "CIN"
+   ],
+   "bbe": 467,
+   "avg_ev": 90.5,
+   "max_ev": 111.4,
+   "hard_hit_pct": 42.6,
+   "barrels": 57,
+   "barrel_pct": 12.2,
+   "sweet_spot_pct": 36.8,
+   "ba_bip": 0.359,
+   "slg_bip": 0.624,
+   "hr": 32,
+   "xwoba": 0.409
+  },
+  {
+   "player_id": "666176",
+   "name": "Jo Adell",
+   "team": "LAA",
+   "teams": [
+    "CLE",
+    "LAA"
+   ],
+   "bbe": 447,
+   "avg_ev": 90.4,
+   "max_ev": 116.8,
+   "hard_hit_pct": 45.2,
+   "barrels": 40,
+   "barrel_pct": 8.9,
+   "sweet_spot_pct": 34.0,
+   "ba_bip": 0.326,
+   "slg_bip": 0.545,
+   "hr": 23,
+   "xwoba": 0.401
+  },
+  {
+   "player_id": "694212",
+   "name": "Samuel Basallo",
+   "team": "BAL",
+   "teams": [
+    "BAL"
+   ],
+   "bbe": 256,
+   "avg_ev": 90.4,
+   "max_ev": 112.5,
+   "hard_hit_pct": 43.0,
+   "barrels": 31,
+   "barrel_pct": 12.1,
+   "sweet_spot_pct": 32.0,
+   "ba_bip": 0.316,
+   "slg_bip": 0.577,
+   "hr": 18,
+   "xwoba": 0.401
+  },
+  {
+   "player_id": "663647",
+   "name": "Ke'Bryan Hayes",
+   "team": "CIN",
+   "teams": [
+    "CIN"
+   ],
+   "bbe": 174,
+   "avg_ev": 90.4,
+   "max_ev": 108.8,
+   "hard_hit_pct": 39.7,
+   "barrels": 12,
+   "barrel_pct": 6.9,
+   "sweet_spot_pct": 37.9,
+   "ba_bip": 0.184,
+   "slg_bip": 0.293,
+   "hr": 5,
+   "xwoba": 0.33
+  },
+  {
+   "player_id": "666397",
+   "name": "Edouard Julien",
+   "team": "COL",
+   "teams": [
+    "COL"
+   ],
+   "bbe": 165,
+   "avg_ev": 90.4,
+   "max_ev": 109.1,
+   "hard_hit_pct": 49.7,
+   "barrels": 12,
+   "barrel_pct": 7.3,
+   "sweet_spot_pct": 43.6,
+   "ba_bip": 0.297,
+   "slg_bip": 0.418,
+   "hr": 3,
+   "xwoba": 0.396
+  },
+  {
+   "player_id": "606192",
+   "name": "Teoscar Hernández",
+   "team": "LAD",
+   "teams": [
+    "LAD"
+   ],
+   "bbe": 309,
+   "avg_ev": 90.3,
+   "max_ev": 112.6,
+   "hard_hit_pct": 45.0,
+   "barrels": 33,
+   "barrel_pct": 10.7,
+   "sweet_spot_pct": 34.6,
+   "ba_bip": 0.386,
+   "slg_bip": 0.614,
+   "hr": 16,
+   "xwoba": 0.425
+  },
+  {
+   "player_id": "683357",
+   "name": "Owen Caissie",
+   "team": "MIA",
+   "teams": [
+    "MIA"
+   ],
+   "bbe": 176,
+   "avg_ev": 90.3,
+   "max_ev": 112.6,
+   "hard_hit_pct": 44.9,
+   "barrels": 25,
+   "barrel_pct": 14.2,
+   "sweet_spot_pct": 43.2,
+   "ba_bip": 0.381,
+   "slg_bip": 0.714,
+   "hr": 14,
+   "xwoba": 0.442
+  },
+  {
+   "player_id": "665489",
+   "name": "Vladimir Guerrero Jr.",
+   "team": "TOR",
+   "teams": [
+    "TOR"
+   ],
+   "bbe": 467,
+   "avg_ev": 90.3,
+   "max_ev": 116.3,
+   "hard_hit_pct": 44.3,
+   "barrels": 32,
+   "barrel_pct": 6.9,
+   "sweet_spot_pct": 29.3,
+   "ba_bip": 0.306,
+   "slg_bip": 0.419,
+   "hr": 9,
+   "xwoba": 0.344
+  },
+  {
+   "player_id": "661388",
+   "name": "William Contreras",
+   "team": "MIL",
+   "teams": [
+    "MIL"
+   ],
+   "bbe": 481,
+   "avg_ev": 90.3,
+   "max_ev": 112.8,
+   "hard_hit_pct": 44.1,
+   "barrels": 41,
+   "barrel_pct": 8.5,
+   "sweet_spot_pct": 33.5,
+   "ba_bip": 0.324,
+   "slg_bip": 0.5,
+   "hr": 18,
+   "xwoba": 0.355
+  },
+  {
+   "player_id": "672275",
+   "name": "Patrick Bailey",
+   "team": "CLE",
+   "teams": [
+    "CLE",
+    "SF"
+   ],
+   "bbe": 219,
+   "avg_ev": 90.2,
+   "max_ev": 109.5,
+   "hard_hit_pct": 43.4,
+   "barrels": 17,
+   "barrel_pct": 7.8,
+   "sweet_spot_pct": 37.4,
+   "ba_bip": 0.296,
+   "slg_bip": 0.481,
+   "hr": 10,
+   "xwoba": 0.384
+  },
+  {
+   "player_id": "605141",
+   "name": "Mookie Betts",
+   "team": "LAD",
+   "teams": [
+    "LAD"
+   ],
+   "bbe": 421,
+   "avg_ev": 90.2,
+   "max_ev": 108.1,
+   "hard_hit_pct": 38.0,
+   "barrels": 33,
+   "barrel_pct": 7.8,
+   "sweet_spot_pct": 41.6,
+   "ba_bip": 0.293,
+   "slg_bip": 0.517,
+   "hr": 23,
+   "xwoba": 0.347
+  },
+  {
+   "player_id": "683146",
+   "name": "Brett Baty",
+   "team": "NYM",
+   "teams": [
+    "NYM"
+   ],
+   "bbe": 300,
+   "avg_ev": 90.2,
+   "max_ev": 114.0,
+   "hard_hit_pct": 42.0,
+   "barrels": 31,
+   "barrel_pct": 10.3,
+   "sweet_spot_pct": 37.3,
+   "ba_bip": 0.339,
+   "slg_bip": 0.532,
+   "hr": 11,
+   "xwoba": 0.395
+  },
+  {
+   "player_id": "621439",
+   "name": "Byron Buxton",
+   "team": "MIN",
+   "teams": [
+    "MIN"
+   ],
+   "bbe": 272,
+   "avg_ev": 90.2,
+   "max_ev": 111.9,
+   "hard_hit_pct": 46.7,
+   "barrels": 43,
+   "barrel_pct": 15.8,
+   "sweet_spot_pct": 33.8,
+   "ba_bip": 0.348,
+   "slg_bip": 0.7,
+   "hr": 25,
+   "xwoba": 0.424
+  },
+  {
+   "player_id": "642708",
+   "name": "Amed Rosario",
+   "team": "NYY",
+   "teams": [
+    "NYY"
+   ],
+   "bbe": 173,
+   "avg_ev": 90.2,
+   "max_ev": 112.1,
+   "hard_hit_pct": 39.3,
+   "barrels": 18,
+   "barrel_pct": 10.4,
+   "sweet_spot_pct": 34.7,
+   "ba_bip": 0.318,
+   "slg_bip": 0.541,
+   "hr": 10,
+   "xwoba": 0.381
+  },
+  {
+   "player_id": "677594",
+   "name": "Julio Rodríguez",
+   "team": "SEA",
+   "teams": [
+    "SEA"
+   ],
+   "bbe": 454,
+   "avg_ev": 90.1,
+   "max_ev": 114.6,
+   "hard_hit_pct": 43.8,
+   "barrels": 40,
+   "barrel_pct": 8.8,
+   "sweet_spot_pct": 32.8,
+   "ba_bip": 0.327,
+   "slg_bip": 0.531,
+   "hr": 22,
+   "xwoba": 0.399
+  },
+  {
+   "player_id": "663728",
+   "name": "Cal Raleigh",
+   "team": "SEA",
+   "teams": [
+    "SEA"
+   ],
+   "bbe": 291,
+   "avg_ev": 90.1,
+   "max_ev": 112.4,
+   "hard_hit_pct": 39.9,
+   "barrels": 41,
+   "barrel_pct": 14.1,
+   "sweet_spot_pct": 34.0,
+   "ba_bip": 0.286,
+   "slg_bip": 0.578,
+   "hr": 23,
+   "xwoba": 0.39
+  },
+  {
+   "player_id": "678246",
+   "name": "Miguel Vargas",
+   "team": "CWS",
+   "teams": [
+    "CWS"
+   ],
+   "bbe": 468,
+   "avg_ev": 90.1,
+   "max_ev": 112.9,
+   "hard_hit_pct": 43.8,
+   "barrels": 61,
+   "barrel_pct": 13.0,
+   "sweet_spot_pct": 40.0,
+   "ba_bip": 0.319,
+   "slg_bip": 0.605,
+   "hr": 33,
+   "xwoba": 0.41
+  },
+  {
+   "player_id": "545361",
+   "name": "Mike Trout",
+   "team": "LAA",
+   "teams": [
+    "LAA"
+   ],
+   "bbe": 349,
+   "avg_ev": 90.1,
+   "max_ev": 114.6,
+   "hard_hit_pct": 46.4,
+   "barrels": 56,
+   "barrel_pct": 16.0,
+   "sweet_spot_pct": 39.0,
+   "ba_bip": 0.357,
+   "slg_bip": 0.622,
+   "hr": 22,
+   "xwoba": 0.462
+  },
+  {
+   "player_id": "669394",
+   "name": "Jake Burger",
+   "team": "TEX",
+   "teams": [
+    "TEX"
+   ],
+   "bbe": 391,
+   "avg_ev": 90.1,
+   "max_ev": 113.6,
+   "hard_hit_pct": 45.5,
+   "barrels": 48,
+   "barrel_pct": 12.3,
+   "sweet_spot_pct": 30.2,
+   "ba_bip": 0.328,
+   "slg_bip": 0.605,
+   "hr": 28,
+   "xwoba": 0.389
+  },
+  {
+   "player_id": "691781",
+   "name": "Brady House",
+   "team": "WSH",
+   "teams": [
+    "WSH"
+   ],
+   "bbe": 231,
+   "avg_ev": 90.1,
+   "max_ev": 113.4,
+   "hard_hit_pct": 48.1,
+   "barrels": 22,
+   "barrel_pct": 9.5,
+   "sweet_spot_pct": 32.9,
+   "ba_bip": 0.346,
+   "slg_bip": 0.557,
+   "hr": 10,
+   "xwoba": 0.413
+  },
+  {
+   "player_id": "694374",
+   "name": "Tim Tawa",
+   "team": "AZ",
+   "teams": [
+    "AZ"
+   ],
+   "bbe": 231,
+   "avg_ev": 90.1,
+   "max_ev": 110.9,
+   "hard_hit_pct": 45.5,
+   "barrels": 25,
+   "barrel_pct": 10.8,
+   "sweet_spot_pct": 38.5,
+   "ba_bip": 0.33,
+   "slg_bip": 0.542,
+   "hr": 11,
+   "xwoba": 0.385
+  },
+  {
+   "player_id": "683734",
+   "name": "Andrew Vaughn",
+   "team": "MIL",
+   "teams": [
+    "MIL"
+   ],
+   "bbe": 237,
+   "avg_ev": 90.1,
+   "max_ev": 111.6,
+   "hard_hit_pct": 43.5,
+   "barrels": 12,
+   "barrel_pct": 5.1,
+   "sweet_spot_pct": 31.6,
+   "ba_bip": 0.374,
+   "slg_bip": 0.545,
+   "hr": 6,
+   "xwoba": 0.342
+  },
+  {
+   "player_id": "686611",
+   "name": "Dylan Crews",
+   "team": "WSH",
+   "teams": [
+    "WSH"
+   ],
+   "bbe": 296,
+   "avg_ev": 90.1,
+   "max_ev": 112.3,
+   "hard_hit_pct": 43.6,
+   "barrels": 28,
+   "barrel_pct": 9.5,
+   "sweet_spot_pct": 35.5,
+   "ba_bip": 0.302,
+   "slg_bip": 0.508,
+   "hr": 13,
+   "xwoba": 0.382
+  },
+  {
+   "player_id": "606466",
+   "name": "Ketel Marte",
+   "team": "AZ",
+   "teams": [
+    "AZ"
+   ],
+   "bbe": 478,
+   "avg_ev": 90.0,
+   "max_ev": 116.9,
+   "hard_hit_pct": 43.3,
+   "barrels": 45,
+   "barrel_pct": 9.4,
+   "sweet_spot_pct": 33.5,
+   "ba_bip": 0.296,
+   "slg_bip": 0.514,
+   "hr": 22,
+   "xwoba": 0.373
+  },
+  {
+   "player_id": "671739",
+   "name": "Michael Harris II",
+   "team": "ATL",
+   "teams": [
+    "ATL"
+   ],
+   "bbe": 474,
+   "avg_ev": 90.0,
+   "max_ev": 114.9,
+   "hard_hit_pct": 47.9,
+   "barrels": 49,
+   "barrel_pct": 10.3,
+   "sweet_spot_pct": 32.9,
+   "ba_bip": 0.369,
+   "slg_bip": 0.616,
+   "hr": 26,
+   "xwoba": 0.41
+  },
+  {
+   "player_id": "592518",
+   "name": "Manny Machado",
+   "team": "SD",
+   "teams": [
+    "SD"
+   ],
+   "bbe": 453,
+   "avg_ev": 90.0,
+   "max_ev": 112.0,
+   "hard_hit_pct": 43.9,
+   "barrels": 44,
+   "barrel_pct": 9.7,
+   "sweet_spot_pct": 34.7,
+   "ba_bip": 0.289,
+   "slg_bip": 0.542,
+   "hr": 30,
+   "xwoba": 0.371
+  },
+  {
+   "player_id": "624424",
+   "name": "Michael Conforto",
+   "team": "CHC",
+   "teams": [
+    "CHC"
+   ],
+   "bbe": 194,
+   "avg_ev": 90.0,
+   "max_ev": 110.9,
+   "hard_hit_pct": 41.8,
+   "barrels": 23,
+   "barrel_pct": 11.9,
+   "sweet_spot_pct": 40.2,
+   "ba_bip": 0.342,
+   "slg_bip": 0.668,
+   "hr": 15,
+   "xwoba": 0.401
+  },
+  {
+   "player_id": "682985",
+   "name": "Riley Greene",
+   "team": "DET",
+   "teams": [
+    "DET"
+   ],
+   "bbe": 359,
+   "avg_ev": 89.9,
+   "max_ev": 112.4,
+   "hard_hit_pct": 46.0,
+   "barrels": 53,
+   "barrel_pct": 14.8,
+   "sweet_spot_pct": 40.9,
+   "ba_bip": 0.404,
+   "slg_bip": 0.684,
+   "hr": 21,
+   "xwoba": 0.465
+  },
+  {
+   "player_id": "694208",
+   "name": "Moisés Ballesteros",
+   "team": "CHC",
+   "teams": [
+    "CHC",
+    "LAA"
+   ],
+   "bbe": 238,
+   "avg_ev": 89.9,
+   "max_ev": 111.4,
+   "hard_hit_pct": 45.4,
+   "barrels": 20,
+   "barrel_pct": 8.4,
+   "sweet_spot_pct": 31.9,
+   "ba_bip": 0.291,
+   "slg_bip": 0.449,
+   "hr": 9,
+   "xwoba": 0.336
+  },
+  {
+   "player_id": "571970",
+   "name": "Max Muncy",
+   "team": "LAD",
+   "teams": [
+    "LAD"
+   ],
+   "bbe": 349,
+   "avg_ev": 89.9,
+   "max_ev": 110.2,
+   "hard_hit_pct": 45.8,
+   "barrels": 45,
+   "barrel_pct": 12.9,
+   "sweet_spot_pct": 37.0,
+   "ba_bip": 0.353,
+   "slg_bip": 0.687,
+   "hr": 29,
+   "xwoba": 0.421
+  },
+  {
+   "player_id": "682663",
+   "name": "Agustín Ramírez",
+   "team": "MIA",
+   "teams": [
+    "MIA"
+   ],
+   "bbe": 166,
+   "avg_ev": 89.9,
+   "max_ev": 114.9,
+   "hard_hit_pct": 41.6,
+   "barrels": 7,
+   "barrel_pct": 4.2,
+   "sweet_spot_pct": 27.1,
+   "ba_bip": 0.321,
+   "slg_bip": 0.485,
+   "hr": 5,
+   "xwoba": 0.322
+  },
+  {
+   "player_id": "669477",
+   "name": "Casey Schmitt",
+   "team": "SF",
+   "teams": [
+    "SF"
+   ],
+   "bbe": 309,
+   "avg_ev": 89.9,
+   "max_ev": 112.3,
+   "hard_hit_pct": 45.0,
+   "barrels": 38,
+   "barrel_pct": 12.3,
+   "sweet_spot_pct": 41.1,
+   "ba_bip": 0.344,
+   "slg_bip": 0.613,
+   "hr": 21,
+   "xwoba": 0.428
+  },
+  {
+   "player_id": "691718",
+   "name": "Pete Crow-Armstrong",
+   "team": "CHC",
+   "teams": [
+    "CHC"
+   ],
+   "bbe": 442,
+   "avg_ev": 89.9,
+   "max_ev": 114.6,
+   "hard_hit_pct": 48.9,
+   "barrels": 59,
+   "barrel_pct": 13.3,
+   "sweet_spot_pct": 39.8,
+   "ba_bip": 0.4,
+   "slg_bip": 0.815,
+   "hr": 45,
+   "xwoba": 0.467
+  },
+  {
+   "player_id": "605137",
+   "name": "Josh Bell",
+   "team": "MIN",
+   "teams": [
+    "MIN"
+   ],
+   "bbe": 450,
+   "avg_ev": 89.9,
+   "max_ev": 113.7,
+   "hard_hit_pct": 42.0,
+   "barrels": 43,
+   "barrel_pct": 9.6,
+   "sweet_spot_pct": 36.0,
+   "ba_bip": 0.327,
+   "slg_bip": 0.536,
+   "hr": 21,
+   "xwoba": 0.382
+  },
+  {
+   "player_id": "696100",
+   "name": "Hunter Goodman",
+   "team": "COL",
+   "teams": [
+    "COL"
+   ],
+   "bbe": 346,
+   "avg_ev": 89.8,
+   "max_ev": 116.2,
+   "hard_hit_pct": 44.5,
+   "barrels": 50,
+   "barrel_pct": 14.5,
+   "sweet_spot_pct": 33.5,
+   "ba_bip": 0.37,
+   "slg_bip": 0.792,
+   "hr": 40,
+   "xwoba": 0.432
+  },
+  {
+   "player_id": "668901",
+   "name": "Mark Vientos",
+   "team": "NYM",
+   "teams": [
+    "NYM"
+   ],
+   "bbe": 206,
+   "avg_ev": 89.8,
+   "max_ev": 110.2,
+   "hard_hit_pct": 43.7,
+   "barrels": 20,
+   "barrel_pct": 9.7,
+   "sweet_spot_pct": 31.6,
+   "ba_bip": 0.286,
+   "slg_bip": 0.532,
+   "hr": 13,
+   "xwoba": 0.374
+  },
+  {
+   "player_id": "573262",
+   "name": "Mike Yastrzemski",
+   "team": "ATL",
+   "teams": [
+    "ATL"
+   ],
+   "bbe": 265,
+   "avg_ev": 89.8,
+   "max_ev": 107.0,
+   "hard_hit_pct": 43.0,
+   "barrels": 18,
+   "barrel_pct": 6.8,
+   "sweet_spot_pct": 34.3,
+   "ba_bip": 0.308,
+   "slg_bip": 0.521,
+   "hr": 12,
+   "xwoba": 0.356
+  },
+  {
+   "player_id": "673357",
+   "name": "Luis Robert Jr.",
+   "team": "NYM",
+   "teams": [
+    "BAL",
+    "NYM"
+   ],
+   "bbe": 151,
+   "avg_ev": 89.8,
+   "max_ev": 114.6,
+   "hard_hit_pct": 40.4,
+   "barrels": 15,
+   "barrel_pct": 9.9,
+   "sweet_spot_pct": 29.8,
+   "ba_bip": 0.302,
+   "slg_bip": 0.557,
+   "hr": 11,
+   "xwoba": 0.378
+  },
+  {
+   "player_id": "677800",
+   "name": "Wilyer Abreu",
+   "team": "BOS",
+   "teams": [
+    "BOS"
+   ],
+   "bbe": 462,
+   "avg_ev": 89.8,
+   "max_ev": 113.1,
+   "hard_hit_pct": 43.7,
+   "barrels": 58,
+   "barrel_pct": 12.6,
+   "sweet_spot_pct": 38.3,
+   "ba_bip": 0.325,
+   "slg_bip": 0.585,
+   "hr": 24,
+   "xwoba": 0.398
+  },
+  {
+   "player_id": "575929",
+   "name": "Willson Contreras",
+   "team": "BOS",
+   "teams": [
+    "BOS"
+   ],
+   "bbe": 314,
+   "avg_ev": 89.8,
+   "max_ev": 116.0,
+   "hard_hit_pct": 44.6,
+   "barrels": 42,
+   "barrel_pct": 13.4,
+   "sweet_spot_pct": 36.0,
+   "ba_bip": 0.395,
+   "slg_bip": 0.743,
+   "hr": 27,
+   "xwoba": 0.452
+  },
+  {
+   "player_id": "681481",
+   "name": "Kerry Carpenter",
+   "team": "DET",
+   "teams": [
+    "DET"
+   ],
+   "bbe": 157,
+   "avg_ev": 89.8,
+   "max_ev": 110.3,
+   "hard_hit_pct": 44.6,
+   "barrels": 15,
+   "barrel_pct": 9.6,
+   "sweet_spot_pct": 37.6,
+   "ba_bip": 0.312,
+   "slg_bip": 0.623,
+   "hr": 13,
+   "xwoba": 0.376
+  },
+  {
+   "player_id": "686469",
+   "name": "Vinnie Pasquantino",
+   "team": "KC",
+   "teams": [
+    "KC"
+   ],
+   "bbe": 349,
+   "avg_ev": 89.8,
+   "max_ev": 108.9,
+   "hard_hit_pct": 41.8,
+   "barrels": 33,
+   "barrel_pct": 9.5,
+   "sweet_spot_pct": 37.2,
+   "ba_bip": 0.305,
+   "slg_bip": 0.523,
+   "hr": 17,
+   "xwoba": 0.358
+  },
+  {
+   "player_id": "670042",
+   "name": "Luke Raley",
+   "team": "SEA",
+   "teams": [
+    "SEA"
+   ],
+   "bbe": 170,
+   "avg_ev": 89.8,
+   "max_ev": 113.8,
+   "hard_hit_pct": 47.6,
+   "barrels": 27,
+   "barrel_pct": 15.9,
+   "sweet_spot_pct": 42.9,
+   "ba_bip": 0.349,
+   "slg_bip": 0.68,
+   "hr": 15,
+   "xwoba": 0.484
+  },
+  {
+   "player_id": "668930",
+   "name": "Brice Turang",
+   "team": "MIL",
+   "teams": [
+    "MIL"
+   ],
+   "bbe": 411,
+   "avg_ev": 89.7,
+   "max_ev": 109.8,
+   "hard_hit_pct": 42.3,
+   "barrels": 32,
+   "barrel_pct": 7.8,
+   "sweet_spot_pct": 39.4,
+   "ba_bip": 0.381,
+   "slg_bip": 0.641,
+   "hr": 21,
+   "xwoba": 0.411
+  },
+  {
+   "player_id": "547180",
+   "name": "Bryce Harper",
+   "team": "PHI",
+   "teams": [
+    "PHI"
+   ],
+   "bbe": 436,
+   "avg_ev": 89.7,
+   "max_ev": 113.5,
+   "hard_hit_pct": 42.9,
+   "barrels": 45,
+   "barrel_pct": 10.3,
+   "sweet_spot_pct": 39.2,
+   "ba_bip": 0.362,
+   "slg_bip": 0.654,
+   "hr": 29,
+   "xwoba": 0.431
+  },
+  {
+   "player_id": "641857",
+   "name": "Ryan McMahon",
+   "team": "NYY",
+   "teams": [
+    "NYY"
+   ],
+   "bbe": 222,
+   "avg_ev": 89.7,
+   "max_ev": 110.9,
+   "hard_hit_pct": 45.0,
+   "barrels": 20,
+   "barrel_pct": 9.0,
+   "sweet_spot_pct": 33.8,
+   "ba_bip": 0.317,
+   "slg_bip": 0.529,
+   "hr": 11,
+   "xwoba": 0.384
+  },
+  {
+   "player_id": "666160",
+   "name": "Mickey Moniak",
+   "team": "COL",
+   "teams": [
+    "COL"
+   ],
+   "bbe": 291,
+   "avg_ev": 89.7,
+   "max_ev": 109.1,
+   "hard_hit_pct": 41.6,
+   "barrels": 28,
+   "barrel_pct": 9.6,
+   "sweet_spot_pct": 33.3,
+   "ba_bip": 0.338,
+   "slg_bip": 0.683,
+   "hr": 23,
+   "xwoba": 0.358
+  },
+  {
+   "player_id": "593428",
+   "name": "Xander Bogaerts",
+   "team": "SD",
+   "teams": [
+    "SD"
+   ],
+   "bbe": 415,
+   "avg_ev": 89.6,
+   "max_ev": 112.0,
+   "hard_hit_pct": 42.4,
+   "barrels": 23,
+   "barrel_pct": 5.5,
+   "sweet_spot_pct": 28.7,
+   "ba_bip": 0.293,
+   "slg_bip": 0.437,
+   "hr": 13,
+   "xwoba": 0.339
+  },
+  {
+   "player_id": "682928",
+   "name": "CJ Abrams",
+   "team": "WSH",
+   "teams": [
+    "WSH"
+   ],
+   "bbe": 426,
+   "avg_ev": 89.6,
+   "max_ev": 110.8,
+   "hard_hit_pct": 40.6,
+   "barrels": 45,
+   "barrel_pct": 10.6,
+   "sweet_spot_pct": 35.0,
+   "ba_bip": 0.36,
+   "slg_bip": 0.686,
+   "hr": 33,
+   "xwoba": 0.4
+  },
+  {
+   "player_id": "660670",
+   "name": "Ronald Acuña Jr.",
+   "team": "ATL",
+   "teams": [
+    "ATL"
+   ],
+   "bbe": 308,
+   "avg_ev": 89.6,
+   "max_ev": 115.2,
+   "hard_hit_pct": 43.5,
+   "barrels": 40,
+   "barrel_pct": 13.0,
+   "sweet_spot_pct": 35.7,
+   "ba_bip": 0.341,
+   "slg_bip": 0.603,
+   "hr": 20,
+   "xwoba": 0.428
+  },
+  {
+   "player_id": "676724",
+   "name": "Jared Young",
+   "team": "NYM",
+   "teams": [
+    "NYM"
+   ],
+   "bbe": 248,
+   "avg_ev": 89.6,
+   "max_ev": 113.5,
+   "hard_hit_pct": 46.8,
+   "barrels": 19,
+   "barrel_pct": 7.7,
+   "sweet_spot_pct": 31.5,
+   "ba_bip": 0.335,
+   "slg_bip": 0.539,
+   "hr": 9,
+   "xwoba": 0.354
+  },
+  {
+   "player_id": "671732",
+   "name": "Lawrence Butler",
+   "team": "ATH",
+   "teams": [
+    "ATH"
+   ],
+   "bbe": 334,
+   "avg_ev": 89.6,
+   "max_ev": 112.7,
+   "hard_hit_pct": 45.2,
+   "barrels": 29,
+   "barrel_pct": 8.7,
+   "sweet_spot_pct": 33.2,
+   "ba_bip": 0.337,
+   "slg_bip": 0.56,
+   "hr": 17,
+   "xwoba": 0.393
+  },
+  {
+   "player_id": "687263",
+   "name": "Zach Neto",
+   "team": "LAA",
+   "teams": [
+    "LAA"
+   ],
+   "bbe": 404,
+   "avg_ev": 89.6,
+   "max_ev": 109.7,
+   "hard_hit_pct": 41.6,
+   "barrels": 48,
+   "barrel_pct": 11.9,
+   "sweet_spot_pct": 39.9,
+   "ba_bip": 0.365,
+   "slg_bip": 0.667,
+   "hr": 27,
+   "xwoba": 0.407
+  },
+  {
+   "player_id": "802139",
+   "name": "JJ Wetherholt",
+   "team": "STL",
+   "teams": [
+    "STL"
+   ],
+   "bbe": 432,
+   "avg_ev": 89.6,
+   "max_ev": 108.7,
+   "hard_hit_pct": 45.1,
+   "barrels": 32,
+   "barrel_pct": 7.4,
+   "sweet_spot_pct": 36.3,
+   "ba_bip": 0.298,
+   "slg_bip": 0.444,
+   "hr": 16,
+   "xwoba": 0.366
+  },
+  {
+   "player_id": "663993",
+   "name": "Nathaniel Lowe",
+   "team": "CIN",
+   "teams": [
+    "CIN",
+    "CLE"
+   ],
+   "bbe": 285,
+   "avg_ev": 89.6,
+   "max_ev": 112.7,
+   "hard_hit_pct": 42.1,
+   "barrels": 24,
+   "barrel_pct": 8.4,
+   "sweet_spot_pct": 40.7,
+   "ba_bip": 0.347,
+   "slg_bip": 0.61,
+   "hr": 17,
+   "xwoba": 0.403
+  },
+  {
+   "player_id": "665966",
+   "name": "Carlos Narváez",
+   "team": "BOS",
+   "teams": [
+    "BAL",
+    "BOS"
+   ],
+   "bbe": 160,
+   "avg_ev": 89.6,
+   "max_ev": 110.1,
+   "hard_hit_pct": 38.8,
+   "barrels": 11,
+   "barrel_pct": 6.9,
+   "sweet_spot_pct": 35.6,
+   "ba_bip": 0.255,
+   "slg_bip": 0.357,
+   "hr": 3,
+   "xwoba": 0.331
+  },
+  {
+   "player_id": "679529",
+   "name": "Spencer Torkelson",
+   "team": "DET",
+   "teams": [
+    "DET"
+   ],
+   "bbe": 335,
+   "avg_ev": 89.5,
+   "max_ev": 109.8,
+   "hard_hit_pct": 42.1,
+   "barrels": 41,
+   "barrel_pct": 12.2,
+   "sweet_spot_pct": 42.4,
+   "ba_bip": 0.366,
+   "slg_bip": 0.692,
+   "hr": 26,
+   "xwoba": 0.402
+  },
+  {
+   "player_id": "691720",
+   "name": "Kyle Karros",
+   "team": "COL",
+   "teams": [
+    "COL"
+   ],
+   "bbe": 313,
+   "avg_ev": 89.5,
+   "max_ev": 111.8,
+   "hard_hit_pct": 41.2,
+   "barrels": 26,
+   "barrel_pct": 8.3,
+   "sweet_spot_pct": 41.9,
+   "ba_bip": 0.335,
+   "slg_bip": 0.548,
+   "hr": 13,
+   "xwoba": 0.371
+  },
+  {
+   "player_id": "666182",
+   "name": "Bo Bichette",
+   "team": "NYM",
+   "teams": [
+    "NYM"
+   ],
+   "bbe": 517,
+   "avg_ev": 89.5,
+   "max_ev": 114.9,
+   "hard_hit_pct": 41.8,
+   "barrels": 33,
+   "barrel_pct": 6.4,
+   "sweet_spot_pct": 39.3,
+   "ba_bip": 0.325,
+   "slg_bip": 0.488,
+   "hr": 18,
+   "xwoba": 0.375
+  },
+  {
+   "player_id": "518692",
+   "name": "Freddie Freeman",
+   "team": "LAD",
+   "teams": [
+    "LAD"
+   ],
+   "bbe": 468,
+   "avg_ev": 89.5,
+   "max_ev": 110.3,
+   "hard_hit_pct": 41.5,
+   "barrels": 38,
+   "barrel_pct": 8.1,
+   "sweet_spot_pct": 41.7,
+   "ba_bip": 0.362,
+   "slg_bip": 0.54,
+   "hr": 16,
+   "xwoba": 0.404
+  },
+  {
+   "player_id": "668904",
+   "name": "Royce Lewis",
+   "team": "MIN",
+   "teams": [
+    "MIN"
+   ],
+   "bbe": 338,
+   "avg_ev": 89.5,
+   "max_ev": 112.4,
+   "hard_hit_pct": 40.2,
+   "barrels": 36,
+   "barrel_pct": 10.7,
+   "sweet_spot_pct": 35.2,
+   "ba_bip": 0.315,
+   "slg_bip": 0.529,
+   "hr": 15,
+   "xwoba": 0.377
+  },
+  {
+   "player_id": "681082",
+   "name": "Bryson Stott",
+   "team": "PHI",
+   "teams": [
+    "PHI"
+   ],
+   "bbe": 438,
+   "avg_ev": 89.4,
+   "max_ev": 111.9,
+   "hard_hit_pct": 38.1,
+   "barrels": 26,
+   "barrel_pct": 5.9,
+   "sweet_spot_pct": 35.8,
+   "ba_bip": 0.315,
+   "slg_bip": 0.494,
+   "hr": 10,
+   "xwoba": 0.351
+  },
+  {
+   "player_id": "656555",
+   "name": "Rhys Hoskins",
+   "team": "CLE",
+   "teams": [
+    "CLE"
+   ],
+   "bbe": 167,
+   "avg_ev": 89.4,
+   "max_ev": 112.3,
+   "hard_hit_pct": 41.3,
+   "barrels": 21,
+   "barrel_pct": 12.6,
+   "sweet_spot_pct": 34.1,
+   "ba_bip": 0.288,
+   "slg_bip": 0.607,
+   "hr": 13,
+   "xwoba": 0.353
+  },
+  {
+   "player_id": "671056",
+   "name": "Iván Herrera",
+   "team": "STL",
+   "teams": [
+    "STL"
+   ],
+   "bbe": 468,
+   "avg_ev": 89.4,
+   "max_ev": 112.3,
+   "hard_hit_pct": 40.8,
+   "barrels": 29,
+   "barrel_pct": 6.2,
+   "sweet_spot_pct": 32.3,
+   "ba_bip": 0.315,
+   "slg_bip": 0.499,
+   "hr": 19,
+   "xwoba": 0.353
+  },
+  {
+   "player_id": "641933",
+   "name": "Tyler O'Neill",
+   "team": "BAL",
+   "teams": [
+    "BAL"
+   ],
+   "bbe": 159,
+   "avg_ev": 89.4,
+   "max_ev": 110.9,
+   "hard_hit_pct": 42.8,
+   "barrels": 14,
+   "barrel_pct": 8.8,
+   "sweet_spot_pct": 35.2,
+   "ba_bip": 0.308,
+   "slg_bip": 0.547,
+   "hr": 10,
+   "xwoba": 0.374
+  },
+  {
+   "player_id": "668715",
+   "name": "Spencer Steer",
+   "team": "CIN",
+   "teams": [
+    "CIN"
+   ],
+   "bbe": 241,
+   "avg_ev": 89.4,
+   "max_ev": 107.2,
+   "hard_hit_pct": 41.5,
+   "barrels": 30,
+   "barrel_pct": 12.4,
+   "sweet_spot_pct": 39.0,
+   "ba_bip": 0.331,
+   "slg_bip": 0.59,
+   "hr": 16,
+   "xwoba": 0.402
+  },
+  {
+   "player_id": "664023",
+   "name": "Ian Happ",
+   "team": "CHC",
+   "teams": [
+    "CHC"
+   ],
+   "bbe": 358,
+   "avg_ev": 89.3,
+   "max_ev": 111.5,
+   "hard_hit_pct": 42.2,
+   "barrels": 40,
+   "barrel_pct": 11.2,
+   "sweet_spot_pct": 32.1,
+   "ba_bip": 0.333,
+   "slg_bip": 0.63,
+   "hr": 24,
+   "xwoba": 0.387
+  },
+  {
+   "player_id": "592663",
+   "name": "J.T. Realmuto",
+   "team": "PHI",
+   "teams": [
+    "PHI"
+   ],
+   "bbe": 318,
+   "avg_ev": 89.3,
+   "max_ev": 111.2,
+   "hard_hit_pct": 40.3,
+   "barrels": 18,
+   "barrel_pct": 5.7,
+   "sweet_spot_pct": 36.2,
+   "ba_bip": 0.272,
+   "slg_bip": 0.439,
+   "hr": 11,
+   "xwoba": 0.359
+  },
+  {
+   "player_id": "673237",
+   "name": "Yainer Diaz",
+   "team": "HOU",
+   "teams": [
+    "HOU"
+   ],
+   "bbe": 289,
+   "avg_ev": 89.3,
+   "max_ev": 110.3,
+   "hard_hit_pct": 38.8,
+   "barrels": 20,
+   "barrel_pct": 6.9,
+   "sweet_spot_pct": 30.4,
+   "ba_bip": 0.341,
+   "slg_bip": 0.551,
+   "hr": 14,
+   "xwoba": 0.354
+  },
+  {
+   "player_id": "687859",
+   "name": "Troy Johnston",
+   "team": "COL",
+   "teams": [
+    "COL"
+   ],
+   "bbe": 316,
+   "avg_ev": 89.3,
+   "max_ev": 107.9,
+   "hard_hit_pct": 37.3,
+   "barrels": 7,
+   "barrel_pct": 2.2,
+   "sweet_spot_pct": 42.1,
+   "ba_bip": 0.35,
+   "slg_bip": 0.489,
+   "hr": 3,
+   "xwoba": 0.352
+  },
+  {
+   "player_id": "700932",
+   "name": "Kyle Manzardo",
+   "team": "CLE",
+   "teams": [
+    "CLE"
+   ],
+   "bbe": 199,
+   "avg_ev": 89.3,
+   "max_ev": 108.4,
+   "hard_hit_pct": 41.2,
+   "barrels": 24,
+   "barrel_pct": 12.1,
+   "sweet_spot_pct": 36.7,
+   "ba_bip": 0.34,
+   "slg_bip": 0.599,
+   "hr": 13,
+   "xwoba": 0.397
+  },
+  {
+   "player_id": "669357",
+   "name": "Nolan Gorman",
+   "team": "STL",
+   "teams": [
+    "STL"
+   ],
+   "bbe": 171,
+   "avg_ev": 89.3,
+   "max_ev": 111.9,
+   "hard_hit_pct": 42.1,
+   "barrels": 17,
+   "barrel_pct": 9.9,
+   "sweet_spot_pct": 37.4,
+   "ba_bip": 0.292,
+   "slg_bip": 0.488,
+   "hr": 9,
+   "xwoba": 0.361
+  },
+  {
+   "player_id": "672515",
+   "name": "Gabriel Moreno",
+   "team": "AZ",
+   "teams": [
+    "AZ"
+   ],
+   "bbe": 402,
+   "avg_ev": 89.3,
+   "max_ev": 110.9,
+   "hard_hit_pct": 42.3,
+   "barrels": 31,
+   "barrel_pct": 7.7,
+   "sweet_spot_pct": 37.3,
+   "ba_bip": 0.375,
+   "slg_bip": 0.587,
+   "hr": 16,
+   "xwoba": 0.38
+  },
+  {
+   "player_id": "605170",
+   "name": "Victor Caratini",
+   "team": "MIN",
+   "teams": [
+    "MIN"
+   ],
+   "bbe": 255,
+   "avg_ev": 89.3,
+   "max_ev": 107.2,
+   "hard_hit_pct": 38.0,
+   "barrels": 16,
+   "barrel_pct": 6.3,
+   "sweet_spot_pct": 38.0,
+   "ba_bip": 0.291,
+   "slg_bip": 0.417,
+   "hr": 7,
+   "xwoba": 0.329
+  },
+  {
+   "player_id": "657041",
+   "name": "Lane Thomas",
+   "team": "KC",
+   "teams": [
+    "ATL",
+    "KC"
+   ],
+   "bbe": 235,
+   "avg_ev": 89.3,
+   "max_ev": 109.9,
+   "hard_hit_pct": 40.9,
+   "barrels": 15,
+   "barrel_pct": 6.4,
+   "sweet_spot_pct": 36.6,
+   "ba_bip": 0.313,
+   "slg_bip": 0.536,
+   "hr": 11,
+   "xwoba": 0.359
+  },
+  {
+   "player_id": "701678",
+   "name": "Hao-Yu Lee",
+   "team": "DET",
+   "teams": [
+    "DET"
+   ],
+   "bbe": 246,
+   "avg_ev": 89.3,
+   "max_ev": 112.2,
+   "hard_hit_pct": 41.5,
+   "barrels": 21,
+   "barrel_pct": 8.5,
+   "sweet_spot_pct": 36.2,
+   "ba_bip": 0.358,
+   "slg_bip": 0.576,
+   "hr": 10,
+   "xwoba": 0.362
+  },
+  {
+   "player_id": "679822",
+   "name": "Justin Foscue",
+   "team": "TEX",
+   "teams": [
+    "TEX"
+   ],
+   "bbe": 164,
+   "avg_ev": 89.3,
+   "max_ev": 111.0,
+   "hard_hit_pct": 42.1,
+   "barrels": 17,
+   "barrel_pct": 10.4,
+   "sweet_spot_pct": 36.0,
+   "ba_bip": 0.374,
+   "slg_bip": 0.669,
+   "hr": 11,
+   "xwoba": 0.399
+  },
+  {
+   "player_id": "641355",
+   "name": "Cody Bellinger",
+   "team": "NYY",
+   "teams": [
+    "NYY"
+   ],
+   "bbe": 411,
+   "avg_ev": 89.2,
+   "max_ev": 109.3,
+   "hard_hit_pct": 38.0,
+   "barrels": 27,
+   "barrel_pct": 6.6,
+   "sweet_spot_pct": 40.4,
+   "ba_bip": 0.324,
+   "slg_bip": 0.527,
+   "hr": 17,
+   "xwoba": 0.356
+  },
+  {
+   "player_id": "683002",
+   "name": "Gunnar Henderson",
+   "team": "BAL",
+   "teams": [
+    "BAL"
+   ],
+   "bbe": 469,
+   "avg_ev": 89.2,
+   "max_ev": 111.9,
+   "hard_hit_pct": 43.3,
+   "barrels": 36,
+   "barrel_pct": 7.7,
+   "sweet_spot_pct": 34.5,
+   "ba_bip": 0.3,
+   "slg_bip": 0.537,
+   "hr": 24,
+   "xwoba": 0.369
+  },
+  {
+   "player_id": "621020",
+   "name": "Dansby Swanson",
+   "team": "CHC",
+   "teams": [
+    "CHC"
+   ],
+   "bbe": 315,
+   "avg_ev": 89.2,
+   "max_ev": 110.3,
+   "hard_hit_pct": 41.0,
+   "barrels": 23,
+   "barrel_pct": 7.3,
+   "sweet_spot_pct": 30.5,
+   "ba_bip": 0.289,
+   "slg_bip": 0.543,
+   "hr": 19,
+   "xwoba": 0.346
+  },
+  {
+   "player_id": "669236",
+   "name": "Jeremiah Jackson",
+   "team": "BAL",
+   "teams": [
+    "BAL"
+   ],
+   "bbe": 210,
+   "avg_ev": 89.2,
+   "max_ev": 110.9,
+   "hard_hit_pct": 38.1,
+   "barrels": 17,
+   "barrel_pct": 8.1,
+   "sweet_spot_pct": 30.5,
+   "ba_bip": 0.29,
+   "slg_bip": 0.488,
+   "hr": 10,
+   "xwoba": 0.353
+  },
+  {
+   "player_id": "672580",
+   "name": "Maikel Garcia",
+   "team": "KC",
+   "teams": [
+    "KC"
+   ],
+   "bbe": 262,
+   "avg_ev": 89.2,
+   "max_ev": 110.6,
+   "hard_hit_pct": 40.5,
+   "barrels": 11,
+   "barrel_pct": 4.2,
+   "sweet_spot_pct": 34.7,
+   "ba_bip": 0.319,
+   "slg_bip": 0.454,
+   "hr": 3,
+   "xwoba": 0.332
+  },
+  {
+   "player_id": "521692",
+   "name": "Salvador Perez",
+   "team": "KC",
+   "teams": [
+    "KC"
+   ],
+   "bbe": 468,
+   "avg_ev": 89.2,
+   "max_ev": 111.3,
+   "hard_hit_pct": 42.7,
+   "barrels": 50,
+   "barrel_pct": 10.7,
+   "sweet_spot_pct": 37.0,
+   "ba_bip": 0.289,
+   "slg_bip": 0.482,
+   "hr": 21,
+   "xwoba": 0.367
+  },
+  {
+   "player_id": "805999",
+   "name": "A.J. Ewing",
+   "team": "NYM",
+   "teams": [
+    "NYM"
+   ],
+   "bbe": 313,
+   "avg_ev": 89.2,
+   "max_ev": 110.5,
+   "hard_hit_pct": 43.1,
+   "barrels": 24,
+   "barrel_pct": 7.7,
+   "sweet_spot_pct": 36.4,
+   "ba_bip": 0.355,
+   "slg_bip": 0.529,
+   "hr": 11,
+   "xwoba": 0.391
+  },
+  {
+   "player_id": "542303",
+   "name": "Marcell Ozuna",
+   "team": "PIT",
+   "teams": [
+    "PIT"
+   ],
+   "bbe": 168,
+   "avg_ev": 89.1,
+   "max_ev": 111.2,
+   "hard_hit_pct": 37.5,
+   "barrels": 13,
+   "barrel_pct": 7.7,
+   "sweet_spot_pct": 41.1,
+   "ba_bip": 0.304,
+   "slg_bip": 0.488,
+   "hr": 8,
+   "xwoba": 0.382
+  },
+  {
+   "player_id": "656811",
+   "name": "Ryan O'Hearn",
+   "team": "PIT",
+   "teams": [
+    "PIT"
+   ],
+   "bbe": 311,
+   "avg_ev": 89.1,
+   "max_ev": 108.1,
+   "hard_hit_pct": 42.1,
+   "barrels": 21,
+   "barrel_pct": 6.8,
+   "sweet_spot_pct": 35.7,
+   "ba_bip": 0.351,
+   "slg_bip": 0.581,
+   "hr": 18,
+   "xwoba": 0.363
+  },
+  {
+   "player_id": "669257",
+   "name": "Will Smith",
+   "team": "LAD",
+   "teams": [
+    "LAD"
+   ],
+   "bbe": 194,
+   "avg_ev": 89.1,
+   "max_ev": 110.8,
+   "hard_hit_pct": 41.2,
+   "barrels": 24,
+   "barrel_pct": 12.4,
+   "sweet_spot_pct": 45.4,
+   "ba_bip": 0.321,
+   "slg_bip": 0.526,
+   "hr": 10,
+   "xwoba": 0.419
+  },
+  {
+   "player_id": "643217",
+   "name": "Andrew Benintendi",
+   "team": "CWS",
+   "teams": [
+    "CWS"
+   ],
+   "bbe": 312,
+   "avg_ev": 89.1,
+   "max_ev": 109.9,
+   "hard_hit_pct": 45.5,
+   "barrels": 27,
+   "barrel_pct": 8.7,
+   "sweet_spot_pct": 38.5,
+   "ba_bip": 0.33,
+   "slg_bip": 0.569,
+   "hr": 15,
+   "xwoba": 0.368
+  },
+  {
+   "player_id": "691777",
+   "name": "Max Muncy",
+   "team": "ATH",
+   "teams": [
+    "ATH"
+   ],
+   "bbe": 168,
+   "avg_ev": 89.1,
+   "max_ev": 111.4,
+   "hard_hit_pct": 43.5,
+   "barrels": 18,
+   "barrel_pct": 10.7,
+   "sweet_spot_pct": 33.3,
+   "ba_bip": 0.358,
+   "slg_bip": 0.6,
+   "hr": 9,
+   "xwoba": 0.381
+  },
+  {
+   "player_id": "665862",
+   "name": "Jazz Chisholm Jr.",
+   "team": "NYY",
+   "teams": [
+    "NYY"
+   ],
+   "bbe": 316,
+   "avg_ev": 89.1,
+   "max_ev": 112.4,
+   "hard_hit_pct": 43.0,
+   "barrels": 26,
+   "barrel_pct": 8.2,
+   "sweet_spot_pct": 31.3,
+   "ba_bip": 0.345,
+   "slg_bip": 0.597,
+   "hr": 19,
+   "xwoba": 0.37
+  },
+  {
+   "player_id": "572233",
+   "name": "Christian Walker",
+   "team": "HOU",
+   "teams": [
+    "HOU"
+   ],
+   "bbe": 426,
+   "avg_ev": 89.0,
+   "max_ev": 112.5,
+   "hard_hit_pct": 40.8,
+   "barrels": 41,
+   "barrel_pct": 9.6,
+   "sweet_spot_pct": 33.1,
+   "ba_bip": 0.305,
+   "slg_bip": 0.577,
+   "hr": 29,
+   "xwoba": 0.355
+  },
+  {
+   "player_id": "669016",
+   "name": "Brandon Marsh",
+   "team": "PHI",
+   "teams": [
+    "PHI"
+   ],
+   "bbe": 386,
+   "avg_ev": 89.0,
+   "max_ev": 110.1,
+   "hard_hit_pct": 43.0,
+   "barrels": 31,
+   "barrel_pct": 8.0,
+   "sweet_spot_pct": 42.7,
+   "ba_bip": 0.357,
+   "slg_bip": 0.562,
+   "hr": 18,
+   "xwoba": 0.379
+  },
+  {
+   "player_id": "680779",
+   "name": "Henry Davis",
+   "team": "PIT",
+   "teams": [
+    "PIT"
+   ],
+   "bbe": 194,
+   "avg_ev": 89.0,
+   "max_ev": 112.3,
+   "hard_hit_pct": 41.8,
+   "barrels": 17,
+   "barrel_pct": 8.8,
+   "sweet_spot_pct": 29.4,
+   "ba_bip": 0.224,
+   "slg_bip": 0.411,
+   "hr": 10,
+   "xwoba": 0.308
+  },
+  {
+   "player_id": "699393",
+   "name": "Pedro Ramírez",
+   "team": "CHC",
+   "teams": [
+    "CHC"
+   ],
+   "bbe": 194,
+   "avg_ev": 89.0,
+   "max_ev": 109.3,
+   "hard_hit_pct": 39.2,
+   "barrels": 8,
+   "barrel_pct": 4.1,
+   "sweet_spot_pct": 31.4,
+   "ba_bip": 0.328,
+   "slg_bip": 0.505,
+   "hr": 6,
+   "xwoba": 0.313
+  },
+  {
+   "player_id": "681624",
+   "name": "Andy Pages",
+   "team": "LAD",
+   "teams": [
+    "LAD"
+   ],
+   "bbe": 404,
+   "avg_ev": 88.9,
+   "max_ev": 109.7,
+   "hard_hit_pct": 42.3,
+   "barrels": 32,
+   "barrel_pct": 7.9,
+   "sweet_spot_pct": 37.9,
+   "ba_bip": 0.352,
+   "slg_bip": 0.601,
+   "hr": 23,
+   "xwoba": 0.389
+  },
+  {
+   "player_id": "668939",
+   "name": "Adley Rutschman",
+   "team": "BAL",
+   "teams": [
+    "BAL",
+    "BOS"
+   ],
+   "bbe": 299,
+   "avg_ev": 88.9,
+   "max_ev": 112.1,
+   "hard_hit_pct": 38.8,
+   "barrels": 21,
+   "barrel_pct": 7.0,
+   "sweet_spot_pct": 40.8,
+   "ba_bip": 0.299,
+   "slg_bip": 0.527,
+   "hr": 13,
+   "xwoba": 0.35
+  },
+  {
+   "player_id": "680776",
+   "name": "Jarren Duran",
+   "team": "BOS",
+   "teams": [
+    "BOS"
+   ],
+   "bbe": 390,
+   "avg_ev": 88.9,
+   "max_ev": 114.7,
+   "hard_hit_pct": 40.5,
+   "barrels": 36,
+   "barrel_pct": 9.2,
+   "sweet_spot_pct": 32.8,
+   "ba_bip": 0.295,
+   "slg_bip": 0.517,
+   "hr": 20,
+   "xwoba": 0.383
+  },
+  {
+   "player_id": "680869",
+   "name": "Zack Gelof",
+   "team": "ATH",
+   "teams": [
+    "ATH"
+   ],
+   "bbe": 285,
+   "avg_ev": 88.9,
+   "max_ev": 109.0,
+   "hard_hit_pct": 43.5,
+   "barrels": 31,
+   "barrel_pct": 10.9,
+   "sweet_spot_pct": 31.9,
+   "ba_bip": 0.354,
+   "slg_bip": 0.656,
+   "hr": 22,
+   "xwoba": 0.392
+  },
+  {
+   "player_id": "681508",
+   "name": "Mickey Gasper",
+   "team": "BOS",
+   "teams": [
+    "BOS"
+   ],
+   "bbe": 153,
+   "avg_ev": 88.9,
+   "max_ev": 108.7,
+   "hard_hit_pct": 37.9,
+   "barrels": 16,
+   "barrel_pct": 10.5,
+   "sweet_spot_pct": 32.0,
+   "ba_bip": 0.316,
+   "slg_bip": 0.586,
+   "hr": 10,
+   "xwoba": 0.37
+  },
+  {
+   "player_id": "807799",
+   "name": "Masataka Yoshida",
+   "team": "BOS",
+   "teams": [
+    "BOS"
+   ],
+   "bbe": 233,
+   "avg_ev": 88.8,
+   "max_ev": 108.6,
+   "hard_hit_pct": 39.9,
+   "barrels": 8,
+   "barrel_pct": 3.4,
+   "sweet_spot_pct": 31.3,
+   "ba_bip": 0.313,
+   "slg_bip": 0.457,
+   "hr": 5,
+   "xwoba": 0.314
+  },
+  {
+   "player_id": "693307",
+   "name": "Dillon Dingler",
+   "team": "DET",
+   "teams": [
+    "DET"
+   ],
+   "bbe": 416,
+   "avg_ev": 88.8,
+   "max_ev": 110.8,
+   "hard_hit_pct": 43.5,
+   "barrels": 42,
+   "barrel_pct": 10.1,
+   "sweet_spot_pct": 40.4,
+   "ba_bip": 0.326,
+   "slg_bip": 0.599,
+   "hr": 27,
+   "xwoba": 0.415
+  },
+  {
+   "player_id": "669224",
+   "name": "Austin Wells",
+   "team": "NYY",
+   "teams": [
+    "NYY"
+   ],
+   "bbe": 232,
+   "avg_ev": 88.8,
+   "max_ev": 110.5,
+   "hard_hit_pct": 43.1,
+   "barrels": 18,
+   "barrel_pct": 7.8,
+   "sweet_spot_pct": 35.3,
+   "ba_bip": 0.27,
+   "slg_bip": 0.483,
+   "hr": 14,
+   "xwoba": 0.352
+  },
+  {
+   "player_id": "668723",
+   "name": "Ryan Vilade",
+   "team": "TB",
+   "teams": [
+    "TB"
+   ],
+   "bbe": 181,
+   "avg_ev": 88.8,
+   "max_ev": 113.6,
+   "hard_hit_pct": 40.3,
+   "barrels": 13,
+   "barrel_pct": 7.2,
+   "sweet_spot_pct": 32.6,
+   "ba_bip": 0.337,
+   "slg_bip": 0.59,
+   "hr": 11,
+   "xwoba": 0.386
+  },
+  {
+   "player_id": "686681",
+   "name": "Michael Massey",
+   "team": "KC",
+   "teams": [
+    "KC"
+   ],
+   "bbe": 353,
+   "avg_ev": 88.8,
+   "max_ev": 108.4,
+   "hard_hit_pct": 39.4,
+   "barrels": 22,
+   "barrel_pct": 6.2,
+   "sweet_spot_pct": 39.7,
+   "ba_bip": 0.333,
+   "slg_bip": 0.523,
+   "hr": 13,
+   "xwoba": 0.349
+  },
+  {
+   "player_id": "620443",
+   "name": "Luis Torrens",
+   "team": "NYM",
+   "teams": [
+    "NYM"
+   ],
+   "bbe": 195,
+   "avg_ev": 88.7,
+   "max_ev": 107.5,
+   "hard_hit_pct": 41.5,
+   "barrels": 11,
+   "barrel_pct": 5.6,
+   "sweet_spot_pct": 31.8,
+   "ba_bip": 0.304,
+   "slg_bip": 0.515,
+   "hr": 9,
+   "xwoba": 0.329
+  },
+  {
+   "player_id": "621493",
+   "name": "Taylor Ward",
+   "team": "BAL",
+   "teams": [
+    "BAL",
+    "SEA"
+   ],
+   "bbe": 369,
+   "avg_ev": 88.7,
+   "max_ev": 109.5,
+   "hard_hit_pct": 38.5,
+   "barrels": 19,
+   "barrel_pct": 5.1,
+   "sweet_spot_pct": 37.4,
+   "ba_bip": 0.303,
+   "slg_bip": 0.421,
+   "hr": 7,
+   "xwoba": 0.348
+  },
+  {
+   "player_id": "701807",
+   "name": "Carson Benge",
+   "team": "NYM",
+   "teams": [
+    "NYM"
+   ],
+   "bbe": 450,
+   "avg_ev": 88.7,
+   "max_ev": 109.8,
+   "hard_hit_pct": 39.1,
+   "barrels": 33,
+   "barrel_pct": 7.3,
+   "sweet_spot_pct": 40.7,
+   "ba_bip": 0.372,
+   "slg_bip": 0.568,
+   "hr": 20,
+   "xwoba": 0.403
+  },
+  {
+   "player_id": "701358",
+   "name": "Cam Smith",
+   "team": "HOU",
+   "teams": [
+    "HOU"
+   ],
+   "bbe": 365,
+   "avg_ev": 88.7,
+   "max_ev": 114.7,
+   "hard_hit_pct": 43.8,
+   "barrels": 41,
+   "barrel_pct": 11.2,
+   "sweet_spot_pct": 33.2,
+   "ba_bip": 0.298,
+   "slg_bip": 0.554,
+   "hr": 21,
+   "xwoba": 0.391
+  },
+  {
+   "player_id": "690993",
+   "name": "Colt Keith",
+   "team": "DET",
+   "teams": [
+    "DET"
+   ],
+   "bbe": 301,
+   "avg_ev": 88.7,
+   "max_ev": 111.2,
+   "hard_hit_pct": 42.2,
+   "barrels": 23,
+   "barrel_pct": 7.6,
+   "sweet_spot_pct": 41.5,
+   "ba_bip": 0.331,
+   "slg_bip": 0.522,
+   "hr": 10,
+   "xwoba": 0.381
+  },
+  {
+   "player_id": "687221",
+   "name": "Dalton Rushing",
+   "team": "LAD",
+   "teams": [
+    "LAD"
+   ],
+   "bbe": 151,
+   "avg_ev": 88.7,
+   "max_ev": 111.5,
+   "hard_hit_pct": 43.7,
+   "barrels": 18,
+   "barrel_pct": 11.9,
+   "sweet_spot_pct": 39.1,
+   "ba_bip": 0.367,
+   "slg_bip": 0.687,
+   "hr": 12,
+   "xwoba": 0.428
+  },
+  {
+   "player_id": "695731",
+   "name": "Braden Montgomery",
+   "team": "CWS",
+   "teams": [
+    "CWS"
+   ],
+   "bbe": 251,
+   "avg_ev": 88.7,
+   "max_ev": 109.7,
+   "hard_hit_pct": 41.0,
+   "barrels": 11,
+   "barrel_pct": 4.4,
+   "sweet_spot_pct": 29.1,
+   "ba_bip": 0.288,
+   "slg_bip": 0.448,
+   "hr": 6,
+   "xwoba": 0.356
+  },
+  {
+   "player_id": "608070",
+   "name": "José Ramírez",
+   "team": "CLE",
+   "teams": [
+    "CLE"
+   ],
+   "bbe": 411,
+   "avg_ev": 88.6,
+   "max_ev": 110.8,
+   "hard_hit_pct": 38.7,
+   "barrels": 17,
+   "barrel_pct": 4.1,
+   "sweet_spot_pct": 36.0,
+   "ba_bip": 0.275,
+   "slg_bip": 0.431,
+   "hr": 12,
+   "xwoba": 0.329
+  },
+  {
+   "player_id": "690976",
+   "name": "Alex Freeland",
+   "team": "LAD",
+   "teams": [
+    "LAD"
+   ],
+   "bbe": 159,
+   "avg_ev": 88.6,
+   "max_ev": 106.9,
+   "hard_hit_pct": 40.3,
+   "barrels": 10,
+   "barrel_pct": 6.3,
+   "sweet_spot_pct": 35.8,
+   "ba_bip": 0.344,
+   "slg_bip": 0.478,
+   "hr": 4,
+   "xwoba": 0.353
+  },
+  {
+   "player_id": "665161",
+   "name": "Jeremy Peña",
+   "team": "HOU",
+   "teams": [
+    "HOU"
+   ],
+   "bbe": 334,
+   "avg_ev": 88.6,
+   "max_ev": 110.0,
+   "hard_hit_pct": 39.2,
+   "barrels": 24,
+   "barrel_pct": 7.2,
+   "sweet_spot_pct": 36.2,
+   "ba_bip": 0.375,
+   "slg_bip": 0.644,
+   "hr": 22,
+   "xwoba": 0.402
+  },
+  {
+   "player_id": "694671",
+   "name": "Wyatt Langford",
+   "team": "TEX",
+   "teams": [
+    "TEX"
+   ],
+   "bbe": 305,
+   "avg_ev": 88.6,
+   "max_ev": 111.3,
+   "hard_hit_pct": 36.4,
+   "barrels": 24,
+   "barrel_pct": 7.9,
+   "sweet_spot_pct": 32.8,
+   "ba_bip": 0.322,
+   "slg_bip": 0.569,
+   "hr": 17,
+   "xwoba": 0.358
+  },
+  {
+   "player_id": "543807",
+   "name": "George Springer",
+   "team": "TOR",
+   "teams": [
+    "TOR"
+   ],
+   "bbe": 369,
+   "avg_ev": 88.6,
+   "max_ev": 111.3,
+   "hard_hit_pct": 38.5,
+   "barrels": 24,
+   "barrel_pct": 6.5,
+   "sweet_spot_pct": 31.7,
+   "ba_bip": 0.313,
+   "slg_bip": 0.51,
+   "hr": 15,
+   "xwoba": 0.332
+  },
+  {
+   "player_id": "672640",
+   "name": "Otto Lopez",
+   "team": "MIA",
+   "teams": [
+    "MIA"
+   ],
+   "bbe": 546,
+   "avg_ev": 88.6,
+   "max_ev": 112.8,
+   "hard_hit_pct": 41.0,
+   "barrels": 33,
+   "barrel_pct": 6.0,
+   "sweet_spot_pct": 31.9,
+   "ba_bip": 0.355,
+   "slg_bip": 0.51,
+   "hr": 11,
+   "xwoba": 0.347
+  },
+  {
+   "player_id": "695657",
+   "name": "Colson Montgomery",
+   "team": "CWS",
+   "teams": [
+    "CWS"
+   ],
+   "bbe": 342,
+   "avg_ev": 88.6,
+   "max_ev": 115.4,
+   "hard_hit_pct": 41.2,
+   "barrels": 41,
+   "barrel_pct": 12.0,
+   "sweet_spot_pct": 35.1,
+   "ba_bip": 0.329,
+   "slg_bip": 0.674,
+   "hr": 31,
+   "xwoba": 0.412
+  },
+  {
+   "player_id": "680777",
+   "name": "Ryan Jeffers",
+   "team": "MIN",
+   "teams": [
+    "MIN"
+   ],
+   "bbe": 254,
+   "avg_ev": 88.6,
+   "max_ev": 113.4,
+   "hard_hit_pct": 40.9,
+   "barrels": 26,
+   "barrel_pct": 10.2,
+   "sweet_spot_pct": 35.8,
+   "ba_bip": 0.321,
+   "slg_bip": 0.579,
+   "hr": 14,
+   "xwoba": 0.368
+  },
+  {
+   "player_id": "673548",
+   "name": "Seiya Suzuki",
+   "team": "CHC",
+   "teams": [
+    "CHC"
+   ],
+   "bbe": 393,
+   "avg_ev": 88.6,
+   "max_ev": 112.9,
+   "hard_hit_pct": 38.9,
+   "barrels": 42,
+   "barrel_pct": 10.7,
+   "sweet_spot_pct": 37.4,
+   "ba_bip": 0.377,
+   "slg_bip": 0.662,
+   "hr": 26,
+   "xwoba": 0.398
+  },
+  {
+   "player_id": "691788",
+   "name": "Joe Mack",
+   "team": "MIA",
+   "teams": [
+    "MIA"
+   ],
+   "bbe": 223,
+   "avg_ev": 88.6,
+   "max_ev": 109.3,
+   "hard_hit_pct": 39.0,
+   "barrels": 19,
+   "barrel_pct": 8.5,
+   "sweet_spot_pct": 28.3,
+   "ba_bip": 0.321,
+   "slg_bip": 0.552,
+   "hr": 14,
+   "xwoba": 0.361
+  },
+  {
+   "player_id": "553993",
+   "name": "Eugenio Suárez",
+   "team": "CIN",
+   "teams": [
+    "CIN"
+   ],
+   "bbe": 263,
+   "avg_ev": 88.5,
+   "max_ev": 111.3,
+   "hard_hit_pct": 36.9,
+   "barrels": 33,
+   "barrel_pct": 12.5,
+   "sweet_spot_pct": 40.3,
+   "ba_bip": 0.354,
+   "slg_bip": 0.723,
+   "hr": 26,
+   "xwoba": 0.406
+  },
+  {
+   "player_id": "624585",
+   "name": "Jorge Soler",
+   "team": "LAA",
+   "teams": [
+    "LAA"
+   ],
+   "bbe": 202,
+   "avg_ev": 88.5,
+   "max_ev": 112.7,
+   "hard_hit_pct": 42.6,
+   "barrels": 22,
+   "barrel_pct": 10.9,
+   "sweet_spot_pct": 36.6,
+   "ba_bip": 0.322,
+   "slg_bip": 0.593,
+   "hr": 12,
+   "xwoba": 0.383
+  },
+  {
+   "player_id": "695734",
+   "name": "Daylen Lile",
+   "team": "WSH",
+   "teams": [
+    "WSH"
+   ],
+   "bbe": 481,
+   "avg_ev": 88.5,
+   "max_ev": 109.8,
+   "hard_hit_pct": 38.0,
+   "barrels": 46,
+   "barrel_pct": 9.6,
+   "sweet_spot_pct": 39.3,
+   "ba_bip": 0.312,
+   "slg_bip": 0.544,
+   "hr": 22,
+   "xwoba": 0.375
+  },
+  {
+   "player_id": "607208",
+   "name": "Trea Turner",
+   "team": "PHI",
+   "teams": [
+    "PHI"
+   ],
+   "bbe": 500,
+   "avg_ev": 88.4,
+   "max_ev": 110.1,
+   "hard_hit_pct": 39.4,
+   "barrels": 30,
+   "barrel_pct": 6.0,
+   "sweet_spot_pct": 32.8,
+   "ba_bip": 0.312,
+   "slg_bip": 0.489,
+   "hr": 19,
+   "xwoba": 0.338
+  },
+  {
+   "player_id": "663656",
+   "name": "Kyle Tucker",
+   "team": "LAD",
+   "teams": [
+    "LAD"
+   ],
+   "bbe": 439,
+   "avg_ev": 88.4,
+   "max_ev": 108.6,
+   "hard_hit_pct": 36.4,
+   "barrels": 28,
+   "barrel_pct": 6.4,
+   "sweet_spot_pct": 36.4,
+   "ba_bip": 0.291,
+   "slg_bip": 0.48,
+   "hr": 17,
+   "xwoba": 0.343
+  },
+  {
+   "player_id": "666126",
+   "name": "Carlos Cortes",
+   "team": "ATH",
+   "teams": [
+    "ATH"
+   ],
+   "bbe": 281,
+   "avg_ev": 88.4,
+   "max_ev": 110.4,
+   "hard_hit_pct": 35.9,
+   "barrels": 17,
+   "barrel_pct": 6.0,
+   "sweet_spot_pct": 37.0,
+   "ba_bip": 0.309,
+   "slg_bip": 0.489,
+   "hr": 10,
+   "xwoba": 0.318
+  },
+  {
+   "player_id": "676439",
+   "name": "Hunter Feduccia",
+   "team": "TB",
+   "teams": [
+    "LAD",
+    "TB"
+   ],
+   "bbe": 158,
+   "avg_ev": 88.4,
+   "max_ev": 108.2,
+   "hard_hit_pct": 38.6,
+   "barrels": 12,
+   "barrel_pct": 7.6,
+   "sweet_spot_pct": 37.3,
+   "ba_bip": 0.306,
+   "slg_bip": 0.433,
+   "hr": 3,
+   "xwoba": 0.359
+  },
+  {
+   "player_id": "691458",
+   "name": "Blaze Jordan",
+   "team": "STL",
+   "teams": [
+    "STL"
+   ],
+   "bbe": 159,
+   "avg_ev": 88.4,
+   "max_ev": 110.2,
+   "hard_hit_pct": 45.3,
+   "barrels": 16,
+   "barrel_pct": 10.1,
+   "sweet_spot_pct": 35.2,
+   "ba_bip": 0.297,
+   "slg_bip": 0.458,
+   "hr": 3,
+   "xwoba": 0.355
+  },
+  {
+   "player_id": "609280",
+   "name": "Miguel Andujar",
+   "team": "SD",
+   "teams": [
+    "SD"
+   ],
+   "bbe": 201,
+   "avg_ev": 88.3,
+   "max_ev": 109.0,
+   "hard_hit_pct": 36.3,
+   "barrels": 9,
+   "barrel_pct": 4.5,
+   "sweet_spot_pct": 28.4,
+   "ba_bip": 0.308,
+   "slg_bip": 0.502,
+   "hr": 5,
+   "xwoba": 0.327
+  },
+  {
+   "player_id": "683737",
+   "name": "Michael Busch",
+   "team": "CHC",
+   "teams": [
+    "CHC"
+   ],
+   "bbe": 439,
+   "avg_ev": 88.3,
+   "max_ev": 109.2,
+   "hard_hit_pct": 39.9,
+   "barrels": 40,
+   "barrel_pct": 9.1,
+   "sweet_spot_pct": 36.7,
+   "ba_bip": 0.334,
+   "slg_bip": 0.544,
+   "hr": 20,
+   "xwoba": 0.369
+  },
+  {
+   "player_id": "592885",
+   "name": "Christian Yelich",
+   "team": "MIL",
+   "teams": [
+    "MIL"
+   ],
+   "bbe": 310,
+   "avg_ev": 88.3,
+   "max_ev": 111.1,
+   "hard_hit_pct": 43.2,
+   "barrels": 30,
+   "barrel_pct": 9.7,
+   "sweet_spot_pct": 30.3,
+   "ba_bip": 0.34,
+   "slg_bip": 0.546,
+   "hr": 12,
+   "xwoba": 0.38
+  },
+  {
+   "player_id": "687401",
+   "name": "Joey Ortiz",
+   "team": "MIL",
+   "teams": [
+    "MIL"
+   ],
+   "bbe": 294,
+   "avg_ev": 88.3,
+   "max_ev": 112.2,
+   "hard_hit_pct": 38.1,
+   "barrels": 12,
+   "barrel_pct": 4.1,
+   "sweet_spot_pct": 31.0,
+   "ba_bip": 0.346,
+   "slg_bip": 0.516,
+   "hr": 9,
+   "xwoba": 0.332
+  },
+  {
+   "player_id": "608324",
+   "name": "Alex Bregman",
+   "team": "CHC",
+   "teams": [
+    "CHC"
+   ],
+   "bbe": 511,
+   "avg_ev": 88.2,
+   "max_ev": 108.3,
+   "hard_hit_pct": 37.8,
+   "barrels": 33,
+   "barrel_pct": 6.5,
+   "sweet_spot_pct": 35.2,
+   "ba_bip": 0.317,
+   "slg_bip": 0.556,
+   "hr": 28,
+   "xwoba": 0.329
+  },
+  {
+   "player_id": "656305",
+   "name": "Matt Chapman",
+   "team": "SF",
+   "teams": [
+    "SF"
+   ],
+   "bbe": 226,
+   "avg_ev": 88.2,
+   "max_ev": 113.0,
+   "hard_hit_pct": 36.3,
+   "barrels": 15,
+   "barrel_pct": 6.6,
+   "sweet_spot_pct": 27.4,
+   "ba_bip": 0.318,
+   "slg_bip": 0.502,
+   "hr": 7,
+   "xwoba": 0.313
+  },
+  {
+   "player_id": "668709",
+   "name": "JJ Bleday",
+   "team": "CIN",
+   "teams": [
+    "CIN"
+   ],
+   "bbe": 346,
+   "avg_ev": 88.2,
+   "max_ev": 112.6,
+   "hard_hit_pct": 40.2,
+   "barrels": 33,
+   "barrel_pct": 9.5,
+   "sweet_spot_pct": 41.0,
+   "ba_bip": 0.292,
+   "slg_bip": 0.563,
+   "hr": 24,
+   "xwoba": 0.382
+  },
+  {
+   "player_id": "553869",
+   "name": "Elias Díaz",
+   "team": "TEX",
+   "teams": [
+    "KC",
+    "TEX"
+   ],
+   "bbe": 163,
+   "avg_ev": 88.2,
+   "max_ev": 112.0,
+   "hard_hit_pct": 41.7,
+   "barrels": 16,
+   "barrel_pct": 9.8,
+   "sweet_spot_pct": 35.0,
+   "ba_bip": 0.321,
+   "slg_bip": 0.553,
+   "hr": 8,
+   "xwoba": 0.338
+  },
+  {
+   "player_id": "691176",
+   "name": "Jasson Domínguez",
+   "team": "NYY",
+   "teams": [
+    "NYY"
+   ],
+   "bbe": 160,
+   "avg_ev": 88.1,
+   "max_ev": 110.8,
+   "hard_hit_pct": 39.4,
+   "barrels": 9,
+   "barrel_pct": 5.6,
+   "sweet_spot_pct": 33.8,
+   "ba_bip": 0.287,
+   "slg_bip": 0.475,
+   "hr": 6,
+   "xwoba": 0.344
+  },
+  {
+   "player_id": "691026",
+   "name": "Masyn Winn",
+   "team": "STL",
+   "teams": [
+    "STL"
+   ],
+   "bbe": 360,
+   "avg_ev": 88.0,
+   "max_ev": 108.5,
+   "hard_hit_pct": 35.0,
+   "barrels": 12,
+   "barrel_pct": 3.3,
+   "sweet_spot_pct": 34.2,
+   "ba_bip": 0.309,
+   "slg_bip": 0.422,
+   "hr": 5,
+   "xwoba": 0.331
+  },
+  {
+   "player_id": "666139",
+   "name": "Josh Lowe",
+   "team": "LAA",
+   "teams": [
+    "LAA"
+   ],
+   "bbe": 208,
+   "avg_ev": 88.0,
+   "max_ev": 109.6,
+   "hard_hit_pct": 37.5,
+   "barrels": 19,
+   "barrel_pct": 9.1,
+   "sweet_spot_pct": 35.6,
+   "ba_bip": 0.316,
+   "slg_bip": 0.544,
+   "hr": 12,
+   "xwoba": 0.373
+  },
+  {
+   "player_id": "702284",
+   "name": "Cole Young",
+   "team": "SEA",
+   "teams": [
+    "SEA"
+   ],
+   "bbe": 471,
+   "avg_ev": 88.0,
+   "max_ev": 111.3,
+   "hard_hit_pct": 37.6,
+   "barrels": 24,
+   "barrel_pct": 5.1,
+   "sweet_spot_pct": 34.0,
+   "ba_bip": 0.303,
+   "slg_bip": 0.47,
+   "hr": 17,
+   "xwoba": 0.343
+  },
+  {
+   "player_id": "677649",
+   "name": "Ezequiel Duran",
+   "team": "TEX",
+   "teams": [
+    "TEX"
+   ],
+   "bbe": 401,
+   "avg_ev": 88.0,
+   "max_ev": 111.5,
+   "hard_hit_pct": 39.2,
+   "barrels": 24,
+   "barrel_pct": 6.0,
+   "sweet_spot_pct": 35.9,
+   "ba_bip": 0.352,
+   "slg_bip": 0.57,
+   "hr": 17,
+   "xwoba": 0.354
+  },
+  {
+   "player_id": "678554",
+   "name": "Curtis Mead",
+   "team": "WSH",
+   "teams": [
+    "WSH"
+   ],
+   "bbe": 219,
+   "avg_ev": 88.0,
+   "max_ev": 110.1,
+   "hard_hit_pct": 42.9,
+   "barrels": 24,
+   "barrel_pct": 11.0,
+   "sweet_spot_pct": 37.9,
+   "ba_bip": 0.324,
+   "slg_bip": 0.644,
+   "hr": 17,
+   "xwoba": 0.392
+  },
+  {
+   "player_id": "672386",
+   "name": "Alejandro Kirk",
+   "team": "TOR",
+   "teams": [
+    "TOR"
+   ],
+   "bbe": 241,
+   "avg_ev": 88.0,
+   "max_ev": 109.7,
+   "hard_hit_pct": 39.0,
+   "barrels": 9,
+   "barrel_pct": 3.7,
+   "sweet_spot_pct": 33.6,
+   "ba_bip": 0.324,
+   "slg_bip": 0.483,
+   "hr": 10,
+   "xwoba": 0.313
+  },
+  {
+   "player_id": "682177",
+   "name": "Daniel Schneemann",
+   "team": "CLE",
+   "teams": [
+    "CLE"
+   ],
+   "bbe": 178,
+   "avg_ev": 88.0,
+   "max_ev": 108.2,
+   "hard_hit_pct": 38.2,
+   "barrels": 15,
+   "barrel_pct": 8.4,
+   "sweet_spot_pct": 36.0,
+   "ba_bip": 0.309,
+   "slg_bip": 0.489,
+   "hr": 7,
+   "xwoba": 0.376
+  },
+  {
+   "player_id": "694378",
+   "name": "Jacob Gonzalez",
+   "team": "PIT",
+   "teams": [
+    "CWS",
+    "PIT"
+   ],
+   "bbe": 166,
+   "avg_ev": 88.0,
+   "max_ev": 109.6,
+   "hard_hit_pct": 37.3,
+   "barrels": 8,
+   "barrel_pct": 4.8,
+   "sweet_spot_pct": 33.7,
+   "ba_bip": 0.279,
+   "slg_bip": 0.461,
+   "hr": 7,
+   "xwoba": 0.347
+  },
+  {
+   "player_id": "596142",
+   "name": "Gary Sánchez",
+   "team": "MIL",
+   "teams": [
+    "MIL"
+   ],
+   "bbe": 167,
+   "avg_ev": 87.9,
+   "max_ev": 112.3,
+   "hard_hit_pct": 35.3,
+   "barrels": 14,
+   "barrel_pct": 8.4,
+   "sweet_spot_pct": 29.9,
+   "ba_bip": 0.283,
+   "slg_bip": 0.572,
+   "hr": 12,
+   "xwoba": 0.354
+  },
+  {
+   "player_id": "686797",
+   "name": "Brooks Lee",
+   "team": "MIN",
+   "teams": [
+    "MIN"
+   ],
+   "bbe": 487,
+   "avg_ev": 87.9,
+   "max_ev": 108.0,
+   "hard_hit_pct": 34.3,
+   "barrels": 22,
+   "barrel_pct": 4.5,
+   "sweet_spot_pct": 33.7,
+   "ba_bip": 0.306,
+   "slg_bip": 0.519,
+   "hr": 24,
+   "xwoba": 0.305
+  },
+  {
+   "player_id": "663837",
+   "name": "Matt Vierling",
+   "team": "DET",
+   "teams": [
+    "DET"
+   ],
+   "bbe": 221,
+   "avg_ev": 87.9,
+   "max_ev": 111.3,
+   "hard_hit_pct": 37.6,
+   "barrels": 11,
+   "barrel_pct": 5.0,
+   "sweet_spot_pct": 37.1,
+   "ba_bip": 0.255,
+   "slg_bip": 0.412,
+   "hr": 5,
+   "xwoba": 0.337
+  },
+  {
+   "player_id": "683748",
+   "name": "Victor Mesa Jr.",
+   "team": "TB",
+   "teams": [
+    "TB"
+   ],
+   "bbe": 183,
+   "avg_ev": 87.9,
+   "max_ev": 110.4,
+   "hard_hit_pct": 42.6,
+   "barrels": 20,
+   "barrel_pct": 10.9,
+   "sweet_spot_pct": 32.8,
+   "ba_bip": 0.335,
+   "slg_bip": 0.643,
+   "hr": 14,
+   "xwoba": 0.376
+  },
+  {
+   "player_id": "642086",
+   "name": "Dominic Smith",
+   "team": "ATL",
+   "teams": [
+    "ATL"
+   ],
+   "bbe": 224,
+   "avg_ev": 87.8,
+   "max_ev": 109.1,
+   "hard_hit_pct": 33.0,
+   "barrels": 13,
+   "barrel_pct": 5.8,
+   "sweet_spot_pct": 35.7,
+   "ba_bip": 0.311,
+   "slg_bip": 0.47,
+   "hr": 9,
+   "xwoba": 0.322
+  },
+  {
+   "player_id": "805808",
+   "name": "Kevin McGonigle",
+   "team": "DET",
+   "teams": [
+    "DET"
+   ],
+   "bbe": 508,
+   "avg_ev": 87.8,
+   "max_ev": 109.5,
+   "hard_hit_pct": 37.6,
+   "barrels": 37,
+   "barrel_pct": 7.3,
+   "sweet_spot_pct": 37.6,
+   "ba_bip": 0.333,
+   "slg_bip": 0.516,
+   "hr": 18,
+   "xwoba": 0.36
+  },
+  {
+   "player_id": "687637",
+   "name": "Dylan Beavers",
+   "team": "BAL",
+   "teams": [
+    "BAL"
+   ],
+   "bbe": 225,
+   "avg_ev": 87.8,
+   "max_ev": 109.6,
+   "hard_hit_pct": 38.7,
+   "barrels": 19,
+   "barrel_pct": 8.4,
+   "sweet_spot_pct": 40.0,
+   "ba_bip": 0.33,
+   "slg_bip": 0.54,
+   "hr": 9,
+   "xwoba": 0.36
+  },
+  {
+   "player_id": "624641",
+   "name": "Edmundo Sosa",
+   "team": "PHI",
+   "teams": [
+    "PHI"
+   ],
+   "bbe": 180,
+   "avg_ev": 87.8,
+   "max_ev": 111.6,
+   "hard_hit_pct": 39.4,
+   "barrels": 13,
+   "barrel_pct": 7.2,
+   "sweet_spot_pct": 35.6,
+   "ba_bip": 0.322,
+   "slg_bip": 0.559,
+   "hr": 9,
+   "xwoba": 0.398
+  },
+  {
+   "player_id": "666211",
+   "name": "Taylor Trammell",
+   "team": "HOU",
+   "teams": [
+    "HOU"
+   ],
+   "bbe": 162,
+   "avg_ev": 87.8,
+   "max_ev": 113.3,
+   "hard_hit_pct": 38.3,
+   "barrels": 20,
+   "barrel_pct": 12.3,
+   "sweet_spot_pct": 29.0,
+   "ba_bip": 0.302,
+   "slg_bip": 0.537,
+   "hr": 8,
+   "xwoba": 0.363
+  },
+  {
+   "player_id": "660688",
+   "name": "Keibert Ruiz",
+   "team": "WSH",
+   "teams": [
+    "WSH"
+   ],
+   "bbe": 298,
+   "avg_ev": 87.7,
+   "max_ev": 108.7,
+   "hard_hit_pct": 36.6,
+   "barrels": 15,
+   "barrel_pct": 5.0,
+   "sweet_spot_pct": 34.9,
+   "ba_bip": 0.315,
+   "slg_bip": 0.498,
+   "hr": 10,
+   "xwoba": 0.299
+  },
+  {
+   "player_id": "663616",
+   "name": "Trevor Larnach",
+   "team": "MIN",
+   "teams": [
+    "MIN"
+   ],
+   "bbe": 304,
+   "avg_ev": 87.7,
+   "max_ev": 109.9,
+   "hard_hit_pct": 36.8,
+   "barrels": 23,
+   "barrel_pct": 7.6,
+   "sweet_spot_pct": 39.8,
+   "ba_bip": 0.339,
+   "slg_bip": 0.549,
+   "hr": 13,
+   "xwoba": 0.353
+  },
+  {
+   "player_id": "678218",
+   "name": "Brandon Valenzuela",
+   "team": "TOR",
+   "teams": [
+    "TOR"
+   ],
+   "bbe": 171,
+   "avg_ev": 87.7,
+   "max_ev": 111.4,
+   "hard_hit_pct": 38.6,
+   "barrels": 12,
+   "barrel_pct": 7.0,
+   "sweet_spot_pct": 38.0,
+   "ba_bip": 0.312,
+   "slg_bip": 0.524,
+   "hr": 9,
+   "xwoba": 0.371
+  },
+  {
+   "player_id": "682668",
+   "name": "Luisangel Acuña",
+   "team": "CWS",
+   "teams": [
+    "CWS"
+   ],
+   "bbe": 168,
+   "avg_ev": 87.6,
+   "max_ev": 109.8,
+   "hard_hit_pct": 36.9,
+   "barrels": 6,
+   "barrel_pct": 3.6,
+   "sweet_spot_pct": 26.2,
+   "ba_bip": 0.289,
+   "slg_bip": 0.349,
+   "hr": 2,
+   "xwoba": 0.313
+  },
+  {
+   "player_id": "686555",
+   "name": "Isaac Collins",
+   "team": "KC",
+   "teams": [
+    "KC"
+   ],
+   "bbe": 325,
+   "avg_ev": 87.6,
+   "max_ev": 110.9,
+   "hard_hit_pct": 39.7,
+   "barrels": 17,
+   "barrel_pct": 5.2,
+   "sweet_spot_pct": 30.8,
+   "ba_bip": 0.292,
+   "slg_bip": 0.441,
+   "hr": 6,
+   "xwoba": 0.315
+  },
+  {
+   "player_id": "804606",
+   "name": "Konnor Griffin",
+   "team": "PIT",
+   "teams": [
+    "PIT"
+   ],
+   "bbe": 229,
+   "avg_ev": 87.6,
+   "max_ev": 113.2,
+   "hard_hit_pct": 38.0,
+   "barrels": 16,
+   "barrel_pct": 7.0,
+   "sweet_spot_pct": 37.1,
+   "ba_bip": 0.374,
+   "slg_bip": 0.555,
+   "hr": 6,
+   "xwoba": 0.387
+  },
+  {
+   "player_id": "803011",
+   "name": "Sam Antonacci",
+   "team": "CWS",
+   "teams": [
+    "CWS"
+   ],
+   "bbe": 398,
+   "avg_ev": 87.5,
+   "max_ev": 108.4,
+   "hard_hit_pct": 33.9,
+   "barrels": 20,
+   "barrel_pct": 5.0,
+   "sweet_spot_pct": 39.7,
+   "ba_bip": 0.336,
+   "slg_bip": 0.48,
+   "hr": 8,
+   "xwoba": 0.354
+  },
+  {
+   "player_id": "683011",
+   "name": "Anthony Volpe",
+   "team": "NYY",
+   "teams": [
+    "NYY"
+   ],
+   "bbe": 164,
+   "avg_ev": 87.5,
+   "max_ev": 107.2,
+   "hard_hit_pct": 37.2,
+   "barrels": 8,
+   "barrel_pct": 4.9,
+   "sweet_spot_pct": 35.4,
+   "ba_bip": 0.331,
+   "slg_bip": 0.454,
+   "hr": 2,
+   "xwoba": 0.328
+  },
+  {
+   "player_id": "657757",
+   "name": "Gavin Sheets",
+   "team": "SD",
+   "teams": [
+    "SD"
+   ],
+   "bbe": 280,
+   "avg_ev": 87.4,
+   "max_ev": 110.1,
+   "hard_hit_pct": 38.2,
+   "barrels": 20,
+   "barrel_pct": 7.1,
+   "sweet_spot_pct": 31.8,
+   "ba_bip": 0.277,
+   "slg_bip": 0.518,
+   "hr": 17,
+   "xwoba": 0.337
+  },
+  {
+   "player_id": "681297",
+   "name": "Colton Cowser",
+   "team": "BAL",
+   "teams": [
+    "BAL"
+   ],
+   "bbe": 223,
+   "avg_ev": 87.4,
+   "max_ev": 113.3,
+   "hard_hit_pct": 41.3,
+   "barrels": 21,
+   "barrel_pct": 9.4,
+   "sweet_spot_pct": 33.6,
+   "ba_bip": 0.35,
+   "slg_bip": 0.573,
+   "hr": 13,
+   "xwoba": 0.405
+  },
+  {
+   "player_id": "642715",
+   "name": "Willy Adames",
+   "team": "SF",
+   "teams": [
+    "SF"
+   ],
+   "bbe": 326,
+   "avg_ev": 87.4,
+   "max_ev": 109.4,
+   "hard_hit_pct": 39.0,
+   "barrels": 29,
+   "barrel_pct": 8.9,
+   "sweet_spot_pct": 37.7,
+   "ba_bip": 0.329,
+   "slg_bip": 0.606,
+   "hr": 21,
+   "xwoba": 0.374
+  },
+  {
+   "player_id": "681393",
+   "name": "Connor Norby",
+   "team": "MIA",
+   "teams": [
+    "COL",
+    "MIA"
+   ],
+   "bbe": 223,
+   "avg_ev": 87.4,
+   "max_ev": 106.9,
+   "hard_hit_pct": 36.3,
+   "barrels": 17,
+   "barrel_pct": 7.6,
+   "sweet_spot_pct": 36.8,
+   "ba_bip": 0.364,
+   "slg_bip": 0.564,
+   "hr": 7,
+   "xwoba": 0.369
+  },
+  {
+   "player_id": "668952",
+   "name": "Ryan Kreidler",
+   "team": "MIN",
+   "teams": [
+    "MIN"
+   ],
+   "bbe": 182,
+   "avg_ev": 87.4,
+   "max_ev": 113.1,
+   "hard_hit_pct": 37.4,
+   "barrels": 15,
+   "barrel_pct": 8.2,
+   "sweet_spot_pct": 28.0,
+   "ba_bip": 0.291,
+   "slg_bip": 0.505,
+   "hr": 8,
+   "xwoba": 0.343
+  },
+  {
+   "player_id": "694249",
+   "name": "Cole Carrigg",
+   "team": "COL",
+   "teams": [
+    "COL"
+   ],
+   "bbe": 247,
+   "avg_ev": 87.4,
+   "max_ev": 109.9,
+   "hard_hit_pct": 38.1,
+   "barrels": 16,
+   "barrel_pct": 6.5,
+   "sweet_spot_pct": 40.1,
+   "ba_bip": 0.383,
+   "slg_bip": 0.654,
+   "hr": 12,
+   "xwoba": 0.381
+  },
+  {
+   "player_id": "694384",
+   "name": "Nolan Schanuel",
+   "team": "LAA",
+   "teams": [
+    "LAA"
+   ],
+   "bbe": 339,
+   "avg_ev": 87.3,
+   "max_ev": 106.6,
+   "hard_hit_pct": 33.0,
+   "barrels": 8,
+   "barrel_pct": 2.4,
+   "sweet_spot_pct": 38.3,
+   "ba_bip": 0.323,
+   "slg_bip": 0.452,
+   "hr": 7,
+   "xwoba": 0.34
+  },
+  {
+   "player_id": "682657",
+   "name": "Angel Martínez",
+   "team": "CLE",
+   "teams": [
+    "CLE"
+   ],
+   "bbe": 299,
+   "avg_ev": 87.3,
+   "max_ev": 110.1,
+   "hard_hit_pct": 36.1,
+   "barrels": 22,
+   "barrel_pct": 7.4,
+   "sweet_spot_pct": 37.8,
+   "ba_bip": 0.332,
+   "slg_bip": 0.607,
+   "hr": 18,
+   "xwoba": 0.363
+  },
+  {
+   "player_id": "667472",
+   "name": "Dane Myers",
+   "team": "CIN",
+   "teams": [
+    "CIN"
+   ],
+   "bbe": 206,
+   "avg_ev": 87.3,
+   "max_ev": 110.0,
+   "hard_hit_pct": 37.4,
+   "barrels": 10,
+   "barrel_pct": 4.9,
+   "sweet_spot_pct": 36.4,
+   "ba_bip": 0.363,
+   "slg_bip": 0.534,
+   "hr": 8,
+   "xwoba": 0.356
+  },
+  {
+   "player_id": "669134",
+   "name": "Luis Campusano",
+   "team": "SD",
+   "teams": [
+    "SD"
+   ],
+   "bbe": 161,
+   "avg_ev": 87.3,
+   "max_ev": 110.0,
+   "hard_hit_pct": 37.9,
+   "barrels": 13,
+   "barrel_pct": 8.1,
+   "sweet_spot_pct": 39.8,
+   "ba_bip": 0.354,
+   "slg_bip": 0.578,
+   "hr": 8,
+   "xwoba": 0.356
+  },
+  {
+   "player_id": "641680",
+   "name": "Jonah Heim",
+   "team": "ATH",
+   "teams": [
+    "ATH",
+    "ATL"
+   ],
+   "bbe": 290,
+   "avg_ev": 87.3,
+   "max_ev": 109.1,
+   "hard_hit_pct": 32.4,
+   "barrels": 17,
+   "barrel_pct": 5.9,
+   "sweet_spot_pct": 34.8,
+   "ba_bip": 0.254,
+   "slg_bip": 0.456,
+   "hr": 13,
+   "xwoba": 0.312
+  },
+  {
+   "player_id": "687093",
+   "name": "Vaughn Grissom",
+   "team": "LAA",
+   "teams": [
+    "LAA"
+   ],
+   "bbe": 342,
+   "avg_ev": 87.3,
+   "max_ev": 110.0,
+   "hard_hit_pct": 35.7,
+   "barrels": 23,
+   "barrel_pct": 6.7,
+   "sweet_spot_pct": 35.1,
+   "ba_bip": 0.304,
+   "slg_bip": 0.487,
+   "hr": 13,
+   "xwoba": 0.337
+  },
+  {
+   "player_id": "666971",
+   "name": "Lourdes Gurriel Jr.",
+   "team": "AZ",
+   "teams": [
+    "AZ"
+   ],
+   "bbe": 151,
+   "avg_ev": 87.3,
+   "max_ev": 106.1,
+   "hard_hit_pct": 33.8,
+   "barrels": 7,
+   "barrel_pct": 4.6,
+   "sweet_spot_pct": 33.1,
+   "ba_bip": 0.264,
+   "slg_bip": 0.365,
+   "hr": 2,
+   "xwoba": 0.308
+  },
+  {
+   "player_id": "669242",
+   "name": "Tommy Edman",
+   "team": "LAD",
+   "teams": [
+    "LAD"
+   ],
+   "bbe": 224,
+   "avg_ev": 87.3,
+   "max_ev": 108.5,
+   "hard_hit_pct": 32.6,
+   "barrels": 12,
+   "barrel_pct": 5.4,
+   "sweet_spot_pct": 32.6,
+   "ba_bip": 0.323,
+   "slg_bip": 0.502,
+   "hr": 8,
+   "xwoba": 0.329
+  },
+  {
+   "player_id": "808982",
+   "name": "Jung Hoo Lee",
+   "team": "SF",
+   "teams": [
+    "SF"
+   ],
+   "bbe": 485,
+   "avg_ev": 87.2,
+   "max_ev": 107.6,
+   "hard_hit_pct": 31.5,
+   "barrels": 11,
+   "barrel_pct": 2.3,
+   "sweet_spot_pct": 37.3,
+   "ba_bip": 0.31,
+   "slg_bip": 0.453,
+   "hr": 10,
+   "xwoba": 0.324
+  },
+  {
+   "player_id": "645277",
+   "name": "Ozzie Albies",
+   "team": "ATL",
+   "teams": [
+    "ATL"
+   ],
+   "bbe": 520,
+   "avg_ev": 87.1,
+   "max_ev": 108.7,
+   "hard_hit_pct": 27.9,
+   "barrels": 20,
+   "barrel_pct": 3.8,
+   "sweet_spot_pct": 33.5,
+   "ba_bip": 0.287,
+   "slg_bip": 0.474,
+   "hr": 22,
+   "xwoba": 0.284
+  },
+  {
+   "player_id": "650859",
+   "name": "Luis Rengifo",
+   "team": "MIL",
+   "teams": [
+    "MIL",
+    "SD"
+   ],
+   "bbe": 264,
+   "avg_ev": 87.1,
+   "max_ev": 109.2,
+   "hard_hit_pct": 34.8,
+   "barrels": 11,
+   "barrel_pct": 4.2,
+   "sweet_spot_pct": 29.5,
+   "ba_bip": 0.286,
+   "slg_bip": 0.378,
+   "hr": 4,
+   "xwoba": 0.306
+  },
+  {
+   "player_id": "641487",
+   "name": "J.P. Crawford",
+   "team": "SEA",
+   "teams": [
+    "SEA"
+   ],
+   "bbe": 317,
+   "avg_ev": 87.1,
+   "max_ev": 107.8,
+   "hard_hit_pct": 35.0,
+   "barrels": 20,
+   "barrel_pct": 6.3,
+   "sweet_spot_pct": 35.3,
+   "ba_bip": 0.29,
+   "slg_bip": 0.462,
+   "hr": 14,
+   "xwoba": 0.33
+  },
+  {
+   "player_id": "683953",
+   "name": "Travis Bazzana",
+   "team": "CLE",
+   "teams": [
+    "CLE"
+   ],
+   "bbe": 347,
+   "avg_ev": 87.1,
+   "max_ev": 108.1,
+   "hard_hit_pct": 36.0,
+   "barrels": 18,
+   "barrel_pct": 5.2,
+   "sweet_spot_pct": 31.4,
+   "ba_bip": 0.322,
+   "slg_bip": 0.535,
+   "hr": 15,
+   "xwoba": 0.319
+  },
+  {
+   "player_id": "696285",
+   "name": "Jacob Young",
+   "team": "WSH",
+   "teams": [
+    "WSH"
+   ],
+   "bbe": 345,
+   "avg_ev": 87.0,
+   "max_ev": 110.1,
+   "hard_hit_pct": 31.9,
+   "barrels": 20,
+   "barrel_pct": 5.8,
+   "sweet_spot_pct": 37.7,
+   "ba_bip": 0.31,
+   "slg_bip": 0.48,
+   "hr": 10,
+   "xwoba": 0.337
+  },
+  {
+   "player_id": "650489",
+   "name": "Willi Castro",
+   "team": "COL",
+   "teams": [
+    "COL"
+   ],
+   "bbe": 299,
+   "avg_ev": 86.9,
+   "max_ev": 112.1,
+   "hard_hit_pct": 40.1,
+   "barrels": 24,
+   "barrel_pct": 8.0,
+   "sweet_spot_pct": 33.4,
+   "ba_bip": 0.372,
+   "slg_bip": 0.588,
+   "hr": 14,
+   "xwoba": 0.38
+  },
+  {
+   "player_id": "655316",
+   "name": "Andruw Monasterio",
+   "team": "BOS",
+   "teams": [
+    "BOS"
+   ],
+   "bbe": 249,
+   "avg_ev": 86.9,
+   "max_ev": 107.5,
+   "hard_hit_pct": 31.3,
+   "barrels": 16,
+   "barrel_pct": 6.4,
+   "sweet_spot_pct": 38.2,
+   "ba_bip": 0.298,
+   "slg_bip": 0.473,
+   "hr": 6,
+   "xwoba": 0.318
+  },
+  {
+   "player_id": "647304",
+   "name": "Josh Naylor",
+   "team": "SEA",
+   "teams": [
+    "SEA"
+   ],
+   "bbe": 517,
+   "avg_ev": 86.8,
+   "max_ev": 111.5,
+   "hard_hit_pct": 35.8,
+   "barrels": 23,
+   "barrel_pct": 4.4,
+   "sweet_spot_pct": 36.2,
+   "ba_bip": 0.301,
+   "slg_bip": 0.404,
+   "hr": 10,
+   "xwoba": 0.322
+  },
+  {
+   "player_id": "596115",
+   "name": "Trevor Story",
+   "team": "BOS",
+   "teams": [
+    "BOS"
+   ],
+   "bbe": 167,
+   "avg_ev": 86.8,
+   "max_ev": 109.6,
+   "hard_hit_pct": 36.5,
+   "barrels": 9,
+   "barrel_pct": 5.4,
+   "sweet_spot_pct": 30.5,
+   "ba_bip": 0.358,
+   "slg_bip": 0.533,
+   "hr": 5,
+   "xwoba": 0.343
+  },
+  {
+   "player_id": "666023",
+   "name": "Freddy Fermin",
+   "team": "SD",
+   "teams": [
+    "SD"
+   ],
+   "bbe": 179,
+   "avg_ev": 86.8,
+   "max_ev": 104.9,
+   "hard_hit_pct": 29.6,
+   "barrels": 7,
+   "barrel_pct": 3.9,
+   "sweet_spot_pct": 38.0,
+   "ba_bip": 0.267,
+   "slg_bip": 0.415,
+   "hr": 4,
+   "xwoba": 0.295
+  },
+  {
+   "player_id": "810938",
+   "name": "Ben Williamson",
+   "team": "TB",
+   "teams": [
+    "TB"
+   ],
+   "bbe": 205,
+   "avg_ev": 86.8,
+   "max_ev": 109.2,
+   "hard_hit_pct": 33.7,
+   "barrels": 4,
+   "barrel_pct": 2.0,
+   "sweet_spot_pct": 33.2,
+   "ba_bip": 0.302,
+   "slg_bip": 0.405,
+   "hr": 3,
+   "xwoba": 0.311
+  },
+  {
+   "player_id": "681351",
+   "name": "Logan O'Hoppe",
+   "team": "LAA",
+   "teams": [
+    "LAA",
+    "TEX"
+   ],
+   "bbe": 186,
+   "avg_ev": 86.8,
+   "max_ev": 114.3,
+   "hard_hit_pct": 36.0,
+   "barrels": 17,
+   "barrel_pct": 9.1,
+   "sweet_spot_pct": 32.8,
+   "ba_bip": 0.299,
+   "slg_bip": 0.413,
+   "hr": 4,
+   "xwoba": 0.32
+  },
+  {
+   "player_id": "545121",
+   "name": "Ildemaro Vargas",
+   "team": "AZ",
+   "teams": [
+    "AZ"
+   ],
+   "bbe": 406,
+   "avg_ev": 86.8,
+   "max_ev": 109.4,
+   "hard_hit_pct": 35.0,
+   "barrels": 13,
+   "barrel_pct": 3.2,
+   "sweet_spot_pct": 31.5,
+   "ba_bip": 0.285,
+   "slg_bip": 0.423,
+   "hr": 9,
+   "xwoba": 0.305
+  },
+  {
+   "player_id": "502671",
+   "name": "Paul Goldschmidt",
+   "team": "NYY",
+   "teams": [
+    "NYY"
+   ],
+   "bbe": 262,
+   "avg_ev": 86.8,
+   "max_ev": 109.8,
+   "hard_hit_pct": 35.9,
+   "barrels": 26,
+   "barrel_pct": 9.9,
+   "sweet_spot_pct": 36.6,
+   "ba_bip": 0.336,
+   "slg_bip": 0.602,
+   "hr": 18,
+   "xwoba": 0.367
+  },
+  {
+   "player_id": "702616",
+   "name": "Jackson Holliday",
+   "team": "BAL",
+   "teams": [
+    "BAL"
+   ],
+   "bbe": 235,
+   "avg_ev": 86.8,
+   "max_ev": 105.8,
+   "hard_hit_pct": 33.2,
+   "barrels": 15,
+   "barrel_pct": 6.4,
+   "sweet_spot_pct": 38.3,
+   "ba_bip": 0.312,
+   "slg_bip": 0.463,
+   "hr": 7,
+   "xwoba": 0.342
+  },
+  {
+   "player_id": "608348",
+   "name": "Carson Kelly",
+   "team": "CHC",
+   "teams": [
+    "CHC"
+   ],
+   "bbe": 310,
+   "avg_ev": 86.7,
+   "max_ev": 108.4,
+   "hard_hit_pct": 36.1,
+   "barrels": 16,
+   "barrel_pct": 5.2,
+   "sweet_spot_pct": 31.9,
+   "ba_bip": 0.316,
+   "slg_bip": 0.461,
+   "hr": 10,
+   "xwoba": 0.324
+  },
+  {
+   "player_id": "680574",
+   "name": "Matt McLain",
+   "team": "CIN",
+   "teams": [
+    "CIN"
+   ],
+   "bbe": 297,
+   "avg_ev": 86.7,
+   "max_ev": 110.5,
+   "hard_hit_pct": 36.4,
+   "barrels": 27,
+   "barrel_pct": 9.1,
+   "sweet_spot_pct": 38.4,
+   "ba_bip": 0.275,
+   "slg_bip": 0.495,
+   "hr": 15,
+   "xwoba": 0.357
+  },
+  {
+   "player_id": "687462",
+   "name": "Spencer Horwitz",
+   "team": "PIT",
+   "teams": [
+    "PIT"
+   ],
+   "bbe": 317,
+   "avg_ev": 86.7,
+   "max_ev": 108.0,
+   "hard_hit_pct": 30.3,
+   "barrels": 18,
+   "barrel_pct": 5.7,
+   "sweet_spot_pct": 33.4,
+   "ba_bip": 0.301,
+   "slg_bip": 0.449,
+   "hr": 10,
+   "xwoba": 0.306
+  },
+  {
+   "player_id": "671289",
+   "name": "Tyler Freeman",
+   "team": "COL",
+   "teams": [
+    "COL"
+   ],
+   "bbe": 220,
+   "avg_ev": 86.7,
+   "max_ev": 110.2,
+   "hard_hit_pct": 37.3,
+   "barrels": 3,
+   "barrel_pct": 1.4,
+   "sweet_spot_pct": 34.5,
+   "ba_bip": 0.286,
+   "slg_bip": 0.364,
+   "hr": 3,
+   "xwoba": 0.309
+  },
+  {
+   "player_id": "694203",
+   "name": "Denzer Guzman",
+   "team": "LAA",
+   "teams": [
+    "LAA"
+   ],
+   "bbe": 205,
+   "avg_ev": 86.7,
+   "max_ev": 110.2,
+   "hard_hit_pct": 35.1,
+   "barrels": 10,
+   "barrel_pct": 4.9,
+   "sweet_spot_pct": 36.6,
+   "ba_bip": 0.302,
+   "slg_bip": 0.463,
+   "hr": 8,
+   "xwoba": 0.328
+  },
+  {
+   "player_id": "672695",
+   "name": "Geraldo Perdomo",
+   "team": "AZ",
+   "teams": [
+    "AZ"
+   ],
+   "bbe": 482,
+   "avg_ev": 86.6,
+   "max_ev": 109.9,
+   "hard_hit_pct": 32.6,
+   "barrels": 15,
+   "barrel_pct": 3.1,
+   "sweet_spot_pct": 38.0,
+   "ba_bip": 0.31,
+   "slg_bip": 0.447,
+   "hr": 9,
+   "xwoba": 0.315
+  },
+  {
+   "player_id": "672724",
+   "name": "Oswald Peraza",
+   "team": "LAA",
+   "teams": [
+    "LAA"
+   ],
+   "bbe": 229,
+   "avg_ev": 86.6,
+   "max_ev": 112.8,
+   "hard_hit_pct": 36.7,
+   "barrels": 14,
+   "barrel_pct": 6.1,
+   "sweet_spot_pct": 34.5,
+   "ba_bip": 0.338,
+   "slg_bip": 0.5,
+   "hr": 7,
+   "xwoba": 0.352
+  },
+  {
+   "player_id": "543760",
+   "name": "Marcus Semien",
+   "team": "NYM",
+   "teams": [
+    "NYM"
+   ],
+   "bbe": 393,
+   "avg_ev": 86.6,
+   "max_ev": 107.5,
+   "hard_hit_pct": 33.6,
+   "barrels": 23,
+   "barrel_pct": 5.9,
+   "sweet_spot_pct": 35.6,
+   "ba_bip": 0.273,
+   "slg_bip": 0.433,
+   "hr": 15,
+   "xwoba": 0.331
+  },
+  {
+   "player_id": "664954",
+   "name": "Brett Sullivan",
+   "team": "COL",
+   "teams": [
+    "COL"
+   ],
+   "bbe": 180,
+   "avg_ev": 86.6,
+   "max_ev": 107.5,
+   "hard_hit_pct": 33.9,
+   "barrels": 7,
+   "barrel_pct": 3.9,
+   "sweet_spot_pct": 32.8,
+   "ba_bip": 0.277,
+   "slg_bip": 0.48,
+   "hr": 7,
+   "xwoba": 0.311
+  },
+  {
+   "player_id": "677587",
+   "name": "Brayan Rocchio",
+   "team": "CLE",
+   "teams": [
+    "CLE"
+   ],
+   "bbe": 451,
+   "avg_ev": 86.5,
+   "max_ev": 109.6,
+   "hard_hit_pct": 30.4,
+   "barrels": 13,
+   "barrel_pct": 2.9,
+   "sweet_spot_pct": 37.0,
+   "ba_bip": 0.302,
+   "slg_bip": 0.468,
+   "hr": 15,
+   "xwoba": 0.305
+  },
+  {
+   "player_id": "500743",
+   "name": "Miguel Rojas",
+   "team": "LAD",
+   "teams": [
+    "LAD"
+   ],
+   "bbe": 205,
+   "avg_ev": 86.5,
+   "max_ev": 109.8,
+   "hard_hit_pct": 36.6,
+   "barrels": 10,
+   "barrel_pct": 4.9,
+   "sweet_spot_pct": 37.6,
+   "ba_bip": 0.303,
+   "slg_bip": 0.444,
+   "hr": 4,
+   "xwoba": 0.316
+  },
+  {
+   "player_id": "621438",
+   "name": "Tyrone Taylor",
+   "team": "NYM",
+   "teams": [
+    "CHC",
+    "NYM"
+   ],
+   "bbe": 180,
+   "avg_ev": 86.5,
+   "max_ev": 109.8,
+   "hard_hit_pct": 35.0,
+   "barrels": 16,
+   "barrel_pct": 8.9,
+   "sweet_spot_pct": 35.6,
+   "ba_bip": 0.343,
+   "slg_bip": 0.618,
+   "hr": 11,
+   "xwoba": 0.344
+  },
+  {
+   "player_id": "643289",
+   "name": "Mauricio Dubón",
+   "team": "ATL",
+   "teams": [
+    "ATL"
+   ],
+   "bbe": 499,
+   "avg_ev": 86.4,
+   "max_ev": 108.3,
+   "hard_hit_pct": 29.7,
+   "barrels": 20,
+   "barrel_pct": 4.0,
+   "sweet_spot_pct": 38.3,
+   "ba_bip": 0.317,
+   "slg_bip": 0.458,
+   "hr": 12,
+   "xwoba": 0.317
+  },
+  {
+   "player_id": "699912",
+   "name": "Jose Fernandez",
+   "team": "AZ",
+   "teams": [
+    "AZ"
+   ],
+   "bbe": 153,
+   "avg_ev": 86.3,
+   "max_ev": 111.5,
+   "hard_hit_pct": 39.9,
+   "barrels": 6,
+   "barrel_pct": 3.9,
+   "sweet_spot_pct": 30.7,
+   "ba_bip": 0.34,
+   "slg_bip": 0.458,
+   "hr": 3,
+   "xwoba": 0.338
+  },
+  {
+   "player_id": "691594",
+   "name": "Javier Sanoja",
+   "team": "MIA",
+   "teams": [
+    "MIA"
+   ],
+   "bbe": 421,
+   "avg_ev": 86.3,
+   "max_ev": 108.4,
+   "hard_hit_pct": 32.5,
+   "barrels": 12,
+   "barrel_pct": 2.9,
+   "sweet_spot_pct": 34.7,
+   "ba_bip": 0.321,
+   "slg_bip": 0.5,
+   "hr": 11,
+   "xwoba": 0.298
+  },
+  {
+   "player_id": "687551",
+   "name": "Drew Gilbert",
+   "team": "SF",
+   "teams": [
+    "SF"
+   ],
+   "bbe": 270,
+   "avg_ev": 86.3,
+   "max_ev": 110.1,
+   "hard_hit_pct": 37.8,
+   "barrels": 16,
+   "barrel_pct": 5.9,
+   "sweet_spot_pct": 37.8,
+   "ba_bip": 0.303,
+   "slg_bip": 0.502,
+   "hr": 11,
+   "xwoba": 0.359
+  },
+  {
+   "player_id": "696030",
+   "name": "Alejandro Osuna",
+   "team": "TEX",
+   "teams": [
+    "TEX"
+   ],
+   "bbe": 165,
+   "avg_ev": 86.3,
+   "max_ev": 108.3,
+   "hard_hit_pct": 29.7,
+   "barrels": 1,
+   "barrel_pct": 0.6,
+   "sweet_spot_pct": 35.2,
+   "ba_bip": 0.309,
+   "slg_bip": 0.364,
+   "hr": 1,
+   "xwoba": 0.299
+  },
+  {
+   "player_id": "814439",
+   "name": "Ryan Waldschmidt",
+   "team": "AZ",
+   "teams": [
+    "AZ"
+   ],
+   "bbe": 167,
+   "avg_ev": 86.3,
+   "max_ev": 108.6,
+   "hard_hit_pct": 30.5,
+   "barrels": 11,
+   "barrel_pct": 6.6,
+   "sweet_spot_pct": 47.3,
+   "ba_bip": 0.388,
+   "slg_bip": 0.558,
+   "hr": 3,
+   "xwoba": 0.382
+  },
+  {
+   "player_id": "650402",
+   "name": "Gleyber Torres",
+   "team": "DET",
+   "teams": [
+    "DET"
+   ],
+   "bbe": 279,
+   "avg_ev": 86.2,
+   "max_ev": 106.9,
+   "hard_hit_pct": 32.3,
+   "barrels": 17,
+   "barrel_pct": 6.1,
+   "sweet_spot_pct": 39.8,
+   "ba_bip": 0.336,
+   "slg_bip": 0.469,
+   "hr": 8,
+   "xwoba": 0.343
+  },
+  {
+   "player_id": "805300",
+   "name": "Jakob Marsee",
+   "team": "MIA",
+   "teams": [
+    "MIA"
+   ],
+   "bbe": 389,
+   "avg_ev": 86.2,
+   "max_ev": 110.9,
+   "hard_hit_pct": 35.2,
+   "barrels": 15,
+   "barrel_pct": 3.9,
+   "sweet_spot_pct": 36.8,
+   "ba_bip": 0.304,
+   "slg_bip": 0.474,
+   "hr": 11,
+   "xwoba": 0.323
+  },
+  {
+   "player_id": "693304",
+   "name": "Nick Gonzales",
+   "team": "PIT",
+   "teams": [
+    "PIT"
+   ],
+   "bbe": 451,
+   "avg_ev": 86.2,
+   "max_ev": 109.7,
+   "hard_hit_pct": 34.1,
+   "barrels": 14,
+   "barrel_pct": 3.1,
+   "sweet_spot_pct": 35.5,
+   "ba_bip": 0.371,
+   "slg_bip": 0.476,
+   "hr": 6,
+   "xwoba": 0.351
+  },
+  {
+   "player_id": "650333",
+   "name": "Luis Arraez",
+   "team": "SF",
+   "teams": [
+    "PHI",
+    "SF"
+   ],
+   "bbe": 582,
+   "avg_ev": 86.2,
+   "max_ev": 104.4,
+   "hard_hit_pct": 19.6,
+   "barrels": 7,
+   "barrel_pct": 1.2,
+   "sweet_spot_pct": 40.9,
+   "ba_bip": 0.326,
+   "slg_bip": 0.44,
+   "hr": 6,
+   "xwoba": 0.298
+  },
+  {
+   "player_id": "702222",
+   "name": "Justin Crawford",
+   "team": "PHI",
+   "teams": [
+    "PHI"
+   ],
+   "bbe": 343,
+   "avg_ev": 86.2,
+   "max_ev": 109.2,
+   "hard_hit_pct": 36.2,
+   "barrels": 7,
+   "barrel_pct": 2.0,
+   "sweet_spot_pct": 30.6,
+   "ba_bip": 0.327,
+   "slg_bip": 0.44,
+   "hr": 3,
+   "xwoba": 0.316
+  },
+  {
+   "player_id": "805367",
+   "name": "Chase Meidroth",
+   "team": "CWS",
+   "teams": [
+    "CWS"
+   ],
+   "bbe": 426,
+   "avg_ev": 86.2,
+   "max_ev": 110.2,
+   "hard_hit_pct": 35.2,
+   "barrels": 20,
+   "barrel_pct": 4.7,
+   "sweet_spot_pct": 35.2,
+   "ba_bip": 0.365,
+   "slg_bip": 0.552,
+   "hr": 16,
+   "xwoba": 0.337
+  },
+  {
+   "player_id": "664770",
+   "name": "Nathan Lukes",
+   "team": "TOR",
+   "teams": [
+    "TOR"
+   ],
+   "bbe": 347,
+   "avg_ev": 86.2,
+   "max_ev": 107.5,
+   "hard_hit_pct": 29.7,
+   "barrels": 9,
+   "barrel_pct": 2.6,
+   "sweet_spot_pct": 33.4,
+   "ba_bip": 0.328,
+   "slg_bip": 0.458,
+   "hr": 10,
+   "xwoba": 0.309
+  },
+  {
+   "player_id": "678882",
+   "name": "Ceddanne Rafaela",
+   "team": "BOS",
+   "teams": [
+    "BOS"
+   ],
+   "bbe": 423,
+   "avg_ev": 86.2,
+   "max_ev": 109.9,
+   "hard_hit_pct": 32.4,
+   "barrels": 23,
+   "barrel_pct": 5.4,
+   "sweet_spot_pct": 36.4,
+   "ba_bip": 0.361,
+   "slg_bip": 0.565,
+   "hr": 16,
+   "xwoba": 0.335
+  },
+  {
+   "player_id": "643446",
+   "name": "Jeff McNeil",
+   "team": "ATH",
+   "teams": [
+    "ATH"
+   ],
+   "bbe": 423,
+   "avg_ev": 86.2,
+   "max_ev": 108.4,
+   "hard_hit_pct": 29.6,
+   "barrels": 7,
+   "barrel_pct": 1.7,
+   "sweet_spot_pct": 38.8,
+   "ba_bip": 0.301,
+   "slg_bip": 0.42,
+   "hr": 9,
+   "xwoba": 0.308
+  },
+  {
+   "player_id": "806198",
+   "name": "Cooper Pratt",
+   "team": "MIL",
+   "teams": [
+    "MIL"
+   ],
+   "bbe": 184,
+   "avg_ev": 86.2,
+   "max_ev": 106.1,
+   "hard_hit_pct": 28.3,
+   "barrels": 6,
+   "barrel_pct": 3.3,
+   "sweet_spot_pct": 42.4,
+   "ba_bip": 0.362,
+   "slg_bip": 0.475,
+   "hr": 3,
+   "xwoba": 0.341
+  },
+  {
+   "player_id": "662139",
+   "name": "Daulton Varsho",
+   "team": "TOR",
+   "teams": [
+    "HOU",
+    "TOR"
+   ],
+   "bbe": 378,
+   "avg_ev": 86.1,
+   "max_ev": 110.4,
+   "hard_hit_pct": 36.5,
+   "barrels": 26,
+   "barrel_pct": 6.9,
+   "sweet_spot_pct": 33.6,
+   "ba_bip": 0.284,
+   "slg_bip": 0.456,
+   "hr": 12,
+   "xwoba": 0.32
+  },
+  {
+   "player_id": "679845",
+   "name": "Nick Loftin",
+   "team": "KC",
+   "teams": [
+    "KC"
+   ],
+   "bbe": 302,
+   "avg_ev": 86.1,
+   "max_ev": 110.8,
+   "hard_hit_pct": 30.1,
+   "barrels": 13,
+   "barrel_pct": 4.3,
+   "sweet_spot_pct": 37.1,
+   "ba_bip": 0.299,
+   "slg_bip": 0.483,
+   "hr": 8,
+   "xwoba": 0.3
+  },
+  {
+   "player_id": "665877",
+   "name": "José Fermín",
+   "team": "STL",
+   "teams": [
+    "STL"
+   ],
+   "bbe": 284,
+   "avg_ev": 86.1,
+   "max_ev": 109.3,
+   "hard_hit_pct": 31.7,
+   "barrels": 6,
+   "barrel_pct": 2.1,
+   "sweet_spot_pct": 35.6,
+   "ba_bip": 0.292,
+   "slg_bip": 0.419,
+   "hr": 6,
+   "xwoba": 0.296
+  },
+  {
+   "player_id": "622268",
+   "name": "Donovan Walton",
+   "team": "ATH",
+   "teams": [
+    "ATH",
+    "LAA"
+   ],
+   "bbe": 184,
+   "avg_ev": 86.1,
+   "max_ev": 105.6,
+   "hard_hit_pct": 32.1,
+   "barrels": 9,
+   "barrel_pct": 4.9,
+   "sweet_spot_pct": 42.9,
+   "ba_bip": 0.326,
+   "slg_bip": 0.56,
+   "hr": 9,
+   "xwoba": 0.33
+  },
+  {
+   "player_id": "656775",
+   "name": "Cedric Mullins",
+   "team": "TB",
+   "teams": [
+    "TB"
+   ],
+   "bbe": 345,
+   "avg_ev": 86.0,
+   "max_ev": 110.4,
+   "hard_hit_pct": 33.6,
+   "barrels": 15,
+   "barrel_pct": 4.3,
+   "sweet_spot_pct": 27.0,
+   "ba_bip": 0.264,
+   "slg_bip": 0.443,
+   "hr": 15,
+   "xwoba": 0.274
+  },
+  {
+   "player_id": "670623",
+   "name": "Isaac Paredes",
+   "team": "HOU",
+   "teams": [
+    "HOU"
+   ],
+   "bbe": 480,
+   "avg_ev": 86.0,
+   "max_ev": 109.5,
+   "hard_hit_pct": 29.4,
+   "barrels": 23,
+   "barrel_pct": 4.8,
+   "sweet_spot_pct": 40.2,
+   "ba_bip": 0.311,
+   "slg_bip": 0.531,
+   "hr": 25,
+   "xwoba": 0.311
+  },
+  {
+   "player_id": "678662",
+   "name": "Ezequiel Tovar",
+   "team": "COL",
+   "teams": [
+    "COL"
+   ],
+   "bbe": 343,
+   "avg_ev": 85.9,
+   "max_ev": 109.4,
+   "hard_hit_pct": 33.5,
+   "barrels": 24,
+   "barrel_pct": 7.0,
+   "sweet_spot_pct": 35.9,
+   "ba_bip": 0.304,
+   "slg_bip": 0.49,
+   "hr": 13,
+   "xwoba": 0.348
+  },
+  {
+   "player_id": "663538",
+   "name": "Nico Hoerner",
+   "team": "CHC",
+   "teams": [
+    "CHC"
+   ],
+   "bbe": 574,
+   "avg_ev": 85.9,
+   "max_ev": 108.9,
+   "hard_hit_pct": 29.3,
+   "barrels": 8,
+   "barrel_pct": 1.4,
+   "sweet_spot_pct": 38.3,
+   "ba_bip": 0.286,
+   "slg_bip": 0.382,
+   "hr": 8,
+   "xwoba": 0.319
+  },
+  {
+   "player_id": "695720",
+   "name": "Tommy White",
+   "team": "ATH",
+   "teams": [
+    "ATH"
+   ],
+   "bbe": 155,
+   "avg_ev": 85.9,
+   "max_ev": 108.0,
+   "hard_hit_pct": 32.3,
+   "barrels": 11,
+   "barrel_pct": 7.1,
+   "sweet_spot_pct": 33.5,
+   "ba_bip": 0.312,
+   "slg_bip": 0.403,
+   "hr": 3,
+   "xwoba": 0.344
+  },
+  {
+   "player_id": "669364",
+   "name": "Xavier Edwards",
+   "team": "MIA",
+   "teams": [
+    "MIA"
+   ],
+   "bbe": 440,
+   "avg_ev": 85.8,
+   "max_ev": 108.6,
+   "hard_hit_pct": 28.6,
+   "barrels": 14,
+   "barrel_pct": 3.2,
+   "sweet_spot_pct": 37.0,
+   "ba_bip": 0.334,
+   "slg_bip": 0.442,
+   "hr": 6,
+   "xwoba": 0.312
+  },
+  {
+   "player_id": "691785",
+   "name": "Marcelo Mayer",
+   "team": "BOS",
+   "teams": [
+    "BOS",
+    "SF"
+   ],
+   "bbe": 171,
+   "avg_ev": 85.8,
+   "max_ev": 109.1,
+   "hard_hit_pct": 35.7,
+   "barrels": 11,
+   "barrel_pct": 6.4,
+   "sweet_spot_pct": 28.1,
+   "ba_bip": 0.274,
+   "slg_bip": 0.387,
+   "hr": 3,
+   "xwoba": 0.279
+  },
+  {
+   "player_id": "630105",
+   "name": "Jake Cronenworth",
+   "team": "SD",
+   "teams": [
+    "SD"
+   ],
+   "bbe": 280,
+   "avg_ev": 85.7,
+   "max_ev": 108.9,
+   "hard_hit_pct": 30.0,
+   "barrels": 11,
+   "barrel_pct": 3.9,
+   "sweet_spot_pct": 31.8,
+   "ba_bip": 0.304,
+   "slg_bip": 0.432,
+   "hr": 7,
+   "xwoba": 0.302
+  },
+  {
+   "player_id": "665750",
+   "name": "Leody Taveras",
+   "team": "BAL",
+   "teams": [
+    "BAL"
+   ],
+   "bbe": 305,
+   "avg_ev": 85.7,
+   "max_ev": 112.4,
+   "hard_hit_pct": 33.8,
+   "barrels": 13,
+   "barrel_pct": 4.3,
+   "sweet_spot_pct": 30.8,
+   "ba_bip": 0.31,
+   "slg_bip": 0.488,
+   "hr": 8,
+   "xwoba": 0.325
+  },
+  {
+   "player_id": "656716",
+   "name": "Zach McKinstry",
+   "team": "DET",
+   "teams": [
+    "DET"
+   ],
+   "bbe": 303,
+   "avg_ev": 85.6,
+   "max_ev": 106.0,
+   "hard_hit_pct": 22.8,
+   "barrels": 6,
+   "barrel_pct": 2.0,
+   "sweet_spot_pct": 39.3,
+   "ba_bip": 0.246,
+   "slg_bip": 0.362,
+   "hr": 4,
+   "xwoba": 0.286
+  },
+  {
+   "player_id": "668885",
+   "name": "Austin Martin",
+   "team": "MIN",
+   "teams": [
+    "MIN"
+   ],
+   "bbe": 237,
+   "avg_ev": 85.6,
+   "max_ev": 106.8,
+   "hard_hit_pct": 28.3,
+   "barrels": 7,
+   "barrel_pct": 3.0,
+   "sweet_spot_pct": 35.9,
+   "ba_bip": 0.295,
+   "slg_bip": 0.406,
+   "hr": 3,
+   "xwoba": 0.301
+  },
+  {
+   "player_id": "685133",
+   "name": "Wade Meckler",
+   "team": "LAA",
+   "teams": [
+    "LAA"
+   ],
+   "bbe": 236,
+   "avg_ev": 85.6,
+   "max_ev": 105.8,
+   "hard_hit_pct": 33.9,
+   "barrels": 7,
+   "barrel_pct": 3.0,
+   "sweet_spot_pct": 34.3,
+   "ba_bip": 0.377,
+   "slg_bip": 0.487,
+   "hr": 3,
+   "xwoba": 0.341
+  },
+  {
+   "player_id": "694497",
+   "name": "Evan Carter",
+   "team": "TEX",
+   "teams": [
+    "TEX"
+   ],
+   "bbe": 279,
+   "avg_ev": 85.5,
+   "max_ev": 108.2,
+   "hard_hit_pct": 36.2,
+   "barrels": 14,
+   "barrel_pct": 5.0,
+   "sweet_spot_pct": 31.5,
+   "ba_bip": 0.274,
+   "slg_bip": 0.444,
+   "hr": 9,
+   "xwoba": 0.316
+  },
+  {
+   "player_id": "664728",
+   "name": "Kyle Isbel",
+   "team": "KC",
+   "teams": [
+    "KC"
+   ],
+   "bbe": 222,
+   "avg_ev": 85.5,
+   "max_ev": 107.8,
+   "hard_hit_pct": 34.2,
+   "barrels": 6,
+   "barrel_pct": 2.7,
+   "sweet_spot_pct": 27.0,
+   "ba_bip": 0.3,
+   "slg_bip": 0.432,
+   "hr": 6,
+   "xwoba": 0.304
+  },
+  {
+   "player_id": "669707",
+   "name": "Jared Triolo",
+   "team": "PIT",
+   "teams": [
+    "PIT"
+   ],
+   "bbe": 252,
+   "avg_ev": 85.5,
+   "max_ev": 108.6,
+   "hard_hit_pct": 33.3,
+   "barrels": 6,
+   "barrel_pct": 2.4,
+   "sweet_spot_pct": 34.5,
+   "ba_bip": 0.307,
+   "slg_bip": 0.39,
+   "hr": 3,
+   "xwoba": 0.31
+  },
+  {
+   "player_id": "680700",
+   "name": "Richie Palacios",
+   "team": "TB",
+   "teams": [
+    "TB"
+   ],
+   "bbe": 275,
+   "avg_ev": 85.4,
+   "max_ev": 106.9,
+   "hard_hit_pct": 29.5,
+   "barrels": 11,
+   "barrel_pct": 4.0,
+   "sweet_spot_pct": 34.2,
+   "ba_bip": 0.297,
+   "slg_bip": 0.473,
+   "hr": 10,
+   "xwoba": 0.308
+  },
+  {
+   "player_id": "595978",
+   "name": "Austin Hedges",
+   "team": "CLE",
+   "teams": [
+    "CLE"
+   ],
+   "bbe": 172,
+   "avg_ev": 85.4,
+   "max_ev": 109.6,
+   "hard_hit_pct": 33.1,
+   "barrels": 8,
+   "barrel_pct": 4.7,
+   "sweet_spot_pct": 28.5,
+   "ba_bip": 0.312,
+   "slg_bip": 0.476,
+   "hr": 6,
+   "xwoba": 0.291
+  },
+  {
+   "player_id": "664702",
+   "name": "Myles Straw",
+   "team": "TOR",
+   "teams": [
+    "TOR"
+   ],
+   "bbe": 254,
+   "avg_ev": 85.3,
+   "max_ev": 108.3,
+   "hard_hit_pct": 26.0,
+   "barrels": 7,
+   "barrel_pct": 2.8,
+   "sweet_spot_pct": 34.6,
+   "ba_bip": 0.283,
+   "slg_bip": 0.402,
+   "hr": 3,
+   "xwoba": 0.298
+  },
+  {
+   "player_id": "571448",
+   "name": "Nolan Arenado",
+   "team": "AZ",
+   "teams": [
+    "AZ"
+   ],
+   "bbe": 416,
+   "avg_ev": 85.2,
+   "max_ev": 108.5,
+   "hard_hit_pct": 31.2,
+   "barrels": 29,
+   "barrel_pct": 7.0,
+   "sweet_spot_pct": 34.1,
+   "ba_bip": 0.329,
+   "slg_bip": 0.613,
+   "hr": 30,
+   "xwoba": 0.328
+  },
+  {
+   "player_id": "807712",
+   "name": "Luke Keaschall",
+   "team": "MIN",
+   "teams": [
+    "MIN"
+   ],
+   "bbe": 448,
+   "avg_ev": 85.1,
+   "max_ev": 107.3,
+   "hard_hit_pct": 29.2,
+   "barrels": 17,
+   "barrel_pct": 3.8,
+   "sweet_spot_pct": 37.9,
+   "ba_bip": 0.339,
+   "slg_bip": 0.489,
+   "hr": 10,
+   "xwoba": 0.315
+  },
+  {
+   "player_id": "686765",
+   "name": "Nick Sogard",
+   "team": "BOS",
+   "teams": [
+    "BOS"
+   ],
+   "bbe": 184,
+   "avg_ev": 85.1,
+   "max_ev": 105.9,
+   "hard_hit_pct": 29.3,
+   "barrels": 9,
+   "barrel_pct": 4.9,
+   "sweet_spot_pct": 38.6,
+   "ba_bip": 0.333,
+   "slg_bip": 0.503,
+   "hr": 5,
+   "xwoba": 0.338
+  },
+  {
+   "player_id": "669701",
+   "name": "Josh Smith",
+   "team": "TEX",
+   "teams": [
+    "TEX",
+    "TOR"
+   ],
+   "bbe": 157,
+   "avg_ev": 85.0,
+   "max_ev": 108.1,
+   "hard_hit_pct": 30.6,
+   "barrels": 10,
+   "barrel_pct": 6.4,
+   "sweet_spot_pct": 35.7,
+   "ba_bip": 0.277,
+   "slg_bip": 0.439,
+   "hr": 6,
+   "xwoba": 0.301
+  },
+  {
+   "player_id": "657136",
+   "name": "Connor Wong",
+   "team": "BOS",
+   "teams": [
+    "BOS"
+   ],
+   "bbe": 154,
+   "avg_ev": 84.9,
+   "max_ev": 110.5,
+   "hard_hit_pct": 35.7,
+   "barrels": 7,
+   "barrel_pct": 4.5,
+   "sweet_spot_pct": 26.6,
+   "ba_bip": 0.32,
+   "slg_bip": 0.477,
+   "hr": 4,
+   "xwoba": 0.322
+  },
+  {
+   "player_id": "676356",
+   "name": "Jonny DeLuca",
+   "team": "TB",
+   "teams": [
+    "TB"
+   ],
+   "bbe": 272,
+   "avg_ev": 84.9,
+   "max_ev": 111.1,
+   "hard_hit_pct": 30.5,
+   "barrels": 10,
+   "barrel_pct": 3.7,
+   "sweet_spot_pct": 30.1,
+   "ba_bip": 0.342,
+   "slg_bip": 0.551,
+   "hr": 11,
+   "xwoba": 0.309
+  },
+  {
+   "player_id": "543877",
+   "name": "Christian Vázquez",
+   "team": "HOU",
+   "teams": [
+    "HOU"
+   ],
+   "bbe": 190,
+   "avg_ev": 84.9,
+   "max_ev": 107.4,
+   "hard_hit_pct": 23.2,
+   "barrels": 4,
+   "barrel_pct": 2.1,
+   "sweet_spot_pct": 34.2,
+   "ba_bip": 0.265,
+   "slg_bip": 0.413,
+   "hr": 7,
+   "xwoba": 0.257
+  },
+  {
+   "player_id": "686217",
+   "name": "Sal Frelick",
+   "team": "MIL",
+   "teams": [
+    "MIL"
+   ],
+   "bbe": 304,
+   "avg_ev": 84.8,
+   "max_ev": 107.2,
+   "hard_hit_pct": 27.0,
+   "barrels": 7,
+   "barrel_pct": 2.3,
+   "sweet_spot_pct": 28.3,
+   "ba_bip": 0.26,
+   "slg_bip": 0.36,
+   "hr": 4,
+   "xwoba": 0.272
+  },
+  {
+   "player_id": "671976",
+   "name": "Tristan Peters",
+   "team": "CWS",
+   "teams": [
+    "CWS"
+   ],
+   "bbe": 347,
+   "avg_ev": 84.8,
+   "max_ev": 108.5,
+   "hard_hit_pct": 34.6,
+   "barrels": 19,
+   "barrel_pct": 5.5,
+   "sweet_spot_pct": 34.9,
+   "ba_bip": 0.336,
+   "slg_bip": 0.554,
+   "hr": 12,
+   "xwoba": 0.34
+  },
+  {
+   "player_id": "514888",
+   "name": "Jose Altuve",
+   "team": "HOU",
+   "teams": [
+    "HOU"
+   ],
+   "bbe": 410,
+   "avg_ev": 84.7,
+   "max_ev": 108.7,
+   "hard_hit_pct": 31.7,
+   "barrels": 17,
+   "barrel_pct": 4.1,
+   "sweet_spot_pct": 32.4,
+   "ba_bip": 0.318,
+   "slg_bip": 0.505,
+   "hr": 16,
+   "xwoba": 0.301
+  },
+  {
+   "player_id": "663743",
+   "name": "Nick Fortes",
+   "team": "TB",
+   "teams": [
+    "TB"
+   ],
+   "bbe": 251,
+   "avg_ev": 84.5,
+   "max_ev": 112.7,
+   "hard_hit_pct": 36.3,
+   "barrels": 6,
+   "barrel_pct": 2.4,
+   "sweet_spot_pct": 26.7,
+   "ba_bip": 0.308,
+   "slg_bip": 0.448,
+   "hr": 6,
+   "xwoba": 0.288
+  },
+  {
+   "player_id": "689414",
+   "name": "Liam Hicks",
+   "team": "MIA",
+   "teams": [
+    "MIA",
+    "TB"
+   ],
+   "bbe": 429,
+   "avg_ev": 84.4,
+   "max_ev": 108.9,
+   "hard_hit_pct": 27.3,
+   "barrels": 16,
+   "barrel_pct": 3.7,
+   "sweet_spot_pct": 31.9,
+   "ba_bip": 0.322,
+   "slg_bip": 0.493,
+   "hr": 18,
+   "xwoba": 0.303
+  },
+  {
+   "player_id": "665926",
+   "name": "Andrés Giménez",
+   "team": "TOR",
+   "teams": [
+    "TOR"
+   ],
+   "bbe": 378,
+   "avg_ev": 84.4,
+   "max_ev": 108.9,
+   "hard_hit_pct": 25.1,
+   "barrels": 13,
+   "barrel_pct": 3.4,
+   "sweet_spot_pct": 31.5,
+   "ba_bip": 0.306,
+   "slg_bip": 0.45,
+   "hr": 9,
+   "xwoba": 0.309
+  },
+  {
+   "player_id": "681198",
+   "name": "TJ Rumfield",
+   "team": "COL",
+   "teams": [
+    "COL"
+   ],
+   "bbe": 460,
+   "avg_ev": 84.3,
+   "max_ev": 110.2,
+   "hard_hit_pct": 28.0,
+   "barrels": 23,
+   "barrel_pct": 5.0,
+   "sweet_spot_pct": 38.5,
+   "ba_bip": 0.356,
+   "slg_bip": 0.533,
+   "hr": 15,
+   "xwoba": 0.329
+  },
+  {
+   "player_id": "675961",
+   "name": "Alika Williams",
+   "team": "ATH",
+   "teams": [
+    "ATH"
+   ],
+   "bbe": 166,
+   "avg_ev": 84.3,
+   "max_ev": 107.6,
+   "hard_hit_pct": 33.1,
+   "barrels": 2,
+   "barrel_pct": 1.2,
+   "sweet_spot_pct": 31.9,
+   "ba_bip": 0.352,
+   "slg_bip": 0.558,
+   "hr": 4,
+   "xwoba": 0.289
+  },
+  {
+   "player_id": "663968",
+   "name": "Jake Mangum",
+   "team": "PIT",
+   "teams": [
+    "PIT"
+   ],
+   "bbe": 340,
+   "avg_ev": 84.2,
+   "max_ev": 107.1,
+   "hard_hit_pct": 28.5,
+   "barrels": 8,
+   "barrel_pct": 2.4,
+   "sweet_spot_pct": 30.0,
+   "ba_bip": 0.346,
+   "slg_bip": 0.459,
+   "hr": 5,
+   "xwoba": 0.317
+  },
+  {
+   "player_id": "670770",
+   "name": "TJ Friedl",
+   "team": "CIN",
+   "teams": [
+    "CIN"
+   ],
+   "bbe": 170,
+   "avg_ev": 84.1,
+   "max_ev": 106.4,
+   "hard_hit_pct": 30.0,
+   "barrels": 5,
+   "barrel_pct": 2.9,
+   "sweet_spot_pct": 29.4,
+   "ba_bip": 0.237,
+   "slg_bip": 0.355,
+   "hr": 4,
+   "xwoba": 0.271
+  },
+  {
+   "player_id": "701675",
+   "name": "Nathan Church",
+   "team": "STL",
+   "teams": [
+    "STL"
+   ],
+   "bbe": 358,
+   "avg_ev": 84.1,
+   "max_ev": 110.1,
+   "hard_hit_pct": 30.2,
+   "barrels": 19,
+   "barrel_pct": 5.3,
+   "sweet_spot_pct": 35.5,
+   "ba_bip": 0.304,
+   "slg_bip": 0.449,
+   "hr": 10,
+   "xwoba": 0.314
+  },
+  {
+   "player_id": "676391",
+   "name": "Ernie Clement",
+   "team": "TOR",
+   "teams": [
+    "TOR"
+   ],
+   "bbe": 538,
+   "avg_ev": 83.8,
+   "max_ev": 109.7,
+   "hard_hit_pct": 20.8,
+   "barrels": 11,
+   "barrel_pct": 2.0,
+   "sweet_spot_pct": 32.7,
+   "ba_bip": 0.288,
+   "slg_bip": 0.405,
+   "hr": 9,
+   "xwoba": 0.266
+  },
+  {
+   "player_id": "805779",
+   "name": "Jacob Wilson",
+   "team": "ATH",
+   "teams": [
+    "ATH"
+   ],
+   "bbe": 279,
+   "avg_ev": 83.7,
+   "max_ev": 105.6,
+   "hard_hit_pct": 28.0,
+   "barrels": 7,
+   "barrel_pct": 2.5,
+   "sweet_spot_pct": 33.0,
+   "ba_bip": 0.302,
+   "slg_bip": 0.442,
+   "hr": 7,
+   "xwoba": 0.299
+  },
+  {
+   "player_id": "670032",
+   "name": "Nicky Lopez",
+   "team": "TEX",
+   "teams": [
+    "CHC",
+    "TEX"
+   ],
+   "bbe": 194,
+   "avg_ev": 83.5,
+   "max_ev": 104.7,
+   "hard_hit_pct": 23.7,
+   "barrels": 0,
+   "barrel_pct": 0.0,
+   "sweet_spot_pct": 30.9,
+   "ba_bip": 0.333,
+   "slg_bip": 0.385,
+   "hr": 1,
+   "xwoba": 0.291
+  },
+  {
+   "player_id": "683083",
+   "name": "Nasim Nuñez",
+   "team": "WSH",
+   "teams": [
+    "WSH"
+   ],
+   "bbe": 329,
+   "avg_ev": 83.4,
+   "max_ev": 109.7,
+   "hard_hit_pct": 23.1,
+   "barrels": 3,
+   "barrel_pct": 0.9,
+   "sweet_spot_pct": 31.0,
+   "ba_bip": 0.269,
+   "slg_bip": 0.315,
+   "hr": 1,
+   "xwoba": 0.281
+  },
+  {
+   "player_id": "664983",
+   "name": "Jake McCarthy",
+   "team": "COL",
+   "teams": [
+    "COL"
+   ],
+   "bbe": 455,
+   "avg_ev": 83.2,
+   "max_ev": 110.4,
+   "hard_hit_pct": 28.6,
+   "barrels": 25,
+   "barrel_pct": 5.5,
+   "sweet_spot_pct": 38.7,
+   "ba_bip": 0.353,
+   "slg_bip": 0.578,
+   "hr": 15,
+   "xwoba": 0.356
+  },
+  {
+   "player_id": "678391",
+   "name": "Jorbit Vivas",
+   "team": "WSH",
+   "teams": [
+    "WSH"
+   ],
+   "bbe": 262,
+   "avg_ev": 82.9,
+   "max_ev": 108.7,
+   "hard_hit_pct": 21.8,
+   "barrels": 8,
+   "barrel_pct": 3.1,
+   "sweet_spot_pct": 35.5,
+   "ba_bip": 0.287,
+   "slg_bip": 0.388,
+   "hr": 3,
+   "xwoba": 0.281
+  },
+  {
+   "player_id": "680757",
+   "name": "Steven Kwan",
+   "team": "CLE",
+   "teams": [
+    "CLE"
+   ],
+   "bbe": 479,
+   "avg_ev": 82.8,
+   "max_ev": 102.2,
+   "hard_hit_pct": 10.6,
+   "barrels": 2,
+   "barrel_pct": 0.4,
+   "sweet_spot_pct": 43.0,
+   "ba_bip": 0.319,
+   "slg_bip": 0.395,
+   "hr": 3,
+   "xwoba": 0.303
+  },
+  {
+   "player_id": "666152",
+   "name": "David Hamilton",
+   "team": "MIL",
+   "teams": [
+    "MIL"
+   ],
+   "bbe": 252,
+   "avg_ev": 82.3,
+   "max_ev": 109.9,
+   "hard_hit_pct": 29.4,
+   "barrels": 9,
+   "barrel_pct": 3.6,
+   "sweet_spot_pct": 32.1,
+   "ba_bip": 0.329,
+   "slg_bip": 0.452,
+   "hr": 4,
+   "xwoba": 0.313
+  },
+  {
+   "player_id": "702332",
+   "name": "Caleb Durbin",
+   "team": "BOS",
+   "teams": [
+    "BOS"
+   ],
+   "bbe": 431,
+   "avg_ev": 82.3,
+   "max_ev": 107.9,
+   "hard_hit_pct": 25.5,
+   "barrels": 12,
+   "barrel_pct": 2.8,
+   "sweet_spot_pct": 30.6,
+   "ba_bip": 0.295,
+   "slg_bip": 0.45,
+   "hr": 13,
+   "xwoba": 0.282
+  },
+  {
+   "player_id": "670764",
+   "name": "Taylor Walls",
+   "team": "TB",
+   "teams": [
+    "TB"
+   ],
+   "bbe": 267,
+   "avg_ev": 82.1,
+   "max_ev": 107.7,
+   "hard_hit_pct": 22.8,
+   "barrels": 6,
+   "barrel_pct": 2.2,
+   "sweet_spot_pct": 35.2,
+   "ba_bip": 0.308,
+   "slg_bip": 0.414,
+   "hr": 2,
+   "xwoba": 0.268
+  },
+  {
+   "player_id": "802415",
+   "name": "Chandler Simpson",
+   "team": "TB",
+   "teams": [
+    "TB"
+   ],
+   "bbe": 526,
+   "avg_ev": 81.5,
+   "max_ev": 106.8,
+   "hard_hit_pct": 13.9,
+   "barrels": 0,
+   "barrel_pct": 0.0,
+   "sweet_spot_pct": 26.8,
+   "ba_bip": 0.334,
+   "slg_bip": 0.388,
+   "hr": 0,
+   "xwoba": 0.267
+  },
+  {
+   "player_id": "676609",
+   "name": "José Caballero",
+   "team": "NYY",
+   "teams": [
+    "NYY"
+   ],
+   "bbe": 304,
+   "avg_ev": 81.3,
+   "max_ev": 108.5,
+   "hard_hit_pct": 26.0,
+   "barrels": 13,
+   "barrel_pct": 4.3,
+   "sweet_spot_pct": 34.2,
+   "ba_bip": 0.318,
+   "slg_bip": 0.502,
+   "hr": 14,
+   "xwoba": 0.33
+  }
+ ]
+}

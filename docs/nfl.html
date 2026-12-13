@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EPA por dropback: los QBs de 2026 · Sports Analytics</title>
+<meta name="description" content="EPA por dropback de quarterbacks NFL 2026 (semanas 1–14) con datos abiertos de nflverse/nflfastR, eficiencia por equipo y decisiones en cuarto down.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="mast-row">
+    <p class="mast-name">Sports&nbsp;Analytics</p>
+    <p class="mast-meta">Eduardo Ramos, CFA · Datos reproducibles</p>
+  </div>
+  <div class="rule-double" aria-hidden="true"></div>
+  <p class="dateline">NFL 2026 · Semanas 1–14 · Temporada en curso · Análisis Nº 3: fútbol americano</p>
+  <nav class="site-nav" aria-label="Análisis">
+    <a href="index.html">xG de la final</a>
+    <a href="pases.html">Red de pases</a>
+    <a href="nfl.html" aria-current="page">NFL · EPA</a>
+    <a href="mlb.html">MLB · Exit velocity</a>
+  </nav>
+</header>
+
+<main>
+  <section class="lede">
+    <h1 class="small">Purdy no lidera: <em>se escapa</em></h1>
+    <div class="lede-grid">
+      <p class="standfirst">Hasta la semana 14 de 2026, Brock Purdy suma +0.346 puntos
+      esperados por dropback. El segundo QB con al menos 200 dropbacks, Joe Burrow, está en
+      +0.203. Esa brecha de 0.14 por jugada —unos 7 puntos esperados cada 50
+      dropbacks— es la historia ofensiva de la temporada… con la
+      advertencia de que el EPA también mide el sistema que rodea al QB.</p>
+      <aside class="verdict" aria-label="Veredicto">
+        <h2>El veredicto</h2>
+        <p>San Francisco tiene la mejor ofensiva por EPA/jugada (+0.196) y a su QB en la
+        cima: imposible separar del todo al jugador del esquema con estos datos, y no lo
+        fingimos. Lo que sí es sólido: ningún otro QB cualificado está cerca.</p>
+      </aside>
+    </div>
+  </section>
+
+  <dl class="kpi-strip" aria-label="Cifras clave">
+    <div class="kpi"><dt>Mejor EPA/dropback (≥200)</dt><dd>+0.346</dd>
+      <p class="kpi-note">Brock Purdy, SF · 363 dropbacks · 27 TD, 5 INT</p></div>
+    <div class="kpi"><dt>Segundo</dt><dd>+0.203</dd>
+      <p class="kpi-note">Joe Burrow, CIN · CPOE +7.9, el mejor de los cualificados</p></div>
+    <div class="kpi"><dt>Peor EPA/dropback (≥200)</dt><dd>−0.195</dd>
+      <p class="kpi-note">Daniel Jones, IND · CPOE −6.1</p></div>
+    <div class="kpi"><dt>Cobertura</dt><dd>194 partidos</dd>
+      <p class="kpi-note">semanas 1–14 · 9 sep – 10 dic 2026 · temporada en curso</p></div>
+  </dl>
+
+  <section class="controls" aria-label="Filtros de quarterbacks">
+    <label>Mínimo de dropbacks
+      <input type="range" id="qb-min" min="50" max="400" step="10" value="200">
+      <span class="range-val" id="qb-min-val">200</span>
+    </label>
+    <label>Métrica del gráfico
+      <select id="qb-metric">
+        <option value="epa_per_dropback" selected>EPA por dropback</option>
+        <option value="cpoe">CPOE (precisión vs esperado)</option>
+        <option value="success_rate">Tasa de éxito</option>
+      </select>
+    </label>
+  </section>
+  <p class="filter-note" id="qb-note" role="status"></p>
+
+  <section>
+    <div class="section-head">
+      <h2>El ranking, en barras</h2>
+      <p>Top 15 según la métrica elegida. Baja el mínimo de dropbacks y aparecen las
+      muestras cortas: Lamar Jackson suma +0.316, pero con solo 112 dropbacks.</p>
+    </div>
+    <div id="qb-bars"></div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <h2>Valor contra precisión</h2>
+      <p>Cada punto es un QB: a la derecha, más preciso de lo esperado (CPOE); arriba, más
+      valor por dropback (EPA). Burrow y Purdy viven en la esquina buena; Josh Allen crea
+      valor (+0.139) sin precisión extra (CPOE −0.5): piernas, brazo y caos.</p>
+    </div>
+    <div class="map-wrap">
+      <svg id="qb-scatter" viewBox="0 0 1200 640" role="img"
+           aria-label="Dispersión de QBs: EPA por dropback contra CPOE"></svg>
+      <div class="tooltip" id="qb-tooltip" hidden></div>
+    </div>
+  </section>
+
+  <section class="table-section">
+    <div class="section-head">
+      <h2>Todos los QBs, ordenables</h2>
+      <p>Haz clic en un encabezado para ordenar. El dropback incluye pases, sacks,
+      intercepciones y scrambles atribuidos al QB: es el valor de la jugada de pase
+      completa, no solo del lanzamiento.</p>
+    </div>
+    <div class="table-scroll">
+      <table id="qb-table">
+        <thead><tr>
+          <th scope="col">QB</th><th scope="col">Equipo</th>
+          <th scope="col" class="num sortable" data-key="dropbacks">Dropbacks</th>
+          <th scope="col" class="num sortable" data-key="epa_per_dropback">EPA/db</th>
+          <th scope="col" class="num sortable" data-key="success_rate">Éxito</th>
+          <th scope="col" class="num sortable" data-key="cpoe">CPOE</th>
+          <th scope="col" class="num sortable" data-key="pass_td">TD</th>
+          <th scope="col" class="num sortable" data-key="interceptions">INT</th>
+          <th scope="col" class="num sortable" data-key="sacks">Sacks</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <h2>Equipos: ataque contra defensa</h2>
+      <p>EPA por jugada ofensiva (derecha, mejor) contra EPA permitido por jugada defensiva
+      (arriba, mejor: permite menos). Kansas City defiende mejor que nadie (−0.086
+      permitido) y ataca segundo; los Chargers cierran la tabla en diferencia total (−0.200).</p>
+    </div>
+    <div class="map-wrap">
+      <svg id="team-scatter" viewBox="0 0 1200 640" role="img"
+           aria-label="Dispersión de equipos: EPA ofensivo contra EPA defensivo permitido"></svg>
+      <div class="tooltip" id="team-tooltip" hidden></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <h2>Cuarto down: la liga ya se atreve</h2>
+      <p>En 4ª y 1, los equipos van por él el 72% de las veces y convierten el 67%.
+      En 4ª y 2 la conversión sigue siendo del 60%, pero solo se intenta el 38%:
+      ahí, no en la yarda corta, está la timidez que queda.</p>
+    </div>
+    <div id="fourth-bars"></div>
+    <p class="filter-note">Decisiones de 4º down (pase/carrera vs despeje vs gol de campo),
+    semanas 1–14. Conversión solo sobre intentos de ir por él.</p>
+  </section>
+
+  <section class="method">
+    <h2>Metodología y límites</h2>
+    <ul>
+      <li><strong>Datos:</strong> nflverse open data, play-by-play de nflfastR, temporada
+        2026 semanas 1–14 (194 partidos, último el 10 dic 2026; temporada en curso, corte
+        declarado). <a href="https://github.com/nflverse/nflverse-data">github.com/nflverse/nflverse-data</a>.</li>
+      <li><strong>EPA y CPOE</strong> son modelos de nflfastR, no propios: EPA es el cambio
+        en puntos esperados de la jugada según down, distancia y posición.</li>
+      <li><strong>Dropback:</strong> jugadas de pase con pasador identificado más scrambles
+        atribuidos al QB que corre; sin spikes ni kneels. Incluye sacks e intercepciones,
+        así que castiga también a la línea ofensiva y al esquema.</li>
+      <li><strong>Sin ajuste por rival ni por contexto</strong> (marcador, clima, lesiones):
+        es una foto descriptiva de media temporada larga, no un ranking de talento puro.</li>
+      <li><strong>Reproducible:</strong> <span class="mono">nfl/src/nfl_qb_epa.py</span>
+        descarga el release público y genera
+        <span class="mono">docs/data/nfl_qb_epa.json</span>. Detalle en
+        <span class="mono">AUDIT.md</span>.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="rule-double" aria-hidden="true"></div>
+  <p class="foot-name">Sports Analytics — Eduardo Ramos, CFA</p>
+  <nav aria-label="Proyectos hermanos">
+    <a href="index.html">xG de la final</a>
+    <a href="https://github.com/EERamos/sports-analytics">Repositorio en GitHub</a>
+    <a href="https://eeramos.github.io/finance-analytics/">Finance Analytics</a>
+    <a href="https://eeramos.github.io/sports-finance-analytics/">Sports + Finance</a>
+  </nav>
+  <p class="foot-note">Data: nflverse / nflfastR (datos abiertos, con atribución).
+  Análisis con fines educativos; no es consejo de apuestas ni de inversión.</p>
+</footer>
+
+<script src="nfl.js"></script>
+</body>
+</html>

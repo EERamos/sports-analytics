@@ -3,21 +3,40 @@
 **Estado: método implementado, sin resultados publicados.** No hay números
 de F1 en este repo todavía, y no los habrá hasta cargar una sesión real.
 
-## Qué se intentó (2026-12-13)
-- FastF1 3.10.0 instalado en `.venv/` (gitignored).
-- Carga de Bahrain 2024 (carrera) y Bahrain 2023: el timing oficial de F1
-  ahora exige autenticación con cuenta F1. Salida real:
-  `Failed to authenticate with Formula 1 account... Failed to load timing
-  data`, y `session.laps` lanza `DataNotLoadedError`.
-- La cuenta F1 es gratuita, pero es una cuenta personal: la debe crear
-  Eduardo y pasar `F1_USERNAME` / `F1_PASSWORD` por el flujo seguro.
-  Nada de esto cuesta dinero; simplemente no se hizo sin su cuenta.
+## Qué pasó (2026-12-13)
+- Wave 1: FastF1 3.10.0 en `.venv/` (gitignored). Bahrain 2024 y 2023:
+  el timing oficial exige autenticación con cuenta F1
+  (`Failed to authenticate with Formula 1 account... Failed to load timing
+  data`; `session.laps` → `DataNotLoadedError`).
+- Wave 2: Eduardo creó la cuenta F1 gratuita y verificó el email; la
+  contraseña está en Secure Vault. En la sesión del agente **no** había
+  credenciales inyectadas (`F1_USERNAME`/`F1_PASSWORD` ausentes del
+  entorno) ni token almacenado de FastF1, y no existe un flujo aprobado
+  para extraer la contraseña del vault a este proceso. No se extrajo
+  ningún token ni contraseña a archivos, chat o repo.
+
+## Paso exacto que falta
+Una de estas dos, ejecutada por el coordinador/Eduardo sin commitear
+secretos:
+
+1. Inyectar `F1_USERNAME` y `F1_PASSWORD` de forma transitoria desde
+   Secure Vault en el entorno del proceso (FastF1 los lee de ahí; el
+   token resultante lo guarda FastF1 en su directorio de datos de
+   usuario, fuera del repo), o
+2. Autenticar interactivamente:
+   `.venv/bin/python -m fastf1 auth f1tv --authenticate`
+
+Y después, con el GP completado más reciente que cargue:
+```bash
+.venv/bin/python f1/src/corrected_pace.py <año> <GP> --export
+# escribe docs/data/f1_corrected_pace.json solo si la sesión carga
+```
 
 ## Método (`src/corrected_pace.py`)
 1. Vueltas limpias: `IsAccurate`, sin pit in/out, bandera verde
    (`TrackStatus == "1"`), sin vuelta 1.
-2. Combustible: +0.03 s por vuelta restante (aproximación editorial,
-   configurable; hay que reportar sensibilidad a 0.02–0.04).
+2. Combustible: +0.03 s por vuelta restante (aproximación editorial;
+   el export incluye sensibilidad a 0.02 y 0.04).
 3. Neumático: regresión tiempo ~ edad por compuesto dentro del propio GP;
    la mediana del residuo por piloto es el ritmo corregido relativo.
 4. Tráfico: **no** corregido en esta versión (límite declarado).
@@ -27,5 +46,3 @@ de F1 en este repo todavía, y no los habrá hasta cargar una sesión real.
 - La corrección de combustible es una constante aproximada, no telemetría.
 - Sin corrección de tráfico/aire sucio, el ritmo de quien corre en pelotón
   se subestima.
-- Cuando haya acceso: `.venv/bin/python f1/src/corrected_pace.py 2024 Bahrain`
-  y recién entonces publicar, con la tabla y sus intervalos.
