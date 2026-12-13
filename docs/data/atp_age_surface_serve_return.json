@@ -1,0 +1,363 @@
+{
+ "meta": {
+  "source": "Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte 2026-05-25; solo agregados",
+  "matches_seen": 29122,
+  "player_rows": 54074,
+  "excluded": {
+   "ret_wo_def": 968,
+   "sin_stats": 2096,
+   "superficie": 69
+  },
+  "limit_label": "Supervivencia transversal; hierba chica; resto sin ajuste por sacador rival; pico cuadrático editorial; corte 2026-05-25."
+ },
+ "by_band_surface": [
+  {
+   "group": "Dura · 17–20",
+   "surface": "Dura",
+   "band": "17–20",
+   "n": 2733,
+   "serve_pts_won": 0.6384,
+   "return_pts_won": 0.3591,
+   "gap_pp": 27.92,
+   "ace_pct": 0.0793,
+   "break_pct": 0.2009
+  },
+  {
+   "group": "Dura · 21–24",
+   "surface": "Dura",
+   "band": "21–24",
+   "n": 8148,
+   "serve_pts_won": 0.644,
+   "return_pts_won": 0.3587,
+   "gap_pp": 28.53,
+   "ace_pct": 0.0905,
+   "break_pct": 0.1999
+  },
+  {
+   "group": "Dura · 25–29",
+   "surface": "Dura",
+   "band": "25–29",
+   "n": 12610,
+   "serve_pts_won": 0.6417,
+   "return_pts_won": 0.3584,
+   "gap_pp": 28.34,
+   "ace_pct": 0.0875,
+   "break_pct": 0.1988
+  },
+  {
+   "group": "Dura · 30–32",
+   "surface": "Dura",
+   "band": "30–32",
+   "n": 4562,
+   "serve_pts_won": 0.6396,
+   "return_pts_won": 0.3575,
+   "gap_pp": 28.21,
+   "ace_pct": 0.0855,
+   "break_pct": 0.1965
+  },
+  {
+   "group": "Dura · 33+",
+   "surface": "Dura",
+   "band": "33+",
+   "n": 3698,
+   "serve_pts_won": 0.6455,
+   "return_pts_won": 0.354,
+   "gap_pp": 29.15,
+   "ace_pct": 0.0933,
+   "break_pct": 0.1907
+  },
+  {
+   "group": "Arcilla · 17–20",
+   "surface": "Arcilla",
+   "band": "17–20",
+   "n": 1240,
+   "serve_pts_won": 0.6126,
+   "return_pts_won": 0.3817,
+   "gap_pp": 23.09,
+   "ace_pct": 0.0483,
+   "break_pct": 0.2404
+  },
+  {
+   "group": "Arcilla · 21–24",
+   "surface": "Arcilla",
+   "band": "21–24",
+   "n": 4325,
+   "serve_pts_won": 0.6212,
+   "return_pts_won": 0.3842,
+   "gap_pp": 23.71,
+   "ace_pct": 0.0547,
+   "break_pct": 0.2439
+  },
+  {
+   "group": "Arcilla · 25–29",
+   "surface": "Arcilla",
+   "band": "25–29",
+   "n": 6688,
+   "serve_pts_won": 0.62,
+   "return_pts_won": 0.3806,
+   "gap_pp": 23.95,
+   "ace_pct": 0.0546,
+   "break_pct": 0.2381
+  },
+  {
+   "group": "Arcilla · 30–32",
+   "surface": "Arcilla",
+   "band": "30–32",
+   "n": 2460,
+   "serve_pts_won": 0.6176,
+   "return_pts_won": 0.3795,
+   "gap_pp": 23.81,
+   "ace_pct": 0.0536,
+   "break_pct": 0.2365
+  },
+  {
+   "group": "Arcilla · 33+",
+   "surface": "Arcilla",
+   "band": "33+",
+   "n": 1978,
+   "serve_pts_won": 0.6172,
+   "return_pts_won": 0.3764,
+   "gap_pp": 24.08,
+   "ace_pct": 0.0541,
+   "break_pct": 0.2303
+  },
+  {
+   "group": "Hierba · 17–20",
+   "surface": "Hierba",
+   "band": "17–20",
+   "n": 385,
+   "serve_pts_won": 0.6558,
+   "return_pts_won": 0.3394,
+   "gap_pp": 31.64,
+   "ace_pct": 0.0935,
+   "break_pct": 0.1615
+  },
+  {
+   "group": "Hierba · 21–24",
+   "surface": "Hierba",
+   "band": "21–24",
+   "n": 1246,
+   "serve_pts_won": 0.6576,
+   "return_pts_won": 0.3401,
+   "gap_pp": 31.75,
+   "ace_pct": 0.0954,
+   "break_pct": 0.1688
+  },
+  {
+   "group": "Hierba · 25–29",
+   "surface": "Hierba",
+   "band": "25–29",
+   "n": 2230,
+   "serve_pts_won": 0.6584,
+   "return_pts_won": 0.3398,
+   "gap_pp": 31.85,
+   "ace_pct": 0.0972,
+   "break_pct": 0.1658
+  },
+  {
+   "group": "Hierba · 30–32",
+   "surface": "Hierba",
+   "band": "30–32",
+   "n": 870,
+   "serve_pts_won": 0.6578,
+   "return_pts_won": 0.3442,
+   "gap_pp": 31.36,
+   "ace_pct": 0.0899,
+   "break_pct": 0.1708
+  },
+  {
+   "group": "Hierba · 33+",
+   "surface": "Hierba",
+   "band": "33+",
+   "n": 876,
+   "serve_pts_won": 0.6679,
+   "return_pts_won": 0.3403,
+   "gap_pp": 32.76,
+   "ace_pct": 0.1077,
+   "break_pct": 0.1666
+  }
+ ],
+ "peaks": [
+  {
+   "surface": "Dura",
+   "n": 31766,
+   "serve_peak_age": null,
+   "serve_peak_rate": null,
+   "serve_ages_used": 20,
+   "return_peak_age": 24.0,
+   "return_peak_rate": 0.359,
+   "return_ages_used": 20
+  },
+  {
+   "surface": "Arcilla",
+   "n": 16700,
+   "serve_peak_age": 21.2,
+   "serve_peak_rate": 0.6203,
+   "serve_ages_used": 20,
+   "return_peak_age": 21.7,
+   "return_peak_rate": 0.3833,
+   "return_ages_used": 20
+  },
+  {
+   "surface": "Hierba",
+   "n": 5608,
+   "serve_peak_age": null,
+   "serve_peak_rate": null,
+   "serve_ages_used": 20,
+   "return_peak_age": null,
+   "return_peak_rate": null,
+   "return_ages_used": 20
+  },
+  {
+   "surface": "Todas",
+   "n": 54074,
+   "serve_peak_age": null,
+   "serve_peak_rate": null,
+   "serve_ages_used": 20,
+   "return_peak_age": 23.6,
+   "return_peak_rate": 0.3643,
+   "return_ages_used": 20
+  }
+ ],
+ "within_player": [
+  {
+   "surface": "Dura",
+   "players": 22,
+   "serve_delta_pp": -0.26,
+   "return_delta_pp": -1.64,
+   "ace_delta_pp": 0.1,
+   "examples": [
+    {
+     "name": "Andy Murray",
+     "n_young": 69,
+     "n_old": 115,
+     "serve_delta_pp": -2.9,
+     "return_delta_pp": -6.65,
+     "ace_delta_pp": -0.94
+    },
+    {
+     "name": "Sam Querrey",
+     "n_young": 59,
+     "n_old": 31,
+     "serve_delta_pp": -0.43,
+     "return_delta_pp": -5.65,
+     "ace_delta_pp": 2.25
+    },
+    {
+     "name": "Roberto Bautista Agut",
+     "n_young": 108,
+     "n_old": 149,
+     "serve_delta_pp": -1.46,
+     "return_delta_pp": -3.2,
+     "ace_delta_pp": 0.21
+    },
+    {
+     "name": "Marcos Giron",
+     "n_young": 97,
+     "n_old": 31,
+     "serve_delta_pp": 0.44,
+     "return_delta_pp": 0.85,
+     "ace_delta_pp": 0.04
+    },
+    {
+     "name": "Radu Albot",
+     "n_young": 79,
+     "n_old": 33,
+     "serve_delta_pp": 1.05,
+     "return_delta_pp": 0.09,
+     "ace_delta_pp": 0.4
+    },
+    {
+     "name": "Marton Fucsovics",
+     "n_young": 119,
+     "n_old": 38,
+     "serve_delta_pp": 1.25,
+     "return_delta_pp": -0.02,
+     "ace_delta_pp": 0.51
+    }
+   ]
+  },
+  {
+   "surface": "Arcilla",
+   "players": 9,
+   "serve_delta_pp": -0.05,
+   "return_delta_pp": -0.73,
+   "ace_delta_pp": -0.59,
+   "examples": [
+    {
+     "name": "Marin Cilic",
+     "n_young": 42,
+     "n_old": 34,
+     "serve_delta_pp": -4.06,
+     "return_delta_pp": -3.39,
+     "ace_delta_pp": -0.79
+    },
+    {
+     "name": "Roberto Bautista Agut",
+     "n_young": 32,
+     "n_old": 69,
+     "serve_delta_pp": 0.07,
+     "return_delta_pp": -1.47,
+     "ace_delta_pp": -0.59
+    },
+    {
+     "name": "Yannick Hanfmann",
+     "n_young": 36,
+     "n_old": 47,
+     "serve_delta_pp": 1.26,
+     "return_delta_pp": -1.11,
+     "ace_delta_pp": 0.64
+    },
+    {
+     "name": "Dusan Lajovic",
+     "n_young": 84,
+     "n_old": 70,
+     "serve_delta_pp": -3.63,
+     "return_delta_pp": 0.85,
+     "ace_delta_pp": -1.05
+    },
+    {
+     "name": "Damir Dzumhur",
+     "n_young": 31,
+     "n_old": 35,
+     "serve_delta_pp": -0.05,
+     "return_delta_pp": 0.5,
+     "ace_delta_pp": -1.12
+    },
+    {
+     "name": "Grigor Dimitrov",
+     "n_young": 45,
+     "n_old": 30,
+     "serve_delta_pp": 0.78,
+     "return_delta_pp": 0.34,
+     "ace_delta_pp": 0.79
+    }
+   ]
+  },
+  {
+   "surface": "Hierba",
+   "players": 1,
+   "serve_delta_pp": 0.09,
+   "return_delta_pp": -0.64,
+   "ace_delta_pp": 0.09,
+   "examples": [
+    {
+     "name": "Adrian Mannarino",
+     "n_young": 33,
+     "n_old": 41,
+     "serve_delta_pp": 0.09,
+     "return_delta_pp": -0.64,
+     "ace_delta_pp": 0.09
+    },
+    {
+     "name": "Adrian Mannarino",
+     "n_young": 33,
+     "n_old": 41,
+     "serve_delta_pp": 0.09,
+     "return_delta_pp": -0.64,
+     "ace_delta_pp": 0.09
+    }
+   ]
+  }
+ ]
+}

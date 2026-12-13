@@ -1,0 +1,973 @@
+{
+ "meta": {
+  "source": "Jeff Sackmann / Tennis Abstract (CC BY-NC-SA 4.0), espejo corte 2026-05-25",
+  "cutoff": "20260525",
+  "eval_matches": 28455,
+  "limit_label": "Elo general K=32 sin superficie; ranking = último observado previo al torneo; foto final solo activos 365 días con 8+ partidos recientes y 20+ totales; agregados.",
+  "method": "Elo secuencial 2015 burn-in; evaluación 2016+ favorito Elo vs favorito ranking; desacuerdo por brecha Elo y superficie."
+ },
+ "headline": {
+  "elo_accuracy": 0.6403,
+  "rank_accuracy": 0.6426,
+  "disagree_n": 5299,
+  "disagree_share": 0.1862,
+  "disagree_elo_win_pct": 0.4939,
+  "elo_log_loss": 0.6252
+ },
+ "disagree_by_gap": [
+  {
+   "group": "Brecha Elo 0-25",
+   "n": 1765,
+   "elo_pick_win_pct": 0.4465
+  },
+  {
+   "group": "Brecha Elo 25-75",
+   "n": 2198,
+   "elo_pick_win_pct": 0.4959
+  },
+  {
+   "group": "Brecha Elo 75-150",
+   "n": 1088,
+   "elo_pick_win_pct": 0.5285
+  },
+  {
+   "group": "Brecha Elo 150+",
+   "n": 248,
+   "elo_pick_win_pct": 0.6613
+  }
+ ],
+ "disagree_by_surface": [
+  {
+   "group": "Hard",
+   "n": 3047,
+   "elo_pick_win_pct": 0.511
+  },
+  {
+   "group": "Clay",
+   "n": 1756,
+   "elo_pick_win_pct": 0.463
+  },
+  {
+   "group": "Grass",
+   "n": 472,
+   "elo_pick_win_pct": 0.5148
+  },
+  {
+   "group": "?",
+   "n": 17,
+   "elo_pick_win_pct": 0.1765
+  },
+  {
+   "group": "Carpet",
+   "n": 7,
+   "elo_pick_win_pct": 0.1429
+  }
+ ],
+ "active_pool": 143,
+ "players": [
+  {
+   "player": "Juncheng Shang",
+   "atp_rank_last": 262,
+   "elo": 1595,
+   "elo_rank_active": 74,
+   "gap": 188,
+   "matches": 82,
+   "recent_matches": 16,
+   "last_seen": "20260223"
+  },
+  {
+   "player": "Gael Monfils",
+   "atp_rank_last": 218,
+   "elo": 1584,
+   "elo_rank_active": 82,
+   "gap": 136,
+   "matches": 446,
+   "recent_matches": 20,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Alex Molcan",
+   "atp_rank_last": 166,
+   "elo": 1700,
+   "elo_rank_active": 34,
+   "gap": 132,
+   "matches": 104,
+   "recent_matches": 10,
+   "last_seen": "20260413"
+  },
+  {
+   "player": "Laslo Djere",
+   "atp_rank_last": 238,
+   "elo": 1520,
+   "elo_rank_active": 119,
+   "gap": 119,
+   "matches": 322,
+   "recent_matches": 15,
+   "last_seen": "20260517"
+  },
+  {
+   "player": "Zhizhen Zhang",
+   "atp_rank_last": 224,
+   "elo": 1500,
+   "elo_rank_active": 129,
+   "gap": 95,
+   "matches": 145,
+   "recent_matches": 18,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Grigor Dimitrov",
+   "atp_rank_last": 137,
+   "elo": 1674,
+   "elo_rank_active": 45,
+   "gap": 92,
+   "matches": 559,
+   "recent_matches": 16,
+   "last_seen": "20260422"
+  },
+  {
+   "player": "Pierre Hugues Herbert",
+   "atp_rank_last": 220,
+   "elo": 1487,
+   "elo_rank_active": 131,
+   "gap": 89,
+   "matches": 222,
+   "recent_matches": 9,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Matteo Berrettini",
+   "atp_rank_last": 105,
+   "elo": 1710,
+   "elo_rank_active": 29,
+   "gap": 76,
+   "matches": 347,
+   "recent_matches": 38,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Adrian Mannarino",
+   "atp_rank_last": 45,
+   "elo": 1514,
+   "elo_rank_active": 121,
+   "gap": -76,
+   "matches": 567,
+   "recent_matches": 43,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Daniel Evans",
+   "atp_rank_last": 144,
+   "elo": 1597,
+   "elo_rank_active": 73,
+   "gap": 71,
+   "matches": 313,
+   "recent_matches": 12,
+   "last_seen": "20250721"
+  },
+  {
+   "player": "Elmer Moller",
+   "atp_rank_last": 169,
+   "elo": 1545,
+   "elo_rank_active": 99,
+   "gap": 70,
+   "matches": 25,
+   "recent_matches": 16,
+   "last_seen": "20260422"
+  },
+  {
+   "player": "Hubert Hurkacz",
+   "atp_rank_last": 99,
+   "elo": 1701,
+   "elo_rank_active": 33,
+   "gap": 66,
+   "matches": 395,
+   "recent_matches": 22,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Ethan Quinn",
+   "atp_rank_last": 50,
+   "elo": 1524,
+   "elo_rank_active": 116,
+   "gap": -66,
+   "matches": 57,
+   "recent_matches": 38,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Valentin Royer",
+   "atp_rank_last": 74,
+   "elo": 1482,
+   "elo_rank_active": 133,
+   "gap": -59,
+   "matches": 36,
+   "recent_matches": 36,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Roberto Carballes Baena",
+   "atp_rank_last": 175,
+   "elo": 1522,
+   "elo_rank_active": 117,
+   "gap": 58,
+   "matches": 288,
+   "recent_matches": 10,
+   "last_seen": "20260216"
+  },
+  {
+   "player": "Matteo Arnaldi",
+   "atp_rank_last": 104,
+   "elo": 1673,
+   "elo_rank_active": 47,
+   "gap": 57,
+   "matches": 149,
+   "recent_matches": 31,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "James Duckworth",
+   "atp_rank_last": 82,
+   "elo": 1471,
+   "elo_rank_active": 135,
+   "gap": -53,
+   "matches": 182,
+   "recent_matches": 27,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Jordan Thompson",
+   "atp_rank_last": 111,
+   "elo": 1625,
+   "elo_rank_active": 60,
+   "gap": 51,
+   "matches": 329,
+   "recent_matches": 18,
+   "last_seen": "20260119"
+  },
+  {
+   "player": "Nishesh Basavareddy",
+   "atp_rank_last": 148,
+   "elo": 1546,
+   "elo_rank_active": 98,
+   "gap": 50,
+   "matches": 34,
+   "recent_matches": 22,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Marco Trungelliti",
+   "atp_rank_last": 81,
+   "elo": 1487,
+   "elo_rank_active": 130,
+   "gap": -49,
+   "matches": 51,
+   "recent_matches": 14,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Roman Safiullin",
+   "atp_rank_last": 141,
+   "elo": 1556,
+   "elo_rank_active": 93,
+   "gap": 48,
+   "matches": 131,
+   "recent_matches": 13,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Mattia Bellucci",
+   "atp_rank_last": 73,
+   "elo": 1520,
+   "elo_rank_active": 118,
+   "gap": -45,
+   "matches": 59,
+   "recent_matches": 31,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Nicolas Jarry",
+   "atp_rank_last": 155,
+   "elo": 1528,
+   "elo_rank_active": 112,
+   "gap": 43,
+   "matches": 252,
+   "recent_matches": 12,
+   "last_seen": "20260223"
+  },
+  {
+   "player": "Miomir Kecmanovic",
+   "atp_rank_last": 48,
+   "elo": 1581,
+   "elo_rank_active": 86,
+   "gap": -38,
+   "matches": 368,
+   "recent_matches": 49,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Damir Dzumhur",
+   "atp_rank_last": 87,
+   "elo": 1509,
+   "elo_rank_active": 125,
+   "gap": -38,
+   "matches": 321,
+   "recent_matches": 47,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Daniel Altmaier",
+   "atp_rank_last": 57,
+   "elo": 1557,
+   "elo_rank_active": 92,
+   "gap": -35,
+   "matches": 197,
+   "recent_matches": 49,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Pablo Carreno Busta",
+   "atp_rank_last": 89,
+   "elo": 1637,
+   "elo_rank_active": 55,
+   "gap": 34,
+   "matches": 480,
+   "recent_matches": 27,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Benjamin Bonzi",
+   "atp_rank_last": 95,
+   "elo": 1623,
+   "elo_rank_active": 61,
+   "gap": 34,
+   "matches": 146,
+   "recent_matches": 27,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Yoshihito Nishioka",
+   "atp_rank_last": 131,
+   "elo": 1550,
+   "elo_rank_active": 97,
+   "gap": 34,
+   "matches": 309,
+   "recent_matches": 15,
+   "last_seen": "20260206"
+  },
+  {
+   "player": "Corentin Moutet",
+   "atp_rank_last": 34,
+   "elo": 1604,
+   "elo_rank_active": 67,
+   "gap": -33,
+   "matches": 230,
+   "recent_matches": 60,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Aleksandar Kovacevic",
+   "atp_rank_last": 67,
+   "elo": 1543,
+   "elo_rank_active": 100,
+   "gap": -33,
+   "matches": 108,
+   "recent_matches": 46,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Karen Khachanov",
+   "atp_rank_last": 15,
+   "elo": 1673,
+   "elo_rank_active": 46,
+   "gap": -31,
+   "matches": 554,
+   "recent_matches": 59,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Stefanos Tsitsipas",
+   "atp_rank_last": 79,
+   "elo": 1672,
+   "elo_rank_active": 48,
+   "gap": 31,
+   "matches": 577,
+   "recent_matches": 42,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Gabriel Diallo",
+   "atp_rank_last": 49,
+   "elo": 1584,
+   "elo_rank_active": 80,
+   "gap": -31,
+   "matches": 98,
+   "recent_matches": 52,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Yibing Wu",
+   "atp_rank_last": 92,
+   "elo": 1615,
+   "elo_rank_active": 62,
+   "gap": 30,
+   "matches": 70,
+   "recent_matches": 21,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Vilius Gaubas",
+   "atp_rank_last": 133,
+   "elo": 1541,
+   "elo_rank_active": 104,
+   "gap": 29,
+   "matches": 24,
+   "recent_matches": 12,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Luca Nardi",
+   "atp_rank_last": 151,
+   "elo": 1514,
+   "elo_rank_active": 122,
+   "gap": 29,
+   "matches": 60,
+   "recent_matches": 16,
+   "last_seen": "20260506"
+  },
+  {
+   "player": "Denis Shapovalov",
+   "atp_rank_last": 39,
+   "elo": 1607,
+   "elo_rank_active": 66,
+   "gap": -27,
+   "matches": 444,
+   "recent_matches": 44,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Juan Manuel Cerundolo",
+   "atp_rank_last": 56,
+   "elo": 1583,
+   "elo_rank_active": 83,
+   "gap": -27,
+   "matches": 76,
+   "recent_matches": 27,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Roman Andres Burruchaga",
+   "atp_rank_last": 68,
+   "elo": 1555,
+   "elo_rank_active": 94,
+   "gap": -26,
+   "matches": 25,
+   "recent_matches": 17,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Shintaro Mochizuki",
+   "atp_rank_last": 117,
+   "elo": 1398,
+   "elo_rank_active": 142,
+   "gap": -25,
+   "matches": 38,
+   "recent_matches": 16,
+   "last_seen": "20260216"
+  },
+  {
+   "player": "Aleksandar Vukic",
+   "atp_rank_last": 96,
+   "elo": 1518,
+   "elo_rank_active": 120,
+   "gap": -24,
+   "matches": 148,
+   "recent_matches": 38,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Tallon Griekspoor",
+   "atp_rank_last": 33,
+   "elo": 1634,
+   "elo_rank_active": 56,
+   "gap": -23,
+   "matches": 260,
+   "recent_matches": 44,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Zachary Svajda",
+   "atp_rank_last": 85,
+   "elo": 1537,
+   "elo_rank_active": 108,
+   "gap": -23,
+   "matches": 41,
+   "recent_matches": 18,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Jack Draper",
+   "atp_rank_last": 28,
+   "elo": 1870,
+   "elo_rank_active": 6,
+   "gap": 22,
+   "matches": 178,
+   "recent_matches": 20,
+   "last_seen": "20260413"
+  },
+  {
+   "player": "Mackenzie Mcdonald",
+   "atp_rank_last": 125,
+   "elo": 1541,
+   "elo_rank_active": 103,
+   "gap": 22,
+   "matches": 262,
+   "recent_matches": 25,
+   "last_seen": "20260330"
+  },
+  {
+   "player": "Alexandre Muller",
+   "atp_rank_last": 127,
+   "elo": 1541,
+   "elo_rank_active": 105,
+   "gap": 22,
+   "matches": 131,
+   "recent_matches": 36,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Coleman Wong",
+   "atp_rank_last": 109,
+   "elo": 1577,
+   "elo_rank_active": 88,
+   "gap": 21,
+   "matches": 41,
+   "recent_matches": 19,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Martin Landaluce",
+   "atp_rank_last": 69,
+   "elo": 1560,
+   "elo_rank_active": 90,
+   "gap": -21,
+   "matches": 29,
+   "recent_matches": 20,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Roberto Bautista Agut",
+   "atp_rank_last": 117,
+   "elo": 1551,
+   "elo_rank_active": 96,
+   "gap": 21,
+   "matches": 605,
+   "recent_matches": 32,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Tomas Barrios Vera",
+   "atp_rank_last": 119,
+   "elo": 1434,
+   "elo_rank_active": 140,
+   "gap": -21,
+   "matches": 37,
+   "recent_matches": 11,
+   "last_seen": "20260318"
+  },
+  {
+   "player": "Tristan Schoolkate",
+   "atp_rank_last": 118,
+   "elo": 1458,
+   "elo_rank_active": 138,
+   "gap": -20,
+   "matches": 24,
+   "recent_matches": 14,
+   "last_seen": "20260304"
+  },
+  {
+   "player": "Terence Atmane",
+   "atp_rank_last": 52,
+   "elo": 1600,
+   "elo_rank_active": 71,
+   "gap": -19,
+   "matches": 54,
+   "recent_matches": 40,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Jesper De Jong",
+   "atp_rank_last": 106,
+   "elo": 1580,
+   "elo_rank_active": 87,
+   "gap": 19,
+   "matches": 54,
+   "recent_matches": 34,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Cristian Garin",
+   "atp_rank_last": 114,
+   "elo": 1551,
+   "elo_rank_active": 95,
+   "gap": 19,
+   "matches": 261,
+   "recent_matches": 15,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Quentin Halys",
+   "atp_rank_last": 90,
+   "elo": 1599,
+   "elo_rank_active": 72,
+   "gap": 18,
+   "matches": 153,
+   "recent_matches": 39,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Filip Misolic",
+   "atp_rank_last": 84,
+   "elo": 1542,
+   "elo_rank_active": 102,
+   "gap": -18,
+   "matches": 38,
+   "recent_matches": 16,
+   "last_seen": "20260119"
+  },
+  {
+   "player": "Adam Walton",
+   "atp_rank_last": 97,
+   "elo": 1524,
+   "elo_rank_active": 115,
+   "gap": -18,
+   "matches": 62,
+   "recent_matches": 36,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Hugo Gaston",
+   "atp_rank_last": 118,
+   "elo": 1462,
+   "elo_rank_active": 136,
+   "gap": -18,
+   "matches": 128,
+   "recent_matches": 18,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Sebastian Korda",
+   "atp_rank_last": 36,
+   "elo": 1787,
+   "elo_rank_active": 19,
+   "gap": 17,
+   "matches": 262,
+   "recent_matches": 40,
+   "last_seen": "20260318"
+  }
+ ],
+ "undervalued": [
+  {
+   "player": "Juncheng Shang",
+   "atp_rank_last": 262,
+   "elo": 1595,
+   "elo_rank_active": 74,
+   "gap": 188,
+   "matches": 82,
+   "recent_matches": 16,
+   "last_seen": "20260223"
+  },
+  {
+   "player": "Gael Monfils",
+   "atp_rank_last": 218,
+   "elo": 1584,
+   "elo_rank_active": 82,
+   "gap": 136,
+   "matches": 446,
+   "recent_matches": 20,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Alex Molcan",
+   "atp_rank_last": 166,
+   "elo": 1700,
+   "elo_rank_active": 34,
+   "gap": 132,
+   "matches": 104,
+   "recent_matches": 10,
+   "last_seen": "20260413"
+  },
+  {
+   "player": "Laslo Djere",
+   "atp_rank_last": 238,
+   "elo": 1520,
+   "elo_rank_active": 119,
+   "gap": 119,
+   "matches": 322,
+   "recent_matches": 15,
+   "last_seen": "20260517"
+  },
+  {
+   "player": "Zhizhen Zhang",
+   "atp_rank_last": 224,
+   "elo": 1500,
+   "elo_rank_active": 129,
+   "gap": 95,
+   "matches": 145,
+   "recent_matches": 18,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Grigor Dimitrov",
+   "atp_rank_last": 137,
+   "elo": 1674,
+   "elo_rank_active": 45,
+   "gap": 92,
+   "matches": 559,
+   "recent_matches": 16,
+   "last_seen": "20260422"
+  },
+  {
+   "player": "Pierre Hugues Herbert",
+   "atp_rank_last": 220,
+   "elo": 1487,
+   "elo_rank_active": 131,
+   "gap": 89,
+   "matches": 222,
+   "recent_matches": 9,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Matteo Berrettini",
+   "atp_rank_last": 105,
+   "elo": 1710,
+   "elo_rank_active": 29,
+   "gap": 76,
+   "matches": 347,
+   "recent_matches": 38,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Daniel Evans",
+   "atp_rank_last": 144,
+   "elo": 1597,
+   "elo_rank_active": 73,
+   "gap": 71,
+   "matches": 313,
+   "recent_matches": 12,
+   "last_seen": "20250721"
+  },
+  {
+   "player": "Elmer Moller",
+   "atp_rank_last": 169,
+   "elo": 1545,
+   "elo_rank_active": 99,
+   "gap": 70,
+   "matches": 25,
+   "recent_matches": 16,
+   "last_seen": "20260422"
+  },
+  {
+   "player": "Hubert Hurkacz",
+   "atp_rank_last": 99,
+   "elo": 1701,
+   "elo_rank_active": 33,
+   "gap": 66,
+   "matches": 395,
+   "recent_matches": 22,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Roberto Carballes Baena",
+   "atp_rank_last": 175,
+   "elo": 1522,
+   "elo_rank_active": 117,
+   "gap": 58,
+   "matches": 288,
+   "recent_matches": 10,
+   "last_seen": "20260216"
+  },
+  {
+   "player": "Matteo Arnaldi",
+   "atp_rank_last": 104,
+   "elo": 1673,
+   "elo_rank_active": 47,
+   "gap": 57,
+   "matches": 149,
+   "recent_matches": 31,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Jordan Thompson",
+   "atp_rank_last": 111,
+   "elo": 1625,
+   "elo_rank_active": 60,
+   "gap": 51,
+   "matches": 329,
+   "recent_matches": 18,
+   "last_seen": "20260119"
+  },
+  {
+   "player": "Nishesh Basavareddy",
+   "atp_rank_last": 148,
+   "elo": 1546,
+   "elo_rank_active": 98,
+   "gap": 50,
+   "matches": 34,
+   "recent_matches": 22,
+   "last_seen": "20260525"
+  }
+ ],
+ "overvalued": [
+  {
+   "player": "Adrian Mannarino",
+   "atp_rank_last": 45,
+   "elo": 1514,
+   "elo_rank_active": 121,
+   "gap": -76,
+   "matches": 567,
+   "recent_matches": 43,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Ethan Quinn",
+   "atp_rank_last": 50,
+   "elo": 1524,
+   "elo_rank_active": 116,
+   "gap": -66,
+   "matches": 57,
+   "recent_matches": 38,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Valentin Royer",
+   "atp_rank_last": 74,
+   "elo": 1482,
+   "elo_rank_active": 133,
+   "gap": -59,
+   "matches": 36,
+   "recent_matches": 36,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "James Duckworth",
+   "atp_rank_last": 82,
+   "elo": 1471,
+   "elo_rank_active": 135,
+   "gap": -53,
+   "matches": 182,
+   "recent_matches": 27,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Marco Trungelliti",
+   "atp_rank_last": 81,
+   "elo": 1487,
+   "elo_rank_active": 130,
+   "gap": -49,
+   "matches": 51,
+   "recent_matches": 14,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Mattia Bellucci",
+   "atp_rank_last": 73,
+   "elo": 1520,
+   "elo_rank_active": 118,
+   "gap": -45,
+   "matches": 59,
+   "recent_matches": 31,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Miomir Kecmanovic",
+   "atp_rank_last": 48,
+   "elo": 1581,
+   "elo_rank_active": 86,
+   "gap": -38,
+   "matches": 368,
+   "recent_matches": 49,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Damir Dzumhur",
+   "atp_rank_last": 87,
+   "elo": 1509,
+   "elo_rank_active": 125,
+   "gap": -38,
+   "matches": 321,
+   "recent_matches": 47,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Daniel Altmaier",
+   "atp_rank_last": 57,
+   "elo": 1557,
+   "elo_rank_active": 92,
+   "gap": -35,
+   "matches": 197,
+   "recent_matches": 49,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Corentin Moutet",
+   "atp_rank_last": 34,
+   "elo": 1604,
+   "elo_rank_active": 67,
+   "gap": -33,
+   "matches": 230,
+   "recent_matches": 60,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Aleksandar Kovacevic",
+   "atp_rank_last": 67,
+   "elo": 1543,
+   "elo_rank_active": 100,
+   "gap": -33,
+   "matches": 108,
+   "recent_matches": 46,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Karen Khachanov",
+   "atp_rank_last": 15,
+   "elo": 1673,
+   "elo_rank_active": 46,
+   "gap": -31,
+   "matches": 554,
+   "recent_matches": 59,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Gabriel Diallo",
+   "atp_rank_last": 49,
+   "elo": 1584,
+   "elo_rank_active": 80,
+   "gap": -31,
+   "matches": 98,
+   "recent_matches": 52,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Denis Shapovalov",
+   "atp_rank_last": 39,
+   "elo": 1607,
+   "elo_rank_active": 66,
+   "gap": -27,
+   "matches": 444,
+   "recent_matches": 44,
+   "last_seen": "20260525"
+  },
+  {
+   "player": "Juan Manuel Cerundolo",
+   "atp_rank_last": 56,
+   "elo": 1583,
+   "elo_rank_active": 83,
+   "gap": -27,
+   "matches": 76,
+   "recent_matches": 27,
+   "last_seen": "20260525"
+  }
+ ]
+}

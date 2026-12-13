@@ -1,0 +1,784 @@
+{
+ "meta": {
+  "piece": 33,
+  "sport": "tennis",
+  "source": "Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0",
+  "sources_used": [
+   "espejo Aneeshers/tennis-sackmann-archive"
+  ],
+  "matches_scheduled": 32065,
+  "matches_started": 31870,
+  "retirements": 877,
+  "walkovers": 195,
+  "defaults": 10,
+  "ret_rate_started": 0.0275,
+  "wo_rate_scheduled": 0.0061,
+  "cutoff_tourney_date": "20260525",
+  "method": "RET/W/O/DEF del score; RET sobre empezados, W/O sobre programados; retirado = perdedor registrado; shrinkage prior 100 jugador-partidos.",
+  "limits": "Sin causa médica en la fuente; tourney_date es lunes del torneo (retorno aproximado); 2026 parcial."
+ },
+ "by_year": [
+  {
+   "group": "2015",
+   "scheduled": 2943,
+   "started": 2933,
+   "ret": 100,
+   "wo": 10,
+   "ret_rate_started": 0.0341,
+   "wo_rate_scheduled": 0.0034
+  },
+  {
+   "group": "2016",
+   "scheduled": 2941,
+   "started": 2922,
+   "ret": 95,
+   "wo": 19,
+   "ret_rate_started": 0.0325,
+   "wo_rate_scheduled": 0.0065
+  },
+  {
+   "group": "2017",
+   "scheduled": 2911,
+   "started": 2896,
+   "ret": 97,
+   "wo": 15,
+   "ret_rate_started": 0.0335,
+   "wo_rate_scheduled": 0.0052
+  },
+  {
+   "group": "2018",
+   "scheduled": 2982,
+   "started": 2967,
+   "ret": 70,
+   "wo": 15,
+   "ret_rate_started": 0.0236,
+   "wo_rate_scheduled": 0.005
+  },
+  {
+   "group": "2019",
+   "scheduled": 2721,
+   "started": 2701,
+   "ret": 59,
+   "wo": 20,
+   "ret_rate_started": 0.0218,
+   "wo_rate_scheduled": 0.0074
+  },
+  {
+   "group": "2020",
+   "scheduled": 1462,
+   "started": 1456,
+   "ret": 25,
+   "wo": 6,
+   "ret_rate_started": 0.0172,
+   "wo_rate_scheduled": 0.0041
+  },
+  {
+   "group": "2021",
+   "scheduled": 2733,
+   "started": 2713,
+   "ret": 62,
+   "wo": 20,
+   "ret_rate_started": 0.0229,
+   "wo_rate_scheduled": 0.0073
+  },
+  {
+   "group": "2022",
+   "scheduled": 2917,
+   "started": 2900,
+   "ret": 71,
+   "wo": 17,
+   "ret_rate_started": 0.0245,
+   "wo_rate_scheduled": 0.0058
+  },
+  {
+   "group": "2023",
+   "scheduled": 2986,
+   "started": 2966,
+   "ret": 76,
+   "wo": 20,
+   "ret_rate_started": 0.0256,
+   "wo_rate_scheduled": 0.0067
+  },
+  {
+   "group": "2024",
+   "scheduled": 3158,
+   "started": 3138,
+   "ret": 86,
+   "wo": 20,
+   "ret_rate_started": 0.0274,
+   "wo_rate_scheduled": 0.0063
+  },
+  {
+   "group": "2025",
+   "scheduled": 2862,
+   "started": 2840,
+   "ret": 104,
+   "wo": 22,
+   "ret_rate_started": 0.0366,
+   "wo_rate_scheduled": 0.0077
+  },
+  {
+   "group": "2026",
+   "scheduled": 1449,
+   "started": 1438,
+   "ret": 32,
+   "wo": 11,
+   "ret_rate_started": 0.0223,
+   "wo_rate_scheduled": 0.0076
+  }
+ ],
+ "by_surface": [
+  {
+   "group": "Hard",
+   "scheduled": 18915,
+   "started": 18798,
+   "ret": 549,
+   "wo": 117,
+   "ret_rate_started": 0.0292,
+   "wo_rate_scheduled": 0.0062
+  },
+  {
+   "group": "Clay",
+   "scheduled": 9846,
+   "started": 9789,
+   "ret": 245,
+   "wo": 57,
+   "ret_rate_started": 0.025,
+   "wo_rate_scheduled": 0.0058
+  },
+  {
+   "group": "Grass",
+   "scheduled": 3232,
+   "started": 3211,
+   "ret": 81,
+   "wo": 21,
+   "ret_rate_started": 0.0252,
+   "wo_rate_scheduled": 0.0065
+  },
+  {
+   "group": "sin_dato",
+   "scheduled": 53,
+   "started": 53,
+   "ret": 1,
+   "wo": 0,
+   "ret_rate_started": 0.0189,
+   "wo_rate_scheduled": 0.0
+  },
+  {
+   "group": "Carpet",
+   "scheduled": 19,
+   "started": 19,
+   "ret": 1,
+   "wo": 0,
+   "ret_rate_started": 0.0526,
+   "wo_rate_scheduled": 0.0
+  }
+ ],
+ "by_level": [
+  {
+   "group": "A",
+   "scheduled": 16882,
+   "started": 16774,
+   "ret": 447,
+   "wo": 108,
+   "ret_rate_started": 0.0266,
+   "wo_rate_scheduled": 0.0064
+  },
+  {
+   "group": "M",
+   "scheduled": 6631,
+   "started": 6575,
+   "ret": 171,
+   "wo": 56,
+   "ret_rate_started": 0.026,
+   "wo_rate_scheduled": 0.0084
+  },
+  {
+   "group": "G",
+   "scheduled": 5715,
+   "started": 5688,
+   "ret": 210,
+   "wo": 27,
+   "ret_rate_started": 0.0369,
+   "wo_rate_scheduled": 0.0047
+  },
+  {
+   "group": "D",
+   "scheduled": 2531,
+   "started": 2529,
+   "ret": 46,
+   "wo": 2,
+   "ret_rate_started": 0.0182,
+   "wo_rate_scheduled": 0.0008
+  },
+  {
+   "group": "F",
+   "scheduled": 242,
+   "started": 241,
+   "ret": 3,
+   "wo": 1,
+   "ret_rate_started": 0.0124,
+   "wo_rate_scheduled": 0.0041
+  },
+  {
+   "group": "O",
+   "scheduled": 64,
+   "started": 63,
+   "ret": 0,
+   "wo": 1,
+   "ret_rate_started": 0.0,
+   "wo_rate_scheduled": 0.0156
+  }
+ ],
+ "by_round": [
+  {
+   "group": "R32",
+   "scheduled": 9720,
+   "started": 9693,
+   "ret": 287,
+   "wo": 27,
+   "ret_rate_started": 0.0296,
+   "wo_rate_scheduled": 0.0028
+  },
+  {
+   "group": "R16",
+   "scheduled": 5624,
+   "started": 5558,
+   "ret": 130,
+   "wo": 66,
+   "ret_rate_started": 0.0234,
+   "wo_rate_scheduled": 0.0117
+  },
+  {
+   "group": "R64",
+   "scheduled": 4629,
+   "started": 4599,
+   "ret": 125,
+   "wo": 30,
+   "ret_rate_started": 0.0272,
+   "wo_rate_scheduled": 0.0065
+  },
+  {
+   "group": "R128",
+   "scheduled": 4000,
+   "started": 4000,
+   "ret": 150,
+   "wo": 0,
+   "ret_rate_started": 0.0375,
+   "wo_rate_scheduled": 0.0
+  },
+  {
+   "group": "RR",
+   "scheduled": 3057,
+   "started": 3055,
+   "ret": 53,
+   "wo": 2,
+   "ret_rate_started": 0.0173,
+   "wo_rate_scheduled": 0.0007
+  },
+  {
+   "group": "QF",
+   "scheduled": 2831,
+   "started": 2780,
+   "ret": 85,
+   "wo": 51,
+   "ret_rate_started": 0.0306,
+   "wo_rate_scheduled": 0.018
+  },
+  {
+   "group": "SF",
+   "scheduled": 1466,
+   "started": 1450,
+   "ret": 39,
+   "wo": 16,
+   "ret_rate_started": 0.0269,
+   "wo_rate_scheduled": 0.0109
+  },
+  {
+   "group": "F",
+   "scheduled": 733,
+   "started": 731,
+   "ret": 8,
+   "wo": 2,
+   "ret_rate_started": 0.0109,
+   "wo_rate_scheduled": 0.0027
+  },
+  {
+   "group": "BR",
+   "scheduled": 5,
+   "started": 4,
+   "ret": 0,
+   "wo": 1,
+   "ret_rate_started": 0.0,
+   "wo_rate_scheduled": 0.2
+  }
+ ],
+ "by_best_of": [
+  {
+   "group": "3",
+   "scheduled": 25688,
+   "started": 25519,
+   "ret": 663,
+   "wo": 169,
+   "ret_rate_started": 0.026,
+   "wo_rate_scheduled": 0.0066
+  },
+  {
+   "group": "5",
+   "scheduled": 6377,
+   "started": 6351,
+   "ret": 214,
+   "wo": 26,
+   "ret_rate_started": 0.0337,
+   "wo_rate_scheduled": 0.0041
+  }
+ ],
+ "score_state_at_retirement": {
+  "sets": {
+   "empatado_sets": 295,
+   "retirado_perdiendo_sets": 535,
+   "retirado_ganando_sets": 47
+  },
+  "games": {
+   "empatado_juegos": 47,
+   "retirado_perdiendo_juegos": 761,
+   "retirado_ganando_juegos": 69
+  },
+  "sets_recorded": {
+   "1": 146,
+   "2": 478,
+   "3": 186,
+   "4": 49,
+   "5": 18
+  }
+ },
+ "age_exposure": [
+  {
+   "band": "<21",
+   "exposure": 5239,
+   "ret": 64,
+   "ret_per_100_player_matches": 1.222
+  },
+  {
+   "band": "21-24",
+   "exposure": 15889,
+   "ret": 208,
+   "ret_per_100_player_matches": 1.309
+  },
+  {
+   "band": "25-28",
+   "exposure": 20943,
+   "ret": 266,
+   "ret_per_100_player_matches": 1.27
+  },
+  {
+   "band": "29-32",
+   "exposure": 14144,
+   "ret": 229,
+   "ret_per_100_player_matches": 1.619
+  },
+  {
+   "band": "33+",
+   "exposure": 7501,
+   "ret": 110,
+   "ret_per_100_player_matches": 1.466
+  }
+ ],
+ "loser_minus_winner": {
+  "RET_age": {
+   "n": 877,
+   "mean_loser_minus_winner": 0.87,
+   "median": 0.9
+  },
+  "WO_age": {
+   "n": 195,
+   "mean_loser_minus_winner": 1.6,
+   "median": 1.3
+  },
+  "RET_rank": {
+   "n": 864,
+   "mean_loser_minus_winner": 10.52,
+   "median": 5.0
+  },
+  "WO_rank": {
+   "n": 194,
+   "mean_loser_minus_winner": 19.29,
+   "median": 12.5
+  }
+ },
+ "beneficiary_next_match_same_tournament": {
+  "gana_siguiente": 367,
+  "pierde_siguiente": 469,
+  "sin_siguiente_en_torneo": 41
+ },
+ "return_days_approx": {
+  "n": 850,
+  "median": 21.0,
+  "p25": 12,
+  "p75": 49,
+  "share_within_14d": 0.4188,
+  "share_over_60d": 0.2082
+ },
+ "players_min100_started": [
+  {
+   "player": "Tomas Machac",
+   "started": 155,
+   "retirements": 11,
+   "walkovers_conceded": 3,
+   "ret_beneficiary": 1,
+   "ret_per_100": 7.1,
+   "ret_per_100_shrunk": 4.85
+  },
+  {
+   "player": "Marcos Baghdatis",
+   "started": 163,
+   "retirements": 10,
+   "walkovers_conceded": 1,
+   "ret_beneficiary": 6,
+   "ret_per_100": 6.13,
+   "ret_per_100_shrunk": 4.33
+  },
+  {
+   "player": "Alexandr Dolgopolov",
+   "started": 145,
+   "retirements": 9,
+   "walkovers_conceded": 1,
+   "ret_beneficiary": 2,
+   "ret_per_100": 6.21,
+   "ret_per_100_shrunk": 4.24
+  },
+  {
+   "player": "Denis Istomin",
+   "started": 171,
+   "retirements": 9,
+   "walkovers_conceded": 0,
+   "ret_beneficiary": 5,
+   "ret_per_100": 5.26,
+   "ret_per_100_shrunk": 3.83
+  },
+  {
+   "player": "Martin Klizan",
+   "started": 175,
+   "retirements": 9,
+   "walkovers_conceded": 0,
+   "ret_beneficiary": 2,
+   "ret_per_100": 5.14,
+   "ret_per_100_shrunk": 3.77
+  },
+  {
+   "player": "Jack Draper",
+   "started": 178,
+   "retirements": 9,
+   "walkovers_conceded": 1,
+   "ret_beneficiary": 4,
+   "ret_per_100": 5.06,
+   "ret_per_100_shrunk": 3.73
+  },
+  {
+   "player": "Bernard Tomic",
+   "started": 194,
+   "retirements": 9,
+   "walkovers_conceded": 2,
+   "ret_beneficiary": 1,
+   "ret_per_100": 4.64,
+   "ret_per_100_shrunk": 3.53
+  },
+  {
+   "player": "Yoshihito Nishioka",
+   "started": 309,
+   "retirements": 13,
+   "walkovers_conceded": 4,
+   "ret_beneficiary": 1,
+   "ret_per_100": 4.21,
+   "ret_per_100_shrunk": 3.51
+  },
+  {
+   "player": "Matthew Ebden",
+   "started": 102,
+   "retirements": 5,
+   "walkovers_conceded": 0,
+   "ret_beneficiary": 1,
+   "ret_per_100": 4.9,
+   "ret_per_100_shrunk": 3.16
+  },
+  {
+   "player": "Nick Kyrgios",
+   "started": 302,
+   "retirements": 11,
+   "walkovers_conceded": 4,
+   "ret_beneficiary": 4,
+   "ret_per_100": 3.64,
+   "ret_per_100_shrunk": 3.08
+  },
+  {
+   "player": "Jiri Vesely",
+   "started": 272,
+   "retirements": 10,
+   "walkovers_conceded": 3,
+   "ret_beneficiary": 0,
+   "ret_per_100": 3.68,
+   "ret_per_100_shrunk": 3.06
+  },
+  {
+   "player": "Mikhail Kukushkin",
+   "started": 250,
+   "retirements": 9,
+   "walkovers_conceded": 1,
+   "ret_beneficiary": 6,
+   "ret_per_100": 3.6,
+   "ret_per_100_shrunk": 2.96
+  },
+  {
+   "player": "Mikhail Youzhny",
+   "started": 123,
+   "retirements": 5,
+   "walkovers_conceded": 2,
+   "ret_beneficiary": 0,
+   "ret_per_100": 4.07,
+   "ret_per_100_shrunk": 2.86
+  },
+  {
+   "player": "Gael Monfils",
+   "started": 446,
+   "retirements": 14,
+   "walkovers_conceded": 7,
+   "ret_beneficiary": 1,
+   "ret_per_100": 3.14,
+   "ret_per_100_shrunk": 2.82
+  },
+  {
+   "player": "Nikoloz Basilashvili",
+   "started": 340,
+   "retirements": 11,
+   "walkovers_conceded": 0,
+   "ret_beneficiary": 6,
+   "ret_per_100": 3.24,
+   "ret_per_100_shrunk": 2.81
+  },
+  {
+   "player": "Pablo Andujar",
+   "started": 165,
+   "retirements": 6,
+   "walkovers_conceded": 1,
+   "ret_beneficiary": 0,
+   "ret_per_100": 3.64,
+   "ret_per_100_shrunk": 2.78
+  },
+  {
+   "player": "Aljaz Bedene",
+   "started": 243,
+   "retirements": 8,
+   "walkovers_conceded": 1,
+   "ret_beneficiary": 5,
+   "ret_per_100": 3.29,
+   "ret_per_100_shrunk": 2.73
+  },
+  {
+   "player": "Benjamin Bonzi",
+   "started": 146,
+   "retirements": 5,
+   "walkovers_conceded": 1,
+   "ret_beneficiary": 2,
+   "ret_per_100": 3.42,
+   "ret_per_100_shrunk": 2.59
+  },
+  {
+   "player": "Sergiy Stakhovsky",
+   "started": 112,
+   "retirements": 4,
+   "walkovers_conceded": 0,
+   "ret_beneficiary": 2,
+   "ret_per_100": 3.57,
+   "ret_per_100_shrunk": 2.54
+  },
+  {
+   "player": "Peter Gojowczyk",
+   "started": 153,
+   "retirements": 5,
+   "walkovers_conceded": 0,
+   "ret_beneficiary": 1,
+   "ret_per_100": 3.27,
+   "ret_per_100_shrunk": 2.52
+  },
+  {
+   "player": "Kamil Majchrzak",
+   "started": 115,
+   "retirements": 4,
+   "walkovers_conceded": 0,
+   "ret_beneficiary": 0,
+   "ret_per_100": 3.48,
+   "ret_per_100_shrunk": 2.5
+  },
+  {
+   "player": "Ernests Gulbis",
+   "started": 118,
+   "retirements": 4,
+   "walkovers_conceded": 0,
+   "ret_beneficiary": 1,
+   "ret_per_100": 3.39,
+   "ret_per_100_shrunk": 2.47
+  },
+  {
+   "player": "Holger Rune",
+   "started": 282,
+   "retirements": 8,
+   "walkovers_conceded": 0,
+   "ret_beneficiary": 7,
+   "ret_per_100": 2.84,
+   "ret_per_100_shrunk": 2.45
+  },
+  {
+   "player": "Lorenzo Musetti",
+   "started": 330,
+   "retirements": 9,
+   "walkovers_conceded": 1,
+   "ret_beneficiary": 4,
+   "ret_per_100": 2.73,
+   "ret_per_100_shrunk": 2.41
+  },
+  {
+   "player": "Facundo Bagnis",
+   "started": 124,
+   "retirements": 4,
+   "walkovers_conceded": 0,
+   "ret_beneficiary": 0,
+   "ret_per_100": 3.23,
+   "ret_per_100_shrunk": 2.4
+  },
+  {
+   "player": "Thanasi Kokkinakis",
+   "started": 170,
+   "retirements": 5,
+   "walkovers_conceded": 3,
+   "ret_beneficiary": 1,
+   "ret_per_100": 2.94,
+   "ret_per_100_shrunk": 2.36
+  },
+  {
+   "player": "Mischa Zverev",
+   "started": 170,
+   "retirements": 5,
+   "walkovers_conceded": 0,
+   "ret_beneficiary": 1,
+   "ret_per_100": 2.94,
+   "ret_per_100_shrunk": 2.36
+  },
+  {
+   "player": "Hugo Gaston",
+   "started": 128,
+   "retirements": 4,
+   "walkovers_conceded": 1,
+   "ret_beneficiary": 4,
+   "ret_per_100": 3.12,
+   "ret_per_100_shrunk": 2.36
+  },
+  {
+   "player": "Kei Nishikori",
+   "started": 388,
+   "retirements": 10,
+   "walkovers_conceded": 4,
+   "ret_beneficiary": 5,
+   "ret_per_100": 2.58,
+   "ret_per_100_shrunk": 2.33
+  },
+  {
+   "player": "Dusan Lajovic",
+   "started": 433,
+   "retirements": 11,
+   "walkovers_conceded": 0,
+   "ret_beneficiary": 6,
+   "ret_per_100": 2.54,
+   "ret_per_100_shrunk": 2.32
+  },
+  {
+   "player": "Jakub Mensik",
+   "started": 135,
+   "retirements": 4,
+   "walkovers_conceded": 2,
+   "ret_beneficiary": 0,
+   "ret_per_100": 2.96,
+   "ret_per_100_shrunk": 2.29
+  },
+  {
+   "player": "Laslo Djere",
+   "started": 322,
+   "retirements": 8,
+   "walkovers_conceded": 1,
+   "ret_beneficiary": 7,
+   "ret_per_100": 2.48,
+   "ret_per_100_shrunk": 2.22
+  },
+  {
+   "player": "Luciano Darderi",
+   "started": 143,
+   "retirements": 4,
+   "walkovers_conceded": 0,
+   "ret_beneficiary": 1,
+   "ret_per_100": 2.8,
+   "ret_per_100_shrunk": 2.21
+  },
+  {
+   "player": "Alejandro Davidovich Fokina",
+   "started": 326,
+   "retirements": 8,
+   "walkovers_conceded": 0,
+   "ret_beneficiary": 5,
+   "ret_per_100": 2.45,
+   "ret_per_100_shrunk": 2.2
+  },
+  {
+   "player": "Santiago Giraldo",
+   "started": 100,
+   "retirements": 3,
+   "walkovers_conceded": 0,
+   "ret_beneficiary": 2,
+   "ret_per_100": 3.0,
+   "ret_per_100_shrunk": 2.19
+  },
+  {
+   "player": "Jordan Thompson",
+   "started": 329,
+   "retirements": 8,
+   "walkovers_conceded": 2,
+   "ret_beneficiary": 4,
+   "ret_per_100": 2.43,
+   "ret_per_100_shrunk": 2.19
+  },
+  {
+   "player": "Jo-Wilfried Tsonga",
+   "started": 239,
+   "retirements": 6,
+   "walkovers_conceded": 1,
+   "ret_beneficiary": 3,
+   "ret_per_100": 2.51,
+   "ret_per_100_shrunk": 2.18
+  },
+  {
+   "player": "Benoit Paire",
+   "started": 378,
+   "retirements": 9,
+   "walkovers_conceded": 0,
+   "ret_beneficiary": 9,
+   "ret_per_100": 2.38,
+   "ret_per_100_shrunk": 2.17
+  },
+  {
+   "player": "Nicolas Almagro",
+   "started": 105,
+   "retirements": 3,
+   "walkovers_conceded": 0,
+   "ret_beneficiary": 1,
+   "ret_per_100": 2.86,
+   "ret_per_100_shrunk": 2.13
+  },
+  {
+   "player": "Sebastian Baez",
+   "started": 250,
+   "retirements": 6,
+   "walkovers_conceded": 1,
+   "ret_beneficiary": 2,
+   "ret_per_100": 2.4,
+   "ret_per_100_shrunk": 2.11
+  }
+ ]
+}

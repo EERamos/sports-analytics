@@ -1,0 +1,1008 @@
+{
+ "meta": {
+  "source": "Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, corte 2026-05-25",
+  "matches_seen": 29122,
+  "matches": 27056,
+  "excluded": {
+   "ret_wo_def": 968,
+   "sin_svpt_won": 1098
+  },
+  "player_matches": 54112,
+  "league": {
+   "matches": 54112,
+   "win_pct": 0.5,
+   "serve_won_pct": 0.6371,
+   "return_won_pct": 0.3629,
+   "dominance_ratio": 1.0,
+   "total_points_won_pct": 0.5,
+   "serve_points": 4420186,
+   "return_points": 4420186
+  },
+  "winner_dr_higher_pct": 0.9189,
+  "persistence": {
+   "dr_r": 0.771,
+   "serve_won_r": 0.812,
+   "return_won_r": 0.81,
+   "total_points_r": 0.741,
+   "pairs": 688
+  },
+  "corr_player_dr_win": 0.949,
+  "corr_player_total_win": 0.961,
+  "corr_dr_next_win": 0.698,
+  "limit_label": "DR = % puntos ganados al resto / % puntos perdidos al saque, derivado del agregado por partido (svpt, 1stWon, 2ndWon). Sin secuencia: no ve leverage ni tiebreaks. DR del ganador en el mismo partido es chequeo casi tautológico, no predicción. CC BY-NC-SA, corte 2026-05-25; RET/W/O excluidos.",
+  "method": "DR/SPW/RPW liga por superficie/nivel/año; persistencia anual 20+ partidos y quintiles; jugadores 100+ y 2024-2026 40+."
+ },
+ "by_surface": [
+  {
+   "group": "Hard",
+   "matches": 31768,
+   "win_pct": 0.5,
+   "serve_won_pct": 0.6421,
+   "return_won_pct": 0.3579,
+   "dominance_ratio": 1.0,
+   "total_points_won_pct": 0.5,
+   "serve_points": 2562750,
+   "return_points": 2562750
+  },
+  {
+   "group": "Clay",
+   "matches": 16702,
+   "win_pct": 0.5,
+   "serve_won_pct": 0.6191,
+   "return_won_pct": 0.3809,
+   "dominance_ratio": 1.0,
+   "total_points_won_pct": 0.5,
+   "serve_points": 1340512,
+   "return_points": 1340512
+  },
+  {
+   "group": "Grass",
+   "matches": 5608,
+   "win_pct": 0.5,
+   "serve_won_pct": 0.6594,
+   "return_won_pct": 0.3406,
+   "dominance_ratio": 1.0,
+   "total_points_won_pct": 0.5,
+   "serve_points": 513295,
+   "return_points": 513295
+  }
+ ],
+ "by_level": [
+  {
+   "group": "A",
+   "matches": 29468,
+   "win_pct": 0.5,
+   "serve_won_pct": 0.638,
+   "return_won_pct": 0.362,
+   "dominance_ratio": 1.0,
+   "total_points_won_pct": 0.5,
+   "serve_points": 2179476,
+   "return_points": 2179476
+  },
+  {
+   "group": "M",
+   "matches": 11708,
+   "win_pct": 0.5,
+   "serve_won_pct": 0.6368,
+   "return_won_pct": 0.3632,
+   "dominance_ratio": 1.0,
+   "total_points_won_pct": 0.5,
+   "serve_points": 862552,
+   "return_points": 862552
+  },
+  {
+   "group": "G",
+   "matches": 9748,
+   "win_pct": 0.5,
+   "serve_won_pct": 0.6369,
+   "return_won_pct": 0.3631,
+   "dominance_ratio": 1.0,
+   "total_points_won_pct": 0.5,
+   "serve_points": 1118306,
+   "return_points": 1118306
+  },
+  {
+   "group": "D",
+   "matches": 2622,
+   "win_pct": 0.5,
+   "serve_won_pct": 0.6269,
+   "return_won_pct": 0.3731,
+   "dominance_ratio": 1.0,
+   "total_points_won_pct": 0.5,
+   "serve_points": 219985,
+   "return_points": 219985
+  },
+  {
+   "group": "F",
+   "matches": 444,
+   "win_pct": 0.5,
+   "serve_won_pct": 0.6619,
+   "return_won_pct": 0.3381,
+   "dominance_ratio": 1.0,
+   "total_points_won_pct": 0.5,
+   "serve_points": 31856,
+   "return_points": 31856
+  }
+ ],
+ "by_year": [
+  {
+   "group": "2016",
+   "matches": 5640,
+   "win_pct": 0.5,
+   "serve_won_pct": 0.6333,
+   "return_won_pct": 0.3667,
+   "dominance_ratio": 1.0,
+   "total_points_won_pct": 0.5,
+   "serve_points": 466653,
+   "return_points": 466653
+  },
+  {
+   "group": "2017",
+   "matches": 5540,
+   "win_pct": 0.5,
+   "serve_won_pct": 0.6358,
+   "return_won_pct": 0.3642,
+   "dominance_ratio": 1.0,
+   "total_points_won_pct": 0.5,
+   "serve_points": 459276,
+   "return_points": 459276
+  },
+  {
+   "group": "2018",
+   "matches": 5584,
+   "win_pct": 0.5,
+   "serve_won_pct": 0.6375,
+   "return_won_pct": 0.3625,
+   "dominance_ratio": 1.0,
+   "total_points_won_pct": 0.5,
+   "serve_points": 458398,
+   "return_points": 458398
+  },
+  {
+   "group": "2019",
+   "matches": 5274,
+   "win_pct": 0.5,
+   "serve_won_pct": 0.6403,
+   "return_won_pct": 0.3597,
+   "dominance_ratio": 1.0,
+   "total_points_won_pct": 0.5,
+   "serve_points": 429321,
+   "return_points": 429321
+  },
+  {
+   "group": "2020",
+   "matches": 2778,
+   "win_pct": 0.5,
+   "serve_won_pct": 0.6308,
+   "return_won_pct": 0.3692,
+   "dominance_ratio": 1.0,
+   "total_points_won_pct": 0.5,
+   "serve_points": 235161,
+   "return_points": 235161
+  },
+  {
+   "group": "2021",
+   "matches": 5148,
+   "win_pct": 0.5,
+   "serve_won_pct": 0.6308,
+   "return_won_pct": 0.3692,
+   "dominance_ratio": 1.0,
+   "total_points_won_pct": 0.5,
+   "serve_points": 416786,
+   "return_points": 416786
+  },
+  {
+   "group": "2022",
+   "matches": 5350,
+   "win_pct": 0.5,
+   "serve_won_pct": 0.6363,
+   "return_won_pct": 0.3637,
+   "dominance_ratio": 1.0,
+   "total_points_won_pct": 0.5,
+   "serve_points": 434723,
+   "return_points": 434723
+  },
+  {
+   "group": "2023",
+   "matches": 5484,
+   "win_pct": 0.5,
+   "serve_won_pct": 0.6385,
+   "return_won_pct": 0.3615,
+   "dominance_ratio": 1.0,
+   "total_points_won_pct": 0.5,
+   "serve_points": 447587,
+   "return_points": 447587
+  },
+  {
+   "group": "2024",
+   "matches": 5868,
+   "win_pct": 0.5,
+   "serve_won_pct": 0.6398,
+   "return_won_pct": 0.3602,
+   "dominance_ratio": 1.0,
+   "total_points_won_pct": 0.5,
+   "serve_points": 473435,
+   "return_points": 473435
+  },
+  {
+   "group": "2025",
+   "matches": 5126,
+   "win_pct": 0.5,
+   "serve_won_pct": 0.6415,
+   "return_won_pct": 0.3585,
+   "dominance_ratio": 1.0,
+   "total_points_won_pct": 0.5,
+   "serve_points": 420204,
+   "return_points": 420204
+  },
+  {
+   "group": "2026",
+   "matches": 2320,
+   "win_pct": 0.5,
+   "serve_won_pct": 0.6459,
+   "return_won_pct": 0.3541,
+   "dominance_ratio": 1.0,
+   "total_points_won_pct": 0.5,
+   "serve_points": 178642,
+   "return_points": 178642
+  }
+ ],
+ "quintiles": [
+  {
+   "group": "Q1 DR año t",
+   "n": 137,
+   "dr_t": 0.929,
+   "dr_next": 0.959,
+   "win_pct_next": 0.4456
+  },
+  {
+   "group": "Q2 DR año t",
+   "n": 138,
+   "dr_t": 0.981,
+   "dr_next": 0.988,
+   "win_pct_next": 0.4801
+  },
+  {
+   "group": "Q3 DR año t",
+   "n": 137,
+   "dr_t": 1.016,
+   "dr_next": 0.997,
+   "win_pct_next": 0.4946
+  },
+  {
+   "group": "Q4 DR año t",
+   "n": 138,
+   "dr_t": 1.067,
+   "dr_next": 1.051,
+   "win_pct_next": 0.5603
+  },
+  {
+   "group": "Q5 DR año t",
+   "n": 138,
+   "dr_t": 1.194,
+   "dr_next": 1.176,
+   "win_pct_next": 0.6948
+  }
+ ],
+ "players": [
+  {
+   "player": "Roger Federer",
+   "matches": 219,
+   "win_pct": 0.8311,
+   "serve_won_pct": 0.7127,
+   "return_won_pct": 0.3876,
+   "dominance_ratio": 1.349,
+   "total_points_won_pct": 0.542,
+   "serve_points": 17519,
+   "return_points": 19376
+  },
+  {
+   "player": "Novak Djokovic",
+   "matches": 548,
+   "win_pct": 0.8522,
+   "serve_won_pct": 0.6867,
+   "return_won_pct": 0.4191,
+   "dominance_ratio": 1.338,
+   "total_points_won_pct": 0.5483,
+   "serve_points": 43712,
+   "return_points": 46865
+  },
+  {
+   "player": "Rafael Nadal",
+   "matches": 370,
+   "win_pct": 0.8297,
+   "serve_won_pct": 0.6756,
+   "return_won_pct": 0.4259,
+   "dominance_ratio": 1.313,
+   "total_points_won_pct": 0.5477,
+   "serve_points": 28261,
+   "return_points": 29666
+  },
+  {
+   "player": "Jannik Sinner",
+   "matches": 429,
+   "win_pct": 0.8135,
+   "serve_won_pct": 0.6791,
+   "return_won_pct": 0.4078,
+   "dominance_ratio": 1.271,
+   "total_points_won_pct": 0.5395,
+   "serve_points": 32846,
+   "return_points": 34814
+  },
+  {
+   "player": "Milos Raonic",
+   "matches": 248,
+   "win_pct": 0.6976,
+   "serve_won_pct": 0.7212,
+   "return_won_pct": 0.3474,
+   "dominance_ratio": 1.246,
+   "total_points_won_pct": 0.5277,
+   "serve_points": 19396,
+   "return_points": 20807
+  },
+  {
+   "player": "Carlos Alcaraz",
+   "matches": 356,
+   "win_pct": 0.8202,
+   "serve_won_pct": 0.6659,
+   "return_won_pct": 0.4162,
+   "dominance_ratio": 1.246,
+   "total_points_won_pct": 0.5363,
+   "serve_points": 28072,
+   "return_points": 30298
+  },
+  {
+   "player": "Juan Martin del Potro",
+   "matches": 166,
+   "win_pct": 0.7349,
+   "serve_won_pct": 0.6785,
+   "return_won_pct": 0.3759,
+   "dominance_ratio": 1.169,
+   "total_points_won_pct": 0.5232,
+   "serve_points": 13078,
+   "return_points": 13790
+  },
+  {
+   "player": "Alexander Zverev",
+   "matches": 708,
+   "win_pct": 0.7105,
+   "serve_won_pct": 0.6712,
+   "return_won_pct": 0.3834,
+   "dominance_ratio": 1.166,
+   "total_points_won_pct": 0.5233,
+   "serve_points": 56280,
+   "return_points": 59548
+  },
+  {
+   "player": "Daniil Medvedev",
+   "matches": 608,
+   "win_pct": 0.7056,
+   "serve_won_pct": 0.659,
+   "return_won_pct": 0.397,
+   "dominance_ratio": 1.164,
+   "total_points_won_pct": 0.5256,
+   "serve_points": 47019,
+   "return_points": 48805
+  },
+  {
+   "player": "Jack Draper",
+   "matches": 164,
+   "win_pct": 0.6646,
+   "serve_won_pct": 0.6725,
+   "return_won_pct": 0.3759,
+   "dominance_ratio": 1.148,
+   "total_points_won_pct": 0.5209,
+   "serve_points": 12713,
+   "return_points": 13302
+  },
+  {
+   "player": "Andrey Rublev",
+   "matches": 568,
+   "win_pct": 0.6461,
+   "serve_won_pct": 0.6588,
+   "return_won_pct": 0.3847,
+   "dominance_ratio": 1.127,
+   "total_points_won_pct": 0.5183,
+   "serve_points": 45013,
+   "return_points": 47331
+  },
+  {
+   "player": "Marin Cilic",
+   "matches": 422,
+   "win_pct": 0.6019,
+   "serve_won_pct": 0.6714,
+   "return_won_pct": 0.3685,
+   "dominance_ratio": 1.121,
+   "total_points_won_pct": 0.5174,
+   "serve_points": 35006,
+   "return_points": 36205
+  },
+  {
+   "player": "Stefanos Tsitsipas",
+   "matches": 545,
+   "win_pct": 0.6587,
+   "serve_won_pct": 0.6801,
+   "return_won_pct": 0.3586,
+   "dominance_ratio": 1.121,
+   "total_points_won_pct": 0.5188,
+   "serve_points": 44020,
+   "return_points": 44338
+  },
+  {
+   "player": "Matteo Berrettini",
+   "matches": 325,
+   "win_pct": 0.64,
+   "serve_won_pct": 0.6898,
+   "return_won_pct": 0.3475,
+   "dominance_ratio": 1.12,
+   "total_points_won_pct": 0.5152,
+   "serve_points": 26185,
+   "return_points": 27250
+  },
+  {
+   "player": "Andy Murray",
+   "matches": 279,
+   "win_pct": 0.6595,
+   "serve_won_pct": 0.648,
+   "return_won_pct": 0.3926,
+   "dominance_ratio": 1.115,
+   "total_points_won_pct": 0.5187,
+   "serve_points": 23613,
+   "return_points": 24222
+  },
+  {
+   "player": "Nick Kyrgios",
+   "matches": 242,
+   "win_pct": 0.6901,
+   "serve_won_pct": 0.7025,
+   "return_won_pct": 0.3312,
+   "dominance_ratio": 1.113,
+   "total_points_won_pct": 0.5157,
+   "serve_points": 19991,
+   "return_points": 20245
+  },
+  {
+   "player": "Grigor Dimitrov",
+   "matches": 483,
+   "win_pct": 0.6232,
+   "serve_won_pct": 0.6624,
+   "return_won_pct": 0.3749,
+   "dominance_ratio": 1.11,
+   "total_points_won_pct": 0.5168,
+   "serve_points": 39394,
+   "return_points": 40401
+  },
+  {
+   "player": "Casper Ruud",
+   "matches": 457,
+   "win_pct": 0.6543,
+   "serve_won_pct": 0.6611,
+   "return_won_pct": 0.375,
+   "dominance_ratio": 1.107,
+   "total_points_won_pct": 0.5178,
+   "serve_points": 35215,
+   "return_points": 35342
+  },
+  {
+   "player": "Jo-Wilfried Tsonga",
+   "matches": 182,
+   "win_pct": 0.6209,
+   "serve_won_pct": 0.684,
+   "return_won_pct": 0.3487,
+   "dominance_ratio": 1.104,
+   "total_points_won_pct": 0.5142,
+   "serve_points": 14968,
+   "return_points": 15367
+  },
+  {
+   "player": "Alex De Minaur",
+   "matches": 489,
+   "win_pct": 0.6217,
+   "serve_won_pct": 0.6388,
+   "return_won_pct": 0.3978,
+   "dominance_ratio": 1.101,
+   "total_points_won_pct": 0.5161,
+   "serve_points": 38162,
+   "return_points": 39573
+  },
+  {
+   "player": "Felix Auger Aliassime",
+   "matches": 439,
+   "win_pct": 0.6082,
+   "serve_won_pct": 0.6683,
+   "return_won_pct": 0.3638,
+   "dominance_ratio": 1.097,
+   "total_points_won_pct": 0.5133,
+   "serve_points": 34212,
+   "return_points": 35447
+  },
+  {
+   "player": "Dominic Thiem",
+   "matches": 417,
+   "win_pct": 0.6523,
+   "serve_won_pct": 0.6573,
+   "return_won_pct": 0.3754,
+   "dominance_ratio": 1.096,
+   "total_points_won_pct": 0.5143,
+   "serve_points": 33900,
+   "return_points": 34914
+  },
+  {
+   "player": "Taylor Fritz",
+   "matches": 552,
+   "win_pct": 0.6087,
+   "serve_won_pct": 0.6732,
+   "return_won_pct": 0.3572,
+   "dominance_ratio": 1.093,
+   "total_points_won_pct": 0.514,
+   "serve_points": 45153,
+   "return_points": 45851
+  },
+  {
+   "player": "Roberto Bautista Agut",
+   "matches": 516,
+   "win_pct": 0.595,
+   "serve_won_pct": 0.6427,
+   "return_won_pct": 0.3897,
+   "dominance_ratio": 1.091,
+   "total_points_won_pct": 0.5143,
+   "serve_points": 41461,
+   "return_points": 42740
+  },
+  {
+   "player": "Kevin Anderson",
+   "matches": 216,
+   "win_pct": 0.5926,
+   "serve_won_pct": 0.6925,
+   "return_won_pct": 0.3342,
+   "dominance_ratio": 1.087,
+   "total_points_won_pct": 0.5112,
+   "serve_points": 18644,
+   "return_points": 19091
+  },
+  {
+   "player": "Tomas Berdych",
+   "matches": 151,
+   "win_pct": 0.6225,
+   "serve_won_pct": 0.6647,
+   "return_won_pct": 0.3639,
+   "dominance_ratio": 1.085,
+   "total_points_won_pct": 0.5144,
+   "serve_points": 12406,
+   "return_points": 12389
+  },
+  {
+   "player": "Kei Nishikori",
+   "matches": 298,
+   "win_pct": 0.6644,
+   "serve_won_pct": 0.6368,
+   "return_won_pct": 0.3919,
+   "dominance_ratio": 1.079,
+   "total_points_won_pct": 0.5131,
+   "serve_points": 25218,
+   "return_points": 25753
+  },
+  {
+   "player": "Tommy Paul",
+   "matches": 361,
+   "win_pct": 0.6039,
+   "serve_won_pct": 0.6419,
+   "return_won_pct": 0.3863,
+   "dominance_ratio": 1.079,
+   "total_points_won_pct": 0.5128,
+   "serve_points": 29712,
+   "return_points": 30335
+  },
+  {
+   "player": "Sebastian Korda",
+   "matches": 254,
+   "win_pct": 0.6102,
+   "serve_won_pct": 0.6505,
+   "return_won_pct": 0.3769,
+   "dominance_ratio": 1.078,
+   "total_points_won_pct": 0.5124,
+   "serve_points": 20332,
+   "return_points": 20735
+  },
+  {
+   "player": "Gael Monfils",
+   "matches": 379,
+   "win_pct": 0.6253,
+   "serve_won_pct": 0.6469,
+   "return_won_pct": 0.38,
+   "dominance_ratio": 1.076,
+   "total_points_won_pct": 0.5132,
+   "serve_points": 31082,
+   "return_points": 31169
+  }
+ ],
+ "players_lowest": [
+  {
+   "player": "Evgeny Donskoy",
+   "matches": 100,
+   "win_pct": 0.29,
+   "serve_won_pct": 0.6108,
+   "return_won_pct": 0.3286,
+   "dominance_ratio": 0.844,
+   "total_points_won_pct": 0.4725,
+   "serve_points": 8215,
+   "return_points": 7897
+  },
+  {
+   "player": "Maximilian Marterer",
+   "matches": 115,
+   "win_pct": 0.3391,
+   "serve_won_pct": 0.6291,
+   "return_won_pct": 0.3234,
+   "dominance_ratio": 0.872,
+   "total_points_won_pct": 0.48,
+   "serve_points": 9119,
+   "return_points": 8688
+  },
+  {
+   "player": "Hugo Gaston",
+   "matches": 118,
+   "win_pct": 0.3729,
+   "serve_won_pct": 0.5826,
+   "return_won_pct": 0.3714,
+   "dominance_ratio": 0.89,
+   "total_points_won_pct": 0.4796,
+   "serve_points": 10060,
+   "return_points": 9575
+  },
+  {
+   "player": "Rinky Hijikata",
+   "matches": 102,
+   "win_pct": 0.3922,
+   "serve_won_pct": 0.6014,
+   "return_won_pct": 0.3565,
+   "dominance_ratio": 0.894,
+   "total_points_won_pct": 0.4814,
+   "serve_points": 8139,
+   "return_points": 7824
+  },
+  {
+   "player": "Malek Jaziri",
+   "matches": 151,
+   "win_pct": 0.3974,
+   "serve_won_pct": 0.6073,
+   "return_won_pct": 0.3524,
+   "dominance_ratio": 0.897,
+   "total_points_won_pct": 0.4831,
+   "serve_points": 12401,
+   "return_points": 11792
+  },
+  {
+   "player": "Taro Daniel",
+   "matches": 223,
+   "win_pct": 0.3677,
+   "serve_won_pct": 0.6048,
+   "return_won_pct": 0.3556,
+   "dominance_ratio": 0.9,
+   "total_points_won_pct": 0.4819,
+   "serve_points": 17848,
+   "return_points": 17384
+  },
+  {
+   "player": "Christopher Eubanks",
+   "matches": 110,
+   "win_pct": 0.3909,
+   "serve_won_pct": 0.6647,
+   "return_won_pct": 0.3024,
+   "dominance_ratio": 0.902,
+   "total_points_won_pct": 0.4878,
+   "serve_points": 9473,
+   "return_points": 9039
+  },
+  {
+   "player": "Daniel Altmaier",
+   "matches": 189,
+   "win_pct": 0.3651,
+   "serve_won_pct": 0.6171,
+   "return_won_pct": 0.3458,
+   "dominance_ratio": 0.903,
+   "total_points_won_pct": 0.4834,
+   "serve_points": 15433,
+   "return_points": 14994
+  },
+  {
+   "player": "Denis Kudla",
+   "matches": 142,
+   "win_pct": 0.3451,
+   "serve_won_pct": 0.6189,
+   "return_won_pct": 0.3439,
+   "dominance_ratio": 0.903,
+   "total_points_won_pct": 0.4816,
+   "serve_points": 11643,
+   "return_points": 11621
+  },
+  {
+   "player": "James Duckworth",
+   "matches": 155,
+   "win_pct": 0.3677,
+   "serve_won_pct": 0.6332,
+   "return_won_pct": 0.3318,
+   "dominance_ratio": 0.904,
+   "total_points_won_pct": 0.4862,
+   "serve_points": 13371,
+   "return_points": 12729
+  },
+  {
+   "player": "Alexander Shevchenko",
+   "matches": 127,
+   "win_pct": 0.4331,
+   "serve_won_pct": 0.6059,
+   "return_won_pct": 0.3579,
+   "dominance_ratio": 0.908,
+   "total_points_won_pct": 0.483,
+   "serve_points": 10094,
+   "return_points": 9916
+  },
+  {
+   "player": "Marco Cecchinato",
+   "matches": 193,
+   "win_pct": 0.3886,
+   "serve_won_pct": 0.6146,
+   "return_won_pct": 0.3504,
+   "dominance_ratio": 0.909,
+   "total_points_won_pct": 0.4853,
+   "serve_points": 15583,
+   "return_points": 14934
+  },
+  {
+   "player": "Christopher Oconnell",
+   "matches": 152,
+   "win_pct": 0.3882,
+   "serve_won_pct": 0.6328,
+   "return_won_pct": 0.3342,
+   "dominance_ratio": 0.91,
+   "total_points_won_pct": 0.486,
+   "serve_points": 13048,
+   "return_points": 12620
+  },
+  {
+   "player": "Yuichi Sugita",
+   "matches": 104,
+   "win_pct": 0.3846,
+   "serve_won_pct": 0.6066,
+   "return_won_pct": 0.3578,
+   "dominance_ratio": 0.91,
+   "total_points_won_pct": 0.4842,
+   "serve_points": 8528,
+   "return_points": 8253
+  },
+  {
+   "player": "Tennys Sandgren",
+   "matches": 117,
+   "win_pct": 0.3675,
+   "serve_won_pct": 0.6334,
+   "return_won_pct": 0.3344,
+   "dominance_ratio": 0.912,
+   "total_points_won_pct": 0.486,
+   "serve_points": 10085,
+   "return_points": 9800
+  }
+ ],
+ "recent": [
+  {
+   "player": "Jannik Sinner",
+   "matches": 176,
+   "win_pct": 0.9318,
+   "serve_won_pct": 0.7174,
+   "return_won_pct": 0.4189,
+   "dominance_ratio": 1.482,
+   "total_points_won_pct": 0.5607,
+   "serve_points": 12682,
+   "return_points": 14018
+  },
+  {
+   "player": "Carlos Alcaraz",
+   "matches": 166,
+   "win_pct": 0.8554,
+   "serve_won_pct": 0.6798,
+   "return_won_pct": 0.417,
+   "dominance_ratio": 1.302,
+   "total_points_won_pct": 0.543,
+   "serve_points": 12847,
+   "return_points": 13945
+  },
+  {
+   "player": "Novak Djokovic",
+   "matches": 102,
+   "win_pct": 0.7843,
+   "serve_won_pct": 0.6908,
+   "return_won_pct": 0.4016,
+   "dominance_ratio": 1.299,
+   "total_points_won_pct": 0.5421,
+   "serve_points": 8354,
+   "return_points": 8835
+  },
+  {
+   "player": "Alexander Zverev",
+   "matches": 201,
+   "win_pct": 0.7313,
+   "serve_won_pct": 0.6949,
+   "return_won_pct": 0.3765,
+   "dominance_ratio": 1.234,
+   "total_points_won_pct": 0.529,
+   "serve_points": 15586,
+   "return_points": 16945
+  },
+  {
+   "player": "Taylor Fritz",
+   "matches": 168,
+   "win_pct": 0.6786,
+   "serve_won_pct": 0.7019,
+   "return_won_pct": 0.3504,
+   "dominance_ratio": 1.176,
+   "total_points_won_pct": 0.5233,
+   "serve_points": 13625,
+   "return_points": 14086
+  },
+  {
+   "player": "Alex De Minaur",
+   "matches": 168,
+   "win_pct": 0.6786,
+   "serve_won_pct": 0.6492,
+   "return_won_pct": 0.4109,
+   "dominance_ratio": 1.172,
+   "total_points_won_pct": 0.5263,
+   "serve_points": 12513,
+   "return_points": 13324
+  },
+  {
+   "player": "Jack Draper",
+   "matches": 101,
+   "win_pct": 0.6931,
+   "serve_won_pct": 0.6772,
+   "return_won_pct": 0.3783,
+   "dominance_ratio": 1.172,
+   "total_points_won_pct": 0.522,
+   "serve_points": 8010,
+   "return_points": 8642
+  },
+  {
+   "player": "Grigor Dimitrov",
+   "matches": 95,
+   "win_pct": 0.6842,
+   "serve_won_pct": 0.6853,
+   "return_won_pct": 0.3676,
+   "dominance_ratio": 1.168,
+   "total_points_won_pct": 0.5216,
+   "serve_points": 7369,
+   "return_points": 7832
+  },
+  {
+   "player": "Tommy Paul",
+   "matches": 136,
+   "win_pct": 0.6985,
+   "serve_won_pct": 0.6538,
+   "return_won_pct": 0.3985,
+   "dominance_ratio": 1.151,
+   "total_points_won_pct": 0.5242,
+   "serve_points": 11275,
+   "return_points": 11621
+  },
+  {
+   "player": "Felix Auger Aliassime",
+   "matches": 151,
+   "win_pct": 0.6358,
+   "serve_won_pct": 0.6783,
+   "return_won_pct": 0.3671,
+   "dominance_ratio": 1.141,
+   "total_points_won_pct": 0.5178,
+   "serve_points": 11585,
+   "return_points": 12335
+  },
+  {
+   "player": "Daniil Medvedev",
+   "matches": 156,
+   "win_pct": 0.6859,
+   "serve_won_pct": 0.6485,
+   "return_won_pct": 0.4001,
+   "dominance_ratio": 1.138,
+   "total_points_won_pct": 0.5211,
+   "serve_points": 12520,
+   "return_points": 13180
+  },
+  {
+   "player": "Casper Ruud",
+   "matches": 153,
+   "win_pct": 0.6863,
+   "serve_won_pct": 0.6658,
+   "return_won_pct": 0.3775,
+   "dominance_ratio": 1.13,
+   "total_points_won_pct": 0.521,
+   "serve_points": 11518,
+   "return_points": 11623
+  },
+  {
+   "player": "Andrey Rublev",
+   "matches": 152,
+   "win_pct": 0.6053,
+   "serve_won_pct": 0.6691,
+   "return_won_pct": 0.3728,
+   "dominance_ratio": 1.126,
+   "total_points_won_pct": 0.5173,
+   "serve_points": 12163,
+   "return_points": 12772
+  },
+  {
+   "player": "Matteo Berrettini",
+   "matches": 93,
+   "win_pct": 0.6237,
+   "serve_won_pct": 0.69,
+   "return_won_pct": 0.3438,
+   "dominance_ratio": 1.109,
+   "total_points_won_pct": 0.5142,
+   "serve_points": 6949,
+   "return_points": 7170
+  },
+  {
+   "player": "Hubert Hurkacz",
+   "matches": 100,
+   "win_pct": 0.62,
+   "serve_won_pct": 0.692,
+   "return_won_pct": 0.3414,
+   "dominance_ratio": 1.108,
+   "total_points_won_pct": 0.5135,
+   "serve_points": 8317,
+   "return_points": 8623
+  },
+  {
+   "player": "Sebastian Korda",
+   "matches": 103,
+   "win_pct": 0.6019,
+   "serve_won_pct": 0.6636,
+   "return_won_pct": 0.369,
+   "dominance_ratio": 1.097,
+   "total_points_won_pct": 0.5129,
+   "serve_points": 7936,
+   "return_points": 8307
+  },
+  {
+   "player": "Karen Khachanov",
+   "matches": 135,
+   "win_pct": 0.5778,
+   "serve_won_pct": 0.6643,
+   "return_won_pct": 0.3664,
+   "dominance_ratio": 1.092,
+   "total_points_won_pct": 0.5123,
+   "serve_points": 11302,
+   "return_points": 11778
+  },
+  {
+   "player": "Lorenzo Musetti",
+   "matches": 147,
+   "win_pct": 0.6395,
+   "serve_won_pct": 0.6497,
+   "return_won_pct": 0.3813,
+   "dominance_ratio": 1.088,
+   "total_points_won_pct": 0.5131,
+   "serve_points": 11906,
+   "return_points": 12344
+  },
+  {
+   "player": "Ugo Humbert",
+   "matches": 129,
+   "win_pct": 0.5814,
+   "serve_won_pct": 0.6691,
+   "return_won_pct": 0.3577,
+   "dominance_ratio": 1.081,
+   "total_points_won_pct": 0.5138,
+   "serve_points": 10122,
+   "return_points": 10068
+  },
+  {
+   "player": "Joao Fonseca",
+   "matches": 75,
+   "win_pct": 0.5867,
+   "serve_won_pct": 0.6621,
+   "return_won_pct": 0.3632,
+   "dominance_ratio": 1.075,
+   "total_points_won_pct": 0.5101,
+   "serve_points": 6010,
+   "return_points": 6215
+  }
+ ]
+}

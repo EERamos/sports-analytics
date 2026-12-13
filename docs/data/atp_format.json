@@ -1,0 +1,604 @@
+{
+ "meta": {
+  "source": "Jeff Sackmann / Tennis Abstract ATP, CC BY-NC-SA 4.0",
+  "cutoff": "2026-05-25",
+  "eval_from": 2016,
+  "matches_eval": 28154,
+  "retired_excluded": {
+   "3": 590,
+   "5": 187
+  },
+  "bo5_levels": {
+   "G": 4993,
+   "D": 363,
+   "A": 16,
+   "F": 43
+  },
+  "limit_label": "Sin campo de sede/altitud en la fuente (altitud imposible, no se afirma); Bo5 casi todo Grand Slam: formato confundido con torneo/campo/ronda, declarado; retiros excluidos del efecto formato; sin fecha exacta; Elo general; agregados, corte 2026-05-25.",
+  "method": "Elo secuencial K=32 (2015 burn-in); favorito vs esperado por formato y brecha; amplificación teórica Bo3->Bo5 con sets i.i.d."
+ },
+ "by_format": [
+  {
+   "group": "Al mejor de 3",
+   "n": 22739,
+   "fav_win_pct": 0.628,
+   "expected_pct": 0.658,
+   "resid_per100": -3.0,
+   "gap_mean": 125.3
+  },
+  {
+   "group": "Al mejor de 5",
+   "n": 5415,
+   "fav_win_pct": 0.7134,
+   "expected_pct": 0.6983,
+   "resid_per100": 1.51,
+   "gap_mean": 167.3
+  }
+ ],
+ "by_gap": [
+  {
+   "group": "Brecha 0–50 · Bo3",
+   "n": 6466,
+   "fav_win_pct": 0.5241,
+   "expected_pct": 0.5351,
+   "resid_per100": -1.09,
+   "gap_mean": 24.5
+  },
+  {
+   "group": "Brecha 0–50 · Bo5",
+   "n": 1182,
+   "fav_win_pct": 0.5271,
+   "expected_pct": 0.5347,
+   "resid_per100": -0.77,
+   "gap_mean": 24.2
+  },
+  {
+   "group": "Brecha 50–100 · Bo3",
+   "n": 5097,
+   "fav_win_pct": 0.5715,
+   "expected_pct": 0.6045,
+   "resid_per100": -3.3,
+   "gap_mean": 73.9
+  },
+  {
+   "group": "Brecha 50–100 · Bo5",
+   "n": 904,
+   "fav_win_pct": 0.6128,
+   "expected_pct": 0.6049,
+   "resid_per100": 0.8,
+   "gap_mean": 74.1
+  },
+  {
+   "group": "Brecha 100–200 · Bo3",
+   "n": 6540,
+   "fav_win_pct": 0.6636,
+   "expected_pct": 0.6958,
+   "resid_per100": -3.22,
+   "gap_mean": 144.6
+  },
+  {
+   "group": "Brecha 100–200 · Bo5",
+   "n": 1512,
+   "fav_win_pct": 0.7381,
+   "expected_pct": 0.6977,
+   "resid_per100": 4.04,
+   "gap_mean": 146.2
+  },
+  {
+   "group": "Brecha 200+ · Bo3",
+   "n": 4636,
+   "fav_win_pct": 0.7849,
+   "expected_pct": 0.8349,
+   "resid_per100": -5.0,
+   "gap_mean": 295.3
+  },
+  {
+   "group": "Brecha 200+ · Bo5",
+   "n": 1817,
+   "fav_win_pct": 0.8641,
+   "expected_pct": 0.8517,
+   "resid_per100": 1.24,
+   "gap_mean": 324.4
+  }
+ ],
+ "by_surface": [
+  {
+   "group": "Hard · Bo3",
+   "n": 13786,
+   "fav_win_pct": 0.6428,
+   "expected_pct": 0.6625,
+   "resid_per100": -1.96,
+   "gap_mean": 129.3
+  },
+  {
+   "group": "Hard · Bo5",
+   "n": 2819,
+   "fav_win_pct": 0.7116,
+   "expected_pct": 0.6966,
+   "resid_per100": 1.5,
+   "gap_mean": 165.7
+  },
+  {
+   "group": "Clay · Bo3",
+   "n": 7198,
+   "fav_win_pct": 0.6042,
+   "expected_pct": 0.6504,
+   "resid_per100": -4.62,
+   "gap_mean": 118.6
+  },
+  {
+   "group": "Clay · Bo5",
+   "n": 1470,
+   "fav_win_pct": 0.7177,
+   "expected_pct": 0.6994,
+   "resid_per100": 1.83,
+   "gap_mean": 168.3
+  },
+  {
+   "group": "Grass · Bo3",
+   "n": 1699,
+   "fav_win_pct": 0.6121,
+   "expected_pct": 0.6575,
+   "resid_per100": -4.54,
+   "gap_mean": 124.1
+  },
+  {
+   "group": "Grass · Bo5",
+   "n": 1113,
+   "fav_win_pct": 0.7161,
+   "expected_pct": 0.7027,
+   "resid_per100": 1.34,
+   "gap_mean": 171.7
+  }
+ ],
+ "theory": {
+  "n": 5415,
+  "observed_pct": 0.7134,
+  "elo_expected_pct": 0.6983,
+  "theory_bo5_pct": 0.7323
+ },
+ "deciding": [
+  {
+   "group": "Bo3",
+   "n": 22739,
+   "deciding_share": 0.361,
+   "fav_win_deciding_pct": 0.5741,
+   "fav_expected_deciding_pct": 0.6501,
+   "straight_share": 0.6371
+  },
+  {
+   "group": "Bo5",
+   "n": 5415,
+   "deciding_share": 0.2031,
+   "fav_win_deciding_pct": 0.5773,
+   "fav_expected_deciding_pct": 0.6689,
+   "straight_share": 0.462
+  }
+ ],
+ "players": [
+  {
+   "player": "Matteo Berrettini",
+   "n_bo5": 57,
+   "n_bo3": 194,
+   "resid_bo5_per100": 14.98,
+   "resid_bo3_per100": -3.56,
+   "diff_shrunk": 12.15
+  },
+  {
+   "player": "David Goffin",
+   "n_bo5": 66,
+   "n_bo3": 231,
+   "resid_bo5_per100": 11.65,
+   "resid_bo3_per100": -5.53,
+   "diff_shrunk": 11.81
+  },
+  {
+   "player": "Frances Tiafoe",
+   "n_bo5": 51,
+   "n_bo3": 214,
+   "resid_bo5_per100": 9.47,
+   "resid_bo3_per100": -7.1,
+   "diff_shrunk": 10.43
+  },
+  {
+   "player": "Karen Khachanov",
+   "n_bo5": 77,
+   "n_bo3": 286,
+   "resid_bo5_per100": 10.52,
+   "resid_bo3_per100": -3.12,
+   "diff_shrunk": 9.81
+  },
+  {
+   "player": "Adrian Mannarino",
+   "n_bo5": 30,
+   "n_bo3": 219,
+   "resid_bo5_per100": 12.25,
+   "resid_bo3_per100": -7.17,
+   "diff_shrunk": 9.71
+  },
+  {
+   "player": "Dominic Thiem",
+   "n_bo5": 72,
+   "n_bo3": 265,
+   "resid_bo5_per100": 9.5,
+   "resid_bo3_per100": -3.92,
+   "diff_shrunk": 9.48
+  },
+  {
+   "player": "Novak Djokovic",
+   "n_bo5": 203,
+   "n_bo3": 341,
+   "resid_bo5_per100": 6.21,
+   "resid_bo3_per100": -4.54,
+   "diff_shrunk": 9.37
+  },
+  {
+   "player": "Tomas Berdych",
+   "n_bo5": 30,
+   "n_bo3": 91,
+   "resid_bo5_per100": 11.53,
+   "resid_bo3_per100": -4.2,
+   "diff_shrunk": 7.87
+  },
+  {
+   "player": "Marin Cilic",
+   "n_bo5": 78,
+   "n_bo3": 241,
+   "resid_bo5_per100": 6.76,
+   "resid_bo3_per100": -4.0,
+   "diff_shrunk": 7.77
+  },
+  {
+   "player": "Denis Shapovalov",
+   "n_bo5": 52,
+   "n_bo3": 217,
+   "resid_bo5_per100": 3.97,
+   "resid_bo3_per100": -8.07,
+   "diff_shrunk": 7.63
+  },
+  {
+   "player": "Lorenzo Musetti",
+   "n_bo5": 41,
+   "n_bo3": 161,
+   "resid_bo5_per100": 8.36,
+   "resid_bo3_per100": -4.15,
+   "diff_shrunk": 7.23
+  },
+  {
+   "player": "Carlos Alcaraz",
+   "n_bo5": 83,
+   "n_bo3": 227,
+   "resid_bo5_per100": 10.38,
+   "resid_bo3_per100": 0.58,
+   "diff_shrunk": 7.2
+  },
+  {
+   "player": "Kei Nishikori",
+   "n_bo5": 59,
+   "n_bo3": 180,
+   "resid_bo5_per100": 9.55,
+   "resid_bo3_per100": -0.5,
+   "diff_shrunk": 6.66
+  },
+  {
+   "player": "Lorenzo Sonego",
+   "n_bo5": 30,
+   "n_bo3": 138,
+   "resid_bo5_per100": 10.22,
+   "resid_bo3_per100": -3.1,
+   "diff_shrunk": 6.66
+  },
+  {
+   "player": "Gael Monfils",
+   "n_bo5": 67,
+   "n_bo3": 216,
+   "resid_bo5_per100": 8.6,
+   "resid_bo3_per100": -1.0,
+   "diff_shrunk": 6.63
+  },
+  {
+   "player": "Rafael Nadal",
+   "n_bo5": 122,
+   "n_bo3": 233,
+   "resid_bo5_per100": 5.37,
+   "resid_bo3_per100": -2.36,
+   "diff_shrunk": 6.2
+  },
+  {
+   "player": "Diego Schwartzman",
+   "n_bo5": 58,
+   "n_bo3": 215,
+   "resid_bo5_per100": 5.38,
+   "resid_bo3_per100": -3.59,
+   "diff_shrunk": 5.91
+  },
+  {
+   "player": "Gilles Simon",
+   "n_bo5": 30,
+   "n_bo3": 116,
+   "resid_bo5_per100": 9.43,
+   "resid_bo3_per100": -1.57,
+   "diff_shrunk": 5.5
+  },
+  {
+   "player": "Stan Wawrinka",
+   "n_bo5": 56,
+   "n_bo3": 174,
+   "resid_bo5_per100": -0.45,
+   "resid_bo3_per100": -8.85,
+   "diff_shrunk": 5.47
+  },
+  {
+   "player": "Tommy Paul",
+   "n_bo5": 55,
+   "n_bo3": 188,
+   "resid_bo5_per100": 7.46,
+   "resid_bo3_per100": -0.79,
+   "diff_shrunk": 5.34
+  },
+  {
+   "player": "Daniel Evans",
+   "n_bo5": 32,
+   "n_bo3": 112,
+   "resid_bo5_per100": 1.24,
+   "resid_bo3_per100": -8.33,
+   "diff_shrunk": 4.94
+  },
+  {
+   "player": "Taylor Fritz",
+   "n_bo5": 66,
+   "n_bo3": 317,
+   "resid_bo5_per100": 2.95,
+   "resid_bo3_per100": -4.01,
+   "diff_shrunk": 4.79
+  },
+  {
+   "player": "Kevin Anderson",
+   "n_bo5": 42,
+   "n_bo3": 119,
+   "resid_bo5_per100": 3.83,
+   "resid_bo3_per100": -4.22,
+   "diff_shrunk": 4.7
+  },
+  {
+   "player": "Nick Kyrgios",
+   "n_bo5": 52,
+   "n_bo3": 139,
+   "resid_bo5_per100": 6.15,
+   "resid_bo3_per100": -1.18,
+   "diff_shrunk": 4.65
+  },
+  {
+   "player": "Andrey Rublev",
+   "n_bo5": 79,
+   "n_bo3": 348,
+   "resid_bo5_per100": 4.0,
+   "resid_bo3_per100": -2.35,
+   "diff_shrunk": 4.6
+  },
+  {
+   "player": "Grigor Dimitrov",
+   "n_bo5": 83,
+   "n_bo3": 274,
+   "resid_bo5_per100": 4.92,
+   "resid_bo3_per100": -1.3,
+   "diff_shrunk": 4.57
+  },
+  {
+   "player": "Roger Federer",
+   "n_bo5": 76,
+   "n_bo3": 144,
+   "resid_bo5_per100": 3.88,
+   "resid_bo3_per100": -1.99,
+   "diff_shrunk": 4.2
+  },
+  {
+   "player": "Alex De Minaur",
+   "n_bo5": 75,
+   "n_bo3": 298,
+   "resid_bo5_per100": 4.94,
+   "resid_bo3_per100": -0.78,
+   "diff_shrunk": 4.09
+  },
+  {
+   "player": "Alejandro Davidovich Fokina",
+   "n_bo5": 32,
+   "n_bo3": 133,
+   "resid_bo5_per100": 5.18,
+   "resid_bo3_per100": -2.73,
+   "diff_shrunk": 4.08
+  },
+  {
+   "player": "Lucas Pouille",
+   "n_bo5": 38,
+   "n_bo3": 108,
+   "resid_bo5_per100": -0.91,
+   "resid_bo3_per100": -7.94,
+   "diff_shrunk": 3.93
+  },
+  {
+   "player": "Alexander Zverev",
+   "n_bo5": 139,
+   "n_bo3": 481,
+   "resid_bo5_per100": 4.13,
+   "resid_bo3_per100": -0.31,
+   "diff_shrunk": 3.65
+  },
+  {
+   "player": "Marton Fucsovics",
+   "n_bo5": 33,
+   "n_bo3": 151,
+   "resid_bo5_per100": 2.65,
+   "resid_bo3_per100": -3.94,
+   "diff_shrunk": 3.45
+  },
+  {
+   "player": "Jo-Wilfried Tsonga",
+   "n_bo5": 37,
+   "n_bo3": 111,
+   "resid_bo5_per100": 4.94,
+   "resid_bo3_per100": -1.28,
+   "diff_shrunk": 3.44
+  },
+  {
+   "player": "Milos Raonic",
+   "n_bo5": 55,
+   "n_bo3": 155,
+   "resid_bo5_per100": 4.27,
+   "resid_bo3_per100": -0.57,
+   "diff_shrunk": 3.13
+  },
+  {
+   "player": "Holger Rune",
+   "n_bo5": 35,
+   "n_bo3": 146,
+   "resid_bo5_per100": 2.25,
+   "resid_bo3_per100": -2.84,
+   "diff_shrunk": 2.74
+  },
+  {
+   "player": "Juan Martin del Potro",
+   "n_bo5": 33,
+   "n_bo3": 94,
+   "resid_bo5_per100": 9.58,
+   "resid_bo3_per100": 5.03,
+   "diff_shrunk": 2.38
+  },
+  {
+   "player": "Sam Querrey",
+   "n_bo5": 30,
+   "n_bo3": 113,
+   "resid_bo5_per100": 3.47,
+   "resid_bo3_per100": -0.58,
+   "diff_shrunk": 2.02
+  },
+  {
+   "player": "Andy Murray",
+   "n_bo5": 64,
+   "n_bo3": 165,
+   "resid_bo5_per100": -1.42,
+   "resid_bo3_per100": -4.34,
+   "diff_shrunk": 1.98
+  },
+  {
+   "player": "Pablo Carreno Busta",
+   "n_bo5": 56,
+   "n_bo3": 227,
+   "resid_bo5_per100": 2.09,
+   "resid_bo3_per100": -0.36,
+   "diff_shrunk": 1.6
+  },
+  {
+   "player": "Cameron Norrie",
+   "n_bo5": 53,
+   "n_bo3": 241,
+   "resid_bo5_per100": 1.41,
+   "resid_bo3_per100": -0.65,
+   "diff_shrunk": 1.32
+  },
+  {
+   "player": "Jan Lennard Struff",
+   "n_bo5": 33,
+   "n_bo3": 168,
+   "resid_bo5_per100": -2.24,
+   "resid_bo3_per100": -4.64,
+   "diff_shrunk": 1.26
+  },
+  {
+   "player": "Richard Gasquet",
+   "n_bo5": 32,
+   "n_bo3": 189,
+   "resid_bo5_per100": 0.52,
+   "resid_bo3_per100": -1.88,
+   "diff_shrunk": 1.24
+  },
+  {
+   "player": "Casper Ruud",
+   "n_bo5": 66,
+   "n_bo3": 291,
+   "resid_bo5_per100": 2.71,
+   "resid_bo3_per100": 0.93,
+   "diff_shrunk": 1.23
+  },
+  {
+   "player": "Fabio Fognini",
+   "n_bo5": 50,
+   "n_bo3": 188,
+   "resid_bo5_per100": -1.04,
+   "resid_bo3_per100": -1.72,
+   "diff_shrunk": 0.43
+  },
+  {
+   "player": "Roberto Bautista Agut",
+   "n_bo5": 72,
+   "n_bo3": 307,
+   "resid_bo5_per100": -1.96,
+   "resid_bo3_per100": -1.92,
+   "diff_shrunk": -0.03
+  },
+  {
+   "player": "Daniil Medvedev",
+   "n_bo5": 101,
+   "n_bo3": 399,
+   "resid_bo5_per100": 0.35,
+   "resid_bo3_per100": 0.69,
+   "diff_shrunk": -0.26
+  },
+  {
+   "player": "Alexander Bublik",
+   "n_bo5": 38,
+   "n_bo3": 167,
+   "resid_bo5_per100": -2.82,
+   "resid_bo3_per100": -1.31,
+   "diff_shrunk": -0.84
+  },
+  {
+   "player": "John Isner",
+   "n_bo5": 61,
+   "n_bo3": 186,
+   "resid_bo5_per100": -3.4,
+   "resid_bo3_per100": -1.17,
+   "diff_shrunk": -1.5
+  },
+  {
+   "player": "Jannik Sinner",
+   "n_bo5": 98,
+   "n_bo3": 272,
+   "resid_bo5_per100": 3.89,
+   "resid_bo3_per100": 6.25,
+   "diff_shrunk": -1.81
+  },
+  {
+   "player": "Felix Auger Aliassime",
+   "n_bo5": 54,
+   "n_bo3": 261,
+   "resid_bo5_per100": -6.08,
+   "resid_bo3_per100": -2.05,
+   "diff_shrunk": -2.59
+  },
+  {
+   "player": "Stefanos Tsitsipas",
+   "n_bo5": 82,
+   "n_bo3": 348,
+   "resid_bo5_per100": -3.2,
+   "resid_bo3_per100": 0.36,
+   "diff_shrunk": -2.6
+  },
+  {
+   "player": "Borna Coric",
+   "n_bo5": 44,
+   "n_bo3": 176,
+   "resid_bo5_per100": -10.06,
+   "resid_bo3_per100": -3.75,
+   "diff_shrunk": -3.75
+  },
+  {
+   "player": "Hubert Hurkacz",
+   "n_bo5": 47,
+   "n_bo3": 209,
+   "resid_bo5_per100": -9.51,
+   "resid_bo3_per100": 0.8,
+   "diff_shrunk": -6.3
+  }
+ ]
+}

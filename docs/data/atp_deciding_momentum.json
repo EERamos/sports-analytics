@@ -1,0 +1,791 @@
+{
+ "meta": {
+  "source": "Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0",
+  "cutoff": "20260525",
+  "scheduled": 32065,
+  "completed_parsed": 30909,
+  "deciding": 10036,
+  "fit_n": 30394,
+  "rank_logistic": {
+   "intercept": 0.0,
+   "coef_log_rank_ratio": 0.5865
+  },
+  "overall": {
+   "n": 10036,
+   "obs": 0.5304,
+   "exp": 0.5037,
+   "resid_pp": 2.67,
+   "se_pp": 0.5
+  },
+  "decider_tb_rate": 0.1741,
+  "first_set_winner_wins_decider_bo3": 0.4724
+ },
+ "by_margin": [
+  {
+   "group": "6-0/6-1",
+   "n": 963,
+   "obs": 0.5649,
+   "exp": 0.5314,
+   "resid_pp": 3.35,
+   "se_pp": 1.6
+  },
+  {
+   "group": "6-2",
+   "n": 1019,
+   "obs": 0.5761,
+   "exp": 0.5252,
+   "resid_pp": 5.09,
+   "se_pp": 1.55
+  },
+  {
+   "group": "6-3",
+   "n": 2675,
+   "obs": 0.5279,
+   "exp": 0.5044,
+   "resid_pp": 2.34,
+   "se_pp": 0.97
+  },
+  {
+   "group": "6-4",
+   "n": 2174,
+   "obs": 0.5239,
+   "exp": 0.4963,
+   "resid_pp": 2.76,
+   "se_pp": 1.07
+  },
+  {
+   "group": "7-5",
+   "n": 952,
+   "obs": 0.5378,
+   "exp": 0.501,
+   "resid_pp": 3.69,
+   "se_pp": 1.62
+  },
+  {
+   "group": "7-6 (tiebreak)",
+   "n": 2245,
+   "obs": 0.502,
+   "exp": 0.4893,
+   "resid_pp": 1.27,
+   "se_pp": 1.06
+  },
+  {
+   "group": "set corto (4-x)",
+   "n": 8,
+   "obs": 0.25,
+   "exp": 0.5394,
+   "resid_pp": -28.94,
+   "se_pp": 15.31
+  }
+ ],
+ "by_best_of": [
+  {
+   "group": "3",
+   "n": 8812,
+   "obs": 0.5276,
+   "exp": 0.5036,
+   "resid_pp": 2.4,
+   "se_pp": 0.53
+  },
+  {
+   "group": "5",
+   "n": 1224,
+   "obs": 0.5507,
+   "exp": 0.5046,
+   "resid_pp": 4.6,
+   "se_pp": 1.42
+  }
+ ],
+ "by_surface": [
+  {
+   "group": "Hard",
+   "n": 5847,
+   "obs": 0.5382,
+   "exp": 0.5017,
+   "resid_pp": 3.65,
+   "se_pp": 0.65
+  },
+  {
+   "group": "Clay",
+   "n": 3214,
+   "obs": 0.5177,
+   "exp": 0.5083,
+   "resid_pp": 0.94,
+   "se_pp": 0.88
+  },
+  {
+   "group": "Grass",
+   "n": 960,
+   "obs": 0.526,
+   "exp": 0.5008,
+   "resid_pp": 2.53,
+   "se_pp": 1.61
+  },
+  {
+   "group": "?",
+   "n": 11,
+   "obs": 0.4545,
+   "exp": 0.4922,
+   "resid_pp": -3.77,
+   "se_pp": 15.01
+  },
+  {
+   "group": "Carpet",
+   "n": 4,
+   "obs": 0.5,
+   "exp": 0.457,
+   "resid_pp": 4.3,
+   "se_pp": 25.0
+  }
+ ],
+ "by_level": [
+  {
+   "group": "A",
+   "n": 5996,
+   "obs": 0.532,
+   "exp": 0.5032,
+   "resid_pp": 2.88,
+   "se_pp": 0.64
+  },
+  {
+   "group": "M",
+   "n": 2308,
+   "obs": 0.5208,
+   "exp": 0.5049,
+   "resid_pp": 1.59,
+   "se_pp": 1.04
+  },
+  {
+   "group": "G",
+   "n": 1095,
+   "obs": 0.5553,
+   "exp": 0.5075,
+   "resid_pp": 4.77,
+   "se_pp": 1.5
+  },
+  {
+   "group": "D",
+   "n": 563,
+   "obs": 0.5187,
+   "exp": 0.4948,
+   "resid_pp": 2.39,
+   "se_pp": 2.11
+  },
+  {
+   "group": "F",
+   "n": 59,
+   "obs": 0.4576,
+   "exp": 0.5195,
+   "resid_pp": -6.19,
+   "se_pp": 6.49
+  },
+  {
+   "group": "O",
+   "n": 15,
+   "obs": 0.2667,
+   "exp": 0.5202,
+   "resid_pp": -25.35,
+   "se_pp": 11.42
+  }
+ ],
+ "by_fav": [
+  {
+   "group": "favorito",
+   "n": 5140,
+   "obs": 0.6031,
+   "exp": 0.6388,
+   "resid_pp": -3.57,
+   "se_pp": 0.68
+  },
+  {
+   "group": "no favorito",
+   "n": 4896,
+   "obs": 0.454,
+   "exp": 0.3619,
+   "resid_pp": 9.22,
+   "se_pp": 0.71
+  }
+ ],
+ "by_era": [
+  {
+   "group": "2015-18",
+   "n": 3639,
+   "obs": 0.535,
+   "exp": 0.5054,
+   "resid_pp": 2.96,
+   "se_pp": 0.83
+  },
+  {
+   "group": "2019-22",
+   "n": 3085,
+   "obs": 0.5261,
+   "exp": 0.5011,
+   "resid_pp": 2.5,
+   "se_pp": 0.9
+  },
+  {
+   "group": "2023-26",
+   "n": 3312,
+   "obs": 0.5293,
+   "exp": 0.5042,
+   "resid_pp": 2.5,
+   "se_pp": 0.87
+  }
+ ],
+ "bo5_path": [
+  {
+   "group": "lideró 2-0, le empataron (GPPG)",
+   "n": 415,
+   "obs": 0.5518,
+   "exp": 0.495,
+   "resid_pp": 5.68,
+   "se_pp": 2.44
+  },
+  {
+   "group": "alternando (PGPG)",
+   "n": 364,
+   "obs": 0.5604,
+   "exp": 0.5186,
+   "resid_pp": 4.18,
+   "se_pp": 2.6
+  },
+  {
+   "group": "remontó 0-2 (PPGG)",
+   "n": 445,
+   "obs": 0.5416,
+   "exp": 0.5021,
+   "resid_pp": 3.95,
+   "se_pp": 2.36
+  }
+ ],
+ "players_min50": [
+  {
+   "player": "Alexander Bublik",
+   "n": 68,
+   "obs": 0.6912,
+   "exp": 0.5176,
+   "resid_pp": 17.35,
+   "se_pp": 5.6
+  },
+  {
+   "player": "Yoshihito Nishioka",
+   "n": 57,
+   "obs": 0.614,
+   "exp": 0.4445,
+   "resid_pp": 16.96,
+   "se_pp": 6.45
+  },
+  {
+   "player": "Andy Murray",
+   "n": 62,
+   "obs": 0.6774,
+   "exp": 0.5517,
+   "resid_pp": 12.57,
+   "se_pp": 5.94
+  },
+  {
+   "player": "Guido Pella",
+   "n": 50,
+   "obs": 0.58,
+   "exp": 0.4597,
+   "resid_pp": 12.03,
+   "se_pp": 6.98
+  },
+  {
+   "player": "Jeremy Chardy",
+   "n": 56,
+   "obs": 0.5714,
+   "exp": 0.4579,
+   "resid_pp": 11.36,
+   "se_pp": 6.61
+  },
+  {
+   "player": "Kevin Anderson",
+   "n": 54,
+   "obs": 0.6667,
+   "exp": 0.5553,
+   "resid_pp": 11.14,
+   "se_pp": 6.42
+  },
+  {
+   "player": "Tallon Griekspoor",
+   "n": 51,
+   "obs": 0.5882,
+   "exp": 0.4812,
+   "resid_pp": 10.7,
+   "se_pp": 6.89
+  },
+  {
+   "player": "John Millman",
+   "n": 58,
+   "obs": 0.569,
+   "exp": 0.4694,
+   "resid_pp": 9.95,
+   "se_pp": 6.5
+  },
+  {
+   "player": "Kei Nishikori",
+   "n": 66,
+   "obs": 0.697,
+   "exp": 0.5986,
+   "resid_pp": 9.83,
+   "se_pp": 5.66
+  },
+  {
+   "player": "Fabio Fognini",
+   "n": 78,
+   "obs": 0.641,
+   "exp": 0.5437,
+   "resid_pp": 9.74,
+   "se_pp": 5.43
+  },
+  {
+   "player": "Dominic Thiem",
+   "n": 91,
+   "obs": 0.6703,
+   "exp": 0.5886,
+   "resid_pp": 8.17,
+   "se_pp": 4.93
+  },
+  {
+   "player": "Borna Coric",
+   "n": 72,
+   "obs": 0.5972,
+   "exp": 0.5182,
+   "resid_pp": 7.9,
+   "se_pp": 5.78
+  },
+  {
+   "player": "Miomir Kecmanovic",
+   "n": 54,
+   "obs": 0.537,
+   "exp": 0.4599,
+   "resid_pp": 7.71,
+   "se_pp": 6.79
+  },
+  {
+   "player": "Adrian Mannarino",
+   "n": 107,
+   "obs": 0.5981,
+   "exp": 0.5246,
+   "resid_pp": 7.36,
+   "se_pp": 4.74
+  },
+  {
+   "player": "David Goffin",
+   "n": 95,
+   "obs": 0.6526,
+   "exp": 0.5819,
+   "resid_pp": 7.08,
+   "se_pp": 4.89
+  },
+  {
+   "player": "Jordan Thompson",
+   "n": 65,
+   "obs": 0.5692,
+   "exp": 0.5053,
+   "resid_pp": 6.39,
+   "se_pp": 6.14
+  },
+  {
+   "player": "Marton Fucsovics",
+   "n": 59,
+   "obs": 0.5254,
+   "exp": 0.468,
+   "resid_pp": 5.75,
+   "se_pp": 6.5
+  },
+  {
+   "player": "Cristian Garin",
+   "n": 50,
+   "obs": 0.58,
+   "exp": 0.5278,
+   "resid_pp": 5.22,
+   "se_pp": 6.98
+  },
+  {
+   "player": "Alex De Minaur",
+   "n": 74,
+   "obs": 0.6216,
+   "exp": 0.5749,
+   "resid_pp": 4.68,
+   "se_pp": 5.64
+  },
+  {
+   "player": "Robin Haase",
+   "n": 51,
+   "obs": 0.5098,
+   "exp": 0.4638,
+   "resid_pp": 4.6,
+   "se_pp": 7.0
+  },
+  {
+   "player": "Cameron Norrie",
+   "n": 69,
+   "obs": 0.5797,
+   "exp": 0.5339,
+   "resid_pp": 4.58,
+   "se_pp": 5.94
+  },
+  {
+   "player": "Damir Dzumhur",
+   "n": 59,
+   "obs": 0.5254,
+   "exp": 0.4855,
+   "resid_pp": 3.99,
+   "se_pp": 6.5
+  },
+  {
+   "player": "Richard Gasquet",
+   "n": 62,
+   "obs": 0.5323,
+   "exp": 0.4988,
+   "resid_pp": 3.34,
+   "se_pp": 6.34
+  },
+  {
+   "player": "Tommy Paul",
+   "n": 69,
+   "obs": 0.5797,
+   "exp": 0.5473,
+   "resid_pp": 3.25,
+   "se_pp": 5.94
+  },
+  {
+   "player": "Fernando Verdasco",
+   "n": 70,
+   "obs": 0.5143,
+   "exp": 0.483,
+   "resid_pp": 3.13,
+   "se_pp": 5.97
+  },
+  {
+   "player": "Felix Auger Aliassime",
+   "n": 73,
+   "obs": 0.6301,
+   "exp": 0.6036,
+   "resid_pp": 2.65,
+   "se_pp": 5.65
+  },
+  {
+   "player": "Lorenzo Sonego",
+   "n": 59,
+   "obs": 0.5085,
+   "exp": 0.4927,
+   "resid_pp": 1.58,
+   "se_pp": 6.51
+  },
+  {
+   "player": "Nicolas Jarry",
+   "n": 62,
+   "obs": 0.5,
+   "exp": 0.4874,
+   "resid_pp": 1.26,
+   "se_pp": 6.35
+  },
+  {
+   "player": "Matteo Berrettini",
+   "n": 55,
+   "obs": 0.5636,
+   "exp": 0.5521,
+   "resid_pp": 1.15,
+   "se_pp": 6.69
+  },
+  {
+   "player": "Gael Monfils",
+   "n": 80,
+   "obs": 0.55,
+   "exp": 0.5419,
+   "resid_pp": 0.81,
+   "se_pp": 5.56
+  },
+  {
+   "player": "Jiri Vesely",
+   "n": 50,
+   "obs": 0.5,
+   "exp": 0.4921,
+   "resid_pp": 0.79,
+   "se_pp": 7.07
+  },
+  {
+   "player": "Jan Lennard Struff",
+   "n": 84,
+   "obs": 0.4762,
+   "exp": 0.4696,
+   "resid_pp": 0.66,
+   "se_pp": 5.45
+  },
+  {
+   "player": "Marcos Giron",
+   "n": 64,
+   "obs": 0.4531,
+   "exp": 0.4565,
+   "resid_pp": -0.34,
+   "se_pp": 6.22
+  },
+  {
+   "player": "Gilles Simon",
+   "n": 65,
+   "obs": 0.5385,
+   "exp": 0.5424,
+   "resid_pp": -0.39,
+   "se_pp": 6.18
+  },
+  {
+   "player": "Alexei Popyrin",
+   "n": 53,
+   "obs": 0.4528,
+   "exp": 0.4592,
+   "resid_pp": -0.64,
+   "se_pp": 6.84
+  },
+  {
+   "player": "Nikoloz Basilashvili",
+   "n": 53,
+   "obs": 0.5283,
+   "exp": 0.5367,
+   "resid_pp": -0.84,
+   "se_pp": 6.86
+  },
+  {
+   "player": "Daniil Medvedev",
+   "n": 104,
+   "obs": 0.625,
+   "exp": 0.6338,
+   "resid_pp": -0.88,
+   "se_pp": 4.75
+  },
+  {
+   "player": "Frances Tiafoe",
+   "n": 93,
+   "obs": 0.5054,
+   "exp": 0.5148,
+   "resid_pp": -0.94,
+   "se_pp": 5.18
+  },
+  {
+   "player": "Andrey Rublev",
+   "n": 94,
+   "obs": 0.6064,
+   "exp": 0.6196,
+   "resid_pp": -1.32,
+   "se_pp": 5.04
+  },
+  {
+   "player": "Daniel Evans",
+   "n": 56,
+   "obs": 0.4643,
+   "exp": 0.4781,
+   "resid_pp": -1.38,
+   "se_pp": 6.66
+  },
+  {
+   "player": "Dusan Lajovic",
+   "n": 51,
+   "obs": 0.451,
+   "exp": 0.4649,
+   "resid_pp": -1.39,
+   "se_pp": 6.97
+  },
+  {
+   "player": "Diego Schwartzman",
+   "n": 71,
+   "obs": 0.5493,
+   "exp": 0.5635,
+   "resid_pp": -1.42,
+   "se_pp": 5.9
+  },
+  {
+   "player": "Francisco Cerundolo",
+   "n": 52,
+   "obs": 0.5192,
+   "exp": 0.5387,
+   "resid_pp": -1.95,
+   "se_pp": 6.93
+  },
+  {
+   "player": "Alexander Zverev",
+   "n": 122,
+   "obs": 0.6393,
+   "exp": 0.6598,
+   "resid_pp": -2.04,
+   "se_pp": 4.35
+  },
+  {
+   "player": "Ugo Humbert",
+   "n": 59,
+   "obs": 0.4915,
+   "exp": 0.5127,
+   "resid_pp": -2.12,
+   "se_pp": 6.51
+  },
+  {
+   "player": "Grigor Dimitrov",
+   "n": 105,
+   "obs": 0.5524,
+   "exp": 0.5781,
+   "resid_pp": -2.57,
+   "se_pp": 4.85
+  },
+  {
+   "player": "Stan Wawrinka",
+   "n": 69,
+   "obs": 0.5507,
+   "exp": 0.5774,
+   "resid_pp": -2.66,
+   "se_pp": 5.99
+  },
+  {
+   "player": "Albert Ramos",
+   "n": 93,
+   "obs": 0.5161,
+   "exp": 0.5432,
+   "resid_pp": -2.7,
+   "se_pp": 5.18
+  },
+  {
+   "player": "Holger Rune",
+   "n": 56,
+   "obs": 0.5536,
+   "exp": 0.5814,
+   "resid_pp": -2.79,
+   "se_pp": 6.64
+  },
+  {
+   "player": "Roberto Bautista Agut",
+   "n": 112,
+   "obs": 0.5357,
+   "exp": 0.5648,
+   "resid_pp": -2.91,
+   "se_pp": 4.71
+  },
+  {
+   "player": "Joao Sousa",
+   "n": 73,
+   "obs": 0.4932,
+   "exp": 0.5229,
+   "resid_pp": -2.97,
+   "se_pp": 5.85
+  },
+  {
+   "player": "Taylor Fritz",
+   "n": 97,
+   "obs": 0.5464,
+   "exp": 0.5763,
+   "resid_pp": -2.99,
+   "se_pp": 5.05
+  },
+  {
+   "player": "Pablo Cuevas",
+   "n": 50,
+   "obs": 0.5,
+   "exp": 0.5314,
+   "resid_pp": -3.14,
+   "se_pp": 7.07
+  },
+  {
+   "player": "Feliciano Lopez",
+   "n": 65,
+   "obs": 0.4923,
+   "exp": 0.5251,
+   "resid_pp": -3.28,
+   "se_pp": 6.2
+  },
+  {
+   "player": "Denis Shapovalov",
+   "n": 80,
+   "obs": 0.5125,
+   "exp": 0.5467,
+   "resid_pp": -3.42,
+   "se_pp": 5.59
+  },
+  {
+   "player": "Marin Cilic",
+   "n": 72,
+   "obs": 0.5556,
+   "exp": 0.5922,
+   "resid_pp": -3.67,
+   "se_pp": 5.86
+  },
+  {
+   "player": "Federico Delbonis",
+   "n": 59,
+   "obs": 0.4407,
+   "exp": 0.4796,
+   "resid_pp": -3.89,
+   "se_pp": 6.46
+  },
+  {
+   "player": "Karen Khachanov",
+   "n": 88,
+   "obs": 0.5455,
+   "exp": 0.5912,
+   "resid_pp": -4.58,
+   "se_pp": 5.31
+  },
+  {
+   "player": "Pablo Carreno Busta",
+   "n": 68,
+   "obs": 0.4706,
+   "exp": 0.5212,
+   "resid_pp": -5.07,
+   "se_pp": 6.05
+  },
+  {
+   "player": "Hubert Hurkacz",
+   "n": 71,
+   "obs": 0.5211,
+   "exp": 0.5738,
+   "resid_pp": -5.27,
+   "se_pp": 5.93
+  },
+  {
+   "player": "Casper Ruud",
+   "n": 66,
+   "obs": 0.6061,
+   "exp": 0.6614,
+   "resid_pp": -5.53,
+   "se_pp": 6.01
+  },
+  {
+   "player": "Stefanos Tsitsipas",
+   "n": 94,
+   "obs": 0.5745,
+   "exp": 0.6462,
+   "resid_pp": -7.18,
+   "se_pp": 5.1
+  },
+  {
+   "player": "Benoit Paire",
+   "n": 76,
+   "obs": 0.4474,
+   "exp": 0.5263,
+   "resid_pp": -7.89,
+   "se_pp": 5.7
+  },
+  {
+   "player": "Jaume Munar",
+   "n": 57,
+   "obs": 0.3333,
+   "exp": 0.4329,
+   "resid_pp": -9.96,
+   "se_pp": 6.24
+  },
+  {
+   "player": "Novak Djokovic",
+   "n": 75,
+   "obs": 0.6667,
+   "exp": 0.7708,
+   "resid_pp": -10.42,
+   "se_pp": 5.44
+  },
+  {
+   "player": "John Isner",
+   "n": 71,
+   "obs": 0.4648,
+   "exp": 0.6206,
+   "resid_pp": -15.58,
+   "se_pp": 5.92
+  }
+ ]
+}

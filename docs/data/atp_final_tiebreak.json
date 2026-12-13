@@ -1,0 +1,995 @@
+{
+ "meta": {
+  "source": "Jeff Sackmann / Tennis Abstract ATP, CC BY-NC-SA 4.0",
+  "cutoff": "2026-05-25",
+  "eval_from": 2016,
+  "matches_eval": 28076,
+  "deciding_sets": 9306,
+  "retired_excluded": 777,
+  "super_tiebreak_bracket_matches": 68,
+  "super_tiebreak_levels": {
+   "A": 28,
+   "D": 40
+  },
+  "limit_label": "Super tiebreak [10-x] solo en Laver/Davis (68 partidos, excluidos y contados); residuo condicionado a llegar al set decisivo (selección declarada: comparar entre tipos de final, no contra cero); sin secuencia de puntos; Elo general; agregados, corte 2026-05-25.",
+  "method": "Elo secuencial K=32 (2015 burn-in); set decisivo por best_of; final tiebreak 7-6 vs normal vs ventaja; favorito vs esperado Elo por nivel/formato/superficie/era."
+ },
+ "by_kind": [
+  {
+   "group": "Tiebreak final",
+   "n": 1628,
+   "fav_win_pct": 0.5252,
+   "expected_pct": 0.6523,
+   "resid_per100": -12.71,
+   "gap_mean": 118.0,
+   "share_deciding": 0.1749
+  },
+  {
+   "group": "Normal",
+   "n": 7615,
+   "fav_win_pct": 0.5852,
+   "expected_pct": 0.6524,
+   "resid_per100": -6.72,
+   "gap_mean": 119.4,
+   "share_deciding": 0.8183
+  },
+  {
+   "group": "Ventaja (>7 juegos)",
+   "n": 63,
+   "fav_win_pct": 0.5714,
+   "expected_pct": 0.638,
+   "resid_per100": -6.65,
+   "gap_mean": 106.7,
+   "share_deciding": 0.0068
+  }
+ ],
+ "by_level": [
+  {
+   "group": "Grand Slam · tiebreak final",
+   "n": 118,
+   "fav_win_pct": 0.4915,
+   "expected_pct": 0.6629,
+   "resid_per100": -17.14,
+   "gap_mean": 127.9
+  },
+  {
+   "group": "Grand Slam · normal",
+   "n": 826,
+   "fav_win_pct": 0.6077,
+   "expected_pct": 0.6767,
+   "resid_per100": -6.89,
+   "gap_mean": 141.1
+  },
+  {
+   "group": "Masters 1000 · tiebreak final",
+   "n": 385,
+   "fav_win_pct": 0.5403,
+   "expected_pct": 0.6689,
+   "resid_per100": -12.87,
+   "gap_mean": 131.9
+  },
+  {
+   "group": "Masters 1000 · normal",
+   "n": 1724,
+   "fav_win_pct": 0.5812,
+   "expected_pct": 0.674,
+   "resid_per100": -9.28,
+   "gap_mean": 139.9
+  },
+  {
+   "group": "Resto tour (A) · tiebreak final",
+   "n": 993,
+   "fav_win_pct": 0.5227,
+   "expected_pct": 0.6488,
+   "resid_per100": -12.62,
+   "gap_mean": 115.0
+  },
+  {
+   "group": "Resto tour (A) · normal",
+   "n": 4463,
+   "fav_win_pct": 0.5817,
+   "expected_pct": 0.6454,
+   "resid_per100": -6.37,
+   "gap_mean": 112.3
+  },
+  {
+   "group": "Davis Cup · tiebreak final",
+   "n": 115,
+   "fav_win_pct": 0.5565,
+   "expected_pct": 0.6154,
+   "resid_per100": -5.89,
+   "gap_mean": 88.4
+  },
+  {
+   "group": "Davis Cup · normal",
+   "n": 532,
+   "fav_win_pct": 0.5996,
+   "expected_pct": 0.6032,
+   "resid_per100": -0.36,
+   "gap_mean": 77.9
+  }
+ ],
+ "by_format": [
+  {
+   "group": "Bo3 · tiebreak final",
+   "n": 1498,
+   "fav_win_pct": 0.5274,
+   "expected_pct": 0.6516,
+   "resid_per100": -12.43,
+   "gap_mean": 117.4
+  },
+  {
+   "group": "Bo3 · normal",
+   "n": 6701,
+   "fav_win_pct": 0.5842,
+   "expected_pct": 0.6499,
+   "resid_per100": -6.56,
+   "gap_mean": 117.1
+  },
+  {
+   "group": "Bo5 · tiebreak final",
+   "n": 130,
+   "fav_win_pct": 0.5,
+   "expected_pct": 0.6601,
+   "resid_per100": -16.01,
+   "gap_mean": 125.6
+  },
+  {
+   "group": "Bo5 · normal",
+   "n": 914,
+   "fav_win_pct": 0.5919,
+   "expected_pct": 0.6711,
+   "resid_per100": -7.92,
+   "gap_mean": 136.3
+  },
+  {
+   "group": "Bo5 · ventaja (>7 juegos)",
+   "n": 56,
+   "fav_win_pct": 0.5179,
+   "expected_pct": 0.6522,
+   "resid_per100": -13.44,
+   "gap_mean": 118.0
+  }
+ ],
+ "by_surface": [
+  {
+   "group": "Hard · tiebreak final",
+   "n": 1029,
+   "fav_win_pct": 0.5364,
+   "expected_pct": 0.6554,
+   "resid_per100": -11.9,
+   "gap_mean": 120.9
+  },
+  {
+   "group": "Hard · normal",
+   "n": 4387,
+   "fav_win_pct": 0.5929,
+   "expected_pct": 0.654,
+   "resid_per100": -6.11,
+   "gap_mean": 120.6
+  },
+  {
+   "group": "Clay · tiebreak final",
+   "n": 444,
+   "fav_win_pct": 0.5,
+   "expected_pct": 0.6449,
+   "resid_per100": -14.49,
+   "gap_mean": 111.1
+  },
+  {
+   "group": "Clay · normal",
+   "n": 2519,
+   "fav_win_pct": 0.5776,
+   "expected_pct": 0.6493,
+   "resid_per100": -7.17,
+   "gap_mean": 116.9
+  },
+  {
+   "group": "Grass · tiebreak final",
+   "n": 153,
+   "fav_win_pct": 0.5229,
+   "expected_pct": 0.6546,
+   "resid_per100": -13.17,
+   "gap_mean": 120.4
+  },
+  {
+   "group": "Grass · normal",
+   "n": 688,
+   "fav_win_pct": 0.5683,
+   "expected_pct": 0.6564,
+   "resid_per100": -8.81,
+   "gap_mean": 123.1
+  }
+ ],
+ "by_era": [
+  {
+   "group": "2016–2019",
+   "n": 634,
+   "fav_win_pct": 0.5095,
+   "expected_pct": 0.6483,
+   "resid_per100": -13.89,
+   "gap_mean": 114.5,
+   "deciding_n": 3698,
+   "tb_share_deciding": 0.1714
+  },
+  {
+   "group": "2020–2022",
+   "n": 372,
+   "fav_win_pct": 0.5457,
+   "expected_pct": 0.6507,
+   "resid_per100": -10.5,
+   "gap_mean": 117.5,
+   "deciding_n": 2262,
+   "tb_share_deciding": 0.1645
+  },
+  {
+   "group": "2023–2026",
+   "n": 622,
+   "fav_win_pct": 0.5289,
+   "expected_pct": 0.6574,
+   "resid_per100": -12.84,
+   "gap_mean": 121.9,
+   "deciding_n": 3346,
+   "tb_share_deciding": 0.1859
+  }
+ ],
+ "slam_era": [
+  {
+   "group": "Slam TB final 2016–2022",
+   "n": 55,
+   "fav_win_pct": 0.5091,
+   "expected_pct": 0.6724,
+   "resid_per100": -16.33,
+   "gap_mean": 135.4,
+   "loser_pts_mean": 5.31,
+   "extended_share": 0.2
+  },
+  {
+   "group": "Slam TB final 2023–2026",
+   "n": 63,
+   "fav_win_pct": 0.4762,
+   "expected_pct": 0.6546,
+   "resid_per100": -17.84,
+   "gap_mean": 121.3,
+   "loser_pts_mean": 6.52,
+   "extended_share": 0.3651
+  }
+ ],
+ "margin": [
+  {
+   "group": "Perdedor 0–2 pts",
+   "n": 272,
+   "fav_win_pct": 0.5551,
+   "expected_pct": 0.6546,
+   "resid_per100": -9.94,
+   "gap_mean": 121.0
+  },
+  {
+   "group": "Perdedor 3–4",
+   "n": 593,
+   "fav_win_pct": 0.5059,
+   "expected_pct": 0.6495,
+   "resid_per100": -14.36,
+   "gap_mean": 115.7
+  },
+  {
+   "group": "Perdedor 5",
+   "n": 364,
+   "fav_win_pct": 0.5412,
+   "expected_pct": 0.6563,
+   "resid_per100": -11.51,
+   "gap_mean": 120.6
+  },
+  {
+   "group": "Perdedor 6",
+   "n": 162,
+   "fav_win_pct": 0.5185,
+   "expected_pct": 0.648,
+   "resid_per100": -12.95,
+   "gap_mean": 112.9
+  },
+  {
+   "group": "Perdedor 7+ (extendido)",
+   "n": 237,
+   "fav_win_pct": 0.519,
+   "expected_pct": 0.6536,
+   "resid_per100": -13.46,
+   "gap_mean": 120.2
+  }
+ ],
+ "players": [
+  {
+   "player": "Zhizhen Zhang",
+   "n": 16,
+   "won": 10,
+   "win_pct": 0.625,
+   "expected_pct": 0.3744,
+   "resid_per100": 25.06,
+   "resid_shrunk": 11.14
+  },
+  {
+   "player": "Jiri Vesely",
+   "n": 17,
+   "won": 11,
+   "win_pct": 0.6471,
+   "expected_pct": 0.4146,
+   "resid_per100": 23.24,
+   "resid_shrunk": 10.68
+  },
+  {
+   "player": "Yoshihito Nishioka",
+   "n": 17,
+   "won": 12,
+   "win_pct": 0.7059,
+   "expected_pct": 0.4831,
+   "resid_per100": 22.28,
+   "resid_shrunk": 10.24
+  },
+  {
+   "player": "Aleksandar Vukic",
+   "n": 15,
+   "won": 9,
+   "win_pct": 0.6,
+   "expected_pct": 0.3755,
+   "resid_per100": 22.45,
+   "resid_shrunk": 9.62
+  },
+  {
+   "player": "Tallon Griekspoor",
+   "n": 21,
+   "won": 13,
+   "win_pct": 0.619,
+   "expected_pct": 0.4405,
+   "resid_per100": 17.86,
+   "resid_shrunk": 9.15
+  },
+  {
+   "player": "Thanasi Kokkinakis",
+   "n": 19,
+   "won": 11,
+   "win_pct": 0.5789,
+   "expected_pct": 0.4036,
+   "resid_per100": 17.53,
+   "resid_shrunk": 8.54
+  },
+  {
+   "player": "Borna Coric",
+   "n": 25,
+   "won": 17,
+   "win_pct": 0.68,
+   "expected_pct": 0.5379,
+   "resid_per100": 14.21,
+   "resid_shrunk": 7.9
+  },
+  {
+   "player": "Flavio Cobolli",
+   "n": 15,
+   "won": 10,
+   "win_pct": 0.6667,
+   "expected_pct": 0.5133,
+   "resid_per100": 15.34,
+   "resid_shrunk": 6.57
+  },
+  {
+   "player": "Jordan Thompson",
+   "n": 19,
+   "won": 11,
+   "win_pct": 0.5789,
+   "expected_pct": 0.45,
+   "resid_per100": 12.89,
+   "resid_shrunk": 6.28
+  },
+  {
+   "player": "Adrian Mannarino",
+   "n": 17,
+   "won": 10,
+   "win_pct": 0.5882,
+   "expected_pct": 0.4649,
+   "resid_per100": 12.34,
+   "resid_shrunk": 5.67
+  },
+  {
+   "player": "Nick Kyrgios",
+   "n": 16,
+   "won": 11,
+   "win_pct": 0.6875,
+   "expected_pct": 0.5699,
+   "resid_per100": 11.76,
+   "resid_shrunk": 5.23
+  },
+  {
+   "player": "Nicolas Jarry",
+   "n": 25,
+   "won": 14,
+   "win_pct": 0.56,
+   "expected_pct": 0.4666,
+   "resid_per100": 9.34,
+   "resid_shrunk": 5.19
+  },
+  {
+   "player": "Jeremy Chardy",
+   "n": 18,
+   "won": 12,
+   "win_pct": 0.6667,
+   "expected_pct": 0.5752,
+   "resid_per100": 9.15,
+   "resid_shrunk": 4.33
+  },
+  {
+   "player": "Lorenzo Sonego",
+   "n": 19,
+   "won": 11,
+   "win_pct": 0.5789,
+   "expected_pct": 0.4959,
+   "resid_per100": 8.3,
+   "resid_shrunk": 4.05
+  },
+  {
+   "player": "Fabio Fognini",
+   "n": 21,
+   "won": 14,
+   "win_pct": 0.6667,
+   "expected_pct": 0.5911,
+   "resid_per100": 7.55,
+   "resid_shrunk": 3.87
+  },
+  {
+   "player": "Cristian Garin",
+   "n": 15,
+   "won": 9,
+   "win_pct": 0.6,
+   "expected_pct": 0.5109,
+   "resid_per100": 8.91,
+   "resid_shrunk": 3.82
+  },
+  {
+   "player": "Frances Tiafoe",
+   "n": 34,
+   "won": 18,
+   "win_pct": 0.5294,
+   "expected_pct": 0.4786,
+   "resid_per100": 5.09,
+   "resid_shrunk": 3.2
+  },
+  {
+   "player": "Guido Pella",
+   "n": 22,
+   "won": 12,
+   "win_pct": 0.5455,
+   "expected_pct": 0.4878,
+   "resid_per100": 5.76,
+   "resid_shrunk": 3.02
+  },
+  {
+   "player": "Laslo Djere",
+   "n": 22,
+   "won": 12,
+   "win_pct": 0.5455,
+   "expected_pct": 0.4919,
+   "resid_per100": 5.36,
+   "resid_shrunk": 2.81
+  },
+  {
+   "player": "John Millman",
+   "n": 19,
+   "won": 10,
+   "win_pct": 0.5263,
+   "expected_pct": 0.4721,
+   "resid_per100": 5.42,
+   "resid_shrunk": 2.64
+  },
+  {
+   "player": "Dusan Lajovic",
+   "n": 15,
+   "won": 7,
+   "win_pct": 0.4667,
+   "expected_pct": 0.4098,
+   "resid_per100": 5.69,
+   "resid_shrunk": 2.44
+  },
+  {
+   "player": "Casper Ruud",
+   "n": 22,
+   "won": 16,
+   "win_pct": 0.7273,
+   "expected_pct": 0.6883,
+   "resid_per100": 3.9,
+   "resid_shrunk": 2.04
+  },
+  {
+   "player": "Pablo Cuevas",
+   "n": 19,
+   "won": 10,
+   "win_pct": 0.5263,
+   "expected_pct": 0.4933,
+   "resid_per100": 3.3,
+   "resid_shrunk": 1.61
+  },
+  {
+   "player": "Jan Lennard Struff",
+   "n": 41,
+   "won": 19,
+   "win_pct": 0.4634,
+   "expected_pct": 0.4431,
+   "resid_per100": 2.03,
+   "resid_shrunk": 1.37
+  },
+  {
+   "player": "Roberto Carballes Baena",
+   "n": 16,
+   "won": 8,
+   "win_pct": 0.5,
+   "expected_pct": 0.4782,
+   "resid_per100": 2.18,
+   "resid_shrunk": 0.97
+  },
+  {
+   "player": "Ben Shelton",
+   "n": 21,
+   "won": 13,
+   "win_pct": 0.619,
+   "expected_pct": 0.607,
+   "resid_per100": 1.21,
+   "resid_shrunk": 0.62
+  },
+  {
+   "player": "Daniel Evans",
+   "n": 17,
+   "won": 8,
+   "win_pct": 0.4706,
+   "expected_pct": 0.4632,
+   "resid_per100": 0.74,
+   "resid_shrunk": 0.34
+  },
+  {
+   "player": "Alexander Bublik",
+   "n": 21,
+   "won": 10,
+   "win_pct": 0.4762,
+   "expected_pct": 0.4722,
+   "resid_per100": 0.4,
+   "resid_shrunk": 0.21
+  },
+  {
+   "player": "Miomir Kecmanovic",
+   "n": 30,
+   "won": 13,
+   "win_pct": 0.4333,
+   "expected_pct": 0.4336,
+   "resid_per100": -0.02,
+   "resid_shrunk": -0.01
+  },
+  {
+   "player": "Tommy Paul",
+   "n": 21,
+   "won": 12,
+   "win_pct": 0.5714,
+   "expected_pct": 0.5814,
+   "resid_per100": -1.0,
+   "resid_shrunk": -0.51
+  },
+  {
+   "player": "Sebastian Korda",
+   "n": 16,
+   "won": 9,
+   "win_pct": 0.5625,
+   "expected_pct": 0.5742,
+   "resid_per100": -1.17,
+   "resid_shrunk": -0.52
+  },
+  {
+   "player": "Feliciano Lopez",
+   "n": 18,
+   "won": 9,
+   "win_pct": 0.5,
+   "expected_pct": 0.5163,
+   "resid_per100": -1.63,
+   "resid_shrunk": -0.77
+  },
+  {
+   "player": "Brandon Nakashima",
+   "n": 18,
+   "won": 9,
+   "win_pct": 0.5,
+   "expected_pct": 0.5222,
+   "resid_per100": -2.22,
+   "resid_shrunk": -1.05
+  },
+  {
+   "player": "Kevin Anderson",
+   "n": 23,
+   "won": 14,
+   "win_pct": 0.6087,
+   "expected_pct": 0.6289,
+   "resid_per100": -2.02,
+   "resid_shrunk": -1.08
+  },
+  {
+   "player": "Kei Nishikori",
+   "n": 15,
+   "won": 10,
+   "win_pct": 0.6667,
+   "expected_pct": 0.6939,
+   "resid_per100": -2.72,
+   "resid_shrunk": -1.17
+  },
+  {
+   "player": "Andrey Rublev",
+   "n": 27,
+   "won": 17,
+   "win_pct": 0.6296,
+   "expected_pct": 0.6508,
+   "resid_per100": -2.11,
+   "resid_shrunk": -1.21
+  },
+  {
+   "player": "Taylor Fritz",
+   "n": 35,
+   "won": 21,
+   "win_pct": 0.6,
+   "expected_pct": 0.6195,
+   "resid_per100": -1.95,
+   "resid_shrunk": -1.24
+  },
+  {
+   "player": "Stan Wawrinka",
+   "n": 25,
+   "won": 15,
+   "win_pct": 0.6,
+   "expected_pct": 0.6225,
+   "resid_per100": -2.25,
+   "resid_shrunk": -1.25
+  },
+  {
+   "player": "Andy Murray",
+   "n": 16,
+   "won": 10,
+   "win_pct": 0.625,
+   "expected_pct": 0.6557,
+   "resid_per100": -3.07,
+   "resid_shrunk": -1.36
+  },
+  {
+   "player": "Steve Johnson",
+   "n": 18,
+   "won": 8,
+   "win_pct": 0.4444,
+   "expected_pct": 0.4761,
+   "resid_per100": -3.16,
+   "resid_shrunk": -1.5
+  },
+  {
+   "player": "Denis Shapovalov",
+   "n": 27,
+   "won": 12,
+   "win_pct": 0.4444,
+   "expected_pct": 0.4722,
+   "resid_per100": -2.78,
+   "resid_shrunk": -1.59
+  },
+  {
+   "player": "Albert Ramos",
+   "n": 20,
+   "won": 9,
+   "win_pct": 0.45,
+   "expected_pct": 0.4956,
+   "resid_per100": -4.56,
+   "resid_shrunk": -2.28
+  },
+  {
+   "player": "Dominic Thiem",
+   "n": 32,
+   "won": 16,
+   "win_pct": 0.5,
+   "expected_pct": 0.5439,
+   "resid_per100": -4.39,
+   "resid_shrunk": -2.7
+  },
+  {
+   "player": "Novak Djokovic",
+   "n": 16,
+   "won": 11,
+   "win_pct": 0.6875,
+   "expected_pct": 0.7509,
+   "resid_per100": -6.34,
+   "resid_shrunk": -2.82
+  },
+  {
+   "player": "Aljaz Bedene",
+   "n": 15,
+   "won": 6,
+   "win_pct": 0.4,
+   "expected_pct": 0.4722,
+   "resid_per100": -7.22,
+   "resid_shrunk": -3.09
+  },
+  {
+   "player": "Grigor Dimitrov",
+   "n": 36,
+   "won": 19,
+   "win_pct": 0.5278,
+   "expected_pct": 0.5767,
+   "resid_per100": -4.89,
+   "resid_shrunk": -3.14
+  },
+  {
+   "player": "Reilly Opelka",
+   "n": 27,
+   "won": 12,
+   "win_pct": 0.4444,
+   "expected_pct": 0.4997,
+   "resid_per100": -5.53,
+   "resid_shrunk": -3.17
+  },
+  {
+   "player": "Thiago Monteiro",
+   "n": 21,
+   "won": 8,
+   "win_pct": 0.381,
+   "expected_pct": 0.45,
+   "resid_per100": -6.91,
+   "resid_shrunk": -3.54
+  },
+  {
+   "player": "Francisco Cerundolo",
+   "n": 16,
+   "won": 7,
+   "win_pct": 0.4375,
+   "expected_pct": 0.5194,
+   "resid_per100": -8.19,
+   "resid_shrunk": -3.64
+  },
+  {
+   "player": "Gilles Simon",
+   "n": 18,
+   "won": 9,
+   "win_pct": 0.5,
+   "expected_pct": 0.5801,
+   "resid_per100": -8.01,
+   "resid_shrunk": -3.79
+  },
+  {
+   "player": "Hubert Hurkacz",
+   "n": 41,
+   "won": 20,
+   "win_pct": 0.4878,
+   "expected_pct": 0.5454,
+   "resid_per100": -5.76,
+   "resid_shrunk": -3.87
+  },
+  {
+   "player": "Ugo Humbert",
+   "n": 30,
+   "won": 13,
+   "win_pct": 0.4333,
+   "expected_pct": 0.5002,
+   "resid_per100": -6.69,
+   "resid_shrunk": -4.01
+  },
+  {
+   "player": "Pablo Carreno Busta",
+   "n": 33,
+   "won": 17,
+   "win_pct": 0.5152,
+   "expected_pct": 0.5799,
+   "resid_per100": -6.47,
+   "resid_shrunk": -4.03
+  },
+  {
+   "player": "Ivo Karlovic",
+   "n": 21,
+   "won": 8,
+   "win_pct": 0.381,
+   "expected_pct": 0.4636,
+   "resid_per100": -8.26,
+   "resid_shrunk": -4.23
+  },
+  {
+   "player": "Benoit Paire",
+   "n": 22,
+   "won": 8,
+   "win_pct": 0.3636,
+   "expected_pct": 0.4448,
+   "resid_per100": -8.12,
+   "resid_shrunk": -4.25
+  },
+  {
+   "player": "Stefanos Tsitsipas",
+   "n": 37,
+   "won": 21,
+   "win_pct": 0.5676,
+   "expected_pct": 0.6375,
+   "resid_per100": -7.0,
+   "resid_shrunk": -4.54
+  },
+  {
+   "player": "Milos Raonic",
+   "n": 15,
+   "won": 8,
+   "win_pct": 0.5333,
+   "expected_pct": 0.6455,
+   "resid_per100": -11.22,
+   "resid_shrunk": -4.81
+  },
+  {
+   "player": "Alexei Popyrin",
+   "n": 20,
+   "won": 7,
+   "win_pct": 0.35,
+   "expected_pct": 0.4498,
+   "resid_per100": -9.98,
+   "resid_shrunk": -4.99
+  },
+  {
+   "player": "Jaume Munar",
+   "n": 16,
+   "won": 4,
+   "win_pct": 0.25,
+   "expected_pct": 0.3635,
+   "resid_per100": -11.35,
+   "resid_shrunk": -5.05
+  },
+  {
+   "player": "Jannik Sinner",
+   "n": 15,
+   "won": 7,
+   "win_pct": 0.4667,
+   "expected_pct": 0.5853,
+   "resid_per100": -11.86,
+   "resid_shrunk": -5.08
+  },
+  {
+   "player": "Alexander Zverev",
+   "n": 40,
+   "won": 24,
+   "win_pct": 0.6,
+   "expected_pct": 0.6885,
+   "resid_per100": -8.85,
+   "resid_shrunk": -5.9
+  },
+  {
+   "player": "Karen Khachanov",
+   "n": 32,
+   "won": 16,
+   "win_pct": 0.5,
+   "expected_pct": 0.606,
+   "resid_per100": -10.6,
+   "resid_shrunk": -6.52
+  },
+  {
+   "player": "Alejandro Davidovich Fokina",
+   "n": 18,
+   "won": 5,
+   "win_pct": 0.2778,
+   "expected_pct": 0.4178,
+   "resid_per100": -14.01,
+   "resid_shrunk": -6.63
+  },
+  {
+   "player": "Marin Cilic",
+   "n": 24,
+   "won": 12,
+   "win_pct": 0.5,
+   "expected_pct": 0.6374,
+   "resid_per100": -13.74,
+   "resid_shrunk": -7.49
+  },
+  {
+   "player": "David Goffin",
+   "n": 20,
+   "won": 9,
+   "win_pct": 0.45,
+   "expected_pct": 0.6011,
+   "resid_per100": -15.11,
+   "resid_shrunk": -7.55
+  },
+  {
+   "player": "Felix Auger Aliassime",
+   "n": 27,
+   "won": 15,
+   "win_pct": 0.5556,
+   "expected_pct": 0.6879,
+   "resid_per100": -13.24,
+   "resid_shrunk": -7.6
+  },
+  {
+   "player": "Richard Gasquet",
+   "n": 16,
+   "won": 5,
+   "win_pct": 0.3125,
+   "expected_pct": 0.4905,
+   "resid_per100": -17.8,
+   "resid_shrunk": -7.91
+  },
+  {
+   "player": "Daniil Medvedev",
+   "n": 27,
+   "won": 12,
+   "win_pct": 0.4444,
+   "expected_pct": 0.5979,
+   "resid_per100": -15.35,
+   "resid_shrunk": -8.82
+  },
+  {
+   "player": "Marcos Giron",
+   "n": 22,
+   "won": 6,
+   "win_pct": 0.2727,
+   "expected_pct": 0.4475,
+   "resid_per100": -17.48,
+   "resid_shrunk": -9.16
+  },
+  {
+   "player": "Marton Fucsovics",
+   "n": 18,
+   "won": 6,
+   "win_pct": 0.3333,
+   "expected_pct": 0.5378,
+   "resid_per100": -20.44,
+   "resid_shrunk": -9.68
+  },
+  {
+   "player": "Cameron Norrie",
+   "n": 21,
+   "won": 8,
+   "win_pct": 0.381,
+   "expected_pct": 0.5798,
+   "resid_per100": -19.89,
+   "resid_shrunk": -10.19
+  },
+  {
+   "player": "Roberto Bautista Agut",
+   "n": 30,
+   "won": 12,
+   "win_pct": 0.4,
+   "expected_pct": 0.5785,
+   "resid_per100": -17.85,
+   "resid_shrunk": -10.71
+  },
+  {
+   "player": "John Isner",
+   "n": 56,
+   "won": 27,
+   "win_pct": 0.4821,
+   "expected_pct": 0.6282,
+   "resid_per100": -14.6,
+   "resid_shrunk": -10.76
+  },
+  {
+   "player": "Holger Rune",
+   "n": 19,
+   "won": 8,
+   "win_pct": 0.4211,
+   "expected_pct": 0.6492,
+   "resid_per100": -22.82,
+   "resid_shrunk": -11.12
+  },
+  {
+   "player": "Sam Querrey",
+   "n": 21,
+   "won": 6,
+   "win_pct": 0.2857,
+   "expected_pct": 0.5508,
+   "resid_per100": -26.51,
+   "resid_shrunk": -13.58
+  },
+  {
+   "player": "Alex De Minaur",
+   "n": 26,
+   "won": 10,
+   "win_pct": 0.3846,
+   "expected_pct": 0.6403,
+   "resid_per100": -25.56,
+   "resid_shrunk": -14.45
+  },
+  {
+   "player": "Gael Monfils",
+   "n": 25,
+   "won": 7,
+   "win_pct": 0.28,
+   "expected_pct": 0.554,
+   "resid_per100": -27.4,
+   "resid_shrunk": -15.22
+  }
+ ]
+}

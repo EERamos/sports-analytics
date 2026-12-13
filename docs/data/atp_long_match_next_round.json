@@ -1,0 +1,410 @@
+{
+ "meta": {
+  "source": "Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, corte 2026-05-25, agregados",
+  "matches_seen": 32065,
+  "pace_matches": 27919,
+  "next_round_rows": 23297,
+  "excluded": {
+   "no_completado": 1078,
+   "sin_minutes": 2990,
+   "score": 78
+  },
+  "pace_overall": {
+   "n": 27919,
+   "minutes_median": 107.0,
+   "minutes_mean": 114.7,
+   "games_mean": 26.0,
+   "min_per_game": 4.42,
+   "min_per_set": 43.6,
+   "sec_per_point": 42.5,
+   "over150_pct": 0.1764
+  },
+  "next_overall": {
+   "n": 23297,
+   "win_pct": 0.4813,
+   "expected_pct": 0.4738,
+   "residual_pp": 0.75,
+   "prev_minutes_mean": 115.1,
+   "prev_games_mean": 26.0
+  },
+  "long_prev": {
+   "n": 1706,
+   "win_pct": 0.4209,
+   "expected_pct": 0.4551,
+   "residual_pp": -3.42,
+   "prev_minutes_mean": 212.5,
+   "prev_games_mean": 44.9
+  },
+  "short_prev": {
+   "n": 14051,
+   "win_pct": 0.5,
+   "expected_pct": 0.4808,
+   "residual_pp": 1.92,
+   "prev_minutes_mean": 88.2,
+   "prev_games_mean": 20.9
+  },
+  "limit_label": "tourney_date es solo el inicio del torneo: días de descanso entre rondas NO observables, no se afirman; el orden es por match_num dentro del torneo. Ganar un partido largo selecciona calidad/forma que el Elo captura solo en parte (residuo, no causal). Minutos por punto ya es la pieza 97, duración la 141, carga acumulada la 61. CC BY-NC-SA, corte 2026-05-25.",
+  "method": "Ritmo: minutos/juego, minutos/set y segundos/punto por superficie/nivel en completados con minutes. Siguiente ronda: ganador KO cuyo siguiente partido del mismo torneo se juega; residuo ganó menos prob. Elo (K=32, 2015 burn-in) por minutos/juegos/sets previos y diferencial contra el rival."
+ },
+ "by_surface": [
+  {
+   "group": "Hard",
+   "n": 16440,
+   "minutes_median": 105.0,
+   "minutes_mean": 113.4,
+   "games_mean": 25.8,
+   "min_per_game": 4.39,
+   "min_per_set": 43.4,
+   "sec_per_point": 42.2,
+   "over150_pct": 0.1708
+  },
+  {
+   "group": "Clay",
+   "n": 8657,
+   "minutes_median": 108.0,
+   "minutes_mean": 115.0,
+   "games_mean": 25.0,
+   "min_per_game": 4.59,
+   "min_per_set": 44.8,
+   "sec_per_point": 44.3,
+   "over150_pct": 0.1717
+  },
+  {
+   "group": "Grass",
+   "n": 2805,
+   "minutes_median": 113.0,
+   "minutes_mean": 120.9,
+   "games_mean": 29.6,
+   "min_per_game": 4.09,
+   "min_per_set": 41.5,
+   "sec_per_point": 39.6,
+   "over150_pct": 0.2235
+  }
+ ],
+ "by_level": [
+  {
+   "group": "G",
+   "n": 4884,
+   "minutes_median": 151.0,
+   "minutes_mean": 159.4,
+   "games_mean": 36.7,
+   "min_per_game": 4.35,
+   "min_per_set": 42.8,
+   "sec_per_point": 42.7,
+   "over150_pct": 0.5061
+  },
+  {
+   "group": "M",
+   "n": 6166,
+   "minutes_median": 100.0,
+   "minutes_mean": 106.0,
+   "games_mean": 23.4,
+   "min_per_game": 4.52,
+   "min_per_set": 44.9,
+   "sec_per_point": 43.2,
+   "over150_pct": 0.1124
+  },
+  {
+   "group": "A",
+   "n": 15435,
+   "minutes_median": 98.0,
+   "minutes_mean": 104.0,
+   "games_mean": 23.5,
+   "min_per_game": 4.42,
+   "min_per_set": 43.9,
+   "sec_per_point": 42.3,
+   "over150_pct": 0.0965
+  },
+  {
+   "group": "F",
+   "n": 214,
+   "minutes_median": 95.0,
+   "minutes_mean": 100.3,
+   "games_mean": 23.6,
+   "min_per_game": 4.25,
+   "min_per_set": 33.5,
+   "sec_per_point": 42.2,
+   "over150_pct": 0.0748
+  },
+  {
+   "group": "D",
+   "n": 1220,
+   "minutes_median": 107.0,
+   "minutes_mean": 116.4,
+   "games_mean": 26.8,
+   "min_per_game": 4.35,
+   "min_per_set": 42.0,
+   "sec_per_point": 41.4,
+   "over150_pct": 0.2082
+  }
+ ],
+ "by_surface_level": [
+  {
+   "group": "Hard · G",
+   "n": 2664,
+   "minutes_median": 155.5,
+   "minutes_mean": 162.1,
+   "games_mean": 36.7,
+   "min_per_game": 4.41,
+   "min_per_set": 43.3,
+   "sec_per_point": 42.3,
+   "over150_pct": 0.5319
+  },
+  {
+   "group": "Hard · M",
+   "n": 4067,
+   "minutes_median": 99.0,
+   "minutes_mean": 105.1,
+   "games_mean": 23.6,
+   "min_per_game": 4.46,
+   "min_per_set": 44.6,
+   "sec_per_point": 42.8,
+   "over150_pct": 0.1072
+  },
+  {
+   "group": "Hard · A",
+   "n": 8683,
+   "minutes_median": 96.0,
+   "minutes_mean": 102.6,
+   "games_mean": 23.5,
+   "min_per_game": 4.36,
+   "min_per_set": 43.5,
+   "sec_per_point": 42.0,
+   "over150_pct": 0.089
+  },
+  {
+   "group": "Clay · G",
+   "n": 1114,
+   "minutes_median": 148.0,
+   "minutes_mean": 159.3,
+   "games_mean": 35.6,
+   "min_per_game": 4.48,
+   "min_per_set": 43.2,
+   "sec_per_point": 47.7,
+   "over150_pct": 0.4847
+  },
+  {
+   "group": "Clay · M",
+   "n": 2099,
+   "minutes_median": 102.0,
+   "minutes_mean": 107.8,
+   "games_mean": 23.2,
+   "min_per_game": 4.65,
+   "min_per_set": 45.6,
+   "sec_per_point": 44.0,
+   "over150_pct": 0.1224
+  },
+  {
+   "group": "Clay · A",
+   "n": 5090,
+   "minutes_median": 102.0,
+   "minutes_mean": 107.7,
+   "games_mean": 23.3,
+   "min_per_game": 4.62,
+   "min_per_set": 45.2,
+   "sec_per_point": 43.5,
+   "over150_pct": 0.1194
+  },
+  {
+   "group": "Grass · G",
+   "n": 1106,
+   "minutes_median": 146.0,
+   "minutes_mean": 152.9,
+   "games_mean": 37.6,
+   "min_per_game": 4.07,
+   "min_per_set": 40.9,
+   "sec_per_point": 39.5,
+   "over150_pct": 0.4656
+  },
+  {
+   "group": "Grass · A",
+   "n": 1662,
+   "minutes_median": 95.0,
+   "minutes_mean": 100.0,
+   "games_mean": 24.3,
+   "min_per_game": 4.11,
+   "min_per_set": 42.1,
+   "sec_per_point": 39.8,
+   "over150_pct": 0.0656
+  }
+ ],
+ "by_prev_minutes": [
+  {
+   "group": "Previo <90 min",
+   "n": 7427,
+   "win_pct": 0.5075,
+   "expected_pct": 0.4811,
+   "residual_pp": 2.64,
+   "prev_minutes_mean": 74.4,
+   "prev_games_mean": 18.4
+  },
+  {
+   "group": "90–120",
+   "n": 6624,
+   "win_pct": 0.4915,
+   "expected_pct": 0.4805,
+   "residual_pp": 1.11,
+   "prev_minutes_mean": 103.6,
+   "prev_games_mean": 23.6
+  },
+  {
+   "group": "120–150",
+   "n": 4964,
+   "win_pct": 0.4662,
+   "expected_pct": 0.4684,
+   "residual_pp": -0.23,
+   "prev_minutes_mean": 133.6,
+   "prev_games_mean": 29.7
+  },
+  {
+   "group": "150–180",
+   "n": 2576,
+   "win_pct": 0.4484,
+   "expected_pct": 0.4582,
+   "residual_pp": -0.98,
+   "prev_minutes_mean": 162.2,
+   "prev_games_mean": 34.5
+  },
+  {
+   "group": "Previo 180+ min",
+   "n": 1706,
+   "win_pct": 0.4209,
+   "expected_pct": 0.4551,
+   "residual_pp": -3.42,
+   "prev_minutes_mean": 212.5,
+   "prev_games_mean": 44.9
+  }
+ ],
+ "by_prev_diff": [
+  {
+   "group": "60+ min menos que rival",
+   "n": 2147,
+   "win_pct": 0.6097,
+   "expected_pct": 0.5546,
+   "residual_pp": 5.51,
+   "prev_minutes_mean": 93.1,
+   "prev_games_mean": 22.4
+  },
+  {
+   "group": "20–60 menos",
+   "n": 4240,
+   "win_pct": 0.5375,
+   "expected_pct": 0.5243,
+   "residual_pp": 1.32,
+   "prev_minutes_mean": 96.9,
+   "prev_games_mean": 22.9
+  },
+  {
+   "group": "Parejo ±20",
+   "n": 6654,
+   "win_pct": 0.5011,
+   "expected_pct": 0.5009,
+   "residual_pp": 0.02,
+   "prev_minutes_mean": 105.1,
+   "prev_games_mean": 24.1
+  },
+  {
+   "group": "20–60 más",
+   "n": 4474,
+   "win_pct": 0.4687,
+   "expected_pct": 0.4796,
+   "residual_pp": -1.09,
+   "prev_minutes_mean": 133.1,
+   "prev_games_mean": 29.5
+  },
+  {
+   "group": "60+ min más que rival",
+   "n": 2477,
+   "win_pct": 0.4065,
+   "expected_pct": 0.4535,
+   "residual_pp": -4.69,
+   "prev_minutes_mean": 173.8,
+   "prev_games_mean": 36.6
+  },
+  {
+   "group": "Rival sin previo (bye)",
+   "n": 3304,
+   "win_pct": 0.3587,
+   "expected_pct": 0.3092,
+   "residual_pp": 4.94,
+   "prev_minutes_mean": 104.8,
+   "prev_games_mean": 23.5
+  }
+ ],
+ "by_prev_sets": [
+  {
+   "group": "Previo 2 sets",
+   "n": 11971,
+   "win_pct": 0.4939,
+   "expected_pct": 0.4761,
+   "residual_pp": 1.79,
+   "prev_minutes_mean": 86.2,
+   "prev_games_mean": 19.7
+  },
+  {
+   "group": "Previo 3 sets",
+   "n": 8984,
+   "win_pct": 0.4773,
+   "expected_pct": 0.474,
+   "residual_pp": 0.33,
+   "prev_minutes_mean": 133.7,
+   "prev_games_mean": 29.8
+  },
+  {
+   "group": "Previo 4 sets",
+   "n": 1468,
+   "win_pct": 0.451,
+   "expected_pct": 0.4744,
+   "residual_pp": -2.34,
+   "prev_minutes_mean": 172.9,
+   "prev_games_mean": 39.5
+  },
+  {
+   "group": "Previo 5 sets",
+   "n": 874,
+   "win_pct": 0.3993,
+   "expected_pct": 0.4391,
+   "residual_pp": -3.98,
+   "prev_minutes_mean": 223.2,
+   "prev_games_mean": 50.5
+  }
+ ],
+ "by_format_next": [
+  {
+   "group": "Bo3 · previo <150 min",
+   "n": 16888,
+   "win_pct": 0.4819,
+   "expected_pct": 0.4695,
+   "residual_pp": 1.24,
+   "prev_minutes_mean": 97.5,
+   "prev_games_mean": 22.4
+  },
+  {
+   "group": "Bo3 · previo 150+ min",
+   "n": 2011,
+   "win_pct": 0.4321,
+   "expected_pct": 0.4494,
+   "residual_pp": -1.73,
+   "prev_minutes_mean": 166.2,
+   "prev_games_mean": 33.0
+  },
+  {
+   "group": "Bo5 · previo <150 min",
+   "n": 2127,
+   "win_pct": 0.5646,
+   "expected_pct": 0.5415,
+   "residual_pp": 2.32,
+   "prev_minutes_mean": 119.8,
+   "prev_games_mean": 29.2
+  },
+  {
+   "group": "Bo5 · previo 150+ min",
+   "n": 2271,
+   "win_pct": 0.4421,
+   "expected_pct": 0.4636,
+   "residual_pp": -2.15,
+   "prev_minutes_mean": 196.4,
+   "prev_games_mean": 43.6
+  }
+ ]
+}

@@ -1,0 +1,561 @@
+{
+ "meta": {
+  "source": "Jeff Sackmann / Tennis Abstract (CC BY-NC-SA 4.0), espejo corte 2026-05-25",
+  "license": "CC BY-NC-SA 4.0. Datos agregados por partido.",
+  "matches": 26888,
+  "returner_rows": 53776,
+  "excluded": {
+   "ret_wo_def": 968,
+   "sin_mano_o_stats": 1197,
+   "superficie_otra": 69
+  },
+  "server_hand_counts": {
+   "R": 47210,
+   "L": 7523,
+   "U": 239,
+   "": 1
+  },
+  "years": "2016-2026 (2026 parcial, corte 2026-05-25)",
+  "return_gap_pp_by_surface": {
+   "Dura": 0.44,
+   "Arcilla": 0.17,
+   "Hierba": 0.61
+  },
+  "unavailable": "Posición de resto y dirección del saque no existen en las 49 columnas de la caché (sin coordenadas ni wide/body/T ni punto a punto): no se estiman.",
+  "limit_label": "Agregado por partido CC BY-NC-SA, corte 2026-05-25. Sin ajuste por calidad del sacador: los zurdos del circuito son supervivientes seleccionados. El resto al 2º incluye la doble falta rival. Asociación, no el efecto de la dirección del saque (inobservable).",
+  "method": "Filas restador-partido 2016-2026; resto ganado 1º/2º, breaks/game y conversión BP por mano del sacador x superficie y mano del restador."
+ },
+ "by_server_hand": [
+  {
+   "group": "Contra sacador zurdo",
+   "n": 7440,
+   "return_pts": 605391,
+   "return_won_pct": 0.3666,
+   "return_vs_1st_pct": 0.2941,
+   "return_vs_2nd_pct": 0.4885,
+   "break_per_game": 0.2119,
+   "bp_conversion_pct": 0.3831,
+   "ace_against_pct": 0.0705
+  },
+  {
+   "group": "Contra sacador diestro",
+   "n": 46336,
+   "return_pts": 3790476,
+   "return_won_pct": 0.3621,
+   "return_vs_1st_pct": 0.2818,
+   "return_vs_2nd_pct": 0.4925,
+   "break_per_game": 0.2053,
+   "bp_conversion_pct": 0.3895,
+   "ace_against_pct": 0.0801
+  }
+ ],
+ "cross_surface": [
+  {
+   "group": "Dura · contra zurdo",
+   "surface": "Dura",
+   "n": 4090,
+   "return_pts": 329022,
+   "return_won_pct": 0.3616,
+   "return_vs_1st_pct": 0.2849,
+   "return_vs_2nd_pct": 0.4885,
+   "break_per_game": 0.2038,
+   "bp_conversion_pct": 0.3826,
+   "ace_against_pct": 0.079
+  },
+  {
+   "group": "Dura · contra diestro",
+   "surface": "Dura",
+   "n": 27508,
+   "return_pts": 2222313,
+   "return_won_pct": 0.3572,
+   "return_vs_1st_pct": 0.2721,
+   "return_vs_2nd_pct": 0.4933,
+   "break_per_game": 0.1967,
+   "bp_conversion_pct": 0.3865,
+   "ace_against_pct": 0.0894
+  },
+  {
+   "group": "Arcilla · contra zurdo",
+   "surface": "Arcilla",
+   "n": 2541,
+   "return_pts": 202932,
+   "return_won_pct": 0.3823,
+   "return_vs_1st_pct": 0.3187,
+   "return_vs_2nd_pct": 0.491,
+   "break_per_game": 0.2403,
+   "bp_conversion_pct": 0.3948,
+   "ace_against_pct": 0.0493
+  },
+  {
+   "group": "Arcilla · contra diestro",
+   "surface": "Arcilla",
+   "n": 14047,
+   "return_pts": 1129746,
+   "return_won_pct": 0.3806,
+   "return_vs_1st_pct": 0.3106,
+   "return_vs_2nd_pct": 0.4963,
+   "break_per_game": 0.2381,
+   "bp_conversion_pct": 0.4023,
+   "ace_against_pct": 0.0548
+  },
+  {
+   "group": "Hierba · contra zurdo",
+   "surface": "Hierba",
+   "n": 809,
+   "return_pts": 73437,
+   "return_won_pct": 0.3458,
+   "return_vs_1st_pct": 0.2666,
+   "return_vs_2nd_pct": 0.4817,
+   "break_per_game": 0.1712,
+   "bp_conversion_pct": 0.3465,
+   "ace_against_pct": 0.0912
+  },
+  {
+   "group": "Hierba · contra diestro",
+   "surface": "Hierba",
+   "n": 4781,
+   "return_pts": 438417,
+   "return_won_pct": 0.3397,
+   "return_vs_1st_pct": 0.2566,
+   "return_vs_2nd_pct": 0.4791,
+   "break_per_game": 0.1664,
+   "bp_conversion_pct": 0.3649,
+   "ace_against_pct": 0.098
+  }
+ ],
+ "by_hands": [
+  {
+   "group": "Restador diestro contra zurdo",
+   "n": 6444,
+   "return_pts": 526334,
+   "return_won_pct": 0.3657,
+   "return_vs_1st_pct": 0.2929,
+   "return_vs_2nd_pct": 0.488,
+   "break_per_game": 0.2099,
+   "bp_conversion_pct": 0.3809,
+   "ace_against_pct": 0.0708
+  },
+  {
+   "group": "Restador diestro contra diestro",
+   "n": 39892,
+   "return_pts": 3268146,
+   "return_won_pct": 0.3626,
+   "return_vs_1st_pct": 0.2823,
+   "return_vs_2nd_pct": 0.4926,
+   "break_per_game": 0.2058,
+   "bp_conversion_pct": 0.3896,
+   "ace_against_pct": 0.0797
+  },
+  {
+   "group": "Restador zurdo contra zurdo",
+   "n": 996,
+   "return_pts": 79057,
+   "return_won_pct": 0.3724,
+   "return_vs_1st_pct": 0.3016,
+   "return_vs_2nd_pct": 0.4923,
+   "break_per_game": 0.2258,
+   "bp_conversion_pct": 0.3973,
+   "ace_against_pct": 0.0684
+  },
+  {
+   "group": "Restador zurdo contra diestro",
+   "n": 6444,
+   "return_pts": 522330,
+   "return_won_pct": 0.3593,
+   "return_vs_1st_pct": 0.2788,
+   "return_vs_2nd_pct": 0.4919,
+   "break_per_game": 0.2023,
+   "bp_conversion_pct": 0.3891,
+   "ace_against_pct": 0.0828
+  }
+ ],
+ "returners_vs_lefty": [
+  {
+   "player": "Rafael Nadal",
+   "n": 46,
+   "return_pts": 3787,
+   "return_won_pct": 0.4294,
+   "return_vs_1st_pct": 0.3546,
+   "return_vs_2nd_pct": 0.5543,
+   "break_per_game": 0.3351,
+   "bp_conversion_pct": 0.4169,
+   "ace_against_pct": 0.0708
+  },
+  {
+   "player": "Diego Schwartzman",
+   "n": 63,
+   "return_pts": 5172,
+   "return_won_pct": 0.429,
+   "return_vs_1st_pct": 0.3626,
+   "return_vs_2nd_pct": 0.5374,
+   "break_per_game": 0.3286,
+   "bp_conversion_pct": 0.4026,
+   "ace_against_pct": 0.0572
+  },
+  {
+   "player": "Carlos Alcaraz",
+   "n": 45,
+   "return_pts": 3675,
+   "return_won_pct": 0.4264,
+   "return_vs_1st_pct": 0.3679,
+   "return_vs_2nd_pct": 0.5274,
+   "break_per_game": 0.3394,
+   "bp_conversion_pct": 0.4379,
+   "ace_against_pct": 0.0376
+  },
+  {
+   "player": "Novak Djokovic",
+   "n": 77,
+   "return_pts": 6219,
+   "return_won_pct": 0.4258,
+   "return_vs_1st_pct": 0.3581,
+   "return_vs_2nd_pct": 0.5463,
+   "break_per_game": 0.3226,
+   "bp_conversion_pct": 0.4342,
+   "ace_against_pct": 0.0534
+  },
+  {
+   "player": "Jaume Munar",
+   "n": 43,
+   "return_pts": 3603,
+   "return_won_pct": 0.416,
+   "return_vs_1st_pct": 0.3523,
+   "return_vs_2nd_pct": 0.5243,
+   "break_per_game": 0.2974,
+   "bp_conversion_pct": 0.3865,
+   "ace_against_pct": 0.0441
+  },
+  {
+   "player": "Daniil Medvedev",
+   "n": 73,
+   "return_pts": 6129,
+   "return_won_pct": 0.4128,
+   "return_vs_1st_pct": 0.358,
+   "return_vs_2nd_pct": 0.509,
+   "break_per_game": 0.2944,
+   "bp_conversion_pct": 0.4134,
+   "ace_against_pct": 0.0367
+  },
+  {
+   "player": "Jannik Sinner",
+   "n": 42,
+   "return_pts": 3187,
+   "return_won_pct": 0.4101,
+   "return_vs_1st_pct": 0.3301,
+   "return_vs_2nd_pct": 0.5374,
+   "break_per_game": 0.3025,
+   "bp_conversion_pct": 0.4455,
+   "ace_against_pct": 0.0731
+  },
+  {
+   "player": "Cameron Norrie",
+   "n": 56,
+   "return_pts": 4307,
+   "return_won_pct": 0.4026,
+   "return_vs_1st_pct": 0.3283,
+   "return_vs_2nd_pct": 0.5184,
+   "break_per_game": 0.2946,
+   "bp_conversion_pct": 0.4503,
+   "ace_against_pct": 0.0671
+  },
+  {
+   "player": "Albert Ramos",
+   "n": 66,
+   "return_pts": 5278,
+   "return_won_pct": 0.4019,
+   "return_vs_1st_pct": 0.3296,
+   "return_vs_2nd_pct": 0.5148,
+   "break_per_game": 0.2905,
+   "bp_conversion_pct": 0.4393,
+   "ace_against_pct": 0.0644
+  },
+  {
+   "player": "Roberto Bautista Agut",
+   "n": 62,
+   "return_pts": 5119,
+   "return_won_pct": 0.3985,
+   "return_vs_1st_pct": 0.3062,
+   "return_vs_2nd_pct": 0.5472,
+   "break_per_game": 0.2619,
+   "bp_conversion_pct": 0.3619,
+   "ace_against_pct": 0.0861
+  },
+  {
+   "player": "Alexander Zverev",
+   "n": 93,
+   "return_pts": 7470,
+   "return_won_pct": 0.3968,
+   "return_vs_1st_pct": 0.3254,
+   "return_vs_2nd_pct": 0.5203,
+   "break_per_game": 0.2715,
+   "bp_conversion_pct": 0.4166,
+   "ace_against_pct": 0.0534
+  },
+  {
+   "player": "Kei Nishikori",
+   "n": 45,
+   "return_pts": 3911,
+   "return_won_pct": 0.3958,
+   "return_vs_1st_pct": 0.3173,
+   "return_vs_2nd_pct": 0.5334,
+   "break_per_game": 0.2593,
+   "bp_conversion_pct": 0.366,
+   "ace_against_pct": 0.067
+  },
+  {
+   "player": "Alex De Minaur",
+   "n": 59,
+   "return_pts": 4815,
+   "return_won_pct": 0.394,
+   "return_vs_1st_pct": 0.3197,
+   "return_vs_2nd_pct": 0.5177,
+   "break_per_game": 0.2595,
+   "bp_conversion_pct": 0.4267,
+   "ace_against_pct": 0.054
+  },
+  {
+   "player": "Fabio Fognini",
+   "n": 65,
+   "return_pts": 5304,
+   "return_won_pct": 0.3937,
+   "return_vs_1st_pct": 0.3182,
+   "return_vs_2nd_pct": 0.5196,
+   "break_per_game": 0.2684,
+   "bp_conversion_pct": 0.4163,
+   "ace_against_pct": 0.0701
+  },
+  {
+   "player": "David Goffin",
+   "n": 60,
+   "return_pts": 5007,
+   "return_won_pct": 0.3887,
+   "return_vs_1st_pct": 0.3274,
+   "return_vs_2nd_pct": 0.4858,
+   "break_per_game": 0.2558,
+   "bp_conversion_pct": 0.3803,
+   "ace_against_pct": 0.0631
+  },
+  {
+   "player": "Andrey Rublev",
+   "n": 69,
+   "return_pts": 5636,
+   "return_won_pct": 0.3847,
+   "return_vs_1st_pct": 0.3102,
+   "return_vs_2nd_pct": 0.5056,
+   "break_per_game": 0.2445,
+   "bp_conversion_pct": 0.4034,
+   "ace_against_pct": 0.0816
+  },
+  {
+   "player": "Marton Fucsovics",
+   "n": 45,
+   "return_pts": 3756,
+   "return_won_pct": 0.3831,
+   "return_vs_1st_pct": 0.3111,
+   "return_vs_2nd_pct": 0.5099,
+   "break_per_game": 0.2301,
+   "bp_conversion_pct": 0.3662,
+   "ace_against_pct": 0.0445
+  },
+  {
+   "player": "Tommy Paul",
+   "n": 50,
+   "return_pts": 4047,
+   "return_won_pct": 0.3813,
+   "return_vs_1st_pct": 0.2922,
+   "return_vs_2nd_pct": 0.5245,
+   "break_per_game": 0.2318,
+   "bp_conversion_pct": 0.3557,
+   "ace_against_pct": 0.0771
+  },
+  {
+   "player": "Gael Monfils",
+   "n": 53,
+   "return_pts": 4494,
+   "return_won_pct": 0.3785,
+   "return_vs_1st_pct": 0.322,
+   "return_vs_2nd_pct": 0.4719,
+   "break_per_game": 0.2583,
+   "bp_conversion_pct": 0.4429,
+   "ace_against_pct": 0.0369
+  },
+  {
+   "player": "Pablo Cuevas",
+   "n": 45,
+   "return_pts": 3602,
+   "return_won_pct": 0.3781,
+   "return_vs_1st_pct": 0.3037,
+   "return_vs_2nd_pct": 0.5068,
+   "break_per_game": 0.2152,
+   "bp_conversion_pct": 0.3889,
+   "ace_against_pct": 0.0625
+  },
+  {
+   "player": "Roberto Carballes Baena",
+   "n": 51,
+   "return_pts": 4007,
+   "return_won_pct": 0.3781,
+   "return_vs_1st_pct": 0.2905,
+   "return_vs_2nd_pct": 0.5107,
+   "break_per_game": 0.217,
+   "bp_conversion_pct": 0.3857,
+   "ace_against_pct": 0.0601
+  },
+  {
+   "player": "Karen Khachanov",
+   "n": 73,
+   "return_pts": 6177,
+   "return_won_pct": 0.3769,
+   "return_vs_1st_pct": 0.2969,
+   "return_vs_2nd_pct": 0.5061,
+   "break_per_game": 0.2251,
+   "bp_conversion_pct": 0.4183,
+   "ace_against_pct": 0.0709
+  },
+  {
+   "player": "Adrian Mannarino",
+   "n": 66,
+   "return_pts": 5211,
+   "return_won_pct": 0.3757,
+   "return_vs_1st_pct": 0.3074,
+   "return_vs_2nd_pct": 0.4927,
+   "break_per_game": 0.231,
+   "bp_conversion_pct": 0.4034,
+   "ace_against_pct": 0.0871
+  },
+  {
+   "player": "Pablo Carreno Busta",
+   "n": 71,
+   "return_pts": 5775,
+   "return_won_pct": 0.3754,
+   "return_vs_1st_pct": 0.2915,
+   "return_vs_2nd_pct": 0.508,
+   "break_per_game": 0.2292,
+   "bp_conversion_pct": 0.3716,
+   "ace_against_pct": 0.0814
+  },
+  {
+   "player": "Marin Cilic",
+   "n": 59,
+   "return_pts": 4994,
+   "return_won_pct": 0.3751,
+   "return_vs_1st_pct": 0.2944,
+   "return_vs_2nd_pct": 0.505,
+   "break_per_game": 0.2178,
+   "bp_conversion_pct": 0.3792,
+   "ace_against_pct": 0.0899
+  }
+ ],
+ "returners_vs_lefty_bottom": [
+  {
+   "player": "John Isner",
+   "n": 52,
+   "return_pts": 4887,
+   "return_won_pct": 0.2971,
+   "return_vs_1st_pct": 0.2305,
+   "return_vs_2nd_pct": 0.4183,
+   "break_per_game": 0.0965,
+   "bp_conversion_pct": 0.3024,
+   "ace_against_pct": 0.0743
+  },
+  {
+   "player": "Steve Johnson",
+   "n": 40,
+   "return_pts": 3064,
+   "return_won_pct": 0.3384,
+   "return_vs_1st_pct": 0.2601,
+   "return_vs_2nd_pct": 0.4778,
+   "break_per_game": 0.172,
+   "bp_conversion_pct": 0.3644,
+   "ace_against_pct": 0.0969
+  },
+  {
+   "player": "Stefanos Tsitsipas",
+   "n": 48,
+   "return_pts": 3826,
+   "return_won_pct": 0.339,
+   "return_vs_1st_pct": 0.2613,
+   "return_vs_2nd_pct": 0.472,
+   "break_per_game": 0.1743,
+   "bp_conversion_pct": 0.3715,
+   "ace_against_pct": 0.0617
+  },
+  {
+   "player": "Jan Lennard Struff",
+   "n": 48,
+   "return_pts": 4056,
+   "return_won_pct": 0.3481,
+   "return_vs_1st_pct": 0.275,
+   "return_vs_2nd_pct": 0.4781,
+   "break_per_game": 0.1717,
+   "bp_conversion_pct": 0.3428,
+   "ace_against_pct": 0.0791
+  },
+  {
+   "player": "Taylor Fritz",
+   "n": 85,
+   "return_pts": 7130,
+   "return_won_pct": 0.3509,
+   "return_vs_1st_pct": 0.2692,
+   "return_vs_2nd_pct": 0.4867,
+   "break_per_game": 0.1847,
+   "bp_conversion_pct": 0.3838,
+   "ace_against_pct": 0.0868
+  },
+  {
+   "player": "Nikoloz Basilashvili",
+   "n": 43,
+   "return_pts": 3331,
+   "return_won_pct": 0.3515,
+   "return_vs_1st_pct": 0.2808,
+   "return_vs_2nd_pct": 0.4885,
+   "break_per_game": 0.2004,
+   "bp_conversion_pct": 0.406,
+   "ace_against_pct": 0.0904
+  },
+  {
+   "player": "Lorenzo Sonego",
+   "n": 57,
+   "return_pts": 4875,
+   "return_won_pct": 0.3518,
+   "return_vs_1st_pct": 0.2786,
+   "return_vs_2nd_pct": 0.4709,
+   "break_per_game": 0.1728,
+   "bp_conversion_pct": 0.3511,
+   "ace_against_pct": 0.0427
+  },
+  {
+   "player": "Marcos Giron",
+   "n": 48,
+   "return_pts": 3926,
+   "return_won_pct": 0.353,
+   "return_vs_1st_pct": 0.2849,
+   "return_vs_2nd_pct": 0.4767,
+   "break_per_game": 0.1933,
+   "bp_conversion_pct": 0.4033,
+   "ace_against_pct": 0.0756
+  },
+  {
+   "player": "Thiago Monteiro",
+   "n": 40,
+   "return_pts": 3276,
+   "return_won_pct": 0.3553,
+   "return_vs_1st_pct": 0.2793,
+   "return_vs_2nd_pct": 0.4843,
+   "break_per_game": 0.1989,
+   "bp_conversion_pct": 0.4157,
+   "ace_against_pct": 0.0687
+  },
+  {
+   "player": "Borna Coric",
+   "n": 54,
+   "return_pts": 3990,
+   "return_won_pct": 0.3561,
+   "return_vs_1st_pct": 0.2715,
+   "return_vs_2nd_pct": 0.496,
+   "break_per_game": 0.1971,
+   "bp_conversion_pct": 0.3863,
+   "ace_against_pct": 0.0782
+  }
+ ]
+}

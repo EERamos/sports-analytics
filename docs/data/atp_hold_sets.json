@@ -1,0 +1,827 @@
+{
+ "meta": {
+  "source": "Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, corte 2026-05-25, agregados",
+  "years": "2016-2026",
+  "matches": 27035,
+  "player_matches": 54070,
+  "excluded": {
+   "ret": 777,
+   "sin_stats_saque": 1041,
+   "wo_def": 191,
+   "score_no_parse": 78
+  },
+  "league": {
+   "player_matches": 54070,
+   "sv_games": 691462.0,
+   "hold_pct": 0.7935,
+   "break_pct_return": 0.2065,
+   "bp_saved_pct": 0.6111,
+   "bp_faced_per_sv_game": 0.531,
+   "serve_points_won_pct": 0.6371
+  },
+  "limit_label": "Break-back y hold por número de set IMPOSIBLES: sin secuencia de puntos/juegos ni SvGms por set (pivote declarado a sets jugados). Hold exacto del agregado: breaks=bpFaced-bpSaved; SvGms excluye tiebreak. Agregados CC BY-NC-SA, corte 2026-05-25.",
+  "method": "Jugador-partido; hold/break por sets jugados x Bo, superficie, nivel, año; jugadores 300+ SvGms encogidos n/(n+200); persistencia anual 150+."
+ },
+ "by_sets": [
+  {
+   "group": "Bo3 · 2 sets",
+   "best_of": 3,
+   "sets_played": 2,
+   "player_matches": 27544,
+   "sv_games": 265797.0,
+   "hold_pct": 0.7897,
+   "break_pct_return": 0.2103,
+   "bp_saved_pct": 0.6048,
+   "bp_faced_per_sv_game": 0.532,
+   "serve_points_won_pct": 0.6362
+  },
+  {
+   "group": "Bo3 · 3 sets",
+   "best_of": 3,
+   "sets_played": 3,
+   "player_matches": 15870,
+   "sv_games": 234120.0,
+   "hold_pct": 0.7996,
+   "break_pct_return": 0.2004,
+   "bp_saved_pct": 0.62,
+   "bp_faced_per_sv_game": 0.527,
+   "serve_points_won_pct": 0.639
+  },
+  {
+   "group": "Bo5 · 3 sets",
+   "best_of": 5,
+   "sets_played": 3,
+   "player_matches": 4900,
+   "sv_games": 69130.0,
+   "hold_pct": 0.7811,
+   "break_pct_return": 0.2189,
+   "bp_saved_pct": 0.5994,
+   "bp_faced_per_sv_game": 0.546,
+   "serve_points_won_pct": 0.6322
+  },
+  {
+   "group": "Bo5 · 4 sets",
+   "best_of": 5,
+   "sets_played": 4,
+   "player_matches": 3548,
+   "sv_games": 68668.0,
+   "hold_pct": 0.7961,
+   "break_pct_return": 0.2039,
+   "bp_saved_pct": 0.6141,
+   "bp_faced_per_sv_game": 0.528,
+   "serve_points_won_pct": 0.6382
+  },
+  {
+   "group": "Bo5 · 5 sets",
+   "best_of": 5,
+   "sets_played": 5,
+   "player_matches": 2132,
+   "sv_games": 52821.0,
+   "hold_pct": 0.7981,
+   "break_pct_return": 0.2019,
+   "bp_saved_pct": 0.6141,
+   "bp_faced_per_sv_game": 0.523,
+   "serve_points_won_pct": 0.638
+  }
+ ],
+ "by_surface": [
+  {
+   "group": "Arcilla",
+   "surface": "Clay",
+   "player_matches": 16686,
+   "sv_games": 207052.0,
+   "hold_pct": 0.7615,
+   "break_pct_return": 0.2385,
+   "bp_saved_pct": 0.5988,
+   "bp_faced_per_sv_game": 0.595,
+   "serve_points_won_pct": 0.6191
+  },
+  {
+   "group": "Hierba",
+   "surface": "Grass",
+   "player_matches": 5606,
+   "sv_games": 81586.0,
+   "hold_pct": 0.8329,
+   "break_pct_return": 0.1671,
+   "bp_saved_pct": 0.6379,
+   "bp_faced_per_sv_game": 0.461,
+   "serve_points_won_pct": 0.6594
+  },
+  {
+   "group": "Dura",
+   "surface": "Hard",
+   "player_matches": 31742,
+   "sv_games": 402203.0,
+   "hold_pct": 0.802,
+   "break_pct_return": 0.198,
+   "bp_saved_pct": 0.6137,
+   "bp_faced_per_sv_game": 0.512,
+   "serve_points_won_pct": 0.6421
+  }
+ ],
+ "by_level": [
+  {
+   "group": "Tour (A)",
+   "level": "A",
+   "player_matches": 29454,
+   "sv_games": 340169.0,
+   "hold_pct": 0.7955,
+   "break_pct_return": 0.2045,
+   "bp_saved_pct": 0.6133,
+   "bp_faced_per_sv_game": 0.529,
+   "serve_points_won_pct": 0.638
+  },
+  {
+   "group": "Davis",
+   "level": "D",
+   "player_matches": 2598,
+   "sv_games": 34106.0,
+   "hold_pct": 0.7719,
+   "break_pct_return": 0.2281,
+   "bp_saved_pct": 0.5934,
+   "bp_faced_per_sv_game": 0.561,
+   "serve_points_won_pct": 0.6267
+  },
+  {
+   "group": "Finales",
+   "level": "F",
+   "player_matches": 444,
+   "sv_games": 5058.0,
+   "hold_pct": 0.8278,
+   "break_pct_return": 0.1722,
+   "bp_saved_pct": 0.6356,
+   "bp_faced_per_sv_game": 0.473,
+   "serve_points_won_pct": 0.6619
+  },
+  {
+   "group": "Grand Slam",
+   "level": "G",
+   "player_matches": 9748,
+   "sv_games": 176231.0,
+   "hold_pct": 0.7932,
+   "break_pct_return": 0.2068,
+   "bp_saved_pct": 0.6098,
+   "bp_faced_per_sv_game": 0.53,
+   "serve_points_won_pct": 0.6369
+  },
+  {
+   "group": "Masters 1000",
+   "level": "M",
+   "player_matches": 11706,
+   "sv_games": 134665.0,
+   "hold_pct": 0.7932,
+   "break_pct_return": 0.2068,
+   "bp_saved_pct": 0.6111,
+   "bp_faced_per_sv_game": 0.532,
+   "serve_points_won_pct": 0.6368
+  }
+ ],
+ "by_year": [
+  {
+   "group": "2016",
+   "year": 2016,
+   "player_matches": 5640,
+   "sv_games": 73013.0,
+   "hold_pct": 0.7852,
+   "break_pct_return": 0.2148,
+   "bp_saved_pct": 0.6035,
+   "bp_faced_per_sv_game": 0.542,
+   "serve_points_won_pct": 0.6333
+  },
+  {
+   "group": "2017",
+   "year": 2017,
+   "player_matches": 5544,
+   "sv_games": 71967.0,
+   "hold_pct": 0.7902,
+   "break_pct_return": 0.2098,
+   "bp_saved_pct": 0.6077,
+   "bp_faced_per_sv_game": 0.535,
+   "serve_points_won_pct": 0.6358
+  },
+  {
+   "group": "2018",
+   "year": 2018,
+   "player_matches": 5576,
+   "sv_games": 71778.0,
+   "hold_pct": 0.7945,
+   "break_pct_return": 0.2055,
+   "bp_saved_pct": 0.6103,
+   "bp_faced_per_sv_game": 0.527,
+   "serve_points_won_pct": 0.6375
+  },
+  {
+   "group": "2019",
+   "year": 2019,
+   "player_matches": 5270,
+   "sv_games": 67362.0,
+   "hold_pct": 0.7981,
+   "break_pct_return": 0.2019,
+   "bp_saved_pct": 0.6117,
+   "bp_faced_per_sv_game": 0.52,
+   "serve_points_won_pct": 0.6403
+  },
+  {
+   "group": "2020",
+   "year": 2020,
+   "player_matches": 2776,
+   "sv_games": 36527.0,
+   "hold_pct": 0.7819,
+   "break_pct_return": 0.2181,
+   "bp_saved_pct": 0.6103,
+   "bp_faced_per_sv_game": 0.56,
+   "serve_points_won_pct": 0.6308
+  },
+  {
+   "group": "2021",
+   "year": 2021,
+   "player_matches": 5144,
+   "sv_games": 65217.0,
+   "hold_pct": 0.7816,
+   "break_pct_return": 0.2184,
+   "bp_saved_pct": 0.6041,
+   "bp_faced_per_sv_game": 0.552,
+   "serve_points_won_pct": 0.6309
+  },
+  {
+   "group": "2022",
+   "year": 2022,
+   "player_matches": 5344,
+   "sv_games": 67961.0,
+   "hold_pct": 0.7916,
+   "break_pct_return": 0.2084,
+   "bp_saved_pct": 0.6091,
+   "bp_faced_per_sv_game": 0.533,
+   "serve_points_won_pct": 0.6363
+  },
+  {
+   "group": "2023",
+   "year": 2023,
+   "player_matches": 5482,
+   "sv_games": 70014.0,
+   "hold_pct": 0.7972,
+   "break_pct_return": 0.2028,
+   "bp_saved_pct": 0.6132,
+   "bp_faced_per_sv_game": 0.524,
+   "serve_points_won_pct": 0.6385
+  },
+  {
+   "group": "2024",
+   "year": 2024,
+   "player_matches": 5850,
+   "sv_games": 73767.0,
+   "hold_pct": 0.7991,
+   "break_pct_return": 0.2009,
+   "bp_saved_pct": 0.6175,
+   "bp_faced_per_sv_game": 0.525,
+   "serve_points_won_pct": 0.6397
+  },
+  {
+   "group": "2025",
+   "year": 2025,
+   "player_matches": 5124,
+   "sv_games": 65740.0,
+   "hold_pct": 0.8033,
+   "break_pct_return": 0.1967,
+   "bp_saved_pct": 0.6212,
+   "bp_faced_per_sv_game": 0.519,
+   "serve_points_won_pct": 0.6415
+  },
+  {
+   "group": "2026",
+   "year": 2026,
+   "player_matches": 2320,
+   "sv_games": 28116.0,
+   "hold_pct": 0.8098,
+   "break_pct_return": 0.1902,
+   "bp_saved_pct": 0.6191,
+   "bp_faced_per_sv_game": 0.499,
+   "serve_points_won_pct": 0.6459
+  }
+ ],
+ "by_result": [
+  {
+   "group": "Ganador del partido",
+   "player_matches": 27035,
+   "sv_games": 349132.0,
+   "hold_pct": 0.8804,
+   "break_pct_return": 0.2952,
+   "bp_saved_pct": 0.6927,
+   "bp_faced_per_sv_game": 0.389,
+   "serve_points_won_pct": 0.683
+  },
+  {
+   "group": "Perdedor del partido",
+   "player_matches": 27035,
+   "sv_games": 342330.0,
+   "hold_pct": 0.7048,
+   "break_pct_return": 0.1196,
+   "bp_saved_pct": 0.5632,
+   "bp_faced_per_sv_game": 0.676,
+   "serve_points_won_pct": 0.5929
+  }
+ ],
+ "players": [
+  {
+   "player": "John Isner",
+   "matches": 333,
+   "sv_games": 4924.0,
+   "hold_pct": 0.9291,
+   "break_pct_return": 0.0925,
+   "bp_saved_pct": 0.7084,
+   "hold_shrunk": 0.9238
+  },
+  {
+   "player": "Ivo Karlovic",
+   "matches": 150,
+   "sv_games": 2230.0,
+   "hold_pct": 0.9251,
+   "break_pct_return": 0.0655,
+   "bp_saved_pct": 0.715,
+   "hold_shrunk": 0.9143
+  },
+  {
+   "player": "Milos Raonic",
+   "matches": 248,
+   "sv_games": 3294.0,
+   "hold_pct": 0.9126,
+   "break_pct_return": 0.1673,
+   "bp_saved_pct": 0.6835,
+   "hold_shrunk": 0.9058
+  },
+  {
+   "player": "Roger Federer",
+   "matches": 219,
+   "sv_games": 2961.0,
+   "hold_pct": 0.9051,
+   "break_pct_return": 0.2464,
+   "bp_saved_pct": 0.6825,
+   "hold_shrunk": 0.898
+  },
+  {
+   "player": "Nick Kyrgios",
+   "matches": 241,
+   "sv_games": 3278.0,
+   "hold_pct": 0.9009,
+   "break_pct_return": 0.1665,
+   "bp_saved_pct": 0.6872,
+   "hold_shrunk": 0.8947
+  },
+  {
+   "player": "Reilly Opelka",
+   "matches": 242,
+   "sv_games": 3288.0,
+   "hold_pct": 0.8987,
+   "break_pct_return": 0.096,
+   "bp_saved_pct": 0.6973,
+   "hold_shrunk": 0.8927
+  },
+  {
+   "player": "Matteo Berrettini",
+   "matches": 325,
+   "sv_games": 4279.0,
+   "hold_pct": 0.8794,
+   "break_pct_return": 0.1777,
+   "bp_saved_pct": 0.6844,
+   "hold_shrunk": 0.8756
+  },
+  {
+   "player": "Kevin Anderson",
+   "matches": 216,
+   "sv_games": 3032.0,
+   "hold_pct": 0.8806,
+   "break_pct_return": 0.1485,
+   "bp_saved_pct": 0.6718,
+   "hold_shrunk": 0.8752
+  },
+  {
+   "player": "Ben Shelton",
+   "matches": 206,
+   "sv_games": 2851.0,
+   "hold_pct": 0.8758,
+   "break_pct_return": 0.1526,
+   "bp_saved_pct": 0.6938,
+   "hold_shrunk": 0.8704
+  },
+  {
+   "player": "Novak Djokovic",
+   "matches": 548,
+   "sv_games": 7187.0,
+   "hold_pct": 0.8723,
+   "break_pct_return": 0.3075,
+   "bp_saved_pct": 0.6581,
+   "hold_shrunk": 0.8702
+  },
+  {
+   "player": "Jo-Wilfried Tsonga",
+   "matches": 182,
+   "sv_games": 2416.0,
+   "hold_pct": 0.8738,
+   "break_pct_return": 0.1816,
+   "bp_saved_pct": 0.6696,
+   "hold_shrunk": 0.8677
+  },
+  {
+   "player": "Giovanni Mpetshi Perricard",
+   "matches": 91,
+   "sv_games": 1255.0,
+   "hold_pct": 0.8789,
+   "break_pct_return": 0.0883,
+   "bp_saved_pct": 0.6773,
+   "hold_shrunk": 0.8672
+  },
+  {
+   "player": "Gilles Muller",
+   "matches": 134,
+   "sv_games": 1794.0,
+   "hold_pct": 0.8751,
+   "break_pct_return": 0.1339,
+   "bp_saved_pct": 0.6772,
+   "hold_shrunk": 0.8669
+  },
+  {
+   "player": "Jannik Sinner",
+   "matches": 429,
+   "sv_games": 5339.0,
+   "hold_pct": 0.8695,
+   "break_pct_return": 0.287,
+   "bp_saved_pct": 0.6797,
+   "hold_shrunk": 0.8668
+  },
+  {
+   "player": "Maxime Cressy",
+   "matches": 100,
+   "sv_games": 1370.0,
+   "hold_pct": 0.8737,
+   "break_pct_return": 0.1242,
+   "bp_saved_pct": 0.6654,
+   "hold_shrunk": 0.8635
+  },
+  {
+   "player": "Stefanos Tsitsipas",
+   "matches": 545,
+   "sv_games": 7138.0,
+   "hold_pct": 0.8642,
+   "break_pct_return": 0.2054,
+   "bp_saved_pct": 0.6527,
+   "hold_shrunk": 0.8623
+  },
+  {
+   "player": "Hubert Hurkacz",
+   "matches": 384,
+   "sv_games": 5205.0,
+   "hold_pct": 0.8619,
+   "break_pct_return": 0.1744,
+   "bp_saved_pct": 0.6575,
+   "hold_shrunk": 0.8594
+  },
+  {
+   "player": "Rafael Nadal",
+   "matches": 370,
+   "sv_games": 4644.0,
+   "hold_pct": 0.8598,
+   "break_pct_return": 0.3402,
+   "bp_saved_pct": 0.6648,
+   "hold_shrunk": 0.8571
+  },
+  {
+   "player": "Juan Martin del Potro",
+   "matches": 166,
+   "sv_games": 2162.0,
+   "hold_pct": 0.8622,
+   "break_pct_return": 0.2328,
+   "bp_saved_pct": 0.6084,
+   "hold_shrunk": 0.8564
+  },
+  {
+   "player": "Sam Querrey",
+   "matches": 236,
+   "sv_games": 3167.0,
+   "hold_pct": 0.8566,
+   "break_pct_return": 0.1646,
+   "bp_saved_pct": 0.6201,
+   "hold_shrunk": 0.8529
+  },
+  {
+   "player": "Brandon Nakashima",
+   "matches": 257,
+   "sv_games": 3265.0,
+   "hold_pct": 0.8545,
+   "break_pct_return": 0.1717,
+   "bp_saved_pct": 0.6352,
+   "hold_shrunk": 0.851
+  },
+  {
+   "player": "Taylor Fritz",
+   "matches": 552,
+   "sv_games": 7274.0,
+   "hold_pct": 0.8506,
+   "break_pct_return": 0.1944,
+   "bp_saved_pct": 0.6414,
+   "hold_shrunk": 0.8491
+  },
+  {
+   "player": "Jack Draper",
+   "matches": 164,
+   "sv_games": 2064.0,
+   "hold_pct": 0.8542,
+   "break_pct_return": 0.2389,
+   "bp_saved_pct": 0.6568,
+   "hold_shrunk": 0.8488
+  },
+  {
+   "player": "Carlos Alcaraz",
+   "matches": 356,
+   "sv_games": 4528.0,
+   "hold_pct": 0.8489,
+   "break_pct_return": 0.3088,
+   "bp_saved_pct": 0.6443,
+   "hold_shrunk": 0.8466
+  },
+  {
+   "player": "Marin Cilic",
+   "matches": 422,
+   "sv_games": 5673.0,
+   "hold_pct": 0.8482,
+   "break_pct_return": 0.2112,
+   "bp_saved_pct": 0.643,
+   "hold_shrunk": 0.8463
+  },
+  {
+   "player": "Alexander Zverev",
+   "matches": 707,
+   "sv_games": 9169.0,
+   "hold_pct": 0.8457,
+   "break_pct_return": 0.2453,
+   "bp_saved_pct": 0.6207,
+   "hold_shrunk": 0.8446
+  },
+  {
+   "player": "Tomas Berdych",
+   "matches": 151,
+   "sv_games": 1982.0,
+   "hold_pct": 0.8456,
+   "break_pct_return": 0.2122,
+   "bp_saved_pct": 0.6454,
+   "hold_shrunk": 0.8408
+  },
+  {
+   "player": "Felix Auger Aliassime",
+   "matches": 439,
+   "sv_games": 5499.0,
+   "hold_pct": 0.8425,
+   "break_pct_return": 0.1969,
+   "bp_saved_pct": 0.6421,
+   "hold_shrunk": 0.8408
+  },
+  {
+   "player": "Thanasi Kokkinakis",
+   "matches": 129,
+   "sv_games": 1817.0,
+   "hold_pct": 0.8448,
+   "break_pct_return": 0.148,
+   "bp_saved_pct": 0.6706,
+   "hold_shrunk": 0.8397
+  },
+  {
+   "player": "Arthur Rinderknech",
+   "matches": 219,
+   "sv_games": 2833.0,
+   "hold_pct": 0.8408,
+   "break_pct_return": 0.1504,
+   "bp_saved_pct": 0.657,
+   "hold_shrunk": 0.8377
+  },
+  {
+   "player": "Christopher Eubanks",
+   "matches": 110,
+   "sv_games": 1511.0,
+   "hold_pct": 0.8432,
+   "break_pct_return": 0.1138,
+   "bp_saved_pct": 0.642,
+   "hold_shrunk": 0.8374
+  },
+  {
+   "player": "Alexander Blockx",
+   "matches": 30,
+   "sv_games": 360.0,
+   "hold_pct": 0.8611,
+   "break_pct_return": 0.1551,
+   "bp_saved_pct": 0.7093,
+   "hold_shrunk": 0.837
+  },
+  {
+   "player": "Casper Ruud",
+   "matches": 455,
+   "sv_games": 5639.0,
+   "hold_pct": 0.8372,
+   "break_pct_return": 0.2347,
+   "bp_saved_pct": 0.6346,
+   "hold_shrunk": 0.8357
+  },
+  {
+   "player": "Tallon Griekspoor",
+   "matches": 245,
+   "sv_games": 3250.0,
+   "hold_pct": 0.8375,
+   "break_pct_return": 0.1457,
+   "bp_saved_pct": 0.6461,
+   "hold_shrunk": 0.8349
+  },
+  {
+   "player": "Nicolas Jarry",
+   "matches": 243,
+   "sv_games": 3269.0,
+   "hold_pct": 0.837,
+   "break_pct_return": 0.1508,
+   "bp_saved_pct": 0.647,
+   "hold_shrunk": 0.8345
+  },
+  {
+   "player": "Daniil Medvedev",
+   "matches": 606,
+   "sv_games": 7478.0,
+   "hold_pct": 0.835,
+   "break_pct_return": 0.2739,
+   "bp_saved_pct": 0.63,
+   "hold_shrunk": 0.8339
+  },
+  {
+   "player": "Stan Wawrinka",
+   "matches": 338,
+   "sv_games": 4684.0,
+   "hold_pct": 0.8354,
+   "break_pct_return": 0.1876,
+   "bp_saved_pct": 0.6483,
+   "hold_shrunk": 0.8337
+  },
+  {
+   "player": "Grigor Dimitrov",
+   "matches": 483,
+   "sv_games": 6307.0,
+   "hold_pct": 0.8329,
+   "break_pct_return": 0.2232,
+   "bp_saved_pct": 0.6378,
+   "hold_shrunk": 0.8317
+  },
+  {
+   "player": "Denis Shapovalov",
+   "matches": 431,
+   "sv_games": 5662.0,
+   "hold_pct": 0.8329,
+   "break_pct_return": 0.1994,
+   "bp_saved_pct": 0.6475,
+   "hold_shrunk": 0.8316
+  },
+  {
+   "player": "Jakub Mensik",
+   "matches": 121,
+   "sv_games": 1623.0,
+   "hold_pct": 0.8361,
+   "break_pct_return": 0.1964,
+   "bp_saved_pct": 0.6467,
+   "hold_shrunk": 0.8314
+  }
+ ],
+ "players_lowest": [
+  {
+   "player": "Federico Coria",
+   "matches": 130,
+   "sv_games": 1549.0,
+   "hold_pct": 0.6701,
+   "break_pct_return": 0.2634,
+   "bp_saved_pct": 0.556,
+   "hold_shrunk": 0.6842
+  },
+  {
+   "player": "Bernabe Zapata Miralles",
+   "matches": 92,
+   "sv_games": 1126.0,
+   "hold_pct": 0.6687,
+   "break_pct_return": 0.2529,
+   "bp_saved_pct": 0.5554,
+   "hold_shrunk": 0.6875
+  },
+  {
+   "player": "Sumit Nagal",
+   "matches": 44,
+   "sv_games": 522.0,
+   "hold_pct": 0.6494,
+   "break_pct_return": 0.1876,
+   "bp_saved_pct": 0.5653,
+   "hold_shrunk": 0.6893
+  },
+  {
+   "player": "Stefan Kozlov",
+   "matches": 30,
+   "sv_games": 320.0,
+   "hold_pct": 0.6406,
+   "break_pct_return": 0.2019,
+   "bp_saved_pct": 0.5756,
+   "hold_shrunk": 0.6994
+  },
+  {
+   "player": "Constant Lestienne",
+   "matches": 55,
+   "sv_games": 684.0,
+   "hold_pct": 0.6784,
+   "break_pct_return": 0.2119,
+   "bp_saved_pct": 0.5626,
+   "hold_shrunk": 0.7044
+  },
+  {
+   "player": "Renzo Olivo",
+   "matches": 49,
+   "sv_games": 617.0,
+   "hold_pct": 0.6759,
+   "break_pct_return": 0.2212,
+   "bp_saved_pct": 0.5726,
+   "hold_shrunk": 0.7047
+  },
+  {
+   "player": "Hugo Gaston",
+   "matches": 118,
+   "sv_games": 1493.0,
+   "hold_pct": 0.6939,
+   "break_pct_return": 0.2226,
+   "bp_saved_pct": 0.6071,
+   "hold_shrunk": 0.7057
+  },
+  {
+   "player": "Andrej Martin",
+   "matches": 55,
+   "sv_games": 646.0,
+   "hold_pct": 0.6796,
+   "break_pct_return": 0.2715,
+   "bp_saved_pct": 0.6027,
+   "hold_shrunk": 0.7065
+  },
+  {
+   "player": "Hugo Dellien",
+   "matches": 92,
+   "sv_games": 1112.0,
+   "hold_pct": 0.6915,
+   "break_pct_return": 0.2018,
+   "bp_saved_pct": 0.5822,
+   "hold_shrunk": 0.707
+  },
+  {
+   "player": "Pablo Andujar",
+   "matches": 120,
+   "sv_games": 1467.0,
+   "hold_pct": 0.6973,
+   "break_pct_return": 0.2431,
+   "bp_saved_pct": 0.5547,
+   "hold_shrunk": 0.7088
+  },
+  {
+   "player": "Shintaro Mochizuki",
+   "matches": 32,
+   "sv_games": 399.0,
+   "hold_pct": 0.6717,
+   "break_pct_return": 0.1792,
+   "bp_saved_pct": 0.5544,
+   "hold_shrunk": 0.7124
+  },
+  {
+   "player": "Carlos Berlocq",
+   "matches": 51,
+   "sv_games": 624.0,
+   "hold_pct": 0.6875,
+   "break_pct_return": 0.2219,
+   "bp_saved_pct": 0.5638,
+   "hold_shrunk": 0.7132
+  },
+  {
+   "player": "Stephane Robert",
+   "matches": 47,
+   "sv_games": 563.0,
+   "hold_pct": 0.6856,
+   "break_pct_return": 0.2166,
+   "bp_saved_pct": 0.563,
+   "hold_shrunk": 0.7139
+  },
+  {
+   "player": "Damir Dzumhur",
+   "matches": 279,
+   "sv_games": 3438.0,
+   "hold_pct": 0.7094,
+   "break_pct_return": 0.2621,
+   "bp_saved_pct": 0.5675,
+   "hold_shrunk": 0.714
+  },
+  {
+   "player": "Mikael Ymer",
+   "matches": 143,
+   "sv_games": 1796.0,
+   "hold_pct": 0.7082,
+   "break_pct_return": 0.2708,
+   "bp_saved_pct": 0.5644,
+   "hold_shrunk": 0.7167
+  }
+ ],
+ "persistence": {
+  "pairs": 944,
+  "hold_year_corr": 0.749
+ }
+}

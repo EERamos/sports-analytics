@@ -1,0 +1,872 @@
+{
+ "meta": {
+  "source": "Jeff Sackmann / Tennis Abstract (CC BY-NC-SA 4.0), espejo corte 2026-05-25; Elo propio K=32",
+  "matches": 30909,
+  "excluded": {
+   "ret": 877,
+   "wo_def": 201,
+   "score_no_parseable": 78
+  },
+  "overall": {
+   "n": 30909,
+   "a_win_pct": 0.8034,
+   "a_expected": 0.5553,
+   "resid_pp": 24.8,
+   "deciding_pct": 0.3306,
+   "a_deciding_win_pct": 0.479,
+   "a_fav_pct": 0.6108,
+   "sets_per_match": 2.64
+  },
+  "players_qualified": 117,
+  "limit_label": "Agregado CC BY-NC-SA corte 2026-05-25, 2026 parcial; tourney_date es inicio del torneo. Ganar el primer set señala forma del día: el residuo contra Elo es dependencia + señal, no causal. Elo general sin ajuste por superficie, arranque 1500 en 2015. RET/W/O excluidos; score agregado sin secuencia.",
+  "method": "Completados 2015-2026; A=ganador del primer set; win% de A contra expectativa Elo pre-partido (residuo pp), set decisivo alcanzado/ganado; formato, superficie, brecha Elo de A, margen del primer set, nivel, era; jugadores 80+ en cada rama."
+ },
+ "by_format": [
+  {
+   "group": "Bo3",
+   "n": 24773,
+   "a_win_pct": 0.8101,
+   "a_expected": 0.5481,
+   "resid_pp": 26.2,
+   "deciding_pct": 0.3626,
+   "a_deciding_win_pct": 0.4782,
+   "a_fav_pct": 0.6003,
+   "sets_per_match": 2.37
+  },
+  {
+   "group": "Bo5",
+   "n": 6136,
+   "a_win_pct": 0.7764,
+   "a_expected": 0.5848,
+   "resid_pp": 19.2,
+   "deciding_pct": 0.2013,
+   "a_deciding_win_pct": 0.4842,
+   "a_fav_pct": 0.6529,
+   "sets_per_match": 3.73
+  }
+ ],
+ "by_surface": [
+  {
+   "group": "Hard",
+   "n": 18185,
+   "a_win_pct": 0.8041,
+   "a_expected": 0.5592,
+   "resid_pp": 24.5,
+   "deciding_pct": 0.3279,
+   "a_deciding_win_pct": 0.4692,
+   "a_fav_pct": 0.619,
+   "sets_per_match": 2.6
+  },
+  {
+   "group": "Clay",
+   "n": 9528,
+   "a_win_pct": 0.8053,
+   "a_expected": 0.5466,
+   "resid_pp": 25.9,
+   "deciding_pct": 0.342,
+   "a_deciding_win_pct": 0.4913,
+   "a_fav_pct": 0.5927,
+   "sets_per_match": 2.61
+  },
+  {
+   "group": "Grass",
+   "n": 3128,
+   "a_win_pct": 0.7935,
+   "a_expected": 0.5608,
+   "resid_pp": 23.3,
+   "deciding_pct": 0.3111,
+   "a_deciding_win_pct": 0.4954,
+   "a_fav_pct": 0.6183,
+   "sets_per_match": 2.92
+  }
+ ],
+ "by_gap": [
+  {
+   "group": "A no favorito Elo -200-",
+   "n": 1730,
+   "a_win_pct": 0.537,
+   "a_expected": 0.1747,
+   "resid_pp": 36.2,
+   "deciding_pct": 0.5405,
+   "a_deciding_win_pct": 0.3144,
+   "a_fav_pct": 0,
+   "sets_per_match": 2.99
+  },
+  {
+   "group": "A no favorito -199..-100",
+   "n": 3105,
+   "a_win_pct": 0.6634,
+   "a_expected": 0.3064,
+   "resid_pp": 35.7,
+   "deciding_pct": 0.4663,
+   "a_deciding_win_pct": 0.3778,
+   "a_fav_pct": 0,
+   "sets_per_match": 2.78
+  },
+  {
+   "group": "A no favorito -99..-1",
+   "n": 7196,
+   "a_win_pct": 0.7617,
+   "a_expected": 0.4378,
+   "resid_pp": 32.4,
+   "deciding_pct": 0.383,
+   "a_deciding_win_pct": 0.4521,
+   "a_fav_pct": 0,
+   "sets_per_match": 2.65
+  },
+  {
+   "group": "A favorito Elo 0..99",
+   "n": 8499,
+   "a_win_pct": 0.8188,
+   "a_expected": 0.5651,
+   "resid_pp": 25.4,
+   "deciding_pct": 0.328,
+   "a_deciding_win_pct": 0.5018,
+   "a_fav_pct": 1,
+   "sets_per_match": 2.59
+  },
+  {
+   "group": "A favorito 100..199",
+   "n": 5448,
+   "a_win_pct": 0.8825,
+   "a_expected": 0.697,
+   "resid_pp": 18.6,
+   "deciding_pct": 0.266,
+   "a_deciding_win_pct": 0.5928,
+   "a_fav_pct": 1,
+   "sets_per_match": 2.56
+  },
+  {
+   "group": "A favorito 200+",
+   "n": 4931,
+   "a_win_pct": 0.9321,
+   "a_expected": 0.8439,
+   "resid_pp": 8.8,
+   "deciding_pct": 0.1708,
+   "a_deciding_win_pct": 0.652,
+   "a_fav_pct": 1,
+   "sets_per_match": 2.57
+  }
+ ],
+ "by_margin": [
+  {
+   "group": "6-0/6-1",
+   "n": 3098,
+   "a_win_pct": 0.8686,
+   "a_expected": 0.6008,
+   "resid_pp": 26.8,
+   "deciding_pct": 0.2556,
+   "a_deciding_win_pct": 0.5328,
+   "a_fav_pct": 0.6943,
+   "sets_per_match": 2.56
+  },
+  {
+   "group": "6-2/6-3",
+   "n": 11120,
+   "a_win_pct": 0.8265,
+   "a_expected": 0.5705,
+   "resid_pp": 25.6,
+   "deciding_pct": 0.3027,
+   "a_deciding_win_pct": 0.4952,
+   "a_fav_pct": 0.6425,
+   "sets_per_match": 2.61
+  },
+  {
+   "group": "6-4",
+   "n": 7752,
+   "a_win_pct": 0.7857,
+   "a_expected": 0.5398,
+   "resid_pp": 24.6,
+   "deciding_pct": 0.3546,
+   "a_deciding_win_pct": 0.4805,
+   "a_fav_pct": 0.5845,
+   "sets_per_match": 2.68
+  },
+  {
+   "group": "7-5",
+   "n": 2858,
+   "a_win_pct": 0.7929,
+   "a_expected": 0.55,
+   "resid_pp": 24.3,
+   "deciding_pct": 0.3258,
+   "a_deciding_win_pct": 0.4436,
+   "a_fav_pct": 0.5987,
+   "sets_per_match": 2.61
+  },
+  {
+   "group": "7-6 (tiebreak)",
+   "n": 6081,
+   "a_win_pct": 0.7555,
+   "a_expected": 0.5268,
+   "resid_pp": 22.9,
+   "deciding_pct": 0.3914,
+   "a_deciding_win_pct": 0.45,
+   "a_fav_pct": 0.5493,
+   "sets_per_match": 2.69
+  }
+ ],
+ "by_format_surface": [
+  {
+   "group": "Bo3 · Hard",
+   "n": 14981,
+   "a_win_pct": 0.8104,
+   "a_expected": 0.5541,
+   "resid_pp": 25.6,
+   "deciding_pct": 0.3552,
+   "a_deciding_win_pct": 0.4693,
+   "a_fav_pct": 0.613,
+   "sets_per_match": 2.36
+  },
+  {
+   "group": "Bo3 · Clay",
+   "n": 7853,
+   "a_win_pct": 0.8098,
+   "a_expected": 0.538,
+   "resid_pp": 27.2,
+   "deciding_pct": 0.3727,
+   "a_deciding_win_pct": 0.4896,
+   "a_fav_pct": 0.5783,
+   "sets_per_match": 2.37
+  },
+  {
+   "group": "Bo3 · Grass",
+   "n": 1884,
+   "a_win_pct": 0.8079,
+   "a_expected": 0.5429,
+   "resid_pp": 26.5,
+   "deciding_pct": 0.38,
+   "a_deciding_win_pct": 0.4944,
+   "a_fav_pct": 0.5908,
+   "sets_per_match": 2.38
+  },
+  {
+   "group": "Bo5 · Hard",
+   "n": 3204,
+   "a_win_pct": 0.7747,
+   "a_expected": 0.5826,
+   "resid_pp": 19.2,
+   "deciding_pct": 0.2004,
+   "a_deciding_win_pct": 0.4688,
+   "a_fav_pct": 0.647,
+   "sets_per_match": 3.73
+  },
+  {
+   "group": "Bo5 · Clay",
+   "n": 1675,
+   "a_win_pct": 0.7845,
+   "a_expected": 0.5872,
+   "resid_pp": 19.7,
+   "deciding_pct": 0.1982,
+   "a_deciding_win_pct": 0.506,
+   "a_fav_pct": 0.6603,
+   "sets_per_match": 3.72
+  },
+  {
+   "group": "Bo5 · Grass",
+   "n": 1244,
+   "a_win_pct": 0.7717,
+   "a_expected": 0.588,
+   "resid_pp": 18.4,
+   "deciding_pct": 0.2066,
+   "a_deciding_win_pct": 0.4981,
+   "a_fav_pct": 0.66,
+   "sets_per_match": 3.74
+  }
+ ],
+ "by_level": [
+  {
+   "group": "G",
+   "n": 5477,
+   "a_win_pct": 0.78,
+   "a_expected": 0.5908,
+   "resid_pp": 18.9,
+   "deciding_pct": 0.1999,
+   "a_deciding_win_pct": 0.4877,
+   "a_fav_pct": 0.6586,
+   "sets_per_match": 3.73
+  },
+  {
+   "group": "M",
+   "n": 6403,
+   "a_win_pct": 0.8123,
+   "a_expected": 0.5603,
+   "resid_pp": 25.2,
+   "deciding_pct": 0.3608,
+   "a_deciding_win_pct": 0.4797,
+   "a_fav_pct": 0.6108,
+   "sets_per_match": 2.36
+  },
+  {
+   "group": "A",
+   "n": 16294,
+   "a_win_pct": 0.8036,
+   "a_expected": 0.5437,
+   "resid_pp": 26.0,
+   "deciding_pct": 0.3693,
+   "a_deciding_win_pct": 0.4687,
+   "a_fav_pct": 0.5951,
+   "sets_per_match": 2.37
+  },
+  {
+   "group": "F",
+   "n": 238,
+   "a_win_pct": 0.7689,
+   "a_expected": 0.5493,
+   "resid_pp": 22.0,
+   "deciding_pct": 0.3151,
+   "a_deciding_win_pct": 0.5867,
+   "a_fav_pct": 0.6008,
+   "sets_per_match": 2.93
+  },
+  {
+   "group": "D",
+   "n": 2434,
+   "a_win_pct": 0.8316,
+   "a_expected": 0.5386,
+   "resid_pp": 29.3,
+   "deciding_pct": 0.2901,
+   "a_deciding_win_pct": 0.534,
+   "a_fav_pct": 0.6064,
+   "sets_per_match": 2.67
+  }
+ ],
+ "by_era": [
+  {
+   "group": "2015–2018",
+   "n": 11333,
+   "a_win_pct": 0.8015,
+   "a_expected": 0.5517,
+   "resid_pp": 25.0,
+   "deciding_pct": 0.3313,
+   "a_deciding_win_pct": 0.4828,
+   "a_fav_pct": 0.616,
+   "sets_per_match": 2.67
+  },
+  {
+   "group": "2019–2022",
+   "n": 9524,
+   "a_win_pct": 0.8054,
+   "a_expected": 0.5584,
+   "resid_pp": 24.7,
+   "deciding_pct": 0.3273,
+   "a_deciding_win_pct": 0.4764,
+   "a_fav_pct": 0.6097,
+   "sets_per_match": 2.63
+  },
+  {
+   "group": "2023–2026",
+   "n": 10052,
+   "a_win_pct": 0.8037,
+   "a_expected": 0.5566,
+   "resid_pp": 24.7,
+   "deciding_pct": 0.3329,
+   "a_deciding_win_pct": 0.477,
+   "a_fav_pct": 0.6058,
+   "sets_per_match": 2.6
+  }
+ ],
+ "players_comeback": [
+  {
+   "player": "Novak Djokovic",
+   "won_first_n": 503,
+   "win_after_won_first": 0.9622,
+   "lost_first_n": 145,
+   "win_after_lost_first": 0.5034,
+   "gap": 0.4588,
+   "opp_elo_won_first": 1689,
+   "opp_elo_lost_first": 1796
+  },
+  {
+   "player": "Carlos Alcaraz",
+   "won_first_n": 270,
+   "win_after_won_first": 0.9407,
+   "lost_first_n": 88,
+   "win_after_lost_first": 0.4432,
+   "gap": 0.4976,
+   "opp_elo_won_first": 1718,
+   "opp_elo_lost_first": 1802
+  },
+  {
+   "player": "Jannik Sinner",
+   "won_first_n": 334,
+   "win_after_won_first": 0.9222,
+   "lost_first_n": 100,
+   "win_after_lost_first": 0.44,
+   "gap": 0.4822,
+   "opp_elo_won_first": 1714,
+   "opp_elo_lost_first": 1759
+  },
+  {
+   "player": "Kei Nishikori",
+   "won_first_n": 226,
+   "win_after_won_first": 0.8805,
+   "lost_first_n": 147,
+   "win_after_lost_first": 0.3946,
+   "gap": 0.486,
+   "opp_elo_won_first": 1624,
+   "opp_elo_lost_first": 1719
+  },
+  {
+   "player": "Rafael Nadal",
+   "won_first_n": 347,
+   "win_after_won_first": 0.9481,
+   "lost_first_n": 107,
+   "win_after_lost_first": 0.3738,
+   "gap": 0.5743,
+   "opp_elo_won_first": 1664,
+   "opp_elo_lost_first": 1767
+  },
+  {
+   "player": "Alexander Zverev",
+   "won_first_n": 505,
+   "win_after_won_first": 0.8752,
+   "lost_first_n": 252,
+   "win_after_lost_first": 0.3651,
+   "gap": 0.5102,
+   "opp_elo_won_first": 1668,
+   "opp_elo_lost_first": 1743
+  },
+  {
+   "player": "Andy Murray",
+   "won_first_n": 226,
+   "win_after_won_first": 0.9204,
+   "lost_first_n": 139,
+   "win_after_lost_first": 0.3453,
+   "gap": 0.575,
+   "opp_elo_won_first": 1634,
+   "opp_elo_lost_first": 1695
+  },
+  {
+   "player": "Daniil Medvedev",
+   "won_first_n": 395,
+   "win_after_won_first": 0.9139,
+   "lost_first_n": 218,
+   "win_after_lost_first": 0.3349,
+   "gap": 0.5791,
+   "opp_elo_won_first": 1687,
+   "opp_elo_lost_first": 1749
+  },
+  {
+   "player": "Ben Shelton",
+   "won_first_n": 107,
+   "win_after_won_first": 0.8411,
+   "lost_first_n": 101,
+   "win_after_lost_first": 0.3267,
+   "gap": 0.5144,
+   "opp_elo_won_first": 1657,
+   "opp_elo_lost_first": 1724
+  },
+  {
+   "player": "Dominic Thiem",
+   "won_first_n": 262,
+   "win_after_won_first": 0.8893,
+   "lost_first_n": 216,
+   "win_after_lost_first": 0.3194,
+   "gap": 0.5699,
+   "opp_elo_won_first": 1626,
+   "opp_elo_lost_first": 1680
+  },
+  {
+   "player": "Nick Kyrgios",
+   "won_first_n": 182,
+   "win_after_won_first": 0.8626,
+   "lost_first_n": 101,
+   "win_after_lost_first": 0.3168,
+   "gap": 0.5458,
+   "opp_elo_won_first": 1633,
+   "opp_elo_lost_first": 1716
+  },
+  {
+   "player": "Matteo Berrettini",
+   "won_first_n": 203,
+   "win_after_won_first": 0.8719,
+   "lost_first_n": 132,
+   "win_after_lost_first": 0.3106,
+   "gap": 0.5613,
+   "opp_elo_won_first": 1649,
+   "opp_elo_lost_first": 1695
+  },
+  {
+   "player": "Gael Monfils",
+   "won_first_n": 257,
+   "win_after_won_first": 0.8482,
+   "lost_first_n": 174,
+   "win_after_lost_first": 0.3103,
+   "gap": 0.5379,
+   "opp_elo_won_first": 1608,
+   "opp_elo_lost_first": 1690
+  },
+  {
+   "player": "Holger Rune",
+   "won_first_n": 154,
+   "win_after_won_first": 0.8636,
+   "lost_first_n": 113,
+   "win_after_lost_first": 0.3097,
+   "gap": 0.5539,
+   "opp_elo_won_first": 1641,
+   "opp_elo_lost_first": 1726
+  },
+  {
+   "player": "Kevin Anderson",
+   "won_first_n": 157,
+   "win_after_won_first": 0.8535,
+   "lost_first_n": 128,
+   "win_after_lost_first": 0.3047,
+   "gap": 0.5488,
+   "opp_elo_won_first": 1596,
+   "opp_elo_lost_first": 1670
+  },
+  {
+   "player": "Stefanos Tsitsipas",
+   "won_first_n": 340,
+   "win_after_won_first": 0.8971,
+   "lost_first_n": 220,
+   "win_after_lost_first": 0.2955,
+   "gap": 0.6016,
+   "opp_elo_won_first": 1669,
+   "opp_elo_lost_first": 1750
+  },
+  {
+   "player": "David Goffin",
+   "won_first_n": 253,
+   "win_after_won_first": 0.8735,
+   "lost_first_n": 253,
+   "win_after_lost_first": 0.2925,
+   "gap": 0.581,
+   "opp_elo_won_first": 1605,
+   "opp_elo_lost_first": 1672
+  },
+  {
+   "player": "Jack Sock",
+   "won_first_n": 131,
+   "win_after_won_first": 0.7863,
+   "lost_first_n": 106,
+   "win_after_lost_first": 0.2925,
+   "gap": 0.4938,
+   "opp_elo_won_first": 1573,
+   "opp_elo_lost_first": 1650
+  },
+  {
+   "player": "Jo-Wilfried Tsonga",
+   "won_first_n": 133,
+   "win_after_won_first": 0.8797,
+   "lost_first_n": 97,
+   "win_after_lost_first": 0.2887,
+   "gap": 0.591,
+   "opp_elo_won_first": 1591,
+   "opp_elo_lost_first": 1697
+  },
+  {
+   "player": "Milos Raonic",
+   "won_first_n": 206,
+   "win_after_won_first": 0.8738,
+   "lost_first_n": 91,
+   "win_after_lost_first": 0.2857,
+   "gap": 0.5881,
+   "opp_elo_won_first": 1614,
+   "opp_elo_lost_first": 1703
+  },
+  {
+   "player": "Grigor Dimitrov",
+   "won_first_n": 310,
+   "win_after_won_first": 0.8677,
+   "lost_first_n": 228,
+   "win_after_lost_first": 0.2851,
+   "gap": 0.5827,
+   "opp_elo_won_first": 1638,
+   "opp_elo_lost_first": 1716
+  },
+  {
+   "player": "Andrey Rublev",
+   "won_first_n": 348,
+   "win_after_won_first": 0.8879,
+   "lost_first_n": 247,
+   "win_after_lost_first": 0.2794,
+   "gap": 0.6086,
+   "opp_elo_won_first": 1653,
+   "opp_elo_lost_first": 1710
+  },
+  {
+   "player": "David Ferrer",
+   "won_first_n": 117,
+   "win_after_won_first": 0.8632,
+   "lost_first_n": 90,
+   "win_after_lost_first": 0.2778,
+   "gap": 0.5855,
+   "opp_elo_won_first": 1566,
+   "opp_elo_lost_first": 1657
+  },
+  {
+   "player": "Tommy Paul",
+   "won_first_n": 216,
+   "win_after_won_first": 0.838,
+   "lost_first_n": 155,
+   "win_after_lost_first": 0.2774,
+   "gap": 0.5605,
+   "opp_elo_won_first": 1648,
+   "opp_elo_lost_first": 1703
+  },
+  {
+   "player": "Alex De Minaur",
+   "won_first_n": 304,
+   "win_after_won_first": 0.8487,
+   "lost_first_n": 197,
+   "win_after_lost_first": 0.2741,
+   "gap": 0.5746,
+   "opp_elo_won_first": 1646,
+   "opp_elo_lost_first": 1753
+  }
+ ],
+ "players_front": [
+  {
+   "player": "Novak Djokovic",
+   "won_first_n": 503,
+   "win_after_won_first": 0.9622,
+   "lost_first_n": 145,
+   "win_after_lost_first": 0.5034,
+   "gap": 0.4588,
+   "opp_elo_won_first": 1689,
+   "opp_elo_lost_first": 1796
+  },
+  {
+   "player": "Rafael Nadal",
+   "won_first_n": 347,
+   "win_after_won_first": 0.9481,
+   "lost_first_n": 107,
+   "win_after_lost_first": 0.3738,
+   "gap": 0.5743,
+   "opp_elo_won_first": 1664,
+   "opp_elo_lost_first": 1767
+  },
+  {
+   "player": "Carlos Alcaraz",
+   "won_first_n": 270,
+   "win_after_won_first": 0.9407,
+   "lost_first_n": 88,
+   "win_after_lost_first": 0.4432,
+   "gap": 0.4976,
+   "opp_elo_won_first": 1718,
+   "opp_elo_lost_first": 1802
+  },
+  {
+   "player": "Jannik Sinner",
+   "won_first_n": 334,
+   "win_after_won_first": 0.9222,
+   "lost_first_n": 100,
+   "win_after_lost_first": 0.44,
+   "gap": 0.4822,
+   "opp_elo_won_first": 1714,
+   "opp_elo_lost_first": 1759
+  },
+  {
+   "player": "Andy Murray",
+   "won_first_n": 226,
+   "win_after_won_first": 0.9204,
+   "lost_first_n": 139,
+   "win_after_lost_first": 0.3453,
+   "gap": 0.575,
+   "opp_elo_won_first": 1634,
+   "opp_elo_lost_first": 1695
+  },
+  {
+   "player": "Casper Ruud",
+   "won_first_n": 287,
+   "win_after_won_first": 0.9164,
+   "lost_first_n": 181,
+   "win_after_lost_first": 0.2486,
+   "gap": 0.6678,
+   "opp_elo_won_first": 1633,
+   "opp_elo_lost_first": 1709
+  },
+  {
+   "player": "Daniil Medvedev",
+   "won_first_n": 395,
+   "win_after_won_first": 0.9139,
+   "lost_first_n": 218,
+   "win_after_lost_first": 0.3349,
+   "gap": 0.5791,
+   "opp_elo_won_first": 1687,
+   "opp_elo_lost_first": 1749
+  },
+  {
+   "player": "Stefanos Tsitsipas",
+   "won_first_n": 340,
+   "win_after_won_first": 0.8971,
+   "lost_first_n": 220,
+   "win_after_lost_first": 0.2955,
+   "gap": 0.6016,
+   "opp_elo_won_first": 1669,
+   "opp_elo_lost_first": 1750
+  },
+  {
+   "player": "Sebastian Korda",
+   "won_first_n": 146,
+   "win_after_won_first": 0.8904,
+   "lost_first_n": 108,
+   "win_after_lost_first": 0.2315,
+   "gap": 0.6589,
+   "opp_elo_won_first": 1660,
+   "opp_elo_lost_first": 1719
+  },
+  {
+   "player": "Dominic Thiem",
+   "won_first_n": 262,
+   "win_after_won_first": 0.8893,
+   "lost_first_n": 216,
+   "win_after_lost_first": 0.3194,
+   "gap": 0.5699,
+   "opp_elo_won_first": 1626,
+   "opp_elo_lost_first": 1680
+  },
+  {
+   "player": "Andrey Rublev",
+   "won_first_n": 348,
+   "win_after_won_first": 0.8879,
+   "lost_first_n": 247,
+   "win_after_lost_first": 0.2794,
+   "gap": 0.6086,
+   "opp_elo_won_first": 1653,
+   "opp_elo_lost_first": 1710
+  },
+  {
+   "player": "Richard Gasquet",
+   "won_first_n": 211,
+   "win_after_won_first": 0.8815,
+   "lost_first_n": 186,
+   "win_after_lost_first": 0.2097,
+   "gap": 0.6718,
+   "opp_elo_won_first": 1582,
+   "opp_elo_lost_first": 1684
+  },
+  {
+   "player": "Kei Nishikori",
+   "won_first_n": 226,
+   "win_after_won_first": 0.8805,
+   "lost_first_n": 147,
+   "win_after_lost_first": 0.3946,
+   "gap": 0.486,
+   "opp_elo_won_first": 1624,
+   "opp_elo_lost_first": 1719
+  },
+  {
+   "player": "Jo-Wilfried Tsonga",
+   "won_first_n": 133,
+   "win_after_won_first": 0.8797,
+   "lost_first_n": 97,
+   "win_after_lost_first": 0.2887,
+   "gap": 0.591,
+   "opp_elo_won_first": 1591,
+   "opp_elo_lost_first": 1697
+  },
+  {
+   "player": "Lorenzo Musetti",
+   "won_first_n": 166,
+   "win_after_won_first": 0.8795,
+   "lost_first_n": 151,
+   "win_after_lost_first": 0.2649,
+   "gap": 0.6146,
+   "opp_elo_won_first": 1643,
+   "opp_elo_lost_first": 1721
+  },
+  {
+   "player": "Alexander Zverev",
+   "won_first_n": 505,
+   "win_after_won_first": 0.8752,
+   "lost_first_n": 252,
+   "win_after_lost_first": 0.3651,
+   "gap": 0.5102,
+   "opp_elo_won_first": 1668,
+   "opp_elo_lost_first": 1743
+  },
+  {
+   "player": "Milos Raonic",
+   "won_first_n": 206,
+   "win_after_won_first": 0.8738,
+   "lost_first_n": 91,
+   "win_after_lost_first": 0.2857,
+   "gap": 0.5881,
+   "opp_elo_won_first": 1614,
+   "opp_elo_lost_first": 1703
+  },
+  {
+   "player": "David Goffin",
+   "won_first_n": 253,
+   "win_after_won_first": 0.8735,
+   "lost_first_n": 253,
+   "win_after_lost_first": 0.2925,
+   "gap": 0.581,
+   "opp_elo_won_first": 1605,
+   "opp_elo_lost_first": 1672
+  },
+  {
+   "player": "Felix Auger Aliassime",
+   "won_first_n": 258,
+   "win_after_won_first": 0.8721,
+   "lost_first_n": 194,
+   "win_after_lost_first": 0.268,
+   "gap": 0.6041,
+   "opp_elo_won_first": 1649,
+   "opp_elo_lost_first": 1718
+  },
+  {
+   "player": "Matteo Berrettini",
+   "won_first_n": 203,
+   "win_after_won_first": 0.8719,
+   "lost_first_n": 132,
+   "win_after_lost_first": 0.3106,
+   "gap": 0.5613,
+   "opp_elo_won_first": 1649,
+   "opp_elo_lost_first": 1695
+  },
+  {
+   "player": "Flavio Cobolli",
+   "won_first_n": 85,
+   "win_after_won_first": 0.8706,
+   "lost_first_n": 86,
+   "win_after_lost_first": 0.2558,
+   "gap": 0.6148,
+   "opp_elo_won_first": 1627,
+   "opp_elo_lost_first": 1703
+  },
+  {
+   "player": "Grigor Dimitrov",
+   "won_first_n": 310,
+   "win_after_won_first": 0.8677,
+   "lost_first_n": 228,
+   "win_after_lost_first": 0.2851,
+   "gap": 0.5827,
+   "opp_elo_won_first": 1638,
+   "opp_elo_lost_first": 1716
+  },
+  {
+   "player": "Holger Rune",
+   "won_first_n": 154,
+   "win_after_won_first": 0.8636,
+   "lost_first_n": 113,
+   "win_after_lost_first": 0.3097,
+   "gap": 0.5539,
+   "opp_elo_won_first": 1641,
+   "opp_elo_lost_first": 1726
+  },
+  {
+   "player": "David Ferrer",
+   "won_first_n": 117,
+   "win_after_won_first": 0.8632,
+   "lost_first_n": 90,
+   "win_after_lost_first": 0.2778,
+   "gap": 0.5855,
+   "opp_elo_won_first": 1566,
+   "opp_elo_lost_first": 1657
+  },
+  {
+   "player": "Nick Kyrgios",
+   "won_first_n": 182,
+   "win_after_won_first": 0.8626,
+   "lost_first_n": 101,
+   "win_after_lost_first": 0.3168,
+   "gap": 0.5458,
+   "opp_elo_won_first": 1633,
+   "opp_elo_lost_first": 1716
+  }
+ ]
+}

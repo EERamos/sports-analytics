@@ -1,0 +1,740 @@
+{
+ "meta": {
+  "source": "Jeff Sackmann / Tennis Abstract, dataset ATP",
+  "source_used": [
+   "espejo Aneeshers/tennis-sackmann-archive"
+  ],
+  "license": "CC BY-NC-SA 4.0 (atribución, no comercial, compartir igual)",
+  "years": [
+   2015,
+   2026
+  ],
+  "matches_used": 31860,
+  "walkovers_excluded": 205,
+  "cutoff_tourney_date": "2026-05-25",
+  "method": "Elo 1500/K=32 como pieza 6; curva por edad cumplida con Elo previo (mín. 10 partidos previos, mín. 100 observaciones por edad); residuo = victoria - probabilidad Elo previa.",
+  "survivorship": "A edades altas solo permanecen los mejores: el Elo medio por edad mezcla envejecimiento y selección. El residuo y la edad del pico lo corrigen en parte."
+ },
+ "age_curve": [
+  {
+   "age": 18,
+   "player_matches": 451,
+   "players": 22,
+   "mean_pre_elo": 1595.1,
+   "win_pct": 54.8,
+   "residual_per_match": 0.0935,
+   "serve_pct": 63.54,
+   "return_pct": 36.73
+  },
+  {
+   "age": 19,
+   "player_matches": 1229,
+   "players": 47,
+   "mean_pre_elo": 1642.1,
+   "win_pct": 55.2,
+   "residual_per_match": 0.0575,
+   "serve_pct": 64.14,
+   "return_pct": 36.78
+  },
+  {
+   "age": 20,
+   "player_matches": 1782,
+   "players": 69,
+   "mean_pre_elo": 1667.0,
+   "win_pct": 56.5,
+   "residual_per_match": 0.0479,
+   "serve_pct": 64.74,
+   "return_pct": 36.55
+  },
+  {
+   "age": 21,
+   "player_matches": 2380,
+   "players": 90,
+   "mean_pre_elo": 1666.2,
+   "win_pct": 54.9,
+   "residual_per_match": 0.0329,
+   "serve_pct": 64.43,
+   "return_pct": 36.56
+  },
+  {
+   "age": 22,
+   "player_matches": 3048,
+   "players": 122,
+   "mean_pre_elo": 1675.0,
+   "win_pct": 56.3,
+   "residual_per_match": 0.0364,
+   "serve_pct": 64.83,
+   "return_pct": 36.51
+  },
+  {
+   "age": 23,
+   "player_matches": 3815,
+   "players": 147,
+   "mean_pre_elo": 1662.2,
+   "win_pct": 53.6,
+   "residual_per_match": 0.0228,
+   "serve_pct": 64.0,
+   "return_pct": 36.63
+  },
+  {
+   "age": 24,
+   "player_matches": 4074,
+   "players": 173,
+   "mean_pre_elo": 1653.5,
+   "win_pct": 52.1,
+   "residual_per_match": 0.0064,
+   "serve_pct": 63.87,
+   "return_pct": 36.73
+  },
+  {
+   "age": 25,
+   "player_matches": 4475,
+   "players": 184,
+   "mean_pre_elo": 1650.4,
+   "win_pct": 53.1,
+   "residual_per_match": 0.0196,
+   "serve_pct": 64.12,
+   "return_pct": 36.66
+  },
+  {
+   "age": 26,
+   "player_matches": 4948,
+   "players": 197,
+   "mean_pre_elo": 1640.3,
+   "win_pct": 51.7,
+   "residual_per_match": 0.0128,
+   "serve_pct": 63.96,
+   "return_pct": 36.33
+  },
+  {
+   "age": 27,
+   "player_matches": 4773,
+   "players": 213,
+   "mean_pre_elo": 1632.3,
+   "win_pct": 50.0,
+   "residual_per_match": -0.0015,
+   "serve_pct": 63.98,
+   "return_pct": 36.02
+  },
+  {
+   "age": 28,
+   "player_matches": 4718,
+   "players": 201,
+   "mean_pre_elo": 1631.8,
+   "win_pct": 50.4,
+   "residual_per_match": 0.0051,
+   "serve_pct": 63.86,
+   "return_pct": 36.24
+  },
+  {
+   "age": 29,
+   "player_matches": 4454,
+   "players": 193,
+   "mean_pre_elo": 1632.8,
+   "win_pct": 50.7,
+   "residual_per_match": 0.0036,
+   "serve_pct": 63.63,
+   "return_pct": 36.75
+  },
+  {
+   "age": 30,
+   "player_matches": 3562,
+   "players": 182,
+   "mean_pre_elo": 1619.6,
+   "win_pct": 48.5,
+   "residual_per_match": -0.016,
+   "serve_pct": 63.51,
+   "return_pct": 36.14
+  },
+  {
+   "age": 31,
+   "player_matches": 2972,
+   "players": 152,
+   "mean_pre_elo": 1626.4,
+   "win_pct": 49.2,
+   "residual_per_match": -0.0116,
+   "serve_pct": 63.6,
+   "return_pct": 36.51
+  },
+  {
+   "age": 32,
+   "player_matches": 2345,
+   "players": 134,
+   "mean_pre_elo": 1627.3,
+   "win_pct": 50.2,
+   "residual_per_match": -0.0037,
+   "serve_pct": 63.84,
+   "return_pct": 36.24
+  },
+  {
+   "age": 33,
+   "player_matches": 2143,
+   "players": 118,
+   "mean_pre_elo": 1632.6,
+   "win_pct": 50.4,
+   "residual_per_match": -0.0019,
+   "serve_pct": 63.91,
+   "return_pct": 36.3
+  },
+  {
+   "age": 34,
+   "player_matches": 1845,
+   "players": 92,
+   "mean_pre_elo": 1647.6,
+   "win_pct": 50.0,
+   "residual_per_match": -0.0234,
+   "serve_pct": 63.63,
+   "return_pct": 36.68
+  },
+  {
+   "age": 35,
+   "player_matches": 1242,
+   "players": 67,
+   "mean_pre_elo": 1644.7,
+   "win_pct": 48.9,
+   "residual_per_match": -0.0252,
+   "serve_pct": 63.43,
+   "return_pct": 36.31
+  },
+  {
+   "age": 36,
+   "player_matches": 787,
+   "players": 49,
+   "mean_pre_elo": 1675.0,
+   "win_pct": 47.4,
+   "residual_per_match": -0.0611,
+   "serve_pct": 64.35,
+   "return_pct": 35.29
+  },
+  {
+   "age": 37,
+   "player_matches": 654,
+   "players": 37,
+   "mean_pre_elo": 1692.2,
+   "win_pct": 50.9,
+   "residual_per_match": -0.0221,
+   "serve_pct": 65.7,
+   "return_pct": 34.24
+  },
+  {
+   "age": 38,
+   "player_matches": 275,
+   "players": 20,
+   "mean_pre_elo": 1724.7,
+   "win_pct": 51.6,
+   "residual_per_match": -0.0618,
+   "serve_pct": 66.25,
+   "return_pct": 34.73
+  },
+  {
+   "age": 39,
+   "player_matches": 143,
+   "players": 13,
+   "mean_pre_elo": 1585.0,
+   "win_pct": 36.4,
+   "residual_per_match": -0.112,
+   "serve_pct": 66.47,
+   "return_pct": 30.65
+  }
+ ],
+ "peak_age": {
+  "players_200plus": 110,
+  "median_age": 28.2,
+  "q1_age": 25.4,
+  "q3_age": 30.9,
+  "share_peak_23_28": 47.3
+ },
+ "peak_players": [
+  {
+   "name": "Jannik Sinner",
+   "peak_elo": 2281,
+   "peak_age": 24.7,
+   "peak_date": "2026-05-25",
+   "matches": 447
+  },
+  {
+   "name": "Carlos Alcaraz",
+   "peak_elo": 2228,
+   "peak_age": 22.8,
+   "peak_date": "2026-03-04",
+   "matches": 370
+  },
+  {
+   "name": "Novak Djokovic",
+   "peak_elo": 2210,
+   "peak_age": 36.4,
+   "peak_date": "2023-11-13",
+   "matches": 664
+  },
+  {
+   "name": "Rafael Nadal",
+   "peak_elo": 2153,
+   "peak_age": 33.5,
+   "peak_date": "2020-01-06",
+   "matches": 462
+  },
+  {
+   "name": "Roger Federer",
+   "peak_elo": 2129,
+   "peak_age": 36.5,
+   "peak_date": "2018-03-05",
+   "matches": 303
+  },
+  {
+   "name": "Andy Murray",
+   "peak_elo": 2128,
+   "peak_age": 29.6,
+   "peak_date": "2017-01-02",
+   "matches": 369
+  },
+  {
+   "name": "Daniil Medvedev",
+   "peak_elo": 2081,
+   "peak_age": 25.9,
+   "peak_date": "2022-01-17",
+   "matches": 632
+  },
+  {
+   "name": "Alexander Zverev",
+   "peak_elo": 2077,
+   "peak_age": 24.7,
+   "peak_date": "2022-01-03",
+   "matches": 776
+  },
+  {
+   "name": "Stefanos Tsitsipas",
+   "peak_elo": 2019,
+   "peak_age": 22.8,
+   "peak_date": "2021-05-31",
+   "matches": 577
+  },
+  {
+   "name": "Andrey Rublev",
+   "peak_elo": 1992,
+   "peak_age": 23.3,
+   "peak_date": "2021-03-01",
+   "matches": 606
+  },
+  {
+   "name": "Grigor Dimitrov",
+   "peak_elo": 1985,
+   "peak_age": 32.8,
+   "peak_date": "2024-03-18",
+   "matches": 559
+  },
+  {
+   "name": "Dominic Thiem",
+   "peak_elo": 1981,
+   "peak_age": 27.2,
+   "peak_date": "2020-11-16",
+   "matches": 503
+  },
+  {
+   "name": "Taylor Fritz",
+   "peak_elo": 1965,
+   "peak_age": 27.9,
+   "peak_date": "2025-09-24",
+   "matches": 571
+  },
+  {
+   "name": "Alex De Minaur",
+   "peak_elo": 1956,
+   "peak_age": 26.9,
+   "peak_date": "2026-02-09",
+   "matches": 514
+  },
+  {
+   "name": "Felix Auger Aliassime",
+   "peak_elo": 1946,
+   "peak_age": 22.2,
+   "peak_date": "2022-10-31",
+   "matches": 469
+  }
+ ],
+ "specialists": {
+  "Hard": {
+   "label": "Dura",
+   "top": [
+    {
+     "name": "Marc Andrea Huesler",
+     "elo": 1423,
+     "elo_surface": 1470,
+     "overperf_per_100": 9.0,
+     "matches_surface": 41,
+     "matches": 86
+    },
+    {
+     "name": "Hamad Medjedovic",
+     "elo": 1679,
+     "elo_surface": 1623,
+     "overperf_per_100": 7.8,
+     "matches_surface": 41,
+     "matches": 90
+    },
+    {
+     "name": "Yibing Wu",
+     "elo": 1615,
+     "elo_surface": 1623,
+     "overperf_per_100": 6.8,
+     "matches_surface": 42,
+     "matches": 70
+    },
+    {
+     "name": "Elias Ymer",
+     "elo": 1498,
+     "elo_surface": 1519,
+     "overperf_per_100": 6.2,
+     "matches_surface": 54,
+     "matches": 120
+    },
+    {
+     "name": "Gael Monfils",
+     "elo": 1584,
+     "elo_surface": 1652,
+     "overperf_per_100": 6.1,
+     "matches_surface": 282,
+     "matches": 446
+    },
+    {
+     "name": "Rinky Hijikata",
+     "elo": 1538,
+     "elo_surface": 1569,
+     "overperf_per_100": 6.1,
+     "matches_surface": 62,
+     "matches": 106
+    },
+    {
+     "name": "Fabian Marozsan",
+     "elo": 1608,
+     "elo_surface": 1624,
+     "overperf_per_100": 5.5,
+     "matches_surface": 86,
+     "matches": 148
+    },
+    {
+     "name": "Christopher Oconnell",
+     "elo": 1525,
+     "elo_surface": 1543,
+     "overperf_per_100": 5.4,
+     "matches_surface": 96,
+     "matches": 158
+    },
+    {
+     "name": "Alexander Shevchenko",
+     "elo": 1584,
+     "elo_surface": 1602,
+     "overperf_per_100": 4.8,
+     "matches_surface": 75,
+     "matches": 136
+    },
+    {
+     "name": "Ben Shelton",
+     "elo": 1779,
+     "elo_surface": 1812,
+     "overperf_per_100": 4.8,
+     "matches_surface": 132,
+     "matches": 214
+    }
+   ],
+   "bottom": [
+    {
+     "name": "Luciano Darderi",
+     "elo": 1703,
+     "elo_surface": 1458,
+     "overperf_per_100": -21.6,
+     "matches_surface": 42,
+     "matches": 143
+    },
+    {
+     "name": "Laslo Djere",
+     "elo": 1520,
+     "elo_surface": 1502,
+     "overperf_per_100": -10.9,
+     "matches_surface": 108,
+     "matches": 321
+    },
+    {
+     "name": "Sebastian Baez",
+     "elo": 1586,
+     "elo_surface": 1573,
+     "overperf_per_100": -10.7,
+     "matches_surface": 81,
+     "matches": 250
+    },
+    {
+     "name": "Nicolas Jarry",
+     "elo": 1528,
+     "elo_surface": 1528,
+     "overperf_per_100": -10.0,
+     "matches_surface": 83,
+     "matches": 252
+    },
+    {
+     "name": "Cristian Garin",
+     "elo": 1551,
+     "elo_surface": 1526,
+     "overperf_per_100": -9.2,
+     "matches_surface": 81,
+     "matches": 261
+    }
+   ],
+   "qualified": 120
+  },
+  "Clay": {
+   "label": "Arcilla",
+   "top": [
+    {
+     "name": "Luciano Darderi",
+     "elo": 1703,
+     "elo_surface": 1734,
+     "overperf_per_100": 15.0,
+     "matches_surface": 74,
+     "matches": 143
+    },
+    {
+     "name": "Mariano Navone",
+     "elo": 1693,
+     "elo_surface": 1686,
+     "overperf_per_100": 12.6,
+     "matches_surface": 60,
+     "matches": 112
+    },
+    {
+     "name": "Laslo Djere",
+     "elo": 1520,
+     "elo_surface": 1621,
+     "overperf_per_100": 10.7,
+     "matches_surface": 154,
+     "matches": 321
+    },
+    {
+     "name": "Lorenzo Musetti",
+     "elo": 1831,
+     "elo_surface": 1831,
+     "overperf_per_100": 10.6,
+     "matches_surface": 117,
+     "matches": 330
+    },
+    {
+     "name": "Federico Coria",
+     "elo": 1464,
+     "elo_surface": 1518,
+     "overperf_per_100": 10.0,
+     "matches_surface": 80,
+     "matches": 135
+    },
+    {
+     "name": "Matteo Arnaldi",
+     "elo": 1673,
+     "elo_surface": 1690,
+     "overperf_per_100": 9.0,
+     "matches_surface": 49,
+     "matches": 149
+    },
+    {
+     "name": "Casper Ruud",
+     "elo": 1854,
+     "elo_surface": 1850,
+     "overperf_per_100": 8.8,
+     "matches_surface": 224,
+     "matches": 482
+    },
+    {
+     "name": "Sebastian Baez",
+     "elo": 1586,
+     "elo_surface": 1544,
+     "overperf_per_100": 8.7,
+     "matches_surface": 133,
+     "matches": 250
+    },
+    {
+     "name": "Matteo Berrettini",
+     "elo": 1710,
+     "elo_surface": 1713,
+     "overperf_per_100": 8.2,
+     "matches_surface": 99,
+     "matches": 347
+    },
+    {
+     "name": "Alex Molcan",
+     "elo": 1700,
+     "elo_surface": 1675,
+     "overperf_per_100": 7.8,
+     "matches_surface": 44,
+     "matches": 104
+    }
+   ],
+   "bottom": [
+    {
+     "name": "Adrian Mannarino",
+     "elo": 1514,
+     "elo_surface": 1269,
+     "overperf_per_100": -26.5,
+     "matches_surface": 63,
+     "matches": 567
+    },
+    {
+     "name": "Ugo Humbert",
+     "elo": 1691,
+     "elo_surface": 1467,
+     "overperf_per_100": -22.9,
+     "matches_surface": 58,
+     "matches": 343
+    },
+    {
+     "name": "Jordan Thompson",
+     "elo": 1625,
+     "elo_surface": 1427,
+     "overperf_per_100": -20.9,
+     "matches_surface": 42,
+     "matches": 329
+    },
+    {
+     "name": "Daniil Medvedev",
+     "elo": 1859,
+     "elo_surface": 1702,
+     "overperf_per_100": -18.7,
+     "matches_surface": 82,
+     "matches": 632
+    },
+    {
+     "name": "Daniel Evans",
+     "elo": 1597,
+     "elo_surface": 1443,
+     "overperf_per_100": -18.6,
+     "matches_surface": 53,
+     "matches": 313
+    }
+   ],
+   "qualified": 91
+  },
+  "Grass": {
+   "label": "Hierba",
+   "top": [
+    {
+     "name": "Alexander Bublik",
+     "elo": 1753,
+     "elo_surface": 1682,
+     "overperf_per_100": 16.4,
+     "matches_surface": 56,
+     "matches": 390
+    },
+    {
+     "name": "Adrian Mannarino",
+     "elo": 1514,
+     "elo_surface": 1583,
+     "overperf_per_100": 13.6,
+     "matches_surface": 93,
+     "matches": 567
+    },
+    {
+     "name": "Marin Cilic",
+     "elo": 1639,
+     "elo_surface": 1726,
+     "overperf_per_100": 12.1,
+     "matches_surface": 60,
+     "matches": 493
+    },
+    {
+     "name": "Matteo Berrettini",
+     "elo": 1710,
+     "elo_surface": 1722,
+     "overperf_per_100": 12.0,
+     "matches_surface": 54,
+     "matches": 347
+    },
+    {
+     "name": "Roberto Bautista Agut",
+     "elo": 1551,
+     "elo_surface": 1642,
+     "overperf_per_100": 10.3,
+     "matches_surface": 64,
+     "matches": 605
+    },
+    {
+     "name": "Jordan Thompson",
+     "elo": 1625,
+     "elo_surface": 1593,
+     "overperf_per_100": 8.9,
+     "matches_surface": 60,
+     "matches": 329
+    },
+    {
+     "name": "Novak Djokovic",
+     "elo": 1994,
+     "elo_surface": 1899,
+     "overperf_per_100": 7.7,
+     "matches_surface": 69,
+     "matches": 664
+    },
+    {
+     "name": "Ugo Humbert",
+     "elo": 1691,
+     "elo_surface": 1555,
+     "overperf_per_100": 7.6,
+     "matches_surface": 51,
+     "matches": 343
+    },
+    {
+     "name": "Karen Khachanov",
+     "elo": 1673,
+     "elo_surface": 1631,
+     "overperf_per_100": 5.5,
+     "matches_surface": 49,
+     "matches": 554
+    },
+    {
+     "name": "Jan Lennard Struff",
+     "elo": 1581,
+     "elo_surface": 1586,
+     "overperf_per_100": 4.4,
+     "matches_surface": 51,
+     "matches": 472
+    }
+   ],
+   "bottom": [
+    {
+     "name": "Gael Monfils",
+     "elo": 1584,
+     "elo_surface": 1534,
+     "overperf_per_100": -8.9,
+     "matches_surface": 42,
+     "matches": 446
+    },
+    {
+     "name": "Alexander Zverev",
+     "elo": 2004,
+     "elo_surface": 1672,
+     "overperf_per_100": -8.6,
+     "matches_surface": 63,
+     "matches": 776
+    },
+    {
+     "name": "Grigor Dimitrov",
+     "elo": 1674,
+     "elo_surface": 1610,
+     "overperf_per_100": -5.3,
+     "matches_surface": 44,
+     "matches": 559
+    },
+    {
+     "name": "Nick Kyrgios",
+     "elo": 1773,
+     "elo_surface": 1659,
+     "overperf_per_100": -1.0,
+     "matches_surface": 46,
+     "matches": 301
+    },
+    {
+     "name": "Daniil Medvedev",
+     "elo": 1859,
+     "elo_surface": 1700,
+     "overperf_per_100": -0.9,
+     "matches_surface": 72,
+     "matches": 632
+    }
+   ],
+   "qualified": 22
+  }
+ }
+}

@@ -1,0 +1,672 @@
+{
+ "meta": {
+  "source": "Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, corte 2026-05-25",
+  "matches_seen": 29122,
+  "matches": 26478,
+  "excluded": {
+   "ret": 777,
+   "ritmo_fuera_rango": 3,
+   "sin_svpt": 125,
+   "wo_def": 191,
+   "sin_minutes": 1470,
+   "score_no_parse": 78
+  },
+  "minutes_coverage": 0.9092,
+  "league_sec_per_point": 42.3,
+  "persistence_r": 0.888,
+  "persistence_pairs": 848,
+  "corr_pace_points": 0.054,
+  "corr_pace_ace_pct": -0.287,
+  "corr_player_pace_ace": -0.383,
+  "corr_player_pace_return": 0.418,
+  "limit_label": "Pivote declarado: sin posición/velocidad de resto en el agregado, la agresividad al resto de 2º saque es imposible. Minutos/punto (minutes/(w_svpt+l_svpt)) incluye entre-punto y cambios: proxy de ritmo/tolerancia, no duración del peloteo. El ritmo se atribuye a ambos jugadores. CC BY-NC-SA, corte 2026-05-25.",
+  "method": "Minutos por punto ponderado, cortes superficie/nivel/formato/sets/tiebreaks/año; persistencia anual jugador (15+ partidos) y extremos 100+."
+ },
+ "overall": {
+  "n": 26478,
+  "minutes": 3038310,
+  "points": 4306661,
+  "min_per_point": 0.705,
+  "sec_per_point": 42.3,
+  "median_min_per_point": 0.701,
+  "points_per_match": 162.7,
+  "minutes_per_match": 114.7,
+  "ace_pct": 0.0791,
+  "breaks_per_sv_game": 0.206
+ },
+ "by_surface": [
+  {
+   "group": "Hard",
+   "n": 15764,
+   "minutes": 1793678,
+   "points": 2544525,
+   "min_per_point": 0.705,
+   "sec_per_point": 42.3,
+   "median_min_per_point": 0.699,
+   "points_per_match": 161.4,
+   "minutes_per_match": 113.8,
+   "ace_pct": 0.0879,
+   "breaks_per_sv_game": 0.198
+  },
+  {
+   "group": "Clay",
+   "n": 7896,
+   "minutes": 903775,
+   "points": 1245729,
+   "min_per_point": 0.725,
+   "sec_per_point": 43.5,
+   "median_min_per_point": 0.721,
+   "points_per_match": 157.8,
+   "minutes_per_match": 114.5,
+   "ace_pct": 0.0538,
+   "breaks_per_sv_game": 0.239
+  },
+  {
+   "group": "Grass",
+   "n": 2801,
+   "minutes": 338703,
+   "points": 512778,
+   "min_per_point": 0.661,
+   "sec_per_point": 39.6,
+   "median_min_per_point": 0.655,
+   "points_per_match": 183.1,
+   "minutes_per_match": 120.9,
+   "ace_pct": 0.0971,
+   "breaks_per_sv_game": 0.167
+  }
+ ],
+ "by_level": [
+  {
+   "group": "A",
+   "n": 14707,
+   "minutes": 1536027,
+   "points": 2175673,
+   "min_per_point": 0.706,
+   "sec_per_point": 42.4,
+   "median_min_per_point": 0.701,
+   "points_per_match": 147.9,
+   "minutes_per_match": 104.4,
+   "ace_pct": 0.0792,
+   "breaks_per_sv_game": 0.205
+  },
+  {
+   "group": "M",
+   "n": 5823,
+   "minutes": 619521,
+   "points": 858059,
+   "min_per_point": 0.722,
+   "sec_per_point": 43.3,
+   "median_min_per_point": 0.715,
+   "points_per_match": 147.4,
+   "minutes_per_match": 106.4,
+   "ace_pct": 0.0761,
+   "breaks_per_sv_game": 0.207
+  },
+  {
+   "group": "G",
+   "n": 4516,
+   "minutes": 719743,
+   "points": 1036691,
+   "min_per_point": 0.694,
+   "sec_per_point": 41.7,
+   "median_min_per_point": 0.689,
+   "points_per_match": 229.6,
+   "minutes_per_match": 159.4,
+   "ace_pct": 0.0828,
+   "breaks_per_sv_game": 0.204
+  },
+  {
+   "group": "D",
+   "n": 1219,
+   "minutes": 141643,
+   "points": 205860,
+   "min_per_point": 0.688,
+   "sec_per_point": 41.3,
+   "median_min_per_point": 0.681,
+   "points_per_match": 168.9,
+   "minutes_per_match": 116.2,
+   "ace_pct": 0.0702,
+   "breaks_per_sv_game": 0.232
+  },
+  {
+   "group": "F",
+   "n": 213,
+   "minutes": 21376,
+   "points": 30378,
+   "min_per_point": 0.704,
+   "sec_per_point": 42.2,
+   "median_min_per_point": 0.694,
+   "points_per_match": 142.6,
+   "minutes_per_match": 100.4,
+   "ace_pct": 0.0964,
+   "breaks_per_sv_game": 0.171
+  }
+ ],
+ "by_best_of": [
+  {
+   "group": "3",
+   "n": 21556,
+   "minutes": 2256600,
+   "points": 3179792,
+   "min_per_point": 0.71,
+   "sec_per_point": 42.6,
+   "median_min_per_point": 0.704,
+   "points_per_match": 147.5,
+   "minutes_per_match": 104.7,
+   "ace_pct": 0.0782,
+   "breaks_per_sv_game": 0.206
+  },
+  {
+   "group": "5",
+   "n": 4922,
+   "minutes": 781710,
+   "points": 1126869,
+   "min_per_point": 0.694,
+   "sec_per_point": 41.6,
+   "median_min_per_point": 0.688,
+   "points_per_match": 228.9,
+   "minutes_per_match": 158.8,
+   "ace_pct": 0.0818,
+   "breaks_per_sv_game": 0.207
+  }
+ ],
+ "by_year": [
+  {
+   "group": "2016",
+   "n": 2807,
+   "minutes": 309378,
+   "points": 464655,
+   "min_per_point": 0.666,
+   "sec_per_point": 39.9,
+   "median_min_per_point": 0.661,
+   "points_per_match": 165.5,
+   "minutes_per_match": 110.2,
+   "ace_pct": 0.0776,
+   "breaks_per_sv_game": 0.215
+  },
+  {
+   "group": "2017",
+   "n": 2737,
+   "minutes": 302937,
+   "points": 454098,
+   "min_per_point": 0.667,
+   "sec_per_point": 40.0,
+   "median_min_per_point": 0.664,
+   "points_per_match": 165.9,
+   "minutes_per_match": 110.7,
+   "ace_pct": 0.0787,
+   "breaks_per_sv_game": 0.21
+  },
+  {
+   "group": "2018",
+   "n": 2777,
+   "minutes": 309269,
+   "points": 456065,
+   "min_per_point": 0.678,
+   "sec_per_point": 40.7,
+   "median_min_per_point": 0.671,
+   "points_per_match": 164.2,
+   "minutes_per_match": 111.4,
+   "ace_pct": 0.0811,
+   "breaks_per_sv_game": 0.206
+  },
+  {
+   "group": "2019",
+   "n": 2632,
+   "minutes": 293477,
+   "points": 428479,
+   "min_per_point": 0.685,
+   "sec_per_point": 41.1,
+   "median_min_per_point": 0.68,
+   "points_per_match": 162.8,
+   "minutes_per_match": 111.5,
+   "ace_pct": 0.0821,
+   "breaks_per_sv_game": 0.202
+  },
+  {
+   "group": "2020",
+   "n": 1388,
+   "minutes": 167183,
+   "points": 234990,
+   "min_per_point": 0.711,
+   "sec_per_point": 42.7,
+   "median_min_per_point": 0.706,
+   "points_per_match": 169.3,
+   "minutes_per_match": 120.4,
+   "ace_pct": 0.0748,
+   "breaks_per_sv_game": 0.218
+  },
+  {
+   "group": "2021",
+   "n": 2570,
+   "minutes": 295382,
+   "points": 416254,
+   "min_per_point": 0.71,
+   "sec_per_point": 42.6,
+   "median_min_per_point": 0.705,
+   "points_per_match": 162.0,
+   "minutes_per_match": 114.9,
+   "ace_pct": 0.0757,
+   "breaks_per_sv_game": 0.218
+  },
+  {
+   "group": "2022",
+   "n": 2553,
+   "minutes": 299137,
+   "points": 407678,
+   "min_per_point": 0.734,
+   "sec_per_point": 44.0,
+   "median_min_per_point": 0.73,
+   "points_per_match": 159.7,
+   "minutes_per_match": 117.2,
+   "ace_pct": 0.0765,
+   "breaks_per_sv_game": 0.206
+  },
+  {
+   "group": "2023",
+   "n": 2668,
+   "minutes": 324048,
+   "points": 436718,
+   "min_per_point": 0.742,
+   "sec_per_point": 44.5,
+   "median_min_per_point": 0.737,
+   "points_per_match": 163.7,
+   "minutes_per_match": 121.5,
+   "ace_pct": 0.0765,
+   "breaks_per_sv_game": 0.204
+  },
+  {
+   "group": "2024",
+   "n": 2742,
+   "minutes": 320317,
+   "points": 435946,
+   "min_per_point": 0.735,
+   "sec_per_point": 44.1,
+   "median_min_per_point": 0.732,
+   "points_per_match": 159.0,
+   "minutes_per_match": 116.8,
+   "ace_pct": 0.0812,
+   "breaks_per_sv_game": 0.197
+  },
+  {
+   "group": "2025",
+   "n": 2444,
+   "minutes": 286588,
+   "points": 393136,
+   "min_per_point": 0.729,
+   "sec_per_point": 43.7,
+   "median_min_per_point": 0.723,
+   "points_per_match": 160.9,
+   "minutes_per_match": 117.3,
+   "ace_pct": 0.0836,
+   "breaks_per_sv_game": 0.195
+  },
+  {
+   "group": "2026",
+   "n": 1160,
+   "minutes": 130594,
+   "points": 178642,
+   "min_per_point": 0.731,
+   "sec_per_point": 43.9,
+   "median_min_per_point": 0.722,
+   "points_per_match": 154.0,
+   "minutes_per_match": 112.6,
+   "ace_pct": 0.083,
+   "breaks_per_sv_game": 0.19
+  }
+ ],
+ "by_sets": [
+  {
+   "group": "2 sets",
+   "n": 13645,
+   "minutes": 1174798,
+   "points": 1676969,
+   "min_per_point": 0.701,
+   "sec_per_point": 42.0,
+   "median_min_per_point": 0.697,
+   "points_per_match": 122.9,
+   "minutes_per_match": 86.1,
+   "ace_pct": 0.0783,
+   "breaks_per_sv_game": 0.21
+  },
+  {
+   "group": "3 sets",
+   "n": 10159,
+   "minutes": 1355507,
+   "points": 1903117,
+   "min_per_point": 0.712,
+   "sec_per_point": 42.7,
+   "median_min_per_point": 0.709,
+   "points_per_match": 187.3,
+   "minutes_per_match": 133.4,
+   "ace_pct": 0.0787,
+   "breaks_per_sv_game": 0.204
+  },
+  {
+   "group": "4 sets",
+   "n": 1668,
+   "minutes": 285118,
+   "points": 409111,
+   "min_per_point": 0.697,
+   "sec_per_point": 41.8,
+   "median_min_per_point": 0.692,
+   "points_per_match": 245.3,
+   "minutes_per_match": 170.9,
+   "ace_pct": 0.0819,
+   "breaks_per_sv_game": 0.201
+  },
+  {
+   "group": "5 sets",
+   "n": 1006,
+   "minutes": 222887,
+   "points": 317464,
+   "min_per_point": 0.702,
+   "sec_per_point": 42.1,
+   "median_min_per_point": 0.697,
+   "points_per_match": 315.6,
+   "minutes_per_match": 221.6,
+   "ace_pct": 0.0823,
+   "breaks_per_sv_game": 0.199
+  }
+ ],
+ "by_tiebreaks": [
+  {
+   "group": "0 tiebreaks",
+   "n": 15837,
+   "minutes": 1579801,
+   "points": 2242224,
+   "min_per_point": 0.705,
+   "sec_per_point": 42.3,
+   "median_min_per_point": 0.699,
+   "points_per_match": 141.6,
+   "minutes_per_match": 99.8,
+   "ace_pct": 0.0718,
+   "breaks_per_sv_game": 0.238
+  },
+  {
+   "group": "1 tiebreaks",
+   "n": 8453,
+   "minutes": 1098258,
+   "points": 1552436,
+   "min_per_point": 0.707,
+   "sec_per_point": 42.4,
+   "median_min_per_point": 0.704,
+   "points_per_match": 183.7,
+   "minutes_per_match": 129.9,
+   "ace_pct": 0.0828,
+   "breaks_per_sv_game": 0.18
+  },
+  {
+   "group": "2 tiebreaks",
+   "n": 1953,
+   "minutes": 312702,
+   "points": 443486,
+   "min_per_point": 0.705,
+   "sec_per_point": 42.3,
+   "median_min_per_point": 0.7,
+   "points_per_match": 227.1,
+   "minutes_per_match": 160.1,
+   "ace_pct": 0.0972,
+   "breaks_per_sv_game": 0.137
+  },
+  {
+   "group": "3 tiebreaks",
+   "n": 215,
+   "minutes": 43220,
+   "points": 62146,
+   "min_per_point": 0.695,
+   "sec_per_point": 41.7,
+   "median_min_per_point": 0.694,
+   "points_per_match": 289.1,
+   "minutes_per_match": 201.0,
+   "ace_pct": 0.1168,
+   "breaks_per_sv_game": 0.099
+  }
+ ],
+ "quintiles": [
+  {
+   "group": "Q1 ritmo año t",
+   "n": 169,
+   "sec_per_point_t": 38.5,
+   "sec_per_point_next": 39.3
+  },
+  {
+   "group": "Q2 ritmo año t",
+   "n": 170,
+   "sec_per_point_t": 40.9,
+   "sec_per_point_next": 41.7
+  },
+  {
+   "group": "Q3 ritmo año t",
+   "n": 169,
+   "sec_per_point_t": 42.4,
+   "sec_per_point_next": 42.8
+  },
+  {
+   "group": "Q4 ritmo año t",
+   "n": 170,
+   "sec_per_point_t": 43.9,
+   "sec_per_point_next": 44.1
+  },
+  {
+   "group": "Q5 ritmo año t",
+   "n": 170,
+   "sec_per_point_t": 46.4,
+   "sec_per_point_next": 46.2
+  }
+ ],
+ "slowest": [
+  {
+   "player": "Tomas Martin Etcheverry",
+   "matches": 208,
+   "sec_per_point": 49.1,
+   "ace_pct": 0.0789,
+   "return_won_pct": 0.3608
+  },
+  {
+   "player": "Rafael Nadal",
+   "matches": 367,
+   "sec_per_point": 48.7,
+   "ace_pct": 0.0491,
+   "return_won_pct": 0.4264
+  },
+  {
+   "player": "Pedro Martinez",
+   "matches": 197,
+   "sec_per_point": 47.5,
+   "ace_pct": 0.0241,
+   "return_won_pct": 0.3785
+  },
+  {
+   "player": "Andy Murray",
+   "matches": 277,
+   "sec_per_point": 47.3,
+   "ace_pct": 0.0794,
+   "return_won_pct": 0.3928
+  },
+  {
+   "player": "Roberto Carballes Baena",
+   "matches": 269,
+   "sec_per_point": 46.7,
+   "ace_pct": 0.0366,
+   "return_won_pct": 0.3763
+  },
+  {
+   "player": "Mariano Navone",
+   "matches": 100,
+   "sec_per_point": 46.6,
+   "ace_pct": 0.0287,
+   "return_won_pct": 0.405
+  },
+  {
+   "player": "Thanasi Kokkinakis",
+   "matches": 123,
+   "sec_per_point": 46.5,
+   "ace_pct": 0.1253,
+   "return_won_pct": 0.3278
+  },
+  {
+   "player": "Corentin Moutet",
+   "matches": 207,
+   "sec_per_point": 46.5,
+   "ace_pct": 0.0321,
+   "return_won_pct": 0.3772
+  },
+  {
+   "player": "Lorenzo Sonego",
+   "matches": 346,
+   "sec_per_point": 46.4,
+   "ace_pct": 0.0756,
+   "return_won_pct": 0.3443
+  },
+  {
+   "player": "Felix Auger Aliassime",
+   "matches": 425,
+   "sec_per_point": 46.3,
+   "ace_pct": 0.1218,
+   "return_won_pct": 0.362
+  },
+  {
+   "player": "Jaume Munar",
+   "matches": 277,
+   "sec_per_point": 46.0,
+   "ace_pct": 0.0469,
+   "return_won_pct": 0.3864
+  },
+  {
+   "player": "Matteo Arnaldi",
+   "matches": 129,
+   "sec_per_point": 45.7,
+   "ace_pct": 0.0756,
+   "return_won_pct": 0.3587
+  },
+  {
+   "player": "Novak Djokovic",
+   "matches": 523,
+   "sec_per_point": 45.5,
+   "ace_pct": 0.078,
+   "return_won_pct": 0.4184
+  },
+  {
+   "player": "Jannik Sinner",
+   "matches": 411,
+   "sec_per_point": 45.4,
+   "ace_pct": 0.0806,
+   "return_won_pct": 0.4063
+  },
+  {
+   "player": "Carlos Alcaraz",
+   "matches": 334,
+   "sec_per_point": 45.4,
+   "ace_pct": 0.0581,
+   "return_won_pct": 0.4147
+  }
+ ],
+ "fastest": [
+  {
+   "player": "Bernard Tomic",
+   "matches": 119,
+   "sec_per_point": 35.6,
+   "ace_pct": 0.1062,
+   "return_won_pct": 0.3342
+  },
+  {
+   "player": "Sam Querrey",
+   "matches": 234,
+   "sec_per_point": 36.4,
+   "ace_pct": 0.1755,
+   "return_won_pct": 0.3358
+  },
+  {
+   "player": "Peter Gojowczyk",
+   "matches": 143,
+   "sec_per_point": 36.8,
+   "ace_pct": 0.0878,
+   "return_won_pct": 0.3532
+  },
+  {
+   "player": "Benoit Paire",
+   "matches": 315,
+   "sec_per_point": 36.9,
+   "ace_pct": 0.1045,
+   "return_won_pct": 0.3745
+  },
+  {
+   "player": "Roger Federer",
+   "matches": 216,
+   "sec_per_point": 38.0,
+   "ace_pct": 0.1099,
+   "return_won_pct": 0.3877
+  },
+  {
+   "player": "Nick Kyrgios",
+   "matches": 241,
+   "sec_per_point": 38.1,
+   "ace_pct": 0.194,
+   "return_won_pct": 0.3314
+  },
+  {
+   "player": "Ivo Karlovic",
+   "matches": 150,
+   "sec_per_point": 38.2,
+   "ace_pct": 0.2395,
+   "return_won_pct": 0.2614
+  },
+  {
+   "player": "Mischa Zverev",
+   "matches": 148,
+   "sec_per_point": 38.4,
+   "ace_pct": 0.0752,
+   "return_won_pct": 0.3546
+  },
+  {
+   "player": "Alexander Bublik",
+   "matches": 355,
+   "sec_per_point": 38.5,
+   "ace_pct": 0.152,
+   "return_won_pct": 0.3478
+  },
+  {
+   "player": "Jan Lennard Struff",
+   "matches": 425,
+   "sec_per_point": 38.6,
+   "ace_pct": 0.1163,
+   "return_won_pct": 0.3554
+  },
+  {
+   "player": "Robin Haase",
+   "matches": 192,
+   "sec_per_point": 38.7,
+   "ace_pct": 0.0891,
+   "return_won_pct": 0.3569
+  },
+  {
+   "player": "Lucas Pouille",
+   "matches": 233,
+   "sec_per_point": 38.8,
+   "ace_pct": 0.0905,
+   "return_won_pct": 0.3548
+  },
+  {
+   "player": "Nikoloz Basilashvili",
+   "matches": 303,
+   "sec_per_point": 39.1,
+   "ace_pct": 0.0528,
+   "return_won_pct": 0.3688
+  },
+  {
+   "player": "Viktor Troicki",
+   "matches": 144,
+   "sec_per_point": 39.1,
+   "ace_pct": 0.0971,
+   "return_won_pct": 0.3604
+  },
+  {
+   "player": "Evgeny Donskoy",
+   "matches": 100,
+   "sec_per_point": 39.2,
+   "ace_pct": 0.0582,
+   "return_won_pct": 0.3286
+  }
+ ]
+}

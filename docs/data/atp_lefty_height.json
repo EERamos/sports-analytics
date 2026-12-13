@@ -1,0 +1,248 @@
+{
+ "meta": {
+  "source": "Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0",
+  "matches": 31870,
+  "date_min": "20150104",
+  "date_max": "20260525",
+  "rank_logistic_coef": 0.5739,
+  "rank_model_matches": 31326,
+  "missing_hand_matches": 366,
+  "missing_height_matches": 777,
+  "lefty_players_seen": 144,
+  "righty_players_seen": 1004,
+  "joint_model_matches": 30926,
+  "limits": "sin velocidad/colocación/revés/posición; alturas redondeadas en la fuente; residuo vs ranking, no causal"
+ },
+ "hand_pairs": {
+  "L_vs_L": {
+   "directed_matches": 1164,
+   "win_pct": 0.5,
+   "n_with_rank": 1156,
+   "residual_per100": 0.0
+  },
+  "L_vs_R": {
+   "directed_matches": 7502,
+   "win_pct": 0.4796,
+   "n_with_rank": 7439,
+   "residual_per100": -0.59
+  },
+  "R_vs_L": {
+   "directed_matches": 7502,
+   "win_pct": 0.5204,
+   "n_with_rank": 7439,
+   "residual_per100": 0.59
+  },
+  "R_vs_R": {
+   "directed_matches": 46840,
+   "win_pct": 0.5,
+   "n_with_rank": 46262,
+   "residual_per100": -0.0
+  }
+ },
+ "lefty_vs_righty_by_surface": {
+  "?": {
+   "directed_matches": 7,
+   "win_pct": 0.4286,
+   "n_with_rank": 6,
+   "residual_per100": -2.95
+  },
+  "Carpet": {
+   "directed_matches": 4,
+   "win_pct": 0.5,
+   "n_with_rank": 3,
+   "residual_per100": 21.16
+  },
+  "Clay": {
+   "directed_matches": 2469,
+   "win_pct": 0.4885,
+   "n_with_rank": 2450,
+   "residual_per100": -0.72
+  },
+  "Grass": {
+   "directed_matches": 807,
+   "win_pct": 0.4696,
+   "n_with_rank": 800,
+   "residual_per100": -0.11
+  },
+  "Hard": {
+   "directed_matches": 4215,
+   "win_pct": 0.4764,
+   "n_with_rank": 4180,
+   "residual_per100": -0.61
+  }
+ },
+ "lefty_vs_righty_by_era": {
+  "2015-2020": {
+   "directed_matches": 3950,
+   "win_pct": 0.4803,
+   "n_with_rank": 3905,
+   "residual_per100": -1.13
+  },
+  "2021-2026": {
+   "directed_matches": 3552,
+   "win_pct": 0.4789,
+   "n_with_rank": 3534,
+   "residual_per100": 0.01
+  }
+ },
+ "height_diff_bands": [
+  {
+   "band": "15+ cm a favor",
+   "directed_matches": 4447,
+   "win_pct": 0.5907,
+   "n_with_rank": 4425,
+   "residual_per100": 3.48
+  },
+  {
+   "band": "10-14 a favor",
+   "directed_matches": 6434,
+   "win_pct": 0.5513,
+   "n_with_rank": 6406,
+   "residual_per100": 2.14
+  },
+  {
+   "band": "5-9 a favor",
+   "directed_matches": 10316,
+   "win_pct": 0.5237,
+   "n_with_rank": 10265,
+   "residual_per100": 0.81
+  },
+  {
+   "band": "0-4 (casi igual)",
+   "directed_matches": 19792,
+   "win_pct": 0.5,
+   "n_with_rank": 19660,
+   "residual_per100": -0.0
+  },
+  {
+   "band": "5-9 en contra",
+   "directed_matches": 10316,
+   "win_pct": 0.4763,
+   "n_with_rank": 10265,
+   "residual_per100": -0.81
+  },
+  {
+   "band": "10-14 en contra",
+   "directed_matches": 6434,
+   "win_pct": 0.4487,
+   "n_with_rank": 6406,
+   "residual_per100": -2.14
+  },
+  {
+   "band": "15+ en contra",
+   "directed_matches": 4447,
+   "win_pct": 0.4093,
+   "n_with_rank": 4425,
+   "residual_per100": -3.48
+  }
+ ],
+ "height_absolute": [
+  {
+   "band_cm": "<183",
+   "player_matches": 10403,
+   "ace_pct": 0.0503,
+   "serve_points_won_pct": 0.6135,
+   "return_points_won_pct": 0.3727
+  },
+  {
+   "band_cm": "183-187",
+   "player_matches": 19132,
+   "ace_pct": 0.0623,
+   "serve_points_won_pct": 0.6291,
+   "return_points_won_pct": 0.3681
+  },
+  {
+   "band_cm": "188-192",
+   "player_matches": 15658,
+   "ace_pct": 0.0783,
+   "serve_points_won_pct": 0.6401,
+   "return_points_won_pct": 0.3626
+  },
+  {
+   "band_cm": "193+",
+   "player_matches": 15059,
+   "ace_pct": 0.1213,
+   "serve_points_won_pct": 0.6618,
+   "return_points_won_pct": 0.35
+  }
+ ],
+ "joint_model": [
+  {
+   "feature": "log_ratio_ranking",
+   "coef": 0.5616,
+   "pp_at_center": 13.68
+  },
+  {
+   "feature": "zurdo_vs_diestro",
+   "coef": -0.0026,
+   "pp_at_center": -0.06
+  },
+  {
+   "feature": "altura_+10cm",
+   "coef": 0.1076,
+   "pp_at_center": 2.69
+  },
+  {
+   "feature": "zurdo_x_arcilla",
+   "coef": -0.0315,
+   "pp_at_center": -0.79
+  },
+  {
+   "feature": "zurdo_x_hierba",
+   "coef": 0.0411,
+   "pp_at_center": 1.03
+  },
+  {
+   "feature": "altura_x_arcilla",
+   "coef": -0.1296,
+   "pp_at_center": -3.24
+  },
+  {
+   "feature": "altura_x_hierba",
+   "coef": 0.1409,
+   "pp_at_center": 3.52
+  }
+ ],
+ "top_lefties_by_matches": [
+  {
+   "player": "Adrian Mannarino",
+   "matches": 567
+  },
+  {
+   "player": "Rafael Nadal",
+   "matches": 462
+  },
+  {
+   "player": "Cameron Norrie",
+   "matches": 450
+  },
+  {
+   "player": "Albert Ramos",
+   "matches": 448
+  },
+  {
+   "player": "Denis Shapovalov",
+   "matches": 446
+  },
+  {
+   "player": "Ugo Humbert",
+   "matches": 343
+  },
+  {
+   "player": "Fernando Verdasco",
+   "matches": 317
+  },
+  {
+   "player": "Yoshihito Nishioka",
+   "matches": 309
+  },
+  {
+   "player": "Feliciano Lopez",
+   "matches": 296
+  },
+  {
+   "player": "Federico Delbonis",
+   "matches": 274
+  }
+ ]
+}

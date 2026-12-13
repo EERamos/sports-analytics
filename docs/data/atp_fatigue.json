@@ -1,0 +1,411 @@
+{
+ "meta": {
+  "source": "Jeff Sackmann / Tennis Abstract (CC BY-NC-SA 4.0), espejo corte 2026-05-25",
+  "eval_matches": 28931,
+  "minutes_missing_pct": 9.8,
+  "limit_label": "Sin fecha exacta de partido en la fuente: tourney_date = inicio del torneo; carga previa 7/14 es por diferencia de semanas de torneo (proxy), la carga en el torneo sí es exacta. Quien gana juega más (selección); residuo vs Elo, no causalidad; minutos incompletos; agregados.",
+  "method": "Elo secuencial K=32, 2015 burn-in; filas jugador-partido 2016+; residuo por carga previa (proxy semanal), carga/minutos en torneo y diferencial vs rival."
+ },
+ "prior7": [
+  {
+   "group": "0",
+   "key": "0",
+   "n": 37121,
+   "win_pct": 0.4948,
+   "expected_pct": 0.5027,
+   "residual_per_100": -0.79
+  },
+  {
+   "group": "1",
+   "key": "1",
+   "n": 8993,
+   "win_pct": 0.4627,
+   "expected_pct": 0.4546,
+   "residual_per_100": 0.81
+  },
+  {
+   "group": "2",
+   "key": "2",
+   "n": 5895,
+   "win_pct": 0.5137,
+   "expected_pct": 0.4879,
+   "residual_per_100": 2.58
+  },
+  {
+   "group": "3",
+   "key": "3",
+   "n": 3019,
+   "win_pct": 0.5535,
+   "expected_pct": 0.5322,
+   "residual_per_100": 2.13
+  },
+  {
+   "group": "4+",
+   "key": "4+",
+   "n": 2834,
+   "win_pct": 0.6016,
+   "expected_pct": 0.5995,
+   "residual_per_100": 0.21
+  }
+ ],
+ "prior14": [
+  {
+   "group": "0",
+   "key": "0",
+   "n": 22777,
+   "win_pct": 0.4681,
+   "expected_pct": 0.4865,
+   "residual_per_100": -1.84
+  },
+  {
+   "group": "1–2",
+   "key": "1–2",
+   "n": 20366,
+   "win_pct": 0.4863,
+   "expected_pct": 0.4761,
+   "residual_per_100": 1.02
+  },
+  {
+   "group": "3–4",
+   "key": "3–4",
+   "n": 10148,
+   "win_pct": 0.5496,
+   "expected_pct": 0.5331,
+   "residual_per_100": 1.64
+  },
+  {
+   "group": "5+",
+   "key": "5+",
+   "n": 4571,
+   "win_pct": 0.6099,
+   "expected_pct": 0.6001,
+   "residual_per_100": 0.98
+  }
+ ],
+ "in_tourney": [
+  {
+   "group": "0",
+   "key": "0",
+   "n": 30746,
+   "win_pct": 0.5149,
+   "expected_pct": 0.5223,
+   "residual_per_100": -0.74
+  },
+  {
+   "group": "1",
+   "key": "1",
+   "n": 15257,
+   "win_pct": 0.4874,
+   "expected_pct": 0.4739,
+   "residual_per_100": 1.34
+  },
+  {
+   "group": "2",
+   "key": "2",
+   "n": 6896,
+   "win_pct": 0.4736,
+   "expected_pct": 0.4742,
+   "residual_per_100": -0.06
+  },
+  {
+   "group": "3",
+   "key": "3",
+   "n": 3239,
+   "win_pct": 0.4915,
+   "expected_pct": 0.4812,
+   "residual_per_100": 1.03
+  },
+  {
+   "group": "4+",
+   "key": "4+",
+   "n": 1724,
+   "win_pct": 0.4675,
+   "expected_pct": 0.4718,
+   "residual_per_100": -0.42
+  }
+ ],
+ "in_minutes": [
+  {
+   "group": "0",
+   "key": "0",
+   "n": 31703,
+   "win_pct": 0.515,
+   "expected_pct": 0.5216,
+   "residual_per_100": -0.66
+  },
+  {
+   "group": "1–120",
+   "key": "1–120",
+   "n": 9394,
+   "win_pct": 0.4985,
+   "expected_pct": 0.477,
+   "residual_per_100": 2.15
+  },
+  {
+   "group": "121–300",
+   "key": "121–300",
+   "n": 12406,
+   "win_pct": 0.4758,
+   "expected_pct": 0.4732,
+   "residual_per_100": 0.26
+  },
+  {
+   "group": "301–500",
+   "key": "301–500",
+   "n": 3507,
+   "win_pct": 0.4671,
+   "expected_pct": 0.472,
+   "residual_per_100": -0.49
+  },
+  {
+   "group": "500+",
+   "key": "500+",
+   "n": 852,
+   "win_pct": 0.4472,
+   "expected_pct": 0.4551,
+   "residual_per_100": -0.8
+  }
+ ],
+ "diff_in_tourney": [
+  {
+   "group": "≤−2",
+   "key": "≤−2",
+   "n": 116,
+   "win_pct": 0.6034,
+   "expected_pct": 0.6507,
+   "residual_per_100": -4.72
+  },
+  {
+   "group": "−1",
+   "key": "−1",
+   "n": 6304,
+   "win_pct": 0.635,
+   "expected_pct": 0.6758,
+   "residual_per_100": -4.08
+  },
+  {
+   "group": "0",
+   "key": "0",
+   "n": 45022,
+   "win_pct": 0.5,
+   "expected_pct": 0.5,
+   "residual_per_100": 0.0
+  },
+  {
+   "group": "+1",
+   "key": "+1",
+   "n": 6304,
+   "win_pct": 0.365,
+   "expected_pct": 0.3242,
+   "residual_per_100": 4.08
+  },
+  {
+   "group": "≥+2",
+   "key": "≥+2",
+   "n": 116,
+   "win_pct": 0.3966,
+   "expected_pct": 0.3493,
+   "residual_per_100": 4.72
+  }
+ ],
+ "diff_prior14": [
+  {
+   "group": "≤−2",
+   "key": "≤−2",
+   "n": 11913,
+   "win_pct": 0.3963,
+   "expected_pct": 0.4271,
+   "residual_per_100": -3.08
+  },
+  {
+   "group": "−1",
+   "key": "−1",
+   "n": 7536,
+   "win_pct": 0.4672,
+   "expected_pct": 0.4845,
+   "residual_per_100": -1.72
+  },
+  {
+   "group": "0",
+   "key": "0",
+   "n": 18964,
+   "win_pct": 0.5,
+   "expected_pct": 0.5,
+   "residual_per_100": 0.0
+  },
+  {
+   "group": "+1",
+   "key": "+1",
+   "n": 7536,
+   "win_pct": 0.5328,
+   "expected_pct": 0.5155,
+   "residual_per_100": 1.72
+  },
+  {
+   "group": "≥+2",
+   "key": "≥+2",
+   "n": 11913,
+   "win_pct": 0.6037,
+   "expected_pct": 0.5729,
+   "residual_per_100": 3.08
+  }
+ ],
+ "slam_in_tourney": [
+  {
+   "group": "Grand Slam · 0",
+   "n": 5248,
+   "win_pct": 0.5,
+   "expected_pct": 0.5,
+   "residual_per_100": 0.0
+  },
+  {
+   "group": "Grand Slam · 1",
+   "n": 2610,
+   "win_pct": 0.5,
+   "expected_pct": 0.5006,
+   "residual_per_100": -0.06
+  },
+  {
+   "group": "Grand Slam · 2",
+   "n": 1302,
+   "win_pct": 0.5008,
+   "expected_pct": 0.4987,
+   "residual_per_100": 0.21
+  },
+  {
+   "group": "Grand Slam · 3",
+   "n": 647,
+   "win_pct": 0.5023,
+   "expected_pct": 0.5005,
+   "residual_per_100": 0.18
+  },
+  {
+   "group": "Grand Slam · 4+",
+   "n": 557,
+   "win_pct": 0.4955,
+   "expected_pct": 0.4996,
+   "residual_per_100": -0.41
+  },
+  {
+   "group": "Resto · 0",
+   "n": 25498,
+   "win_pct": 0.518,
+   "expected_pct": 0.5269,
+   "residual_per_100": -0.89
+  },
+  {
+   "group": "Resto · 1",
+   "n": 12647,
+   "win_pct": 0.4848,
+   "expected_pct": 0.4684,
+   "residual_per_100": 1.63
+  },
+  {
+   "group": "Resto · 2",
+   "n": 5594,
+   "win_pct": 0.4673,
+   "expected_pct": 0.4685,
+   "residual_per_100": -0.12
+  },
+  {
+   "group": "Resto · 3",
+   "n": 2592,
+   "win_pct": 0.4888,
+   "expected_pct": 0.4763,
+   "residual_per_100": 1.25
+  },
+  {
+   "group": "Resto · 4+",
+   "n": 1167,
+   "win_pct": 0.4542,
+   "expected_pct": 0.4585,
+   "residual_per_100": -0.43
+  }
+ ],
+ "surface_prior14": [
+  {
+   "group": "Clay · 0",
+   "n": 6744,
+   "win_pct": 0.4579,
+   "expected_pct": 0.4809,
+   "residual_per_100": -2.3
+  },
+  {
+   "group": "Clay · 1–2",
+   "n": 6629,
+   "win_pct": 0.4951,
+   "expected_pct": 0.4794,
+   "residual_per_100": 1.57
+  },
+  {
+   "group": "Clay · 3–4",
+   "n": 3048,
+   "win_pct": 0.5538,
+   "expected_pct": 0.5413,
+   "residual_per_100": 1.25
+  },
+  {
+   "group": "Clay · 5+",
+   "n": 1337,
+   "win_pct": 0.6141,
+   "expected_pct": 0.604,
+   "residual_per_100": 1.0
+  },
+  {
+   "group": "Grass · 0",
+   "n": 1876,
+   "win_pct": 0.4286,
+   "expected_pct": 0.4745,
+   "residual_per_100": -4.59
+  },
+  {
+   "group": "Grass · 1–2",
+   "n": 2337,
+   "win_pct": 0.4908,
+   "expected_pct": 0.478,
+   "residual_per_100": 1.28
+  },
+  {
+   "group": "Grass · 3–4",
+   "n": 1114,
+   "win_pct": 0.5772,
+   "expected_pct": 0.5462,
+   "residual_per_100": 3.1
+  },
+  {
+   "group": "Grass · 5+",
+   "n": 441,
+   "win_pct": 0.6576,
+   "expected_pct": 0.6083,
+   "residual_per_100": 4.93
+  },
+  {
+   "group": "Hard · 0",
+   "n": 14017,
+   "win_pct": 0.4781,
+   "expected_pct": 0.4907,
+   "residual_per_100": -1.26
+  },
+  {
+   "group": "Hard · 1–2",
+   "n": 11398,
+   "win_pct": 0.4802,
+   "expected_pct": 0.4738,
+   "residual_per_100": 0.64
+  },
+  {
+   "group": "Hard · 3–4",
+   "n": 5986,
+   "win_pct": 0.5423,
+   "expected_pct": 0.5265,
+   "residual_per_100": 1.57
+  },
+  {
+   "group": "Hard · 5+",
+   "n": 2793,
+   "win_pct": 0.6004,
+   "expected_pct": 0.597,
+   "residual_per_100": 0.35
+  }
+ ]
+}

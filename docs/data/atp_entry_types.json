@@ -1,0 +1,613 @@
+{
+ "meta": {
+  "source": "Jeff Sackmann / Tennis Abstract (CC BY-NC-SA 4.0), espejo corte 2026-05-25",
+  "eval_matches": 28931,
+  "limit_label": "Q ya ganó la previa (no está en la fuente: momentum/selección); WC es selección del torneo; Elo general K=32 sin superficie; 2015 burn-in; agregados.",
+  "method": "Elo secuencial; filas jugador-partido 2016+; residuo resultado-esperado por tipo de entrada; directos separados por siembra."
+ },
+ "groups": [
+  {
+   "group": "Q · Clasificado (qualifier)",
+   "key": "Q",
+   "n": 5734,
+   "win_pct": 0.405,
+   "expected_pct": 0.3625,
+   "residual_per_100": 4.25
+  },
+  {
+   "group": "WC · Wildcard",
+   "key": "WC",
+   "n": 3077,
+   "win_pct": 0.375,
+   "expected_pct": 0.3983,
+   "residual_per_100": -2.33
+  },
+  {
+   "group": "LL · Lucky loser",
+   "key": "LL",
+   "n": 1231,
+   "win_pct": 0.3599,
+   "expected_pct": 0.3703,
+   "residual_per_100": -1.04
+  },
+  {
+   "group": "PR · Ranking protegido",
+   "key": "PR",
+   "n": 546,
+   "win_pct": 0.456,
+   "expected_pct": 0.4592,
+   "residual_per_100": -0.31
+  },
+  {
+   "group": "SE · Special exempt",
+   "key": "SE",
+   "n": 197,
+   "win_pct": 0.4569,
+   "expected_pct": 0.4708,
+   "residual_per_100": -1.4
+  },
+  {
+   "group": "Directo · cabeza de serie",
+   "key": "direct_seed",
+   "n": 19208,
+   "win_pct": 0.6306,
+   "expected_pct": 0.6397,
+   "residual_per_100": -0.9
+  },
+  {
+   "group": "Directo · no sembrado",
+   "key": "direct",
+   "n": 27790,
+   "win_pct": 0.4509,
+   "expected_pct": 0.4502,
+   "residual_per_100": 0.07
+  },
+  {
+   "group": "Otro (Alt/ITF/NG)",
+   "key": "other",
+   "n": 79,
+   "win_pct": 0.3797,
+   "expected_pct": 0.3697,
+   "residual_per_100": 1.0
+  }
+ ],
+ "by_surface": [
+  {
+   "group": "LL · Clay",
+   "key": "LL",
+   "surface": "Clay",
+   "n": 445,
+   "win_pct": 0.3843,
+   "expected_pct": 0.3816,
+   "residual_per_100": 0.27
+  },
+  {
+   "group": "LL · Grass",
+   "key": "LL",
+   "surface": "Grass",
+   "n": 128,
+   "win_pct": 0.3984,
+   "expected_pct": 0.3834,
+   "residual_per_100": 1.5
+  },
+  {
+   "group": "LL · Hard",
+   "key": "LL",
+   "surface": "Hard",
+   "n": 658,
+   "win_pct": 0.3359,
+   "expected_pct": 0.3601,
+   "residual_per_100": -2.42
+  },
+  {
+   "group": "Q · Clay",
+   "key": "Q",
+   "surface": "Clay",
+   "n": 1953,
+   "win_pct": 0.425,
+   "expected_pct": 0.3744,
+   "residual_per_100": 5.06
+  },
+  {
+   "group": "Q · Grass",
+   "key": "Q",
+   "surface": "Grass",
+   "n": 575,
+   "win_pct": 0.36,
+   "expected_pct": 0.3586,
+   "residual_per_100": 0.14
+  },
+  {
+   "group": "Q · Hard",
+   "key": "Q",
+   "surface": "Hard",
+   "n": 3206,
+   "win_pct": 0.4008,
+   "expected_pct": 0.3559,
+   "residual_per_100": 4.49
+  },
+  {
+   "group": "WC · Clay",
+   "key": "WC",
+   "surface": "Clay",
+   "n": 998,
+   "win_pct": 0.3577,
+   "expected_pct": 0.4069,
+   "residual_per_100": -4.92
+  },
+  {
+   "group": "WC · Grass",
+   "key": "WC",
+   "surface": "Grass",
+   "n": 303,
+   "win_pct": 0.3993,
+   "expected_pct": 0.3931,
+   "residual_per_100": 0.62
+  },
+  {
+   "group": "WC · Hard",
+   "key": "WC",
+   "surface": "Hard",
+   "n": 1776,
+   "win_pct": 0.3806,
+   "expected_pct": 0.3943,
+   "residual_per_100": -1.37
+  }
+ ],
+ "by_level": [
+  {
+   "group": "LL · ATP 250/500",
+   "key": "LL",
+   "level": "A",
+   "n": 809,
+   "win_pct": 0.3671,
+   "expected_pct": 0.3786,
+   "residual_per_100": -1.15
+  },
+  {
+   "group": "LL · Grand Slam",
+   "key": "LL",
+   "level": "G",
+   "n": 164,
+   "win_pct": 0.2927,
+   "expected_pct": 0.3474,
+   "residual_per_100": -5.47
+  },
+  {
+   "group": "LL · Masters 1000",
+   "key": "LL",
+   "level": "M",
+   "n": 258,
+   "win_pct": 0.3798,
+   "expected_pct": 0.3588,
+   "residual_per_100": 2.1
+  },
+  {
+   "group": "Q · ATP 250/500",
+   "key": "Q",
+   "level": "A",
+   "n": 3520,
+   "win_pct": 0.421,
+   "expected_pct": 0.3842,
+   "residual_per_100": 3.68
+  },
+  {
+   "group": "Q · Grand Slam",
+   "key": "Q",
+   "level": "G",
+   "n": 909,
+   "win_pct": 0.3388,
+   "expected_pct": 0.3202,
+   "residual_per_100": 1.86
+  },
+  {
+   "group": "Q · Masters 1000",
+   "key": "Q",
+   "level": "M",
+   "n": 1305,
+   "win_pct": 0.4077,
+   "expected_pct": 0.3334,
+   "residual_per_100": 7.42
+  },
+  {
+   "group": "WC · ATP 250/500",
+   "key": "WC",
+   "level": "A",
+   "n": 2196,
+   "win_pct": 0.3784,
+   "expected_pct": 0.4124,
+   "residual_per_100": -3.4
+  },
+  {
+   "group": "WC · Grand Slam",
+   "key": "WC",
+   "level": "G",
+   "n": 291,
+   "win_pct": 0.3436,
+   "expected_pct": 0.3339,
+   "residual_per_100": 0.97
+  },
+  {
+   "group": "WC · Masters 1000",
+   "key": "WC",
+   "level": "M",
+   "n": 590,
+   "win_pct": 0.378,
+   "expected_pct": 0.3775,
+   "residual_per_100": 0.04
+  }
+ ],
+ "by_round": [
+  {
+   "group": "LL · R128/R64",
+   "key": "LL",
+   "round": "R128/R64",
+   "n": 346,
+   "win_pct": 0.3584,
+   "expected_pct": 0.3825,
+   "residual_per_100": -2.41
+  },
+  {
+   "group": "LL · R32+",
+   "key": "LL",
+   "round": "R32+",
+   "n": 885,
+   "win_pct": 0.3605,
+   "expected_pct": 0.3655,
+   "residual_per_100": -0.51
+  },
+  {
+   "group": "Q · R128/R64",
+   "key": "Q",
+   "round": "R128/R64",
+   "n": 1948,
+   "win_pct": 0.3994,
+   "expected_pct": 0.3522,
+   "residual_per_100": 4.72
+  },
+  {
+   "group": "Q · R32+",
+   "key": "Q",
+   "round": "R32+",
+   "n": 3786,
+   "win_pct": 0.4078,
+   "expected_pct": 0.3678,
+   "residual_per_100": 4.0
+  },
+  {
+   "group": "WC · R128/R64",
+   "key": "WC",
+   "round": "R128/R64",
+   "n": 807,
+   "win_pct": 0.404,
+   "expected_pct": 0.3898,
+   "residual_per_100": 1.42
+  },
+  {
+   "group": "WC · R32+",
+   "key": "WC",
+   "round": "R32+",
+   "n": 2270,
+   "win_pct": 0.3648,
+   "expected_pct": 0.4013,
+   "residual_per_100": -3.66
+  },
+  {
+   "group": "direct · R128/R64",
+   "key": "direct",
+   "round": "R128/R64",
+   "n": 8699,
+   "win_pct": 0.4361,
+   "expected_pct": 0.4465,
+   "residual_per_100": -1.04
+  },
+  {
+   "group": "direct · R32+",
+   "key": "direct",
+   "round": "R32+",
+   "n": 19091,
+   "win_pct": 0.4576,
+   "expected_pct": 0.4519,
+   "residual_per_100": 0.57
+  }
+ ],
+ "by_year": [
+  {
+   "group": "LL · 2016",
+   "key": "LL",
+   "year": "2016",
+   "n": 51,
+   "win_pct": 0.3137,
+   "expected_pct": 0.4068,
+   "residual_per_100": -9.3
+  },
+  {
+   "group": "LL · 2017",
+   "key": "LL",
+   "year": "2017",
+   "n": 108,
+   "win_pct": 0.3796,
+   "expected_pct": 0.3932,
+   "residual_per_100": -1.36
+  },
+  {
+   "group": "LL · 2018",
+   "key": "LL",
+   "year": "2018",
+   "n": 150,
+   "win_pct": 0.3533,
+   "expected_pct": 0.3732,
+   "residual_per_100": -1.99
+  },
+  {
+   "group": "LL · 2019",
+   "key": "LL",
+   "year": "2019",
+   "n": 117,
+   "win_pct": 0.4017,
+   "expected_pct": 0.3724,
+   "residual_per_100": 2.93
+  },
+  {
+   "group": "LL · 2020",
+   "key": "LL",
+   "year": "2020",
+   "n": 70,
+   "win_pct": 0.3,
+   "expected_pct": 0.3595,
+   "residual_per_100": -5.95
+  },
+  {
+   "group": "LL · 2021",
+   "key": "LL",
+   "year": "2021",
+   "n": 120,
+   "win_pct": 0.3583,
+   "expected_pct": 0.3682,
+   "residual_per_100": -0.99
+  },
+  {
+   "group": "LL · 2022",
+   "key": "LL",
+   "year": "2022",
+   "n": 123,
+   "win_pct": 0.3171,
+   "expected_pct": 0.3868,
+   "residual_per_100": -6.98
+  },
+  {
+   "group": "LL · 2023",
+   "key": "LL",
+   "year": "2023",
+   "n": 128,
+   "win_pct": 0.3672,
+   "expected_pct": 0.3777,
+   "residual_per_100": -1.05
+  },
+  {
+   "group": "LL · 2024",
+   "key": "LL",
+   "year": "2024",
+   "n": 125,
+   "win_pct": 0.296,
+   "expected_pct": 0.3539,
+   "residual_per_100": -5.79
+  },
+  {
+   "group": "LL · 2025",
+   "key": "LL",
+   "year": "2025",
+   "n": 173,
+   "win_pct": 0.4509,
+   "expected_pct": 0.3504,
+   "residual_per_100": 10.05
+  },
+  {
+   "group": "LL · 2026",
+   "key": "LL",
+   "year": "2026",
+   "n": 66,
+   "win_pct": 0.3182,
+   "expected_pct": 0.3477,
+   "residual_per_100": -2.95
+  },
+  {
+   "group": "Q · 2016",
+   "key": "Q",
+   "year": "2016",
+   "n": 550,
+   "win_pct": 0.3691,
+   "expected_pct": 0.3904,
+   "residual_per_100": -2.13
+  },
+  {
+   "group": "Q · 2017",
+   "key": "Q",
+   "year": "2017",
+   "n": 587,
+   "win_pct": 0.4037,
+   "expected_pct": 0.3723,
+   "residual_per_100": 3.15
+  },
+  {
+   "group": "Q · 2018",
+   "key": "Q",
+   "year": "2018",
+   "n": 597,
+   "win_pct": 0.4121,
+   "expected_pct": 0.369,
+   "residual_per_100": 4.3
+  },
+  {
+   "group": "Q · 2019",
+   "key": "Q",
+   "year": "2019",
+   "n": 534,
+   "win_pct": 0.3727,
+   "expected_pct": 0.3723,
+   "residual_per_100": 0.04
+  },
+  {
+   "group": "Q · 2020",
+   "key": "Q",
+   "year": "2020",
+   "n": 288,
+   "win_pct": 0.4444,
+   "expected_pct": 0.3626,
+   "residual_per_100": 8.19
+  },
+  {
+   "group": "Q · 2021",
+   "key": "Q",
+   "year": "2021",
+   "n": 554,
+   "win_pct": 0.4224,
+   "expected_pct": 0.3611,
+   "residual_per_100": 6.13
+  },
+  {
+   "group": "Q · 2022",
+   "key": "Q",
+   "year": "2022",
+   "n": 520,
+   "win_pct": 0.3942,
+   "expected_pct": 0.3532,
+   "residual_per_100": 4.1
+  },
+  {
+   "group": "Q · 2023",
+   "key": "Q",
+   "year": "2023",
+   "n": 612,
+   "win_pct": 0.4134,
+   "expected_pct": 0.3513,
+   "residual_per_100": 6.21
+  },
+  {
+   "group": "Q · 2024",
+   "key": "Q",
+   "year": "2024",
+   "n": 602,
+   "win_pct": 0.3953,
+   "expected_pct": 0.3543,
+   "residual_per_100": 4.1
+  },
+  {
+   "group": "Q · 2025",
+   "key": "Q",
+   "year": "2025",
+   "n": 598,
+   "win_pct": 0.4314,
+   "expected_pct": 0.3465,
+   "residual_per_100": 8.49
+  },
+  {
+   "group": "Q · 2026",
+   "key": "Q",
+   "year": "2026",
+   "n": 292,
+   "win_pct": 0.4144,
+   "expected_pct": 0.3514,
+   "residual_per_100": 6.3
+  },
+  {
+   "group": "WC · 2016",
+   "key": "WC",
+   "year": "2016",
+   "n": 266,
+   "win_pct": 0.3233,
+   "expected_pct": 0.4302,
+   "residual_per_100": -10.69
+  },
+  {
+   "group": "WC · 2017",
+   "key": "WC",
+   "year": "2017",
+   "n": 258,
+   "win_pct": 0.3527,
+   "expected_pct": 0.3861,
+   "residual_per_100": -3.34
+  },
+  {
+   "group": "WC · 2018",
+   "key": "WC",
+   "year": "2018",
+   "n": 292,
+   "win_pct": 0.3562,
+   "expected_pct": 0.4174,
+   "residual_per_100": -6.12
+  },
+  {
+   "group": "WC · 2019",
+   "key": "WC",
+   "year": "2019",
+   "n": 302,
+   "win_pct": 0.4238,
+   "expected_pct": 0.3855,
+   "residual_per_100": 3.84
+  },
+  {
+   "group": "WC · 2020",
+   "key": "WC",
+   "year": "2020",
+   "n": 155,
+   "win_pct": 0.3871,
+   "expected_pct": 0.3654,
+   "residual_per_100": 2.16
+  },
+  {
+   "group": "WC · 2021",
+   "key": "WC",
+   "year": "2021",
+   "n": 307,
+   "win_pct": 0.3648,
+   "expected_pct": 0.4008,
+   "residual_per_100": -3.6
+  },
+  {
+   "group": "WC · 2022",
+   "key": "WC",
+   "year": "2022",
+   "n": 318,
+   "win_pct": 0.3962,
+   "expected_pct": 0.3975,
+   "residual_per_100": -0.13
+  },
+  {
+   "group": "WC · 2023",
+   "key": "WC",
+   "year": "2023",
+   "n": 342,
+   "win_pct": 0.386,
+   "expected_pct": 0.3904,
+   "residual_per_100": -0.44
+  },
+  {
+   "group": "WC · 2024",
+   "key": "WC",
+   "year": "2024",
+   "n": 373,
+   "win_pct": 0.4155,
+   "expected_pct": 0.4117,
+   "residual_per_100": 0.39
+  },
+  {
+   "group": "WC · 2025",
+   "key": "WC",
+   "year": "2025",
+   "n": 312,
+   "win_pct": 0.3365,
+   "expected_pct": 0.3918,
+   "residual_per_100": -5.53
+  },
+  {
+   "group": "WC · 2026",
+   "key": "WC",
+   "year": "2026",
+   "n": 152,
+   "win_pct": 0.3618,
+   "expected_pct": 0.3805,
+   "residual_per_100": -1.87
+  }
+ ]
+}

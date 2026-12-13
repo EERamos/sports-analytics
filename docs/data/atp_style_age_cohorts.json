@@ -1,0 +1,1069 @@
+{
+ "meta": {
+  "source": "Jeff Sackmann / Tennis Abstract ATP dura 2016-2026 (CC BY-NC-SA 4.0), espejo corte 2026-05-25",
+  "license": "CC BY-NC-SA 4.0: atribución, no comercial, compartir igual.",
+  "matches": 15882,
+  "excluded": {
+   "ret_wo_def": 968,
+   "no_dura": 11549,
+   "sin_stats_o_edad": 723
+  },
+  "qualified": {
+   "<21": 43,
+   "21–24": 124,
+   "25–28": 161,
+   "29–32": 121,
+   "33+": 58
+  },
+  "limit_label": "Huella multivariada por cohorte de edad en dura (corte 2026-05-25), distinta de 177/181/185 y de los picos univariados 113/117/149. Cohorte por edad al partido; cambio individual 21–24 → 29–32 con mín. 1,000 pts: supervivientes. Agregado por partido.",
+  "method": "Perfil de liga por cohorte <21/21–24/25–28/29–32/33+; brechas contra 21–24; correlación entre cohortes adyacentes; cambio individual joven→veterano."
+ },
+ "league": [
+  {
+   "group": "Cohorte <21",
+   "cohort": "<21",
+   "age_mean": 19.7,
+   "qualified_players": 43,
+   "matches": 2746,
+   "svpt": 218777,
+   "ret_pts": 217730,
+   "ace_pct": 0.0791,
+   "df_pct": 0.0397,
+   "first_in_pct": 0.6149,
+   "first_won_pct": 0.7187,
+   "second_won_pct": 0.5091,
+   "serve_won_pct": 0.638,
+   "return_won_pct": 0.3591,
+   "bp_saved_pct": 0.6132,
+   "hold_pct": 0.7947
+  },
+  {
+   "group": "Cohorte 21–24",
+   "cohort": "21–24",
+   "age_mean": 23.1,
+   "qualified_players": 124,
+   "matches": 8148,
+   "svpt": 656964,
+   "ret_pts": 658543,
+   "ace_pct": 0.0905,
+   "df_pct": 0.0376,
+   "first_in_pct": 0.6218,
+   "first_won_pct": 0.7265,
+   "second_won_pct": 0.5083,
+   "serve_won_pct": 0.644,
+   "return_won_pct": 0.3587,
+   "bp_saved_pct": 0.6159,
+   "hold_pct": 0.8053
+  },
+  {
+   "group": "Cohorte 25–28",
+   "cohort": "25–28",
+   "age_mean": 26.9,
+   "qualified_players": 161,
+   "matches": 10339,
+   "svpt": 837073,
+   "ret_pts": 836102,
+   "ace_pct": 0.0887,
+   "df_pct": 0.0369,
+   "first_in_pct": 0.619,
+   "first_won_pct": 0.7264,
+   "second_won_pct": 0.5067,
+   "serve_won_pct": 0.6427,
+   "return_won_pct": 0.3572,
+   "bp_saved_pct": 0.6158,
+   "hold_pct": 0.8041
+  },
+  {
+   "group": "Cohorte 29–32",
+   "cohort": "29–32",
+   "age_mean": 30.7,
+   "qualified_players": 121,
+   "matches": 6833,
+   "svpt": 549629,
+   "ret_pts": 548785,
+   "ace_pct": 0.0843,
+   "df_pct": 0.0367,
+   "first_in_pct": 0.6104,
+   "first_won_pct": 0.7237,
+   "second_won_pct": 0.5058,
+   "serve_won_pct": 0.6388,
+   "return_won_pct": 0.3596,
+   "bp_saved_pct": 0.6086,
+   "hold_pct": 0.7957
+  },
+  {
+   "group": "Cohorte 33+",
+   "cohort": "33+",
+   "age_mean": 35.2,
+   "qualified_players": 58,
+   "matches": 3698,
+   "svpt": 300116,
+   "ret_pts": 301399,
+   "ace_pct": 0.0933,
+   "df_pct": 0.0382,
+   "first_in_pct": 0.6103,
+   "first_won_pct": 0.7333,
+   "second_won_pct": 0.508,
+   "serve_won_pct": 0.6455,
+   "return_won_pct": 0.354,
+   "bp_saved_pct": 0.6131,
+   "hold_pct": 0.8062
+  }
+ ],
+ "gaps": [
+  {
+   "group": "<21 vs 21–24 · Ace %",
+   "cohort": "<21",
+   "metric": "Ace %",
+   "key": "ace_pct",
+   "value": 0.0791,
+   "gap_pp": -1.14
+  },
+  {
+   "group": "<21 vs 21–24 · Doble falta %",
+   "cohort": "<21",
+   "metric": "Doble falta %",
+   "key": "df_pct",
+   "value": 0.0397,
+   "gap_pp": 0.21
+  },
+  {
+   "group": "<21 vs 21–24 · 1º saque dentro",
+   "cohort": "<21",
+   "metric": "1º saque dentro",
+   "key": "first_in_pct",
+   "value": 0.6149,
+   "gap_pp": -0.69
+  },
+  {
+   "group": "<21 vs 21–24 · 1º saque ganado",
+   "cohort": "<21",
+   "metric": "1º saque ganado",
+   "key": "first_won_pct",
+   "value": 0.7187,
+   "gap_pp": -0.78
+  },
+  {
+   "group": "<21 vs 21–24 · 2º saque ganado",
+   "cohort": "<21",
+   "metric": "2º saque ganado",
+   "key": "second_won_pct",
+   "value": 0.5091,
+   "gap_pp": 0.08
+  },
+  {
+   "group": "<21 vs 21–24 · Saque ganado",
+   "cohort": "<21",
+   "metric": "Saque ganado",
+   "key": "serve_won_pct",
+   "value": 0.638,
+   "gap_pp": -0.6
+  },
+  {
+   "group": "<21 vs 21–24 · Resto ganado",
+   "cohort": "<21",
+   "metric": "Resto ganado",
+   "key": "return_won_pct",
+   "value": 0.3591,
+   "gap_pp": 0.04
+  },
+  {
+   "group": "<21 vs 21–24 · BP salvados",
+   "cohort": "<21",
+   "metric": "BP salvados",
+   "key": "bp_saved_pct",
+   "value": 0.6132,
+   "gap_pp": -0.27
+  },
+  {
+   "group": "<21 vs 21–24 · Hold",
+   "cohort": "<21",
+   "metric": "Hold",
+   "key": "hold_pct",
+   "value": 0.7947,
+   "gap_pp": -1.06
+  },
+  {
+   "group": "21–24 vs 21–24 · Ace %",
+   "cohort": "21–24",
+   "metric": "Ace %",
+   "key": "ace_pct",
+   "value": 0.0905,
+   "gap_pp": 0.0
+  },
+  {
+   "group": "21–24 vs 21–24 · Doble falta %",
+   "cohort": "21–24",
+   "metric": "Doble falta %",
+   "key": "df_pct",
+   "value": 0.0376,
+   "gap_pp": 0.0
+  },
+  {
+   "group": "21–24 vs 21–24 · 1º saque dentro",
+   "cohort": "21–24",
+   "metric": "1º saque dentro",
+   "key": "first_in_pct",
+   "value": 0.6218,
+   "gap_pp": 0.0
+  },
+  {
+   "group": "21–24 vs 21–24 · 1º saque ganado",
+   "cohort": "21–24",
+   "metric": "1º saque ganado",
+   "key": "first_won_pct",
+   "value": 0.7265,
+   "gap_pp": 0.0
+  },
+  {
+   "group": "21–24 vs 21–24 · 2º saque ganado",
+   "cohort": "21–24",
+   "metric": "2º saque ganado",
+   "key": "second_won_pct",
+   "value": 0.5083,
+   "gap_pp": 0.0
+  },
+  {
+   "group": "21–24 vs 21–24 · Saque ganado",
+   "cohort": "21–24",
+   "metric": "Saque ganado",
+   "key": "serve_won_pct",
+   "value": 0.644,
+   "gap_pp": 0.0
+  },
+  {
+   "group": "21–24 vs 21–24 · Resto ganado",
+   "cohort": "21–24",
+   "metric": "Resto ganado",
+   "key": "return_won_pct",
+   "value": 0.3587,
+   "gap_pp": 0.0
+  },
+  {
+   "group": "21–24 vs 21–24 · BP salvados",
+   "cohort": "21–24",
+   "metric": "BP salvados",
+   "key": "bp_saved_pct",
+   "value": 0.6159,
+   "gap_pp": 0.0
+  },
+  {
+   "group": "21–24 vs 21–24 · Hold",
+   "cohort": "21–24",
+   "metric": "Hold",
+   "key": "hold_pct",
+   "value": 0.8053,
+   "gap_pp": 0.0
+  },
+  {
+   "group": "25–28 vs 21–24 · Ace %",
+   "cohort": "25–28",
+   "metric": "Ace %",
+   "key": "ace_pct",
+   "value": 0.0887,
+   "gap_pp": -0.18
+  },
+  {
+   "group": "25–28 vs 21–24 · Doble falta %",
+   "cohort": "25–28",
+   "metric": "Doble falta %",
+   "key": "df_pct",
+   "value": 0.0369,
+   "gap_pp": -0.07
+  },
+  {
+   "group": "25–28 vs 21–24 · 1º saque dentro",
+   "cohort": "25–28",
+   "metric": "1º saque dentro",
+   "key": "first_in_pct",
+   "value": 0.619,
+   "gap_pp": -0.28
+  },
+  {
+   "group": "25–28 vs 21–24 · 1º saque ganado",
+   "cohort": "25–28",
+   "metric": "1º saque ganado",
+   "key": "first_won_pct",
+   "value": 0.7264,
+   "gap_pp": -0.01
+  },
+  {
+   "group": "25–28 vs 21–24 · 2º saque ganado",
+   "cohort": "25–28",
+   "metric": "2º saque ganado",
+   "key": "second_won_pct",
+   "value": 0.5067,
+   "gap_pp": -0.16
+  },
+  {
+   "group": "25–28 vs 21–24 · Saque ganado",
+   "cohort": "25–28",
+   "metric": "Saque ganado",
+   "key": "serve_won_pct",
+   "value": 0.6427,
+   "gap_pp": -0.13
+  },
+  {
+   "group": "25–28 vs 21–24 · Resto ganado",
+   "cohort": "25–28",
+   "metric": "Resto ganado",
+   "key": "return_won_pct",
+   "value": 0.3572,
+   "gap_pp": -0.15
+  },
+  {
+   "group": "25–28 vs 21–24 · BP salvados",
+   "cohort": "25–28",
+   "metric": "BP salvados",
+   "key": "bp_saved_pct",
+   "value": 0.6158,
+   "gap_pp": -0.01
+  },
+  {
+   "group": "25–28 vs 21–24 · Hold",
+   "cohort": "25–28",
+   "metric": "Hold",
+   "key": "hold_pct",
+   "value": 0.8041,
+   "gap_pp": -0.12
+  },
+  {
+   "group": "29–32 vs 21–24 · Ace %",
+   "cohort": "29–32",
+   "metric": "Ace %",
+   "key": "ace_pct",
+   "value": 0.0843,
+   "gap_pp": -0.62
+  },
+  {
+   "group": "29–32 vs 21–24 · Doble falta %",
+   "cohort": "29–32",
+   "metric": "Doble falta %",
+   "key": "df_pct",
+   "value": 0.0367,
+   "gap_pp": -0.09
+  },
+  {
+   "group": "29–32 vs 21–24 · 1º saque dentro",
+   "cohort": "29–32",
+   "metric": "1º saque dentro",
+   "key": "first_in_pct",
+   "value": 0.6104,
+   "gap_pp": -1.14
+  },
+  {
+   "group": "29–32 vs 21–24 · 1º saque ganado",
+   "cohort": "29–32",
+   "metric": "1º saque ganado",
+   "key": "first_won_pct",
+   "value": 0.7237,
+   "gap_pp": -0.28
+  },
+  {
+   "group": "29–32 vs 21–24 · 2º saque ganado",
+   "cohort": "29–32",
+   "metric": "2º saque ganado",
+   "key": "second_won_pct",
+   "value": 0.5058,
+   "gap_pp": -0.25
+  },
+  {
+   "group": "29–32 vs 21–24 · Saque ganado",
+   "cohort": "29–32",
+   "metric": "Saque ganado",
+   "key": "serve_won_pct",
+   "value": 0.6388,
+   "gap_pp": -0.52
+  },
+  {
+   "group": "29–32 vs 21–24 · Resto ganado",
+   "cohort": "29–32",
+   "metric": "Resto ganado",
+   "key": "return_won_pct",
+   "value": 0.3596,
+   "gap_pp": 0.09
+  },
+  {
+   "group": "29–32 vs 21–24 · BP salvados",
+   "cohort": "29–32",
+   "metric": "BP salvados",
+   "key": "bp_saved_pct",
+   "value": 0.6086,
+   "gap_pp": -0.73
+  },
+  {
+   "group": "29–32 vs 21–24 · Hold",
+   "cohort": "29–32",
+   "metric": "Hold",
+   "key": "hold_pct",
+   "value": 0.7957,
+   "gap_pp": -0.96
+  },
+  {
+   "group": "33+ vs 21–24 · Ace %",
+   "cohort": "33+",
+   "metric": "Ace %",
+   "key": "ace_pct",
+   "value": 0.0933,
+   "gap_pp": 0.28
+  },
+  {
+   "group": "33+ vs 21–24 · Doble falta %",
+   "cohort": "33+",
+   "metric": "Doble falta %",
+   "key": "df_pct",
+   "value": 0.0382,
+   "gap_pp": 0.06
+  },
+  {
+   "group": "33+ vs 21–24 · 1º saque dentro",
+   "cohort": "33+",
+   "metric": "1º saque dentro",
+   "key": "first_in_pct",
+   "value": 0.6103,
+   "gap_pp": -1.15
+  },
+  {
+   "group": "33+ vs 21–24 · 1º saque ganado",
+   "cohort": "33+",
+   "metric": "1º saque ganado",
+   "key": "first_won_pct",
+   "value": 0.7333,
+   "gap_pp": 0.68
+  },
+  {
+   "group": "33+ vs 21–24 · 2º saque ganado",
+   "cohort": "33+",
+   "metric": "2º saque ganado",
+   "key": "second_won_pct",
+   "value": 0.508,
+   "gap_pp": -0.03
+  },
+  {
+   "group": "33+ vs 21–24 · Saque ganado",
+   "cohort": "33+",
+   "metric": "Saque ganado",
+   "key": "serve_won_pct",
+   "value": 0.6455,
+   "gap_pp": 0.15
+  },
+  {
+   "group": "33+ vs 21–24 · Resto ganado",
+   "cohort": "33+",
+   "metric": "Resto ganado",
+   "key": "return_won_pct",
+   "value": 0.354,
+   "gap_pp": -0.47
+  },
+  {
+   "group": "33+ vs 21–24 · BP salvados",
+   "cohort": "33+",
+   "metric": "BP salvados",
+   "key": "bp_saved_pct",
+   "value": 0.6131,
+   "gap_pp": -0.28
+  },
+  {
+   "group": "33+ vs 21–24 · Hold",
+   "cohort": "33+",
+   "metric": "Hold",
+   "key": "hold_pct",
+   "value": 0.8062,
+   "gap_pp": 0.09
+  }
+ ],
+ "persistence": [
+  {
+   "group": "<21 → 21–24 · Ace %",
+   "cohort_from": "<21",
+   "cohort_to": "21–24",
+   "metric": "Ace %",
+   "key": "ace_pct",
+   "r": 0.903,
+   "players": 34
+  },
+  {
+   "group": "<21 → 21–24 · Doble falta %",
+   "cohort_from": "<21",
+   "cohort_to": "21–24",
+   "metric": "Doble falta %",
+   "key": "df_pct",
+   "r": 0.613,
+   "players": 34
+  },
+  {
+   "group": "<21 → 21–24 · 1º saque dentro",
+   "cohort_from": "<21",
+   "cohort_to": "21–24",
+   "metric": "1º saque dentro",
+   "key": "first_in_pct",
+   "r": 0.633,
+   "players": 34
+  },
+  {
+   "group": "<21 → 21–24 · 1º saque ganado",
+   "cohort_from": "<21",
+   "cohort_to": "21–24",
+   "metric": "1º saque ganado",
+   "key": "first_won_pct",
+   "r": 0.658,
+   "players": 34
+  },
+  {
+   "group": "<21 → 21–24 · 2º saque ganado",
+   "cohort_from": "<21",
+   "cohort_to": "21–24",
+   "metric": "2º saque ganado",
+   "key": "second_won_pct",
+   "r": 0.594,
+   "players": 34
+  },
+  {
+   "group": "<21 → 21–24 · Saque ganado",
+   "cohort_from": "<21",
+   "cohort_to": "21–24",
+   "metric": "Saque ganado",
+   "key": "serve_won_pct",
+   "r": 0.68,
+   "players": 34
+  },
+  {
+   "group": "<21 → 21–24 · Resto ganado",
+   "cohort_from": "<21",
+   "cohort_to": "21–24",
+   "metric": "Resto ganado",
+   "key": "return_won_pct",
+   "r": 0.751,
+   "players": 34
+  },
+  {
+   "group": "<21 → 21–24 · BP salvados",
+   "cohort_from": "<21",
+   "cohort_to": "21–24",
+   "metric": "BP salvados",
+   "key": "bp_saved_pct",
+   "r": 0.537,
+   "players": 34
+  },
+  {
+   "group": "<21 → 21–24 · Hold",
+   "cohort_from": "<21",
+   "cohort_to": "21–24",
+   "metric": "Hold",
+   "key": "hold_pct",
+   "r": 0.7,
+   "players": 34
+  },
+  {
+   "group": "21–24 → 25–28 · Ace %",
+   "cohort_from": "21–24",
+   "cohort_to": "25–28",
+   "metric": "Ace %",
+   "key": "ace_pct",
+   "r": 0.918,
+   "players": 71
+  },
+  {
+   "group": "21–24 → 25–28 · Doble falta %",
+   "cohort_from": "21–24",
+   "cohort_to": "25–28",
+   "metric": "Doble falta %",
+   "key": "df_pct",
+   "r": 0.719,
+   "players": 71
+  },
+  {
+   "group": "21–24 → 25–28 · 1º saque dentro",
+   "cohort_from": "21–24",
+   "cohort_to": "25–28",
+   "metric": "1º saque dentro",
+   "key": "first_in_pct",
+   "r": 0.726,
+   "players": 71
+  },
+  {
+   "group": "21–24 → 25–28 · 1º saque ganado",
+   "cohort_from": "21–24",
+   "cohort_to": "25–28",
+   "metric": "1º saque ganado",
+   "key": "first_won_pct",
+   "r": 0.824,
+   "players": 71
+  },
+  {
+   "group": "21–24 → 25–28 · 2º saque ganado",
+   "cohort_from": "21–24",
+   "cohort_to": "25–28",
+   "metric": "2º saque ganado",
+   "key": "second_won_pct",
+   "r": 0.489,
+   "players": 71
+  },
+  {
+   "group": "21–24 → 25–28 · Saque ganado",
+   "cohort_from": "21–24",
+   "cohort_to": "25–28",
+   "metric": "Saque ganado",
+   "key": "serve_won_pct",
+   "r": 0.774,
+   "players": 71
+  },
+  {
+   "group": "21–24 → 25–28 · Resto ganado",
+   "cohort_from": "21–24",
+   "cohort_to": "25–28",
+   "metric": "Resto ganado",
+   "key": "return_won_pct",
+   "r": 0.737,
+   "players": 71
+  },
+  {
+   "group": "21–24 → 25–28 · BP salvados",
+   "cohort_from": "21–24",
+   "cohort_to": "25–28",
+   "metric": "BP salvados",
+   "key": "bp_saved_pct",
+   "r": 0.383,
+   "players": 71
+  },
+  {
+   "group": "21–24 → 25–28 · Hold",
+   "cohort_from": "21–24",
+   "cohort_to": "25–28",
+   "metric": "Hold",
+   "key": "hold_pct",
+   "r": 0.732,
+   "players": 71
+  },
+  {
+   "group": "25–28 → 29–32 · Ace %",
+   "cohort_from": "25–28",
+   "cohort_to": "29–32",
+   "metric": "Ace %",
+   "key": "ace_pct",
+   "r": 0.931,
+   "players": 73
+  },
+  {
+   "group": "25–28 → 29–32 · Doble falta %",
+   "cohort_from": "25–28",
+   "cohort_to": "29–32",
+   "metric": "Doble falta %",
+   "key": "df_pct",
+   "r": 0.717,
+   "players": 73
+  },
+  {
+   "group": "25–28 → 29–32 · 1º saque dentro",
+   "cohort_from": "25–28",
+   "cohort_to": "29–32",
+   "metric": "1º saque dentro",
+   "key": "first_in_pct",
+   "r": 0.796,
+   "players": 73
+  },
+  {
+   "group": "25–28 → 29–32 · 1º saque ganado",
+   "cohort_from": "25–28",
+   "cohort_to": "29–32",
+   "metric": "1º saque ganado",
+   "key": "first_won_pct",
+   "r": 0.82,
+   "players": 73
+  },
+  {
+   "group": "25–28 → 29–32 · 2º saque ganado",
+   "cohort_from": "25–28",
+   "cohort_to": "29–32",
+   "metric": "2º saque ganado",
+   "key": "second_won_pct",
+   "r": 0.458,
+   "players": 73
+  },
+  {
+   "group": "25–28 → 29–32 · Saque ganado",
+   "cohort_from": "25–28",
+   "cohort_to": "29–32",
+   "metric": "Saque ganado",
+   "key": "serve_won_pct",
+   "r": 0.748,
+   "players": 73
+  },
+  {
+   "group": "25–28 → 29–32 · Resto ganado",
+   "cohort_from": "25–28",
+   "cohort_to": "29–32",
+   "metric": "Resto ganado",
+   "key": "return_won_pct",
+   "r": 0.761,
+   "players": 73
+  },
+  {
+   "group": "25–28 → 29–32 · BP salvados",
+   "cohort_from": "25–28",
+   "cohort_to": "29–32",
+   "metric": "BP salvados",
+   "key": "bp_saved_pct",
+   "r": 0.419,
+   "players": 73
+  },
+  {
+   "group": "25–28 → 29–32 · Hold",
+   "cohort_from": "25–28",
+   "cohort_to": "29–32",
+   "metric": "Hold",
+   "key": "hold_pct",
+   "r": 0.739,
+   "players": 73
+  },
+  {
+   "group": "29–32 → 33+ · Ace %",
+   "cohort_from": "29–32",
+   "cohort_to": "33+",
+   "metric": "Ace %",
+   "key": "ace_pct",
+   "r": 0.948,
+   "players": 40
+  },
+  {
+   "group": "29–32 → 33+ · Doble falta %",
+   "cohort_from": "29–32",
+   "cohort_to": "33+",
+   "metric": "Doble falta %",
+   "key": "df_pct",
+   "r": 0.775,
+   "players": 40
+  },
+  {
+   "group": "29–32 → 33+ · 1º saque dentro",
+   "cohort_from": "29–32",
+   "cohort_to": "33+",
+   "metric": "1º saque dentro",
+   "key": "first_in_pct",
+   "r": 0.842,
+   "players": 40
+  },
+  {
+   "group": "29–32 → 33+ · 1º saque ganado",
+   "cohort_from": "29–32",
+   "cohort_to": "33+",
+   "metric": "1º saque ganado",
+   "key": "first_won_pct",
+   "r": 0.866,
+   "players": 40
+  },
+  {
+   "group": "29–32 → 33+ · 2º saque ganado",
+   "cohort_from": "29–32",
+   "cohort_to": "33+",
+   "metric": "2º saque ganado",
+   "key": "second_won_pct",
+   "r": 0.617,
+   "players": 40
+  },
+  {
+   "group": "29–32 → 33+ · Saque ganado",
+   "cohort_from": "29–32",
+   "cohort_to": "33+",
+   "metric": "Saque ganado",
+   "key": "serve_won_pct",
+   "r": 0.871,
+   "players": 40
+  },
+  {
+   "group": "29–32 → 33+ · Resto ganado",
+   "cohort_from": "29–32",
+   "cohort_to": "33+",
+   "metric": "Resto ganado",
+   "key": "return_won_pct",
+   "r": 0.719,
+   "players": 40
+  },
+  {
+   "group": "29–32 → 33+ · BP salvados",
+   "cohort_from": "29–32",
+   "cohort_to": "33+",
+   "metric": "BP salvados",
+   "key": "bp_saved_pct",
+   "r": 0.381,
+   "players": 40
+  },
+  {
+   "group": "29–32 → 33+ · Hold",
+   "cohort_from": "29–32",
+   "cohort_to": "33+",
+   "metric": "Hold",
+   "key": "hold_pct",
+   "r": 0.857,
+   "players": 40
+  }
+ ],
+ "players": [
+  {
+   "name": "Yoshihito Nishioka",
+   "matches_young": 79,
+   "matches_old": 18,
+   "ace_young": 0.0221,
+   "ace_old": 0.0388,
+   "ace_gap_pp": 1.67,
+   "return_young": 0.3899,
+   "return_old": 0.3371,
+   "return_gap_pp": -5.28,
+   "hold_young": 0.7394,
+   "hold_old": 0.7617,
+   "hold_gap_pp": 2.23
+  },
+  {
+   "name": "Dominic Thiem",
+   "matches_young": 95,
+   "matches_old": 33,
+   "ace_young": 0.09,
+   "ace_old": 0.0682,
+   "ace_gap_pp": -2.18,
+   "return_young": 0.3767,
+   "return_old": 0.3446,
+   "return_gap_pp": -3.21,
+   "hold_young": 0.8328,
+   "hold_old": 0.7986,
+   "hold_gap_pp": -3.42
+  },
+  {
+   "name": "Jack Sock",
+   "matches_young": 70,
+   "matches_old": 16,
+   "ace_young": 0.0893,
+   "ace_old": 0.0623,
+   "ace_gap_pp": -2.7,
+   "return_young": 0.3694,
+   "return_old": 0.3414,
+   "return_gap_pp": -2.8,
+   "hold_young": 0.8359,
+   "hold_old": 0.7895,
+   "hold_gap_pp": -4.64
+  },
+  {
+   "name": "Cameron Norrie",
+   "matches_young": 61,
+   "matches_old": 58,
+   "ace_young": 0.0659,
+   "ace_old": 0.0688,
+   "ace_gap_pp": 0.29,
+   "return_young": 0.3757,
+   "return_old": 0.3492,
+   "return_gap_pp": -2.65,
+   "hold_young": 0.7785,
+   "hold_old": 0.8213,
+   "hold_gap_pp": 4.28
+  },
+  {
+   "name": "Matteo Berrettini",
+   "matches_young": 72,
+   "matches_old": 17,
+   "ace_young": 0.1171,
+   "ace_old": 0.1462,
+   "ace_gap_pp": 2.91,
+   "return_young": 0.342,
+   "return_old": 0.3168,
+   "return_gap_pp": -2.52,
+   "hold_young": 0.8715,
+   "hold_old": 0.8656,
+   "hold_gap_pp": -0.59
+  },
+  {
+   "name": "Lorenzo Sonego",
+   "matches_young": 20,
+   "matches_old": 59,
+   "ace_young": 0.0989,
+   "ace_old": 0.0815,
+   "ace_gap_pp": -1.74,
+   "return_young": 0.3147,
+   "return_old": 0.3399,
+   "return_gap_pp": 2.52,
+   "hold_young": 0.8023,
+   "hold_old": 0.8427,
+   "hold_gap_pp": 4.04
+  },
+  {
+   "name": "Damir Dzumhur",
+   "matches_young": 42,
+   "matches_old": 14,
+   "ace_young": 0.0287,
+   "ace_old": 0.0225,
+   "ace_gap_pp": -0.62,
+   "return_young": 0.3935,
+   "return_old": 0.3706,
+   "return_gap_pp": -2.29,
+   "hold_young": 0.7041,
+   "hold_old": 0.6647,
+   "hold_gap_pp": -3.94
+  },
+  {
+   "name": "Laslo Djere",
+   "matches_young": 28,
+   "matches_old": 13,
+   "ace_young": 0.0717,
+   "ace_old": 0.1004,
+   "ace_gap_pp": 2.87,
+   "return_young": 0.3324,
+   "return_old": 0.3509,
+   "return_gap_pp": 1.85,
+   "hold_young": 0.7224,
+   "hold_old": 0.8205,
+   "hold_gap_pp": 9.81
+  },
+  {
+   "name": "Jordan Thompson",
+   "matches_young": 49,
+   "matches_old": 75,
+   "ace_young": 0.0746,
+   "ace_old": 0.1006,
+   "ace_gap_pp": 2.6,
+   "return_young": 0.3772,
+   "return_old": 0.3601,
+   "return_gap_pp": -1.71,
+   "hold_young": 0.7441,
+   "hold_old": 0.8209,
+   "hold_gap_pp": 7.68
+  },
+  {
+   "name": "Daniil Medvedev",
+   "matches_young": 179,
+   "matches_old": 60,
+   "ace_young": 0.114,
+   "ace_old": 0.1143,
+   "ace_gap_pp": 0.03,
+   "return_young": 0.392,
+   "return_old": 0.4073,
+   "return_gap_pp": 1.53,
+   "hold_young": 0.8392,
+   "hold_old": 0.8559,
+   "hold_gap_pp": 1.67
+  },
+  {
+   "name": "Quentin Halys",
+   "matches_young": 9,
+   "matches_old": 17,
+   "ace_young": 0.1424,
+   "ace_old": 0.1434,
+   "ace_gap_pp": 0.1,
+   "return_young": 0.3627,
+   "return_old": 0.3474,
+   "return_gap_pp": -1.53,
+   "hold_young": 0.7901,
+   "hold_old": 0.83,
+   "hold_gap_pp": 3.99
+  },
+  {
+   "name": "Denis Kudla",
+   "matches_young": 16,
+   "matches_old": 30,
+   "ace_young": 0.0653,
+   "ace_old": 0.0606,
+   "ace_gap_pp": -0.47,
+   "return_young": 0.3446,
+   "return_old": 0.3318,
+   "return_gap_pp": -1.28,
+   "hold_young": 0.6647,
+   "hold_old": 0.7374,
+   "hold_gap_pp": 7.27
+  },
+  {
+   "name": "Diego Schwartzman",
+   "matches_young": 29,
+   "matches_old": 60,
+   "ace_young": 0.0318,
+   "ace_old": 0.0193,
+   "ace_gap_pp": -1.25,
+   "return_young": 0.4025,
+   "return_old": 0.3924,
+   "return_gap_pp": -1.01,
+   "hold_young": 0.7378,
+   "hold_old": 0.7298,
+   "hold_gap_pp": -0.8
+  },
+  {
+   "name": "Karen Khachanov",
+   "matches_young": 143,
+   "matches_old": 31,
+   "ace_young": 0.1021,
+   "ace_old": 0.104,
+   "ace_gap_pp": 0.19,
+   "return_young": 0.3649,
+   "return_old": 0.3548,
+   "return_gap_pp": -1.01,
+   "hold_young": 0.8467,
+   "hold_old": 0.8759,
+   "hold_gap_pp": 2.92
+  },
+  {
+   "name": "Taro Daniel",
+   "matches_young": 18,
+   "matches_old": 69,
+   "ace_young": 0.0441,
+   "ace_old": 0.0595,
+   "ace_gap_pp": 1.54,
+   "return_young": 0.3402,
+   "return_old": 0.3486,
+   "return_gap_pp": 0.84,
+   "hold_young": 0.7258,
+   "hold_old": 0.7444,
+   "hold_gap_pp": 1.86
+  },
+  {
+   "name": "Nikoloz Basilashvili",
+   "matches_young": 22,
+   "matches_old": 55,
+   "ace_young": 0.0415,
+   "ace_old": 0.0626,
+   "ace_gap_pp": 2.11,
+   "return_young": 0.3708,
+   "return_old": 0.3624,
+   "return_gap_pp": -0.84,
+   "hold_young": 0.7191,
+   "hold_old": 0.7165,
+   "hold_gap_pp": -0.26
+  },
+  {
+   "name": "Grigor Dimitrov",
+   "matches_young": 21,
+   "matches_old": 131,
+   "ace_young": 0.0647,
+   "ace_old": 0.088,
+   "ace_gap_pp": 2.33,
+   "return_young": 0.3681,
+   "return_old": 0.3729,
+   "return_gap_pp": 0.48,
+   "hold_young": 0.8304,
+   "hold_old": 0.8414,
+   "hold_gap_pp": 1.1
+  },
+  {
+   "name": "Mackenzie Mcdonald",
+   "matches_young": 33,
+   "matches_old": 28,
+   "ace_young": 0.0504,
+   "ace_old": 0.0736,
+   "ace_gap_pp": 2.32,
+   "return_young": 0.3483,
+   "return_old": 0.3471,
+   "return_gap_pp": -0.12,
+   "hold_young": 0.7572,
+   "hold_old": 0.7442,
+   "hold_gap_pp": -1.3
+  },
+  {
+   "name": "Tallon Griekspoor",
+   "matches_young": 13,
+   "matches_old": 25,
+   "ace_young": 0.0792,
+   "ace_old": 0.1235,
+   "ace_gap_pp": 4.43,
+   "return_young": 0.3021,
+   "return_old": 0.3017,
+   "return_gap_pp": -0.04,
+   "hold_young": 0.8239,
+   "hold_old": 0.8373,
+   "hold_gap_pp": 1.34
+  }
+ ]
+}

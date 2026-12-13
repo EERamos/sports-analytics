@@ -1,0 +1,1748 @@
+{
+ "meta": {
+  "matches_total": 32065,
+  "skipped_incomplete": 1156,
+  "set_down_obs": 30909,
+  "cutoff": "20260525",
+  "league_rate": 0.1966,
+  "down_0_2": {
+   "n": 3929,
+   "comebacks": 244,
+   "rate": 0.0621
+  },
+  "grand_slam": {
+   "n": 5477,
+   "comebacks": 1205,
+   "rate": 0.22
+  },
+  "source": "Jeff Sackmann / Tennis Abstract vía espejo de archivo, CC BY-NC-SA 4.0, agregados",
+  "pivot_label": "Sin puntos ATP otorgados por ronda en la fuente: defensa de puntos no calculable; se mide remontada desde set abajo."
+ },
+ "by_gap": [
+  {
+   "group": "Favorito claro abajo (brecha ≤ −50)",
+   "n": 4481,
+   "comebacks": 1584,
+   "rate": 0.3535
+  },
+  {
+   "group": "Favorito leve abajo (−49 a −1)",
+   "n": 7292,
+   "comebacks": 1982,
+   "rate": 0.2718
+  },
+  {
+   "group": "Parejo (0 a 49)",
+   "n": 9865,
+   "comebacks": 1509,
+   "rate": 0.153
+  },
+  {
+   "group": "No favorito leve (50 a 149)",
+   "n": 6205,
+   "comebacks": 717,
+   "rate": 0.1156
+  },
+  {
+   "group": "No favorito claro (150+)",
+   "n": 2551,
+   "comebacks": 225,
+   "rate": 0.0882
+  }
+ ],
+ "by_surface": [
+  {
+   "group": "Hard",
+   "n": 18185,
+   "comebacks": 3563,
+   "rate": 0.1959
+  },
+  {
+   "group": "Clay",
+   "n": 9528,
+   "comebacks": 1855,
+   "rate": 0.1947
+  },
+  {
+   "group": "Grass",
+   "n": 3128,
+   "comebacks": 646,
+   "rate": 0.2065
+  }
+ ],
+ "by_format": [
+  {
+   "group": "Best-of-3",
+   "n": 24773,
+   "comebacks": 4704,
+   "rate": 0.1899
+  },
+  {
+   "group": "Best-of-5",
+   "n": 6136,
+   "comebacks": 1372,
+   "rate": 0.2236
+  }
+ ],
+ "by_first_set": [
+  {
+   "group": "Primer set en tiebreak (7-6)",
+   "n": 6081,
+   "comebacks": 1487,
+   "rate": 0.2445
+  },
+  {
+   "group": "Primer set sin tiebreak",
+   "n": 24828,
+   "comebacks": 4589,
+   "rate": 0.1848
+  }
+ ],
+ "players": [
+  {
+   "player": "Novak Djokovic",
+   "down": 145,
+   "comebacks": 73,
+   "rate": 0.5034,
+   "rate_shrunk": 0.4371
+  },
+  {
+   "player": "Jannik Sinner",
+   "down": 100,
+   "comebacks": 44,
+   "rate": 0.44,
+   "rate_shrunk": 0.3705
+  },
+  {
+   "player": "Carlos Alcaraz",
+   "down": 88,
+   "comebacks": 39,
+   "rate": 0.4432,
+   "rate_shrunk": 0.3661
+  },
+  {
+   "player": "Kei Nishikori",
+   "down": 147,
+   "comebacks": 58,
+   "rate": 0.3946,
+   "rate_shrunk": 0.3522
+  },
+  {
+   "player": "Alexander Zverev",
+   "down": 252,
+   "comebacks": 92,
+   "rate": 0.3651,
+   "rate_shrunk": 0.342
+  },
+  {
+   "player": "Roger Federer",
+   "down": 57,
+   "comebacks": 24,
+   "rate": 0.4211,
+   "rate_shrunk": 0.3285
+  },
+  {
+   "player": "Rafael Nadal",
+   "down": 107,
+   "comebacks": 40,
+   "rate": 0.3738,
+   "rate_shrunk": 0.3256
+  },
+  {
+   "player": "Daniil Medvedev",
+   "down": 218,
+   "comebacks": 73,
+   "rate": 0.3349,
+   "rate_shrunk": 0.3134
+  },
+  {
+   "player": "Andy Murray",
+   "down": 139,
+   "comebacks": 48,
+   "rate": 0.3453,
+   "rate_shrunk": 0.3121
+  },
+  {
+   "player": "Dominic Thiem",
+   "down": 216,
+   "comebacks": 69,
+   "rate": 0.3194,
+   "rate_shrunk": 0.3003
+  },
+  {
+   "player": "Ben Shelton",
+   "down": 101,
+   "comebacks": 33,
+   "rate": 0.3267,
+   "rate_shrunk": 0.2898
+  },
+  {
+   "player": "Gael Monfils",
+   "down": 174,
+   "comebacks": 54,
+   "rate": 0.3103,
+   "rate_shrunk": 0.2891
+  },
+  {
+   "player": "Matteo Berrettini",
+   "down": 132,
+   "comebacks": 41,
+   "rate": 0.3106,
+   "rate_shrunk": 0.2841
+  },
+  {
+   "player": "Nick Kyrgios",
+   "down": 101,
+   "comebacks": 32,
+   "rate": 0.3168,
+   "rate_shrunk": 0.2827
+  },
+  {
+   "player": "Stefanos Tsitsipas",
+   "down": 220,
+   "comebacks": 65,
+   "rate": 0.2955,
+   "rate_shrunk": 0.2802
+  },
+  {
+   "player": "Holger Rune",
+   "down": 113,
+   "comebacks": 35,
+   "rate": 0.3097,
+   "rate_shrunk": 0.2802
+  },
+  {
+   "player": "David Goffin",
+   "down": 253,
+   "comebacks": 74,
+   "rate": 0.2925,
+   "rate_shrunk": 0.2794
+  },
+  {
+   "player": "Kevin Anderson",
+   "down": 128,
+   "comebacks": 39,
+   "rate": 0.3047,
+   "rate_shrunk": 0.279
+  },
+  {
+   "player": "Juan Martin del Potro",
+   "down": 57,
+   "comebacks": 19,
+   "rate": 0.3333,
+   "rate_shrunk": 0.2769
+  },
+  {
+   "player": "Grigor Dimitrov",
+   "down": 228,
+   "comebacks": 65,
+   "rate": 0.2851,
+   "rate_shrunk": 0.2719
+  },
+  {
+   "player": "Andrey Rublev",
+   "down": 247,
+   "comebacks": 69,
+   "rate": 0.2794,
+   "rate_shrunk": 0.2678
+  },
+  {
+   "player": "Jack Sock",
+   "down": 106,
+   "comebacks": 31,
+   "rate": 0.2925,
+   "rate_shrunk": 0.2662
+  },
+  {
+   "player": "Thanasi Kokkinakis",
+   "down": 95,
+   "comebacks": 28,
+   "rate": 0.2947,
+   "rate_shrunk": 0.2657
+  },
+  {
+   "player": "Jo-Wilfried Tsonga",
+   "down": 97,
+   "comebacks": 28,
+   "rate": 0.2887,
+   "rate_shrunk": 0.2618
+  },
+  {
+   "player": "Alex De Minaur",
+   "down": 197,
+   "comebacks": 54,
+   "rate": 0.2741,
+   "rate_shrunk": 0.261
+  },
+  {
+   "player": "Tommy Paul",
+   "down": 155,
+   "comebacks": 43,
+   "rate": 0.2774,
+   "rate_shrunk": 0.2608
+  },
+  {
+   "player": "Joao Fonseca",
+   "down": 40,
+   "comebacks": 13,
+   "rate": 0.325,
+   "rate_shrunk": 0.2608
+  },
+  {
+   "player": "Karen Khachanov",
+   "down": 229,
+   "comebacks": 62,
+   "rate": 0.2707,
+   "rate_shrunk": 0.2597
+  },
+  {
+   "player": "Jack Draper",
+   "down": 60,
+   "comebacks": 18,
+   "rate": 0.3,
+   "rate_shrunk": 0.2586
+  },
+  {
+   "player": "Milos Raonic",
+   "down": 91,
+   "comebacks": 26,
+   "rate": 0.2857,
+   "rate_shrunk": 0.2585
+  },
+  {
+   "player": "Felix Auger Aliassime",
+   "down": 194,
+   "comebacks": 52,
+   "rate": 0.268,
+   "rate_shrunk": 0.2558
+  },
+  {
+   "player": "David Ferrer",
+   "down": 90,
+   "comebacks": 25,
+   "rate": 0.2778,
+   "rate_shrunk": 0.2528
+  },
+  {
+   "player": "Taylor Fritz",
+   "down": 233,
+   "comebacks": 61,
+   "rate": 0.2618,
+   "rate_shrunk": 0.2522
+  },
+  {
+   "player": "Tallon Griekspoor",
+   "down": 122,
+   "comebacks": 33,
+   "rate": 0.2705,
+   "rate_shrunk": 0.2522
+  },
+  {
+   "player": "Francisco Cerundolo",
+   "down": 131,
+   "comebacks": 35,
+   "rate": 0.2672,
+   "rate_shrunk": 0.2507
+  },
+  {
+   "player": "Lorenzo Musetti",
+   "down": 151,
+   "comebacks": 40,
+   "rate": 0.2649,
+   "rate_shrunk": 0.2506
+  },
+  {
+   "player": "Stan Wawrinka",
+   "down": 171,
+   "comebacks": 45,
+   "rate": 0.2632,
+   "rate_shrunk": 0.2505
+  },
+  {
+   "player": "Hubert Hurkacz",
+   "down": 156,
+   "comebacks": 41,
+   "rate": 0.2628,
+   "rate_shrunk": 0.2493
+  },
+  {
+   "player": "Alexander Bublik",
+   "down": 197,
+   "comebacks": 51,
+   "rate": 0.2589,
+   "rate_shrunk": 0.2484
+  },
+  {
+   "player": "Arthur Fils",
+   "down": 69,
+   "comebacks": 19,
+   "rate": 0.2754,
+   "rate_shrunk": 0.2465
+  },
+  {
+   "player": "Nuno Borges",
+   "down": 114,
+   "comebacks": 30,
+   "rate": 0.2632,
+   "rate_shrunk": 0.2459
+  },
+  {
+   "player": "Marin Cilic",
+   "down": 188,
+   "comebacks": 48,
+   "rate": 0.2553,
+   "rate_shrunk": 0.245
+  },
+  {
+   "player": "Cristian Garin",
+   "down": 136,
+   "comebacks": 35,
+   "rate": 0.2574,
+   "rate_shrunk": 0.2435
+  },
+  {
+   "player": "Fabio Fognini",
+   "down": 221,
+   "comebacks": 55,
+   "rate": 0.2489,
+   "rate_shrunk": 0.2409
+  },
+  {
+   "player": "Learner Tien",
+   "down": 47,
+   "comebacks": 13,
+   "rate": 0.2766,
+   "rate_shrunk": 0.2398
+  },
+  {
+   "player": "Roberto Bautista Agut",
+   "down": 256,
+   "comebacks": 63,
+   "rate": 0.2461,
+   "rate_shrunk": 0.2394
+  },
+  {
+   "player": "Casper Ruud",
+   "down": 181,
+   "comebacks": 45,
+   "rate": 0.2486,
+   "rate_shrunk": 0.2392
+  },
+  {
+   "player": "Borna Coric",
+   "down": 199,
+   "comebacks": 49,
+   "rate": 0.2462,
+   "rate_shrunk": 0.2379
+  },
+  {
+   "player": "Frances Tiafoe",
+   "down": 220,
+   "comebacks": 54,
+   "rate": 0.2455,
+   "rate_shrunk": 0.2379
+  },
+  {
+   "player": "Matteo Arnaldi",
+   "down": 69,
+   "comebacks": 18,
+   "rate": 0.2609,
+   "rate_shrunk": 0.2373
+  },
+  {
+   "player": "Flavio Cobolli",
+   "down": 86,
+   "comebacks": 22,
+   "rate": 0.2558,
+   "rate_shrunk": 0.237
+  },
+  {
+   "player": "Nicolas Jarry",
+   "down": 138,
+   "comebacks": 34,
+   "rate": 0.2464,
+   "rate_shrunk": 0.2352
+  },
+  {
+   "player": "Hyeon Chung",
+   "down": 70,
+   "comebacks": 18,
+   "rate": 0.2571,
+   "rate_shrunk": 0.2351
+  },
+  {
+   "player": "Alejandro Tabilo",
+   "down": 75,
+   "comebacks": 19,
+   "rate": 0.2533,
+   "rate_shrunk": 0.2336
+  },
+  {
+   "player": "Egor Gerasimov",
+   "down": 58,
+   "comebacks": 15,
+   "rate": 0.2586,
+   "rate_shrunk": 0.2333
+  },
+  {
+   "player": "Sebastian Ofner",
+   "down": 76,
+   "comebacks": 19,
+   "rate": 0.25,
+   "rate_shrunk": 0.2316
+  },
+  {
+   "player": "John Isner",
+   "down": 163,
+   "comebacks": 39,
+   "rate": 0.2393,
+   "rate_shrunk": 0.2309
+  },
+  {
+   "player": "Alex Michelsen",
+   "down": 77,
+   "comebacks": 19,
+   "rate": 0.2468,
+   "rate_shrunk": 0.2296
+  },
+  {
+   "player": "Tomas Machac",
+   "down": 64,
+   "comebacks": 16,
+   "rate": 0.25,
+   "rate_shrunk": 0.2295
+  },
+  {
+   "player": "Fernando Verdasco",
+   "down": 161,
+   "comebacks": 38,
+   "rate": 0.236,
+   "rate_shrunk": 0.2282
+  },
+  {
+   "player": "Ivo Karlovic",
+   "down": 109,
+   "comebacks": 26,
+   "rate": 0.2385,
+   "rate_shrunk": 0.2273
+  },
+  {
+   "player": "Guido Pella",
+   "down": 132,
+   "comebacks": 31,
+   "rate": 0.2348,
+   "rate_shrunk": 0.226
+  },
+  {
+   "player": "Reilly Opelka",
+   "down": 119,
+   "comebacks": 28,
+   "rate": 0.2353,
+   "rate_shrunk": 0.2256
+  },
+  {
+   "player": "Viktor Troicki",
+   "down": 115,
+   "comebacks": 27,
+   "rate": 0.2348,
+   "rate_shrunk": 0.2249
+  },
+  {
+   "player": "John Millman",
+   "down": 151,
+   "comebacks": 35,
+   "rate": 0.2318,
+   "rate_shrunk": 0.2244
+  },
+  {
+   "player": "Yoshihito Nishioka",
+   "down": 161,
+   "comebacks": 37,
+   "rate": 0.2298,
+   "rate_shrunk": 0.2232
+  },
+  {
+   "player": "Gilles Muller",
+   "down": 85,
+   "comebacks": 20,
+   "rate": 0.2353,
+   "rate_shrunk": 0.2229
+  },
+  {
+   "player": "Sebastian Korda",
+   "down": 108,
+   "comebacks": 25,
+   "rate": 0.2315,
+   "rate_shrunk": 0.2221
+  },
+  {
+   "player": "Tomas Martin Etcheverry",
+   "down": 109,
+   "comebacks": 25,
+   "rate": 0.2294,
+   "rate_shrunk": 0.2206
+  },
+  {
+   "player": "Hamad Medjedovic",
+   "down": 41,
+   "comebacks": 10,
+   "rate": 0.2439,
+   "rate_shrunk": 0.2205
+  },
+  {
+   "player": "Jeremy Chardy",
+   "down": 159,
+   "comebacks": 36,
+   "rate": 0.2264,
+   "rate_shrunk": 0.2204
+  },
+  {
+   "player": "Leonardo Mayer",
+   "down": 91,
+   "comebacks": 21,
+   "rate": 0.2308,
+   "rate_shrunk": 0.2203
+  },
+  {
+   "player": "Gilles Simon",
+   "down": 173,
+   "comebacks": 39,
+   "rate": 0.2254,
+   "rate_shrunk": 0.22
+  },
+  {
+   "player": "Aljaz Bedene",
+   "down": 124,
+   "comebacks": 28,
+   "rate": 0.2258,
+   "rate_shrunk": 0.2187
+  },
+  {
+   "player": "Feliciano Lopez",
+   "down": 157,
+   "comebacks": 35,
+   "rate": 0.2229,
+   "rate_shrunk": 0.2176
+  },
+  {
+   "player": "Jordan Thompson",
+   "down": 176,
+   "comebacks": 39,
+   "rate": 0.2216,
+   "rate_shrunk": 0.217
+  },
+  {
+   "player": "Alex Molcan",
+   "down": 47,
+   "comebacks": 11,
+   "rate": 0.234,
+   "rate_shrunk": 0.2168
+  },
+  {
+   "player": "Jiri Lehecka",
+   "down": 98,
+   "comebacks": 22,
+   "rate": 0.2245,
+   "rate_shrunk": 0.2164
+  },
+  {
+   "player": "Denis Shapovalov",
+   "down": 205,
+   "comebacks": 45,
+   "rate": 0.2195,
+   "rate_shrunk": 0.2158
+  },
+  {
+   "player": "Mariano Navone",
+   "down": 53,
+   "comebacks": 12,
+   "rate": 0.2264,
+   "rate_shrunk": 0.2136
+  },
+  {
+   "player": "Steve Darcis",
+   "down": 49,
+   "comebacks": 11,
+   "rate": 0.2245,
+   "rate_shrunk": 0.212
+  },
+  {
+   "player": "Lukas Rosol",
+   "down": 68,
+   "comebacks": 15,
+   "rate": 0.2206,
+   "rate_shrunk": 0.2117
+  },
+  {
+   "player": "Ilya Ivashka",
+   "down": 87,
+   "comebacks": 19,
+   "rate": 0.2184,
+   "rate_shrunk": 0.2115
+  },
+  {
+   "player": "Robin Haase",
+   "down": 125,
+   "comebacks": 27,
+   "rate": 0.216,
+   "rate_shrunk": 0.2113
+  },
+  {
+   "player": "Marcos Baghdatis",
+   "down": 73,
+   "comebacks": 16,
+   "rate": 0.2192,
+   "rate_shrunk": 0.2112
+  },
+  {
+   "player": "Martin Klizan",
+   "down": 78,
+   "comebacks": 17,
+   "rate": 0.2179,
+   "rate_shrunk": 0.2107
+  },
+  {
+   "player": "Marton Fucsovics",
+   "down": 159,
+   "comebacks": 34,
+   "rate": 0.2138,
+   "rate_shrunk": 0.2104
+  },
+  {
+   "player": "Aslan Karatsev",
+   "down": 83,
+   "comebacks": 18,
+   "rate": 0.2169,
+   "rate_shrunk": 0.2103
+  },
+  {
+   "player": "Sam Querrey",
+   "down": 131,
+   "comebacks": 28,
+   "rate": 0.2137,
+   "rate_shrunk": 0.2097
+  },
+  {
+   "player": "Lucas Pouille",
+   "down": 136,
+   "comebacks": 29,
+   "rate": 0.2132,
+   "rate_shrunk": 0.2095
+  },
+  {
+   "player": "Alexandre Muller",
+   "down": 79,
+   "comebacks": 17,
+   "rate": 0.2152,
+   "rate_shrunk": 0.2089
+  },
+  {
+   "player": "Cameron Norrie",
+   "down": 194,
+   "comebacks": 41,
+   "rate": 0.2113,
+   "rate_shrunk": 0.2088
+  },
+  {
+   "player": "Jakub Mensik",
+   "down": 41,
+   "comebacks": 9,
+   "rate": 0.2195,
+   "rate_shrunk": 0.2082
+  },
+  {
+   "player": "Andreas Seppi",
+   "down": 147,
+   "comebacks": 31,
+   "rate": 0.2109,
+   "rate_shrunk": 0.2078
+  },
+  {
+   "player": "Juan Ignacio Londero",
+   "down": 46,
+   "comebacks": 10,
+   "rate": 0.2174,
+   "rate_shrunk": 0.2077
+  },
+  {
+   "player": "Richard Gasquet",
+   "down": 186,
+   "comebacks": 39,
+   "rate": 0.2097,
+   "rate_shrunk": 0.2074
+  },
+  {
+   "player": "Ugo Humbert",
+   "down": 138,
+   "comebacks": 29,
+   "rate": 0.2101,
+   "rate_shrunk": 0.2071
+  },
+  {
+   "player": "Adrian Mannarino",
+   "down": 305,
+   "comebacks": 63,
+   "rate": 0.2066,
+   "rate_shrunk": 0.2054
+  },
+  {
+   "player": "Victor Estrella",
+   "down": 58,
+   "comebacks": 12,
+   "rate": 0.2069,
+   "rate_shrunk": 0.2027
+  },
+  {
+   "player": "Albert Ramos",
+   "down": 247,
+   "comebacks": 50,
+   "rate": 0.2024,
+   "rate_shrunk": 0.2016
+  },
+  {
+   "player": "Carlos Berlocq",
+   "down": 44,
+   "comebacks": 9,
+   "rate": 0.2045,
+   "rate_shrunk": 0.2008
+  },
+  {
+   "player": "Dominik Koepfer",
+   "down": 79,
+   "comebacks": 16,
+   "rate": 0.2025,
+   "rate_shrunk": 0.2005
+  },
+  {
+   "player": "Pablo Cuevas",
+   "down": 134,
+   "comebacks": 27,
+   "rate": 0.2015,
+   "rate_shrunk": 0.2004
+  },
+  {
+   "player": "Alejandro Davidovich Fokina",
+   "down": 139,
+   "comebacks": 28,
+   "rate": 0.2014,
+   "rate_shrunk": 0.2004
+  },
+  {
+   "player": "Pablo Carreno Busta",
+   "down": 180,
+   "comebacks": 36,
+   "rate": 0.2,
+   "rate_shrunk": 0.1994
+  },
+  {
+   "player": "Paolo Lorenzi",
+   "down": 110,
+   "comebacks": 22,
+   "rate": 0.2,
+   "rate_shrunk": 0.1991
+  },
+  {
+   "player": "Arthur Rinderknech",
+   "down": 120,
+   "comebacks": 24,
+   "rate": 0.2,
+   "rate_shrunk": 0.1991
+  },
+  {
+   "player": "Bernard Tomic",
+   "down": 85,
+   "comebacks": 17,
+   "rate": 0.2,
+   "rate_shrunk": 0.1989
+  },
+  {
+   "player": "Zhizhen Zhang",
+   "down": 75,
+   "comebacks": 15,
+   "rate": 0.2,
+   "rate_shrunk": 0.1988
+  },
+  {
+   "player": "Nicolas Mahut",
+   "down": 60,
+   "comebacks": 12,
+   "rate": 0.2,
+   "rate_shrunk": 0.1986
+  },
+  {
+   "player": "Camilo Ugo Carabelli",
+   "down": 50,
+   "comebacks": 10,
+   "rate": 0.2,
+   "rate_shrunk": 0.1985
+  },
+  {
+   "player": "Diego Schwartzman",
+   "down": 218,
+   "comebacks": 43,
+   "rate": 0.1972,
+   "rate_shrunk": 0.1971
+  },
+  {
+   "player": "Damir Dzumhur",
+   "down": 173,
+   "comebacks": 34,
+   "rate": 0.1965,
+   "rate_shrunk": 0.1965
+  },
+  {
+   "player": "Jozef Kovalik",
+   "down": 56,
+   "comebacks": 11,
+   "rate": 0.1964,
+   "rate_shrunk": 0.1965
+  },
+  {
+   "player": "Lorenzo Sonego",
+   "down": 189,
+   "comebacks": 37,
+   "rate": 0.1958,
+   "rate_shrunk": 0.1959
+  },
+  {
+   "player": "Miomir Kecmanovic",
+   "down": 169,
+   "comebacks": 33,
+   "rate": 0.1953,
+   "rate_shrunk": 0.1955
+  },
+  {
+   "player": "Giovanni Mpetshi Perricard",
+   "down": 52,
+   "comebacks": 10,
+   "rate": 0.1923,
+   "rate_shrunk": 0.1942
+  },
+  {
+   "player": "Pavel Kotov",
+   "down": 47,
+   "comebacks": 9,
+   "rate": 0.1915,
+   "rate_shrunk": 0.1938
+  },
+  {
+   "player": "Denis Kudla",
+   "down": 109,
+   "comebacks": 21,
+   "rate": 0.1927,
+   "rate_shrunk": 0.1937
+  },
+  {
+   "player": "Julien Benneteau",
+   "down": 42,
+   "comebacks": 8,
+   "rate": 0.1905,
+   "rate_shrunk": 0.1935
+  },
+  {
+   "player": "Pierre Hugues Herbert",
+   "down": 125,
+   "comebacks": 24,
+   "rate": 0.192,
+   "rate_shrunk": 0.1931
+  },
+  {
+   "player": "Joao Sousa",
+   "down": 208,
+   "comebacks": 40,
+   "rate": 0.1923,
+   "rate_shrunk": 0.193
+  },
+  {
+   "player": "Nikoloz Basilashvili",
+   "down": 177,
+   "comebacks": 34,
+   "rate": 0.1921,
+   "rate_shrunk": 0.1929
+  },
+  {
+   "player": "Tomas Berdych",
+   "down": 79,
+   "comebacks": 15,
+   "rate": 0.1899,
+   "rate_shrunk": 0.1921
+  },
+  {
+   "player": "Philipp Kohlschreiber",
+   "down": 126,
+   "comebacks": 24,
+   "rate": 0.1905,
+   "rate_shrunk": 0.192
+  },
+  {
+   "player": "Juan Pablo Varillas",
+   "down": 43,
+   "comebacks": 8,
+   "rate": 0.186,
+   "rate_shrunk": 0.1911
+  },
+  {
+   "player": "Marcos Giron",
+   "down": 153,
+   "comebacks": 29,
+   "rate": 0.1895,
+   "rate_shrunk": 0.191
+  },
+  {
+   "player": "Peter Gojowczyk",
+   "down": 85,
+   "comebacks": 16,
+   "rate": 0.1882,
+   "rate_shrunk": 0.1909
+  },
+  {
+   "player": "Horacio Zeballos",
+   "down": 54,
+   "comebacks": 10,
+   "rate": 0.1852,
+   "rate_shrunk": 0.19
+  },
+  {
+   "player": "Alexei Popyrin",
+   "down": 144,
+   "comebacks": 27,
+   "rate": 0.1875,
+   "rate_shrunk": 0.1895
+  },
+  {
+   "player": "Gabriel Diallo",
+   "down": 49,
+   "comebacks": 9,
+   "rate": 0.1837,
+   "rate_shrunk": 0.1895
+  },
+  {
+   "player": "Quentin Halys",
+   "down": 86,
+   "comebacks": 16,
+   "rate": 0.186,
+   "rate_shrunk": 0.1894
+  },
+  {
+   "player": "Thiago Monteiro",
+   "down": 123,
+   "comebacks": 23,
+   "rate": 0.187,
+   "rate_shrunk": 0.1893
+  },
+  {
+   "player": "Marco Cecchinato",
+   "down": 118,
+   "comebacks": 22,
+   "rate": 0.1864,
+   "rate_shrunk": 0.189
+  },
+  {
+   "player": "Marc Andrea Huesler",
+   "down": 44,
+   "comebacks": 8,
+   "rate": 0.1818,
+   "rate_shrunk": 0.1889
+  },
+  {
+   "player": "Jan Lennard Struff",
+   "down": 238,
+   "comebacks": 44,
+   "rate": 0.1849,
+   "rate_shrunk": 0.1866
+  },
+  {
+   "player": "Yannick Hanfmann",
+   "down": 104,
+   "comebacks": 19,
+   "rate": 0.1827,
+   "rate_shrunk": 0.1866
+  },
+  {
+   "player": "Daniel Evans",
+   "down": 154,
+   "comebacks": 28,
+   "rate": 0.1818,
+   "rate_shrunk": 0.1849
+  },
+  {
+   "player": "Donald Young",
+   "down": 84,
+   "comebacks": 15,
+   "rate": 0.1786,
+   "rate_shrunk": 0.1844
+  },
+  {
+   "player": "Corentin Moutet",
+   "down": 117,
+   "comebacks": 21,
+   "rate": 0.1795,
+   "rate_shrunk": 0.1838
+  },
+  {
+   "player": "Mirza Basic",
+   "down": 41,
+   "comebacks": 7,
+   "rate": 0.1707,
+   "rate_shrunk": 0.1835
+  },
+  {
+   "player": "Laslo Djere",
+   "down": 150,
+   "comebacks": 27,
+   "rate": 0.18,
+   "rate_shrunk": 0.1835
+  },
+  {
+   "player": "Jiri Vesely",
+   "down": 134,
+   "comebacks": 24,
+   "rate": 0.1791,
+   "rate_shrunk": 0.1831
+  },
+  {
+   "player": "Rinky Hijikata",
+   "down": 63,
+   "comebacks": 11,
+   "rate": 0.1746,
+   "rate_shrunk": 0.1831
+  },
+  {
+   "player": "Botic Van De Zandschulp",
+   "down": 118,
+   "comebacks": 21,
+   "rate": 0.178,
+   "rate_shrunk": 0.1827
+  },
+  {
+   "player": "Soon Woo Kwon",
+   "down": 69,
+   "comebacks": 12,
+   "rate": 0.1739,
+   "rate_shrunk": 0.1822
+  },
+  {
+   "player": "Steve Johnson",
+   "down": 163,
+   "comebacks": 29,
+   "rate": 0.1779,
+   "rate_shrunk": 0.1816
+  },
+  {
+   "player": "Nicolas Almagro",
+   "down": 53,
+   "comebacks": 9,
+   "rate": 0.1698,
+   "rate_shrunk": 0.1813
+  },
+  {
+   "player": "Matthew Ebden",
+   "down": 53,
+   "comebacks": 9,
+   "rate": 0.1698,
+   "rate_shrunk": 0.1813
+  },
+  {
+   "player": "Maxime Cressy",
+   "down": 53,
+   "comebacks": 9,
+   "rate": 0.1698,
+   "rate_shrunk": 0.1813
+  },
+  {
+   "player": "Roman Safiullin",
+   "down": 65,
+   "comebacks": 11,
+   "rate": 0.1692,
+   "rate_shrunk": 0.1797
+  },
+  {
+   "player": "Sebastian Baez",
+   "down": 117,
+   "comebacks": 20,
+   "rate": 0.1709,
+   "rate_shrunk": 0.1775
+  },
+  {
+   "player": "Benjamin Bonzi",
+   "down": 72,
+   "comebacks": 12,
+   "rate": 0.1667,
+   "rate_shrunk": 0.1774
+  },
+  {
+   "player": "Jenson Brooksby",
+   "down": 61,
+   "comebacks": 10,
+   "rate": 0.1639,
+   "rate_shrunk": 0.1769
+  },
+  {
+   "player": "Ryan Harrison",
+   "down": 73,
+   "comebacks": 12,
+   "rate": 0.1644,
+   "rate_shrunk": 0.1758
+  },
+  {
+   "player": "Hugo Gaston",
+   "down": 73,
+   "comebacks": 12,
+   "rate": 0.1644,
+   "rate_shrunk": 0.1758
+  },
+  {
+   "player": "Benoit Paire",
+   "down": 204,
+   "comebacks": 35,
+   "rate": 0.1716,
+   "rate_shrunk": 0.1757
+  },
+  {
+   "player": "Mikael Ymer",
+   "down": 79,
+   "comebacks": 13,
+   "rate": 0.1646,
+   "rate_shrunk": 0.1753
+  },
+  {
+   "player": "Kyle Edmund",
+   "down": 102,
+   "comebacks": 17,
+   "rate": 0.1667,
+   "rate_shrunk": 0.1751
+  },
+  {
+   "player": "Jared Donaldson",
+   "down": 57,
+   "comebacks": 9,
+   "rate": 0.1579,
+   "rate_shrunk": 0.1739
+  },
+  {
+   "player": "Gregoire Barrere",
+   "down": 63,
+   "comebacks": 10,
+   "rate": 0.1587,
+   "rate_shrunk": 0.1734
+  },
+  {
+   "player": "Yuichi Sugita",
+   "down": 69,
+   "comebacks": 11,
+   "rate": 0.1594,
+   "rate_shrunk": 0.1731
+  },
+  {
+   "player": "Francisco Comesana",
+   "down": 46,
+   "comebacks": 7,
+   "rate": 0.1522,
+   "rate_shrunk": 0.1728
+  },
+  {
+   "player": "Radu Albot",
+   "down": 134,
+   "comebacks": 22,
+   "rate": 0.1642,
+   "rate_shrunk": 0.1716
+  },
+  {
+   "player": "Teymuraz Gabashvili",
+   "down": 41,
+   "comebacks": 6,
+   "rate": 0.1463,
+   "rate_shrunk": 0.1712
+  },
+  {
+   "player": "Tommy Robredo",
+   "down": 41,
+   "comebacks": 6,
+   "rate": 0.1463,
+   "rate_shrunk": 0.1712
+  },
+  {
+   "player": "Juan Manuel Cerundolo",
+   "down": 41,
+   "comebacks": 6,
+   "rate": 0.1463,
+   "rate_shrunk": 0.1712
+  },
+  {
+   "player": "Mackenzie Mcdonald",
+   "down": 117,
+   "comebacks": 19,
+   "rate": 0.1624,
+   "rate_shrunk": 0.1711
+  },
+  {
+   "player": "Salvatore Caruso",
+   "down": 47,
+   "comebacks": 7,
+   "rate": 0.1489,
+   "rate_shrunk": 0.1709
+  },
+  {
+   "player": "Alexandr Dolgopolov",
+   "down": 53,
+   "comebacks": 8,
+   "rate": 0.1509,
+   "rate_shrunk": 0.1706
+  },
+  {
+   "player": "Thiago Seyboth Wild",
+   "down": 53,
+   "comebacks": 8,
+   "rate": 0.1509,
+   "rate_shrunk": 0.1706
+  },
+  {
+   "player": "Lloyd Harris",
+   "down": 71,
+   "comebacks": 11,
+   "rate": 0.1549,
+   "rate_shrunk": 0.1699
+  },
+  {
+   "player": "Roberto Carballes Baena",
+   "down": 154,
+   "comebacks": 25,
+   "rate": 0.1623,
+   "rate_shrunk": 0.1694
+  },
+  {
+   "player": "Malek Jaziri",
+   "down": 107,
+   "comebacks": 17,
+   "rate": 0.1589,
+   "rate_shrunk": 0.1691
+  },
+  {
+   "player": "Filip Krajinovic",
+   "down": 113,
+   "comebacks": 18,
+   "rate": 0.1593,
+   "rate_shrunk": 0.169
+  },
+  {
+   "player": "Henri Laaksonen",
+   "down": 66,
+   "comebacks": 10,
+   "rate": 0.1515,
+   "rate_shrunk": 0.1685
+  },
+  {
+   "player": "Emil Ruusuvuori",
+   "down": 102,
+   "comebacks": 16,
+   "rate": 0.1569,
+   "rate_shrunk": 0.1681
+  },
+  {
+   "player": "Federico Delbonis",
+   "down": 156,
+   "comebacks": 25,
+   "rate": 0.1603,
+   "rate_shrunk": 0.1677
+  },
+  {
+   "player": "Lukas Lacko",
+   "down": 49,
+   "comebacks": 7,
+   "rate": 0.1429,
+   "rate_shrunk": 0.167
+  },
+  {
+   "player": "Christopher Eubanks",
+   "down": 68,
+   "comebacks": 10,
+   "rate": 0.1471,
+   "rate_shrunk": 0.1654
+  },
+  {
+   "player": "Pedro Martinez",
+   "down": 123,
+   "comebacks": 19,
+   "rate": 0.1545,
+   "rate_shrunk": 0.1648
+  },
+  {
+   "player": "Ricardas Berankis",
+   "down": 105,
+   "comebacks": 16,
+   "rate": 0.1524,
+   "rate_shrunk": 0.1646
+  },
+  {
+   "player": "Bernabe Zapata Miralles",
+   "down": 57,
+   "comebacks": 8,
+   "rate": 0.1404,
+   "rate_shrunk": 0.1635
+  },
+  {
+   "player": "Kamil Majchrzak",
+   "down": 51,
+   "comebacks": 7,
+   "rate": 0.1373,
+   "rate_shrunk": 0.1633
+  },
+  {
+   "player": "Federico Coria",
+   "down": 76,
+   "comebacks": 11,
+   "rate": 0.1447,
+   "rate_shrunk": 0.1626
+  },
+  {
+   "player": "Brandon Nakashima",
+   "down": 113,
+   "comebacks": 17,
+   "rate": 0.1504,
+   "rate_shrunk": 0.1625
+  },
+  {
+   "player": "Elias Ymer",
+   "down": 70,
+   "comebacks": 10,
+   "rate": 0.1429,
+   "rate_shrunk": 0.1624
+  },
+  {
+   "player": "Vasek Pospisil",
+   "down": 101,
+   "comebacks": 15,
+   "rate": 0.1485,
+   "rate_shrunk": 0.1622
+  },
+  {
+   "player": "Luciano Darderi",
+   "down": 64,
+   "comebacks": 9,
+   "rate": 0.1406,
+   "rate_shrunk": 0.1622
+  },
+  {
+   "player": "Dustin Brown",
+   "down": 46,
+   "comebacks": 6,
+   "rate": 0.1304,
+   "rate_shrunk": 0.1612
+  },
+  {
+   "player": "Alexander Shevchenko",
+   "down": 77,
+   "comebacks": 11,
+   "rate": 0.1429,
+   "rate_shrunk": 0.1612
+  },
+  {
+   "player": "Aleksandar Vukic",
+   "down": 90,
+   "comebacks": 13,
+   "rate": 0.1444,
+   "rate_shrunk": 0.1605
+  },
+  {
+   "player": "J J Wolf",
+   "down": 53,
+   "comebacks": 7,
+   "rate": 0.1321,
+   "rate_shrunk": 0.1598
+  },
+  {
+   "player": "Tim Smyczek",
+   "down": 41,
+   "comebacks": 5,
+   "rate": 0.122,
+   "rate_shrunk": 0.1588
+  },
+  {
+   "player": "Zizou Bergs",
+   "down": 67,
+   "comebacks": 9,
+   "rate": 0.1343,
+   "rate_shrunk": 0.1576
+  },
+  {
+   "player": "Oscar Otte",
+   "down": 48,
+   "comebacks": 6,
+   "rate": 0.125,
+   "rate_shrunk": 0.1575
+  },
+  {
+   "player": "Thomas Fabbiano",
+   "down": 55,
+   "comebacks": 7,
+   "rate": 0.1273,
+   "rate_shrunk": 0.1565
+  },
+  {
+   "player": "Fabian Marozsan",
+   "down": 68,
+   "comebacks": 9,
+   "rate": 0.1324,
+   "rate_shrunk": 0.1561
+  },
+  {
+   "player": "Yen Hsun Lu",
+   "down": 43,
+   "comebacks": 5,
+   "rate": 0.1163,
+   "rate_shrunk": 0.155
+  },
+  {
+   "player": "Dudi Sela",
+   "down": 43,
+   "comebacks": 5,
+   "rate": 0.1163,
+   "rate_shrunk": 0.155
+  },
+  {
+   "player": "Simone Bolelli",
+   "down": 44,
+   "comebacks": 5,
+   "rate": 0.1136,
+   "rate_shrunk": 0.1531
+  },
+  {
+   "player": "Denis Istomin",
+   "down": 90,
+   "comebacks": 12,
+   "rate": 0.1333,
+   "rate_shrunk": 0.1528
+  },
+  {
+   "player": "Thomaz Bellucci",
+   "down": 71,
+   "comebacks": 9,
+   "rate": 0.1268,
+   "rate_shrunk": 0.1519
+  },
+  {
+   "player": "Stefano Travaglia",
+   "down": 45,
+   "comebacks": 5,
+   "rate": 0.1111,
+   "rate_shrunk": 0.1513
+  },
+  {
+   "player": "Pablo Andujar",
+   "down": 79,
+   "comebacks": 10,
+   "rate": 0.1266,
+   "rate_shrunk": 0.1501
+  },
+  {
+   "player": "Dennis Novak",
+   "down": 46,
+   "comebacks": 5,
+   "rate": 0.1087,
+   "rate_shrunk": 0.1496
+  },
+  {
+   "player": "Sam Groth",
+   "down": 40,
+   "comebacks": 4,
+   "rate": 0.1,
+   "rate_shrunk": 0.1483
+  },
+  {
+   "player": "Daniel Elahi Galan",
+   "down": 67,
+   "comebacks": 8,
+   "rate": 0.1194,
+   "rate_shrunk": 0.1483
+  },
+  {
+   "player": "Adam Walton",
+   "down": 40,
+   "comebacks": 4,
+   "rate": 0.1,
+   "rate_shrunk": 0.1483
+  },
+  {
+   "player": "Guillermo Garcia Lopez",
+   "down": 95,
+   "comebacks": 12,
+   "rate": 0.1263,
+   "rate_shrunk": 0.1471
+  },
+  {
+   "player": "Ernests Gulbis",
+   "down": 68,
+   "comebacks": 8,
+   "rate": 0.1176,
+   "rate_shrunk": 0.1469
+  },
+  {
+   "player": "Jaume Munar",
+   "down": 158,
+   "comebacks": 21,
+   "rate": 0.1329,
+   "rate_shrunk": 0.1458
+  },
+  {
+   "player": "James Duckworth",
+   "down": 97,
+   "comebacks": 12,
+   "rate": 0.1237,
+   "rate_shrunk": 0.145
+  },
+  {
+   "player": "Andrey Kuznetsov",
+   "down": 56,
+   "comebacks": 6,
+   "rate": 0.1071,
+   "rate_shrunk": 0.1444
+  },
+  {
+   "player": "Norbert Gombos",
+   "down": 50,
+   "comebacks": 5,
+   "rate": 0.1,
+   "rate_shrunk": 0.1429
+  },
+  {
+   "player": "Aleksandar Kovacevic",
+   "down": 64,
+   "comebacks": 7,
+   "rate": 0.1094,
+   "rate_shrunk": 0.1429
+  },
+  {
+   "player": "Mikhail Youzhny",
+   "down": 65,
+   "comebacks": 7,
+   "rate": 0.1077,
+   "rate_shrunk": 0.1416
+  },
+  {
+   "player": "Hugo Dellien",
+   "down": 58,
+   "comebacks": 6,
+   "rate": 0.1034,
+   "rate_shrunk": 0.1415
+  },
+  {
+   "player": "Mikhail Kukushkin",
+   "down": 132,
+   "comebacks": 16,
+   "rate": 0.1212,
+   "rate_shrunk": 0.1387
+  },
+  {
+   "player": "Sergiy Stakhovsky",
+   "down": 53,
+   "comebacks": 5,
+   "rate": 0.0943,
+   "rate_shrunk": 0.1383
+  },
+  {
+   "player": "Dusan Lajovic",
+   "down": 214,
+   "comebacks": 27,
+   "rate": 0.1262,
+   "rate_shrunk": 0.1373
+  },
+  {
+   "player": "Christopher Oconnell",
+   "down": 84,
+   "comebacks": 9,
+   "rate": 0.1071,
+   "rate_shrunk": 0.136
+  },
+  {
+   "player": "Taro Daniel",
+   "down": 129,
+   "comebacks": 15,
+   "rate": 0.1163,
+   "rate_shrunk": 0.1353
+  },
+  {
+   "player": "Daniel Altmaier",
+   "down": 115,
+   "comebacks": 13,
+   "rate": 0.113,
+   "rate_shrunk": 0.1346
+  },
+  {
+   "player": "Illya Marchenko",
+   "down": 42,
+   "comebacks": 3,
+   "rate": 0.0714,
+   "rate_shrunk": 0.1325
+  },
+  {
+   "player": "Marius Copil",
+   "down": 60,
+   "comebacks": 5,
+   "rate": 0.0833,
+   "rate_shrunk": 0.1286
+  },
+  {
+   "player": "Mischa Zverev",
+   "down": 84,
+   "comebacks": 8,
+   "rate": 0.0952,
+   "rate_shrunk": 0.1279
+  },
+  {
+   "player": "Facundo Bagnis",
+   "down": 77,
+   "comebacks": 7,
+   "rate": 0.0909,
+   "rate_shrunk": 0.127
+  },
+  {
+   "player": "Maximilian Marterer",
+   "down": 77,
+   "comebacks": 7,
+   "rate": 0.0909,
+   "rate_shrunk": 0.127
+  },
+  {
+   "player": "Evgeny Donskoy",
+   "down": 70,
+   "comebacks": 6,
+   "rate": 0.0857,
+   "rate_shrunk": 0.126
+  },
+  {
+   "player": "Santiago Giraldo",
+   "down": 47,
+   "comebacks": 3,
+   "rate": 0.0638,
+   "rate_shrunk": 0.1249
+  },
+  {
+   "player": "Florian Mayer",
+   "down": 47,
+   "comebacks": 3,
+   "rate": 0.0638,
+   "rate_shrunk": 0.1249
+  },
+  {
+   "player": "Max Purcell",
+   "down": 47,
+   "comebacks": 3,
+   "rate": 0.0638,
+   "rate_shrunk": 0.1249
+  },
+  {
+   "player": "Tennys Sandgren",
+   "down": 73,
+   "comebacks": 6,
+   "rate": 0.0822,
+   "rate_shrunk": 0.1227
+  },
+  {
+   "player": "Marcel Granollers",
+   "down": 65,
+   "comebacks": 1,
+   "rate": 0.0154,
+   "rate_shrunk": 0.0844
+  }
+ ]
+}
