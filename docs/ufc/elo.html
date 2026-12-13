@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elo UFC · nuestro modelo | Sports Analytics</title>
+<meta name="description" content="Elo UFC sembrado desde el rating CC BY de Cage Nightly, con regla de actualización propia y predicciones congeladas ene-feb 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css"></head>
+<body data-sport="ufc">
+<header class="masthead"><div class="mast-row"><p class="mast-name">Sports&nbsp;Analytics</p>
+<p class="mast-meta">Eduardo Ramos, CFA · Datos reproducibles</p></div>
+<div class="rule-double" aria-hidden="true"></div>
+<p class="dateline">UFC · Elo propio desde semilla atribuida · Cage Nightly CC BY 4.0 · corte 2026-12-05</p>
+<nav class="site-nav" aria-label="Secciones"><a class="nav-home" href="../index.html">★ Inicio · catálogo</a>
+<a href="../futbol/index.html">Fútbol</a> <a href="../nfl/index.html">NFL</a> <a href="../mlb/index.html">MLB</a>
+<a href="../tenis/index.html">Tenis</a> <a href="../f1/index.html">F1</a> <a href="../nba/index.html">NBA</a> <a href="../ufc/index.html">UFC</a> <a href="../elo-registro.html">Registro Elo</a></nav></header>
+<main id="contenido">
+
+<p class="hero-kicker">UFC · modelo Elo propio</p>
+<h1>Makhachev arriba, y una advertencia honesta</h1>
+<p class="lede"><strong>Islam Makhachev (1755)</strong> encabeza la tabla. Pero ojo con cómo arranca este modelo: el dataset licenciado de Cage Nightly publica ratings y analítica agregada, no el historial pelea a pelea, así que <strong>no existe un backtest honesto que podamos correr</strong>. Sembramos el Elo con su rating publicado (con atribución, como pide la licencia) y desde el 2026-12-13 lo actualizamos con nuestra regla. La prueba real será el <a href="../elo-registro.html">registro hacia adelante</a>.</p>
+<div class="kpi-strip">
+<div class="kpi"><span class="big-num">1755</span><p class="kpi-note">Makhachev, primer lugar de la semilla</p></div>
+<div class="kpi"><span class="big-num">734</span><p class="kpi-note">peleadores en el dataset de Cage Nightly</p></div>
+<div class="kpi"><span class="big-num">31</span><p class="kpi-note">peleas anunciadas ene–feb 2027 con predicción congelada</p></div>
+<div class="kpi"><span class="big-num">12</span><p class="kpi-note">peleas excluidas: un peleador sin rating en la semilla</p></div>
+</div>
+<h2>Los diez primeros</h2>
+<div id="bars"></div>
+<p class="chart-note">Rating semilla de Cage Nightly (CC BY 4.0), corte 2026-12-05. Comparar entre divisiones es orientativo: un peso pesado y un mosca nunca se enfrentan.</p>
+<h2>Top 25</h2>
+<div id="ratings"></div>
+<h2>Predicciones congeladas (ene–feb 2027)</h2>
+<p>Probabilidad de que gane el pick según la diferencia de Elo semilla, sin ventaja de local (la jaula es neutral en los datos que tenemos). Si una pelea se cancela o cambia de rival, la entrada queda anulada en el registro, no borrada.</p>
+<div id="preds"></div>
+<details class="method-details"><summary>Metodología, fuente y licencia</summary>
+<div class="method">
+<p><strong>Fuente:</strong> Cage Nightly, <em>UFC Analytics Open Data</em>, CC BY 4.0, DOI 10.5281/zenodo.24786143. Semilla: su rating por peleador; calendario: su log de peleas anunciadas. Código: <span class="mono">scripts/elo_models.py</span>.</p>
+<p><strong>Nuestra regla desde el 2026-12-13:</strong> K=32 por pelea; victoria por finalización (KO/TKO o sumisión) mueve 1.25 veces lo de una decisión; sin ventaja de local. Un peleador nuevo sin semilla no entra a predicciones hasta tener rating: preferimos excluir la pelea que inventarle un número.</p>
+<p><strong>Por qué no hay backtest:</strong> probar la semilla actual contra peleas pasadas sería trampa, porque ese rating ya vio esos resultados. Cuando el registro acumule peleas resueltas, esa será la precisión publicable.</p>
+</div></details>
+</main>
+<footer><p class="foot-name">Eduardo Ramos, CFA</p>
+<p class="foot-sources">Datos: Cage Nightly (CC BY 4.0), cagenightly.com. Análisis y educación. Nada de esto es consejo de apuestas.</p></footer>
+<script src="../elo-data.js"></script><script src="../elo.js"></script></body></html>

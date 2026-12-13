@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UFC · La edad pega primero | Sports Analytics</title>
+<meta name="description" content="Curva de edad, brecha generacional y tasa de finalización en UFC con datos abiertos CC BY 4.0 de Cage Nightly.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="masthead"><div class="mast-row"><p class="mast-name">Sports&nbsp;Analytics</p>
+<p class="mast-meta">Eduardo Ramos, CFA · Datos reproducibles</p></div>
+<div class="rule-double" aria-hidden="true"></div>
+<p class="dateline">UFC · sección nueva · datos abiertos CC BY 4.0 · corte del dataset 2026-12-07</p>
+<nav class="site-nav" aria-label="Secciones"><a class="nav-home" href="../index.html">★ Inicio · catálogo</a>
+<a href="../futbol/index.html">Fútbol</a> <a href="../nfl/index.html">NFL</a> <a href="../mlb/index.html">MLB</a>
+<a href="../tenis/index.html">Tenis</a> <a href="../f1/index.html">F1</a> <a href="../nba/index.html">NBA</a></nav></header>
+
+<main id="contenido">
+<p class="hero-kicker">UFC · edad y finalización</p>
+<h1>La edad pega primero</h1>
+<p class="lede">A los 23 años un peleador de UFC gana el <strong>58.8%</strong> de sus peleas. A los 35, el <strong>41.7%</strong>. No es una opinión sobre veteranos: es la curva completa, con 734 peleadores activos en el dataset.</p>
+
+<div class="kpi-strip">
+<div class="kpi"><span class="big-num">58.8%</span><p class="kpi-note">victorias a los 23 años (n=468)</p></div>
+<div class="kpi"><span class="big-num">41.7%</span><p class="kpi-note">victorias a los 35 años (n=783)</p></div>
+<div class="kpi"><span class="big-num">69.4%</span><p class="kpi-note">gana el joven cuando la brecha es de 10+ años</p></div>
+<div class="kpi"><span class="big-num">55.7%</span><p class="kpi-note">de peleas terminaron antes de la decisión en 2026</p></div>
+</div>
+
+<h2>La curva: ganar se vuelve cuesta arriba</h2>
+<p>Cada punto es el porcentaje de victorias por edad. La muestra chica en los extremos se declara en la tabla de abajo; el pico con muestra sólida (n≥300) está a los 23.</p>
+<canvas id="aging" width="960" height="420" style="width:100%;height:auto" role="img" aria-label="Gráfica de porcentaje de victorias por edad"></canvas>
+<p class="chart-note">Fuente: Cage Nightly (CC BY 4.0), tabla aging-curve. Adaptado por Eduardo Ramos.</p>
+
+<h2>La brecha generacional</h2>
+<p>Cuando un peleador es 10 o más años menor que su rival, gana el 69.4% de las veces (n=522). Con brecha de 0–1 años, casi moneda al aire: 52.1% para el menor. La juventud no es un intangible aquí, es el dato más limpio de la sección.</p>
+<div id="gap"></div>
+
+<h2>¿Se finaliza más o menos que antes?</h2>
+<p>En 2005 tres de cada cuatro peleas terminaban antes de las tarjetas (75.0%, pero solo 80 peleas). El UFC moderno se estabilizó cerca del 50%: 2024 marcó 44.6% y 2026 repuntó a 55.7% con 533 peleas. Más peleas, más nivel parejo, más decisiones. El repunte de 2026 queda registrado, no explicado: un año no hace tendencia.</p>
+<canvas id="finish" width="960" height="420" style="width:100%;height:auto" role="img" aria-label="Gráfica de tasa de finalización por año"></canvas>
+
+<h2>Los mejor calificados hoy</h2>
+<p>Rating Elo de Cage Nightly entre peleadores activos. Es una estimación estadística de su modelo, no un ranking oficial ni consejo de apuestas.</p>
+<div id="top"></div>
+
+<p><strong>Nuevo:</strong> <a href="elo.html">Elo propio de esta sección</a> con predicciones congeladas en el <a href="../elo-registro.html">registro público</a>.</p>
+<details class="method-details"><summary>Metodología, fuente y licencia</summary>
+<div class="method">
+<p><strong>Fuente:</strong> Cage Nightly, <em>UFC Analytics Open Data</em>, reutilizado bajo <a href="https://cagenightly.com/data-license">CC BY 4.0</a> con atribución. DOI del dataset: 10.5281/zenodo.24786143. Actualización del dataset: 2026-12-07.</p>
+<p><strong>Qué es nuestro y qué no:</strong> la analítica original (curva de edad, tendencias por división, Elo) es de Cage Nightly; nosotros la graficamos y la leemos en español. Los hechos subyacentes (resultados y estadísticas oficiales de UFCStats) conservan sus propios términos y no se republican aquí como base de datos.</p>
+<p><strong>Por qué UFC y no golf o NBA:</strong> evaluamos las tres rutas. Golf: strokes gained vive en ShotLink/DataGolf, sin licencia libre verificable. NBA: stats.nba.com bloquea esta red y la alternativa gratuita exige llave con datos básicos. UFC con Cage Nightly fue la única fuente con licencia clara, descarga libre y actualización semanal.</p>
+<p><strong>Límites:</strong> la curva de edad mezcla divisiones y eras; los veteranos que sobreviven a los 35 son una muestra seleccionada, así que la caída real de un peleador promedio probablemente es peor. Código reproducible en <span class="mono">ufc/build_ufc.py</span>.</p>
+</div></details>
+</main>
+<footer><p class="foot-name">Eduardo Ramos, CFA</p>
+<p class="foot-sources">Datos: Cage Nightly (CC BY 4.0), cagenightly.com · Análisis y educación. Nada de esto es consejo de apuestas.</p></footer>
+<script src="ufc-data.js"></script>
+<script>
+const D=window.UFC_DATA;
+function line(id,pts,ymin,ymax,fmt){
+ const c=document.getElementById(id),x=c.getContext('2d'),W=c.width,H=c.height,p=56;
+ x.clearRect(0,0,W,H);x.strokeStyle='#8a7f63';x.fillStyle='#3a3428';x.font='15px IBM Plex Mono';
+ const X=v=>p+(v-pts[0][0])/(pts[pts.length-1][0]-pts[0][0])*(W-2*p);
+ const Y=v=>H-p-(v-ymin)/(ymax-ymin)*(H-2*p);
+ x.beginPath();x.moveTo(p,p/2);x.lineTo(p,H-p);x.lineTo(W-p,H-p);x.stroke();
+ [ymin,(ymin+ymax)/2,ymax].forEach(v=>{x.fillText(fmt(v),6,Y(v)+5);x.beginPath();x.moveTo(p,Y(v));x.lineTo(W-p,Y(v));x.strokeStyle='#ddd3ba';x.stroke();x.strokeStyle='#8a7f63';});
+ x.beginPath();pts.forEach((q,i)=>i?x.lineTo(X(q[0]),Y(q[1])):x.moveTo(X(q[0]),Y(q[1])));
+ x.strokeStyle='#b3402a';x.lineWidth=3;x.stroke();x.lineWidth=1;
+ pts.forEach(q=>{x.beginPath();x.arc(X(q[0]),Y(q[1]),4,0,7);x.fillStyle='#14635d';x.fill();});
+ x.fillStyle='#3a3428';x.fillText(pts[0][0],X(pts[0][0])-8,H-p+24);
+ x.fillText(pts[pts.length-1][0],X(pts[pts.length-1][0])-12,H-p+24);
+}
+line('aging',D.aging.filter(a=>a.n>=50).map(a=>[a.age,a.win*100]),35,65,v=>v.toFixed(0)+'%');
+line('finish',D.finish_by_year.map(a=>[a.season,a.finish_rate*100]),35,80,v=>v.toFixed(0)+'%');
+const gapLabel={0:'0–1 años',2:'2–3',4:'4–5',6:'6–7',8:'8–9',10:'10+'};
+document.getElementById('gap').innerHTML=D.age_gap.map(g=>
+ `<div class="bar-row"><span class="bar-name">${gapLabel[g.bk]}</span><span class="bar-track"><span class="bar-fill" style="width:${g.young*100}%"></span></span><span class="bar-val">${(g.young*100).toFixed(1)}% · n=${g.n}</span></div>`).join('');
+document.getElementById('top').innerHTML='<table><thead><tr><th>Peleador</th><th>División</th><th>Elo</th><th>Récord UFC</th><th>Golpes/min</th><th>Recibe/min</th></tr></thead><tbody>'+
+ D.top_rated.map(f=>`<tr><td>${f.name}</td><td>${f.division}</td><td>${f.rating}</td><td>${f.wins}–${f.losses}</td><td>${f.slpm}</td><td>${f.sapm}</td></tr>`).join('')+'</tbody></table>';
+</script>
+</body></html>

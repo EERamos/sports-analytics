@@ -10065,3 +10065,39 @@ python3 -m http.server --directory docs
   spot-check humanizer en raíz y landing Fútbol: cero muletillas.
 - Bloqueos sin cambio: F1 sin inyección de credencial (cero números),
   NBA red bloqueada, sin captura visual en la VM.
+
+---
+
+# AUDIT — Elo propio NFL/NBA/UFC + registro público (2026-12-13)
+
+- Builder: `scripts/elo_models.py` (stdlib) → `docs/data/elo.json`,
+  `docs/data/elo_registry.json`, `docs/elo-data.js`. Páginas:
+  `docs/nfl/elo.html`, `docs/nba/elo.html`, `docs/ufc/elo.html`,
+  `docs/elo-registro.html` (canónica raíz nueva; `scripts/audit_site.py`
+  actualizado y enlaces Elo insertados en el nav de las 425 canónicas
+  previas, grafo completo como exige la convención).
+- NFL (nflverse CC BY 4.0, schedules 2015–2026, corte 2026-12-10):
+  inicial 1500, K=20, local +48 (0 neutral), regresión 1/3 por temporada,
+  margen ln(|m|+1)*2.2/(2.2+0.001*diff_ganador). Nº1 Bills y 49ers 1697.
+  Backtest walk-forward etiquetado: 2024 67.4% (285), 2025 64.6% (285),
+  2026 63.1% (194); pooled 65.3%, Brier 0.216 (764). Baseline local
+  siempre: 53.7%. Parámetros fijados a priori, sin optimizar.
+- NBA (BoxScore Lab CC BY 4.0, 2022-23→2026-27, corte 2026-12-12):
+  K=20, local +65, regresión 25%, margen ln(|m|+1)/ln(13) acotado
+  [0.5,1.6]. Nº1 Spurs 1697. Backtest: 2025-26 67.8% (1,225), 2026-27
+  62.7% (362); pooled 66.7%, Brier 0.213 (1,587). Sin calendario futuro
+  en la fuente licenciada: cero predicciones NBA congeladas, declarado.
+- UFC (Cage Nightly CC BY 4.0, DOI 10.5281/zenodo.24786143, corte
+  2026-12-05): el dataset no trae historial pelea a pelea, así que NO hay
+  backtest (probar la semilla contra el pasado sería lookahead). Semilla =
+  rating publicado por Cage Nightly (atribuido), Nº1 Makhachev 1755;
+  regla propia desde 2026-12-13: K=32, x1.25 finalización, sin local.
+- Registro público abierto 2026-12-13 con 47 predicciones congeladas
+  antes del evento: NFL semana 15 completa (16; semana 14 en curso
+  excluida a propósito) + UFC ene–feb 2027 (31 con ambos peleadores en
+  la semilla; 12 excluidas por peleador sin rating). El builder solo
+  agrega por id, nunca reescribe probabilidad ni resultado.
+- Auditoría: media Elo NFL 1500.2 / NBA 1500.0; probabilidades de
+  predicción recalculadas desde ratings publicados coinciden;
+  `audit_site.py --strict` → 428 canónicas + 423 stubs, 0 errores,
+  0 avisos. Servidor local: las 4 páginas + datos HTTP 200.

@@ -112,9 +112,9 @@ def resolve(page_rel, href):
 
 def main():
     strict = "--strict" in sys.argv
-    canonical = ["index.html"] + sorted(
+    canonical = ["index.html", "elo-registro.html"] + sorted(
         f"{s}/{p.name}" for s in SPORTS for p in (DOCS / s).glob("*.html"))
-    stubs = sorted(p.name for p in DOCS.glob("*.html") if p.name != "index.html")
+    stubs = sorted(p.name for p in DOCS.glob("*.html") if p.name not in ("index.html", "elo-registro.html"))
     errors, warnings = [], []
     parsed = {}
     for rel in canonical + stubs:
