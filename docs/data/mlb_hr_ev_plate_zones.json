@@ -1,0 +1,651 @@
+{
+ "meta": {
+  "source": "Baseball Savant / Statcast (MLB), caché BIP-only 2026",
+  "rows_cache": 124611,
+  "bip": 123869,
+  "plate_xz_present": 124551,
+  "excluded": {
+   "sac_bunt": 682,
+   "sin_plate_o_sz": 60
+  },
+  "date_min": "2026-03-25",
+  "date_max": "2026-09-27",
+  "overall": {
+   "n": 123869,
+   "hr_pct": 0.045,
+   "hit_pct": 0.3215,
+   "ev_mean": 88.3,
+   "hard_hit_pct": 0.3893,
+   "xwoba": 0.362,
+   "la_mean": 13.7,
+   "dist_mean": 166.7
+  },
+  "inside": {
+   "n": 90862,
+   "hr_pct": 0.0531,
+   "hit_pct": 0.333,
+   "ev_mean": 90.6,
+   "hard_hit_pct": 0.4442,
+   "xwoba": 0.385,
+   "la_mean": 15.0,
+   "dist_mean": 177.4
+  },
+  "outside": {
+   "n": 33007,
+   "hr_pct": 0.0224,
+   "hit_pct": 0.2899,
+   "ev_mean": 82.0,
+   "hard_hit_pct": 0.2377,
+   "xwoba": 0.299,
+   "la_mean": 10.0,
+   "dist_mean": 137.3
+  },
+  "limit_label": "Condicional a contacto (BIP-only, solo 2026): HR por bola en juego, no por lanzamiento ni por swing; sin whiff/K/BB/tomados, fuera de zona solo se ve el contacto elegido. plate_x/plate_z sí están en caché (124,551 filas; corrección wave 35/37). Zona editorial |x|<=0.83 ft y z_norm 0-1 con sz_top/sz_bot del bateador; x espejado por mano.",
+  "method": "BIP sin sac_bunt con plate_x/z: rejilla 3x3 dentro de la zona (adentro/centro/afuera x arriba/medio/abajo), fuera por dirección, corazón contra resto, mano/familia/conteo y bateadores mín. 150 dentro/50 fuera."
+ },
+ "grid": [
+  {
+   "group": "Arriba · Adentro",
+   "n": 6897,
+   "hr_pct": 0.0493,
+   "hit_pct": 0.2943,
+   "ev_mean": 83.0,
+   "hard_hit_pct": 0.2336,
+   "xwoba": 0.309,
+   "la_mean": 24.1,
+   "dist_mean": 175.8
+  },
+  {
+   "group": "Arriba · Centro",
+   "n": 9802,
+   "hr_pct": 0.0674,
+   "hit_pct": 0.3334,
+   "ev_mean": 91.8,
+   "hard_hit_pct": 0.4609,
+   "xwoba": 0.397,
+   "la_mean": 21.5,
+   "dist_mean": 204.8
+  },
+  {
+   "group": "Arriba · Afuera",
+   "n": 5864,
+   "hr_pct": 0.0448,
+   "hit_pct": 0.3296,
+   "ev_mean": 92.4,
+   "hard_hit_pct": 0.4874,
+   "xwoba": 0.38,
+   "la_mean": 16.4,
+   "dist_mean": 191.6
+  },
+  {
+   "group": "Medio · Adentro",
+   "n": 10085,
+   "hr_pct": 0.0637,
+   "hit_pct": 0.3307,
+   "ev_mean": 87.5,
+   "hard_hit_pct": 0.3553,
+   "xwoba": 0.369,
+   "la_mean": 17.8,
+   "dist_mean": 174.6
+  },
+  {
+   "group": "Medio · Centro",
+   "n": 16349,
+   "hr_pct": 0.0688,
+   "hit_pct": 0.3573,
+   "ev_mean": 93.6,
+   "hard_hit_pct": 0.5297,
+   "xwoba": 0.425,
+   "la_mean": 16.2,
+   "dist_mean": 191.1
+  },
+  {
+   "group": "Medio · Afuera",
+   "n": 11225,
+   "hr_pct": 0.0342,
+   "hit_pct": 0.3193,
+   "ev_mean": 91.3,
+   "hard_hit_pct": 0.458,
+   "xwoba": 0.371,
+   "la_mean": 12.6,
+   "dist_mean": 174.8
+  },
+  {
+   "group": "Abajo · Adentro",
+   "n": 6546,
+   "hr_pct": 0.0724,
+   "hit_pct": 0.3572,
+   "ev_mean": 90.9,
+   "hard_hit_pct": 0.4623,
+   "xwoba": 0.404,
+   "la_mean": 12.6,
+   "dist_mean": 165.9
+  },
+  {
+   "group": "Abajo · Centro",
+   "n": 13724,
+   "hr_pct": 0.0541,
+   "hit_pct": 0.3528,
+   "ev_mean": 93.2,
+   "hard_hit_pct": 0.5405,
+   "xwoba": 0.419,
+   "la_mean": 11.1,
+   "dist_mean": 171.0
+  },
+  {
+   "group": "Abajo · Afuera",
+   "n": 10370,
+   "hr_pct": 0.019,
+   "hit_pct": 0.2978,
+   "ev_mean": 87.6,
+   "hard_hit_pct": 0.3416,
+   "xwoba": 0.335,
+   "la_mean": 6.4,
+   "dist_mean": 143.9
+  }
+ ],
+ "by_zone": [
+  {
+   "group": "Dentro de la zona",
+   "n": 90862,
+   "hr_pct": 0.0531,
+   "hit_pct": 0.333,
+   "ev_mean": 90.6,
+   "hard_hit_pct": 0.4442,
+   "xwoba": 0.385,
+   "la_mean": 15.0,
+   "dist_mean": 177.4
+  },
+  {
+   "group": "Fuera · arriba",
+   "n": 7468,
+   "hr_pct": 0.0402,
+   "hit_pct": 0.2872,
+   "ev_mean": 85.3,
+   "hard_hit_pct": 0.2944,
+   "xwoba": 0.307,
+   "la_mean": 24.0,
+   "dist_mean": 182.7
+  },
+  {
+   "group": "Fuera · abajo",
+   "n": 13734,
+   "hr_pct": 0.021,
+   "hit_pct": 0.3006,
+   "ev_mean": 84.3,
+   "hard_hit_pct": 0.2909,
+   "xwoba": 0.318,
+   "la_mean": 3.5,
+   "dist_mean": 122.4
+  },
+  {
+   "group": "Fuera · adentro",
+   "n": 4695,
+   "hr_pct": 0.0251,
+   "hit_pct": 0.2581,
+   "ev_mean": 72.7,
+   "hard_hit_pct": 0.1242,
+   "xwoba": 0.256,
+   "la_mean": 15.0,
+   "dist_mean": 124.7
+  },
+  {
+   "group": "Fuera · afuera",
+   "n": 7110,
+   "hr_pct": 0.0049,
+   "hit_pct": 0.2931,
+   "ev_mean": 80.5,
+   "hard_hit_pct": 0.1504,
+   "xwoba": 0.281,
+   "la_mean": 4.3,
+   "dist_mean": 126.6
+  }
+ ],
+ "by_heart": [
+  {
+   "group": "Corazón (centro-medio)",
+   "n": 16349,
+   "hr_pct": 0.0688,
+   "hit_pct": 0.3573,
+   "ev_mean": 93.6,
+   "hard_hit_pct": 0.5297,
+   "xwoba": 0.425,
+   "la_mean": 16.2,
+   "dist_mean": 191.1
+  },
+  {
+   "group": "Resto de la zona",
+   "n": 74513,
+   "hr_pct": 0.0497,
+   "hit_pct": 0.3277,
+   "ev_mean": 90.0,
+   "hard_hit_pct": 0.4254,
+   "xwoba": 0.376,
+   "la_mean": 14.7,
+   "dist_mean": 174.4
+  },
+  {
+   "group": "Fuera de la zona",
+   "n": 33007,
+   "hr_pct": 0.0224,
+   "hit_pct": 0.2899,
+   "ev_mean": 82.0,
+   "hard_hit_pct": 0.2377,
+   "xwoba": 0.299,
+   "la_mean": 10.0,
+   "dist_mean": 137.3
+  }
+ ],
+ "by_stand": [
+  {
+   "group": "Diestro · dentro",
+   "n": 46669,
+   "hr_pct": 0.0526,
+   "hit_pct": 0.3308,
+   "ev_mean": 90.6,
+   "hard_hit_pct": 0.4426,
+   "xwoba": 0.38,
+   "la_mean": 14.8,
+   "dist_mean": 174.8
+  },
+  {
+   "group": "Diestro · fuera",
+   "n": 17120,
+   "hr_pct": 0.0225,
+   "hit_pct": 0.2909,
+   "ev_mean": 81.6,
+   "hard_hit_pct": 0.2321,
+   "xwoba": 0.297,
+   "la_mean": 10.4,
+   "dist_mean": 136.9
+  },
+  {
+   "group": "Zurdo · dentro",
+   "n": 44193,
+   "hr_pct": 0.0537,
+   "hit_pct": 0.3353,
+   "ev_mean": 90.7,
+   "hard_hit_pct": 0.4458,
+   "xwoba": 0.39,
+   "la_mean": 15.1,
+   "dist_mean": 180.0
+  },
+  {
+   "group": "Zurdo · fuera",
+   "n": 15887,
+   "hr_pct": 0.0224,
+   "hit_pct": 0.2889,
+   "ev_mean": 82.5,
+   "hard_hit_pct": 0.2437,
+   "xwoba": 0.301,
+   "la_mean": 9.5,
+   "dist_mean": 137.7
+  }
+ ],
+ "by_family": [
+  {
+   "group": "Recta · dentro",
+   "n": 55440,
+   "hr_pct": 0.0511,
+   "hit_pct": 0.3403,
+   "ev_mean": 91.5,
+   "hard_hit_pct": 0.4724,
+   "xwoba": 0.392,
+   "la_mean": 14.7,
+   "dist_mean": 177.8
+  },
+  {
+   "group": "Recta · fuera",
+   "n": 15720,
+   "hr_pct": 0.0256,
+   "hit_pct": 0.2872,
+   "ev_mean": 82.7,
+   "hard_hit_pct": 0.2636,
+   "xwoba": 0.299,
+   "la_mean": 14.2,
+   "dist_mean": 147.3
+  },
+  {
+   "group": "Rompiente · dentro",
+   "n": 23328,
+   "hr_pct": 0.0604,
+   "hit_pct": 0.3264,
+   "ev_mean": 89.3,
+   "hard_hit_pct": 0.4033,
+   "xwoba": 0.377,
+   "la_mean": 17.0,
+   "dist_mean": 183.3
+  },
+  {
+   "group": "Rompiente · fuera",
+   "n": 9583,
+   "hr_pct": 0.0226,
+   "hit_pct": 0.2988,
+   "ev_mean": 81.3,
+   "hard_hit_pct": 0.2164,
+   "xwoba": 0.303,
+   "la_mean": 8.4,
+   "dist_mean": 135.2
+  },
+  {
+   "group": "Cambio · dentro",
+   "n": 11721,
+   "hr_pct": 0.0477,
+   "hit_pct": 0.3086,
+   "ev_mean": 88.8,
+   "hard_hit_pct": 0.3922,
+   "xwoba": 0.363,
+   "la_mean": 12.2,
+   "dist_mean": 162.8
+  },
+  {
+   "group": "Cambio · fuera",
+   "n": 7375,
+   "hr_pct": 0.0132,
+   "hit_pct": 0.2797,
+   "ev_mean": 81.4,
+   "hard_hit_pct": 0.2047,
+   "xwoba": 0.289,
+   "la_mean": 2.8,
+   "dist_mean": 116.6
+  }
+ ],
+ "by_count": [
+  {
+   "group": "0-1 strikes · dentro",
+   "n": 60049,
+   "hr_pct": 0.0575,
+   "hit_pct": 0.336,
+   "ev_mean": 90.8,
+   "hard_hit_pct": 0.4566,
+   "xwoba": 0.393,
+   "la_mean": 15.4,
+   "dist_mean": 179.5
+  },
+  {
+   "group": "0-1 strikes · fuera",
+   "n": 16848,
+   "hr_pct": 0.0259,
+   "hit_pct": 0.2933,
+   "ev_mean": 81.6,
+   "hard_hit_pct": 0.2447,
+   "xwoba": 0.304,
+   "la_mean": 10.4,
+   "dist_mean": 137.4
+  },
+  {
+   "group": "2 strikes · dentro",
+   "n": 30813,
+   "hr_pct": 0.0447,
+   "hit_pct": 0.3272,
+   "ev_mean": 90.3,
+   "hard_hit_pct": 0.42,
+   "xwoba": 0.369,
+   "la_mean": 14.2,
+   "dist_mean": 173.2
+  },
+  {
+   "group": "2 strikes · fuera",
+   "n": 16159,
+   "hr_pct": 0.0189,
+   "hit_pct": 0.2864,
+   "ev_mean": 82.5,
+   "hard_hit_pct": 0.2303,
+   "xwoba": 0.294,
+   "la_mean": 9.5,
+   "dist_mean": 137.2
+  }
+ ],
+ "batters": [
+  {
+   "batter": "808959",
+   "name": "Murakami, Munetaka",
+   "n_in": 205,
+   "n_out": 54,
+   "hr_in": 0.1512,
+   "hr_out": 0.0741,
+   "ev_in": 96.6,
+   "ev_out": 83.8
+  },
+  {
+   "batter": "656941",
+   "name": "Schwarber, Kyle",
+   "n_in": 287,
+   "n_out": 80,
+   "hr_in": 0.1394,
+   "hr_out": 0.0625,
+   "ev_in": 93.6,
+   "ev_out": 87.8
+  },
+  {
+   "batter": "592626",
+   "name": "Pederson, Joc",
+   "n_in": 190,
+   "n_out": 85,
+   "hr_in": 0.1211,
+   "hr_out": 0.0353,
+   "ev_in": 94.1,
+   "ev_out": 87.0
+  },
+  {
+   "batter": "691718",
+   "name": "Crow-Armstrong, Pete",
+   "n_in": 309,
+   "n_out": 134,
+   "hr_in": 0.1197,
+   "hr_out": 0.0597,
+   "ev_in": 91.0,
+   "ev_out": 87.5
+  },
+  {
+   "batter": "670541",
+   "name": "Alvarez, Yordan",
+   "n_in": 313,
+   "n_out": 139,
+   "hr_in": 0.1182,
+   "hr_out": 0.036,
+   "ev_in": 96.9,
+   "ev_out": 88.6
+  },
+  {
+   "batter": "696100",
+   "name": "Goodman, Hunter",
+   "n_in": 241,
+   "n_out": 107,
+   "hr_in": 0.1162,
+   "hr_out": 0.1215,
+   "ev_in": 93.8,
+   "ev_out": 80.7
+  },
+  {
+   "batter": "575929",
+   "name": "Contreras, Willson",
+   "n_in": 222,
+   "n_out": 94,
+   "hr_in": 0.1126,
+   "hr_out": 0.0213,
+   "ev_in": 90.3,
+   "ev_out": 88.7
+  },
+  {
+   "batter": "700250",
+   "name": "Rice, Ben",
+   "n_in": 320,
+   "n_out": 94,
+   "hr_in": 0.1094,
+   "hr_out": 0.0638,
+   "ev_in": 93.6,
+   "ev_out": 86.0
+  },
+  {
+   "batter": "665833",
+   "name": "Cruz, Oneil",
+   "n_in": 165,
+   "n_out": 64,
+   "hr_in": 0.1091,
+   "hr_out": 0.0312,
+   "ev_in": 97.1,
+   "ev_out": 86.4
+  },
+  {
+   "batter": "624413",
+   "name": "Alonso, Pete",
+   "n_in": 316,
+   "n_out": 122,
+   "hr_in": 0.1076,
+   "hr_out": 0.0738,
+   "ev_in": 95.4,
+   "ev_out": 90.1
+  },
+  {
+   "batter": "621566",
+   "name": "Olson, Matt",
+   "n_in": 326,
+   "n_out": 134,
+   "hr_in": 0.1074,
+   "hr_out": 0.0448,
+   "ev_in": 95.5,
+   "ev_out": 85.1
+  },
+  {
+   "batter": "663728",
+   "name": "Raleigh, Cal",
+   "n_in": 188,
+   "n_out": 102,
+   "hr_in": 0.1064,
+   "hr_out": 0.0294,
+   "ev_in": 91.9,
+   "ev_out": 86.7
+  },
+  {
+   "batter": "553993",
+   "name": "Suárez, Eugenio",
+   "n_in": 212,
+   "n_out": 56,
+   "hr_in": 0.1038,
+   "hr_out": 0.0714,
+   "ev_in": 90.0,
+   "ev_out": 82.9
+  },
+  {
+   "batter": "646240",
+   "name": "Devers, Rafael",
+   "n_in": 261,
+   "n_out": 140,
+   "hr_in": 0.1034,
+   "hr_out": 0.0714,
+   "ev_in": 95.2,
+   "ev_out": 88.5
+  },
+  {
+   "batter": "672960",
+   "name": "Okamoto, Kazuma",
+   "n_in": 313,
+   "n_out": 75,
+   "hr_in": 0.1022,
+   "hr_out": 0.0133,
+   "ev_in": 93.3,
+   "ev_out": 79.2
+  },
+  {
+   "batter": "571970",
+   "name": "Muncy, Max",
+   "n_in": 285,
+   "n_out": 64,
+   "hr_in": 0.1018,
+   "hr_out": 0.0,
+   "ev_in": 92.3,
+   "ev_out": 79.4
+  },
+  {
+   "batter": "695578",
+   "name": "Wood, James",
+   "n_in": 276,
+   "n_out": 62,
+   "hr_in": 0.1014,
+   "hr_out": 0.0323,
+   "ev_in": 97.3,
+   "ev_out": 87.1
+  },
+  {
+   "batter": "695657",
+   "name": "Montgomery, Colson",
+   "n_in": 286,
+   "n_out": 56,
+   "hr_in": 0.1014,
+   "hr_out": 0.0357,
+   "ev_in": 90.0,
+   "ev_out": 81.5
+  },
+  {
+   "batter": "666160",
+   "name": "Moniak, Mickey",
+   "n_in": 210,
+   "n_out": 81,
+   "hr_in": 0.1,
+   "hr_out": 0.0247,
+   "ev_in": 91.8,
+   "ev_out": 84.3
+  },
+  {
+   "batter": "691723",
+   "name": "Mayo, Coby",
+   "n_in": 211,
+   "n_out": 64,
+   "hr_in": 0.0995,
+   "hr_out": 0.0469,
+   "ev_in": 94.0,
+   "ev_out": 82.2
+  },
+  {
+   "batter": "660271",
+   "name": "Ohtani, Shohei",
+   "n_in": 258,
+   "n_out": 118,
+   "hr_in": 0.0969,
+   "hr_out": 0.0424,
+   "ev_in": 95.7,
+   "ev_out": 88.2
+  },
+  {
+   "batter": "547180",
+   "name": "Harper, Bryce",
+   "n_in": 296,
+   "n_out": 141,
+   "hr_in": 0.0946,
+   "hr_out": 0.0071,
+   "ev_in": 92.8,
+   "ev_out": 83.3
+  },
+  {
+   "batter": "682829",
+   "name": "De La Cruz, Elly",
+   "n_in": 276,
+   "n_out": 111,
+   "hr_in": 0.0942,
+   "hr_out": 0.036,
+   "ev_in": 96.7,
+   "ev_out": 89.8
+  },
+  {
+   "batter": "621439",
+   "name": "Buxton, Byron",
+   "n_in": 202,
+   "n_out": 70,
+   "hr_in": 0.0941,
+   "hr_out": 0.0857,
+   "ev_in": 92.8,
+   "ev_out": 82.7
+  },
+  {
+   "batter": "694212",
+   "name": "Basallo, Samuel",
+   "n_in": 162,
+   "n_out": 95,
+   "hr_in": 0.0926,
+   "hr_out": 0.0316,
+   "ev_in": 93.1,
+   "ev_out": 85.8
+  }
+ ]
+}

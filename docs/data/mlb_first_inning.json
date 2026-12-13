@@ -1,0 +1,859 @@
+{
+ "meta": {
+  "source": "Baseball Savant / Statcast, caché BIP 2026 (solo contacto)",
+  "bip": 123430,
+  "excluded": {
+   "sac_bunt": 682,
+   "sin_inning_ev": 499
+  },
+  "first_inning_bip": 13555,
+  "first_share": 0.1098,
+  "games": 2429,
+  "pitcher_names_matched": 101,
+  "pitchers_listed": 101,
+  "starter_first_xwoba": 0.379,
+  "starter_2_6_xwoba": 0.365,
+  "persistence_r": 0.487,
+  "persistence_pitchers": 27,
+  "median_date": "2026-06-27",
+  "limit_label": "Condicional a contacto: caché BIP-only 2026, sin ponches ni bases por bolas, así que no mide carreras por entrada ni el daño total de la 1ª. Orden BIP no es orden de turno (faltan K/BB). Abridor proxy = lanza en la 1ª de ese partido. Una temporada.",
+  "method": "1ª entrada contra bandas de entradas, alta/baja, orden BIP, primer lanzamiento, vuelta del orden, equipos y abridores proxy con persistencia split-half."
+ },
+ "bands": [
+  {
+   "group": "1ª entrada",
+   "n": 13555,
+   "share": 0.1098,
+   "xwoba": 0.379,
+   "woba_value": 0.398,
+   "hit_pct": 0.3338,
+   "hr_pct": 0.0564,
+   "xbh_pct": 0.1259,
+   "ev95_pct": 0.4086,
+   "barrel_pct": 0.0909,
+   "ev_mean": 89.2,
+   "delta_run_exp": 0.071
+  },
+  {
+   "group": "2ª-3ª",
+   "n": 27735,
+   "share": 0.2247,
+   "xwoba": 0.363,
+   "woba_value": 0.373,
+   "hit_pct": 0.3214,
+   "hr_pct": 0.0457,
+   "xbh_pct": 0.11,
+   "ev95_pct": 0.3849,
+   "barrel_pct": 0.078,
+   "ev_mean": 88.2,
+   "delta_run_exp": 0.048
+  },
+  {
+   "group": "4ª-6ª",
+   "n": 42881,
+   "share": 0.3474,
+   "xwoba": 0.362,
+   "woba_value": 0.372,
+   "hit_pct": 0.3201,
+   "hr_pct": 0.0436,
+   "xbh_pct": 0.1113,
+   "ev95_pct": 0.3931,
+   "barrel_pct": 0.0768,
+   "ev_mean": 88.4,
+   "delta_run_exp": 0.047
+  },
+  {
+   "group": "7ª-9ª",
+   "n": 37804,
+   "share": 0.3063,
+   "xwoba": 0.355,
+   "woba_value": 0.371,
+   "hit_pct": 0.3199,
+   "hr_pct": 0.0428,
+   "xbh_pct": 0.1075,
+   "ev95_pct": 0.3824,
+   "barrel_pct": 0.0735,
+   "ev_mean": 88.1,
+   "delta_run_exp": 0.046
+  },
+  {
+   "group": "Extra",
+   "n": 1455,
+   "share": 0.0118,
+   "xwoba": 0.354,
+   "woba_value": 0.388,
+   "hit_pct": 0.345,
+   "hr_pct": 0.0344,
+   "xbh_pct": 0.0914,
+   "ev95_pct": 0.3574,
+   "barrel_pct": 0.066,
+   "ev_mean": 86.1,
+   "delta_run_exp": 0.077
+  }
+ ],
+ "halves": [
+  {
+   "group": "Alta de la 1ª",
+   "n": 6452,
+   "share": 0.0523,
+   "xwoba": 0.369,
+   "woba_value": 0.379,
+   "hit_pct": 0.3182,
+   "hr_pct": 0.0535,
+   "xbh_pct": 0.117,
+   "ev95_pct": 0.3938,
+   "barrel_pct": 0.0876,
+   "ev_mean": 88.9,
+   "delta_run_exp": 0.055
+  },
+  {
+   "group": "Baja de la 1ª",
+   "n": 7103,
+   "share": 0.0575,
+   "xwoba": 0.388,
+   "woba_value": 0.415,
+   "hit_pct": 0.3479,
+   "hr_pct": 0.059,
+   "xbh_pct": 0.1339,
+   "ev95_pct": 0.4221,
+   "barrel_pct": 0.0939,
+   "ev_mean": 89.6,
+   "delta_run_exp": 0.085
+  }
+ ],
+ "order_groups": [
+  {
+   "group": "1er BIP del partido",
+   "n": 2429,
+   "share": 0.0197,
+   "xwoba": 0.373,
+   "woba_value": 0.383,
+   "hit_pct": 0.317,
+   "hr_pct": 0.0568,
+   "xbh_pct": 0.1198,
+   "ev95_pct": 0.3989,
+   "barrel_pct": 0.0914,
+   "ev_mean": 89.4,
+   "delta_run_exp": 0.037
+  },
+  {
+   "group": "BIP 2-3 del partido",
+   "n": 4858,
+   "share": 0.0394,
+   "xwoba": 0.378,
+   "woba_value": 0.382,
+   "hit_pct": 0.3211,
+   "hr_pct": 0.0558,
+   "xbh_pct": 0.1188,
+   "ev95_pct": 0.4107,
+   "barrel_pct": 0.0949,
+   "ev_mean": 89.2,
+   "delta_run_exp": 0.057
+  },
+  {
+   "group": "1er BIP de la mitad (1ª ent.)",
+   "n": 4721,
+   "share": 0.0382,
+   "xwoba": 0.386,
+   "woba_value": 0.4,
+   "hit_pct": 0.3345,
+   "hr_pct": 0.058,
+   "xbh_pct": 0.1279,
+   "ev95_pct": 0.4222,
+   "barrel_pct": 0.0947,
+   "ev_mean": 89.9,
+   "delta_run_exp": 0.049
+  },
+  {
+   "group": "BIP 4+ de la mitad (1ª ent.)",
+   "n": 2011,
+   "share": 0.0163,
+   "xwoba": 0.36,
+   "woba_value": 0.39,
+   "hit_pct": 0.3307,
+   "hr_pct": 0.0502,
+   "xbh_pct": 0.1208,
+   "ev95_pct": 0.3705,
+   "barrel_pct": 0.0746,
+   "ev_mean": 87.8,
+   "delta_run_exp": 0.088
+  },
+  {
+   "group": "1er lanzamiento · 1ª ent.",
+   "n": 2143,
+   "share": 0.0174,
+   "xwoba": 0.402,
+   "woba_value": 0.416,
+   "hit_pct": 0.3336,
+   "hr_pct": 0.0723,
+   "xbh_pct": 0.1409,
+   "ev95_pct": 0.4414,
+   "barrel_pct": 0.1204,
+   "ev_mean": 90.4,
+   "delta_run_exp": 0.072
+  },
+  {
+   "group": "1er lanzamiento · resto",
+   "n": 18339,
+   "share": 0.1486,
+   "xwoba": 0.369,
+   "woba_value": 0.389,
+   "hit_pct": 0.3326,
+   "hr_pct": 0.0478,
+   "xbh_pct": 0.1167,
+   "ev95_pct": 0.4032,
+   "barrel_pct": 0.0846,
+   "ev_mean": 87.7,
+   "delta_run_exp": 0.046
+  },
+  {
+   "group": "Sin turno previo · 1ª ent.",
+   "n": 13526,
+   "share": 0.1096,
+   "xwoba": 0.379,
+   "woba_value": 0.398,
+   "hit_pct": 0.3338,
+   "hr_pct": 0.0563,
+   "xbh_pct": 0.1258,
+   "ev95_pct": 0.4085,
+   "barrel_pct": 0.0908,
+   "ev_mean": 89.2,
+   "delta_run_exp": 0.071
+  }
+ ],
+ "thru_order": [
+  {
+   "group": "Vuelta 1 del orden",
+   "n": 76943,
+   "share": 0.6234,
+   "xwoba": 0.357,
+   "woba_value": 0.373,
+   "hit_pct": 0.3209,
+   "hr_pct": 0.0442,
+   "xbh_pct": 0.1094,
+   "ev95_pct": 0.3824,
+   "barrel_pct": 0.0745,
+   "ev_mean": 88.1,
+   "delta_run_exp": 0.048
+  },
+  {
+   "group": "Vuelta 2 del orden",
+   "n": 31064,
+   "share": 0.2517,
+   "xwoba": 0.367,
+   "woba_value": 0.379,
+   "hit_pct": 0.3248,
+   "hr_pct": 0.0467,
+   "xbh_pct": 0.1131,
+   "ev95_pct": 0.3928,
+   "barrel_pct": 0.081,
+   "ev_mean": 88.5,
+   "delta_run_exp": 0.053
+  },
+  {
+   "group": "Vuelta 3 del orden",
+   "n": 15121,
+   "share": 0.1225,
+   "xwoba": 0.376,
+   "woba_value": 0.377,
+   "hit_pct": 0.3226,
+   "hr_pct": 0.0462,
+   "xbh_pct": 0.1163,
+   "ev95_pct": 0.4158,
+   "barrel_pct": 0.0856,
+   "ev_mean": 89.3,
+   "delta_run_exp": 0.05
+  }
+ ],
+ "teams": [
+  {
+   "team": "BAL",
+   "bat_bip": 426,
+   "bat_xwoba": 0.419,
+   "bat_hr_pct": 0.0563,
+   "pitch_bip": 453,
+   "pitch_xwoba_allowed": 0.379,
+   "pitch_hr_pct_allowed": 0.0442
+  },
+  {
+   "team": "WSH",
+   "bat_bip": 452,
+   "bat_xwoba": 0.415,
+   "bat_hr_pct": 0.0708,
+   "pitch_bip": 440,
+   "pitch_xwoba_allowed": 0.381,
+   "pitch_hr_pct_allowed": 0.0455
+  },
+  {
+   "team": "LAA",
+   "bat_bip": 428,
+   "bat_xwoba": 0.41,
+   "bat_hr_pct": 0.0607,
+   "pitch_bip": 445,
+   "pitch_xwoba_allowed": 0.38,
+   "pitch_hr_pct_allowed": 0.0517
+  },
+  {
+   "team": "DET",
+   "bat_bip": 471,
+   "bat_xwoba": 0.409,
+   "bat_hr_pct": 0.0573,
+   "pitch_bip": 462,
+   "pitch_xwoba_allowed": 0.325,
+   "pitch_hr_pct_allowed": 0.0433
+  },
+  {
+   "team": "PHI",
+   "bat_bip": 422,
+   "bat_xwoba": 0.398,
+   "bat_hr_pct": 0.0616,
+   "pitch_bip": 443,
+   "pitch_xwoba_allowed": 0.38,
+   "pitch_hr_pct_allowed": 0.0609
+  },
+  {
+   "team": "HOU",
+   "bat_bip": 466,
+   "bat_xwoba": 0.395,
+   "bat_hr_pct": 0.0708,
+   "pitch_bip": 450,
+   "pitch_xwoba_allowed": 0.355,
+   "pitch_hr_pct_allowed": 0.0378
+  },
+  {
+   "team": "MIL",
+   "bat_bip": 461,
+   "bat_xwoba": 0.392,
+   "bat_hr_pct": 0.0499,
+   "pitch_bip": 380,
+   "pitch_xwoba_allowed": 0.365,
+   "pitch_hr_pct_allowed": 0.0474
+  },
+  {
+   "team": "ATH",
+   "bat_bip": 432,
+   "bat_xwoba": 0.39,
+   "bat_hr_pct": 0.0579,
+   "pitch_bip": 491,
+   "pitch_xwoba_allowed": 0.395,
+   "pitch_hr_pct_allowed": 0.0672
+  },
+  {
+   "team": "SEA",
+   "bat_bip": 438,
+   "bat_xwoba": 0.39,
+   "bat_hr_pct": 0.0662,
+   "pitch_bip": 468,
+   "pitch_xwoba_allowed": 0.407,
+   "pitch_hr_pct_allowed": 0.0641
+  },
+  {
+   "team": "TB",
+   "bat_bip": 481,
+   "bat_xwoba": 0.39,
+   "bat_hr_pct": 0.0582,
+   "pitch_bip": 427,
+   "pitch_xwoba_allowed": 0.368,
+   "pitch_hr_pct_allowed": 0.0515
+  },
+  {
+   "team": "CWS",
+   "bat_bip": 432,
+   "bat_xwoba": 0.389,
+   "bat_hr_pct": 0.0625,
+   "pitch_bip": 467,
+   "pitch_xwoba_allowed": 0.374,
+   "pitch_hr_pct_allowed": 0.0749
+  },
+  {
+   "team": "KC",
+   "bat_bip": 495,
+   "bat_xwoba": 0.389,
+   "bat_hr_pct": 0.0566,
+   "pitch_bip": 497,
+   "pitch_xwoba_allowed": 0.378,
+   "pitch_hr_pct_allowed": 0.0523
+  },
+  {
+   "team": "LAD",
+   "bat_bip": 455,
+   "bat_xwoba": 0.386,
+   "bat_hr_pct": 0.0747,
+   "pitch_bip": 440,
+   "pitch_xwoba_allowed": 0.373,
+   "pitch_hr_pct_allowed": 0.05
+  },
+  {
+   "team": "STL",
+   "bat_bip": 444,
+   "bat_xwoba": 0.386,
+   "bat_hr_pct": 0.0495,
+   "pitch_bip": 470,
+   "pitch_xwoba_allowed": 0.396,
+   "pitch_hr_pct_allowed": 0.0532
+  },
+  {
+   "team": "ATL",
+   "bat_bip": 463,
+   "bat_xwoba": 0.381,
+   "bat_hr_pct": 0.0562,
+   "pitch_bip": 466,
+   "pitch_xwoba_allowed": 0.385,
+   "pitch_hr_pct_allowed": 0.0515
+  },
+  {
+   "team": "PIT",
+   "bat_bip": 444,
+   "bat_xwoba": 0.381,
+   "bat_hr_pct": 0.0518,
+   "pitch_bip": 381,
+   "pitch_xwoba_allowed": 0.371,
+   "pitch_hr_pct_allowed": 0.0577
+  },
+  {
+   "team": "TEX",
+   "bat_bip": 463,
+   "bat_xwoba": 0.38,
+   "bat_hr_pct": 0.054,
+   "pitch_bip": 460,
+   "pitch_xwoba_allowed": 0.429,
+   "pitch_hr_pct_allowed": 0.0783
+  },
+  {
+   "team": "SF",
+   "bat_bip": 471,
+   "bat_xwoba": 0.379,
+   "bat_hr_pct": 0.0446,
+   "pitch_bip": 450,
+   "pitch_xwoba_allowed": 0.387,
+   "pitch_hr_pct_allowed": 0.0622
+  },
+  {
+   "team": "CIN",
+   "bat_bip": 394,
+   "bat_xwoba": 0.378,
+   "bat_hr_pct": 0.0736,
+   "pitch_bip": 463,
+   "pitch_xwoba_allowed": 0.41,
+   "pitch_hr_pct_allowed": 0.0626
+  },
+  {
+   "team": "NYM",
+   "bat_bip": 467,
+   "bat_xwoba": 0.376,
+   "bat_hr_pct": 0.0493,
+   "pitch_bip": 432,
+   "pitch_xwoba_allowed": 0.351,
+   "pitch_hr_pct_allowed": 0.044
+  },
+  {
+   "team": "NYY",
+   "bat_bip": 431,
+   "bat_xwoba": 0.376,
+   "bat_hr_pct": 0.0766,
+   "pitch_bip": 401,
+   "pitch_xwoba_allowed": 0.403,
+   "pitch_hr_pct_allowed": 0.0773
+  },
+  {
+   "team": "AZ",
+   "bat_bip": 488,
+   "bat_xwoba": 0.372,
+   "bat_hr_pct": 0.043,
+   "pitch_bip": 490,
+   "pitch_xwoba_allowed": 0.372,
+   "pitch_hr_pct_allowed": 0.0592
+  },
+  {
+   "team": "CLE",
+   "bat_bip": 494,
+   "bat_xwoba": 0.368,
+   "bat_hr_pct": 0.0567,
+   "pitch_bip": 433,
+   "pitch_xwoba_allowed": 0.383,
+   "pitch_hr_pct_allowed": 0.0508
+  },
+  {
+   "team": "MIN",
+   "bat_bip": 482,
+   "bat_xwoba": 0.365,
+   "bat_hr_pct": 0.0581,
+   "pitch_bip": 462,
+   "pitch_xwoba_allowed": 0.369,
+   "pitch_hr_pct_allowed": 0.0671
+  },
+  {
+   "team": "SD",
+   "bat_bip": 435,
+   "bat_xwoba": 0.364,
+   "bat_hr_pct": 0.046,
+   "pitch_bip": 445,
+   "pitch_xwoba_allowed": 0.346,
+   "pitch_hr_pct_allowed": 0.0449
+  },
+  {
+   "team": "BOS",
+   "bat_bip": 434,
+   "bat_xwoba": 0.354,
+   "bat_hr_pct": 0.0622,
+   "pitch_bip": 454,
+   "pitch_xwoba_allowed": 0.374,
+   "pitch_hr_pct_allowed": 0.0507
+  },
+  {
+   "team": "CHC",
+   "bat_bip": 431,
+   "bat_xwoba": 0.347,
+   "bat_hr_pct": 0.0673,
+   "pitch_bip": 438,
+   "pitch_xwoba_allowed": 0.369,
+   "pitch_hr_pct_allowed": 0.0594
+  },
+  {
+   "team": "COL",
+   "bat_bip": 433,
+   "bat_xwoba": 0.34,
+   "bat_hr_pct": 0.0462,
+   "pitch_bip": 531,
+   "pitch_xwoba_allowed": 0.419,
+   "pitch_hr_pct_allowed": 0.0678
+  },
+  {
+   "team": "TOR",
+   "bat_bip": 467,
+   "bat_xwoba": 0.333,
+   "bat_hr_pct": 0.0278,
+   "pitch_bip": 450,
+   "pitch_xwoba_allowed": 0.366,
+   "pitch_hr_pct_allowed": 0.0533
+  },
+  {
+   "team": "MIA",
+   "bat_bip": 455,
+   "bat_xwoba": 0.325,
+   "bat_hr_pct": 0.0308,
+   "pitch_bip": 466,
+   "pitch_xwoba_allowed": 0.37,
+   "pitch_hr_pct_allowed": 0.0558
+  }
+ ],
+ "pitchers_most_damage": [
+  {
+   "pitcher": "deGrom, Jacob",
+   "team": "TEX",
+   "bip_first": 86,
+   "xwoba_first": 0.514,
+   "hr_pct_first": 0.1163,
+   "bip_2_6": 322,
+   "xwoba_2_6": 0.346
+  },
+  {
+   "pitcher": "Painter, Andrew",
+   "team": "PHI",
+   "bip_first": 67,
+   "xwoba_first": 0.484,
+   "hr_pct_first": 0.0746,
+   "bip_2_6": 303,
+   "xwoba_2_6": 0.347
+  },
+  {
+   "pitcher": "Sugano, Tomoyuki",
+   "team": "COL",
+   "bip_first": 91,
+   "xwoba_first": 0.479,
+   "hr_pct_first": 0.1209,
+   "bip_2_6": 417,
+   "xwoba_2_6": 0.407
+  },
+  {
+   "pitcher": "Gallen, Zac",
+   "team": "AZ",
+   "bip_first": 71,
+   "xwoba_first": 0.463,
+   "hr_pct_first": 0.0845,
+   "bip_2_6": 280,
+   "xwoba_2_6": 0.404
+  },
+  {
+   "pitcher": "Gilbert, Logan",
+   "team": "SEA",
+   "bip_first": 84,
+   "xwoba_first": 0.459,
+   "hr_pct_first": 0.0595,
+   "bip_2_6": 380,
+   "xwoba_2_6": 0.353
+  },
+  {
+   "pitcher": "Eovaldi, Nathan",
+   "team": "TEX",
+   "bip_first": 62,
+   "xwoba_first": 0.451,
+   "hr_pct_first": 0.129,
+   "bip_2_6": 319,
+   "xwoba_2_6": 0.388
+  },
+  {
+   "pitcher": "Lugo, Seth",
+   "team": "KC",
+   "bip_first": 109,
+   "xwoba_first": 0.442,
+   "hr_pct_first": 0.0734,
+   "bip_2_6": 422,
+   "xwoba_2_6": 0.37
+  },
+  {
+   "pitcher": "Rodriguez, Eduardo",
+   "team": "AZ",
+   "bip_first": 101,
+   "xwoba_first": 0.439,
+   "hr_pct_first": 0.0891,
+   "bip_2_6": 438,
+   "xwoba_2_6": 0.334
+  },
+  {
+   "pitcher": "Skenes, Paul",
+   "team": "PIT",
+   "bip_first": 77,
+   "xwoba_first": 0.438,
+   "hr_pct_first": 0.1039,
+   "bip_2_6": 350,
+   "xwoba_2_6": 0.333
+  },
+  {
+   "pitcher": "Baz, Shane",
+   "team": "BAL",
+   "bip_first": 99,
+   "xwoba_first": 0.437,
+   "hr_pct_first": 0.0505,
+   "bip_2_6": 415,
+   "xwoba_2_6": 0.348
+  },
+  {
+   "pitcher": "Lowder, Rhett",
+   "team": "CIN",
+   "bip_first": 80,
+   "xwoba_first": 0.436,
+   "hr_pct_first": 0.025,
+   "bip_2_6": 321,
+   "xwoba_2_6": 0.382
+  },
+  {
+   "pitcher": "Peterson, David",
+   "team": "CHC",
+   "bip_first": 63,
+   "xwoba_first": 0.434,
+   "hr_pct_first": 0.0317,
+   "bip_2_6": 356,
+   "xwoba_2_6": 0.368
+  },
+  {
+   "pitcher": "Ryan, Joe",
+   "team": "MIN",
+   "bip_first": 75,
+   "xwoba_first": 0.433,
+   "hr_pct_first": 0.1067,
+   "bip_2_6": 324,
+   "xwoba_2_6": 0.354
+  },
+  {
+   "pitcher": "Wrobleski, Justin",
+   "team": "LAD",
+   "bip_first": 67,
+   "xwoba_first": 0.423,
+   "hr_pct_first": 0.0448,
+   "bip_2_6": 302,
+   "xwoba_2_6": 0.368
+  },
+  {
+   "pitcher": "Warren, Will",
+   "team": "NYY",
+   "bip_first": 74,
+   "xwoba_first": 0.421,
+   "hr_pct_first": 0.0676,
+   "bip_2_6": 361,
+   "xwoba_2_6": 0.37
+  },
+  {
+   "pitcher": "Phillips, Tyler",
+   "team": "MIA",
+   "bip_first": 63,
+   "xwoba_first": 0.421,
+   "hr_pct_first": 0.0794,
+   "bip_2_6": 237,
+   "xwoba_2_6": 0.358
+  },
+  {
+   "pitcher": "Ginn, J.T.",
+   "team": "ATH",
+   "bip_first": 66,
+   "xwoba_first": 0.42,
+   "hr_pct_first": 0.0909,
+   "bip_2_6": 294,
+   "xwoba_2_6": 0.319
+  },
+  {
+   "pitcher": "Webb, Logan",
+   "team": "SF",
+   "bip_first": 74,
+   "xwoba_first": 0.419,
+   "hr_pct_first": 0.0405,
+   "bip_2_6": 356,
+   "xwoba_2_6": 0.346
+  },
+  {
+   "pitcher": "McGreevy, Michael",
+   "team": "STL",
+   "bip_first": 103,
+   "xwoba_first": 0.419,
+   "hr_pct_first": 0.0388,
+   "bip_2_6": 427,
+   "xwoba_2_6": 0.389
+  },
+  {
+   "pitcher": "Liberatore, Matthew",
+   "team": "STL",
+   "bip_first": 84,
+   "xwoba_first": 0.419,
+   "hr_pct_first": 0.0833,
+   "bip_2_6": 375,
+   "xwoba_2_6": 0.406
+  }
+ ],
+ "pitchers_least_damage": [
+  {
+   "pitcher": "Luzardo, Jesús",
+   "team": "PHI",
+   "bip_first": 64,
+   "xwoba_first": 0.235,
+   "hr_pct_first": 0.0156,
+   "bip_2_6": 338,
+   "xwoba_2_6": 0.348
+  },
+  {
+   "pitcher": "King, Michael",
+   "team": "SD",
+   "bip_first": 70,
+   "xwoba_first": 0.261,
+   "hr_pct_first": 0.0286,
+   "bip_2_6": 411,
+   "xwoba_2_6": 0.368
+  },
+  {
+   "pitcher": "Cameron, Noah",
+   "team": "KC",
+   "bip_first": 86,
+   "xwoba_first": 0.271,
+   "hr_pct_first": 0,
+   "bip_2_6": 413,
+   "xwoba_2_6": 0.385
+  },
+  {
+   "pitcher": "Roupp, Landen",
+   "team": "SF",
+   "bip_first": 73,
+   "xwoba_first": 0.281,
+   "hr_pct_first": 0.0411,
+   "bip_2_6": 343,
+   "xwoba_2_6": 0.337
+  },
+  {
+   "pitcher": "Montero, Keider",
+   "team": "DET",
+   "bip_first": 71,
+   "xwoba_first": 0.282,
+   "hr_pct_first": 0.0282,
+   "bip_2_6": 349,
+   "xwoba_2_6": 0.328
+  },
+  {
+   "pitcher": "Ureña, Walbert",
+   "team": "LAA",
+   "bip_first": 66,
+   "xwoba_first": 0.289,
+   "hr_pct_first": 0.0303,
+   "bip_2_6": 321,
+   "xwoba_2_6": 0.303
+  },
+  {
+   "pitcher": "Lopez, Jacob",
+   "team": "ATH",
+   "bip_first": 60,
+   "xwoba_first": 0.295,
+   "hr_pct_first": 0.0667,
+   "bip_2_6": 304,
+   "xwoba_2_6": 0.311
+  },
+  {
+   "pitcher": "Cavalli, Cade",
+   "team": "WSH",
+   "bip_first": 81,
+   "xwoba_first": 0.3,
+   "hr_pct_first": 0.0247,
+   "bip_2_6": 345,
+   "xwoba_2_6": 0.38
+  },
+  {
+   "pitcher": "Young, Brandon",
+   "team": "BAL",
+   "bip_first": 78,
+   "xwoba_first": 0.309,
+   "hr_pct_first": 0.0256,
+   "bip_2_6": 363,
+   "xwoba_2_6": 0.363
+  },
+  {
+   "pitcher": "Martinez, Nick",
+   "team": "TB",
+   "bip_first": 91,
+   "xwoba_first": 0.31,
+   "hr_pct_first": 0.022,
+   "bip_2_6": 460,
+   "xwoba_2_6": 0.354
+  },
+  {
+   "pitcher": "Lambert, Peter",
+   "team": "HOU",
+   "bip_first": 82,
+   "xwoba_first": 0.311,
+   "hr_pct_first": 0.0244,
+   "bip_2_6": 337,
+   "xwoba_2_6": 0.345
+  },
+  {
+   "pitcher": "Gray, Sonny",
+   "team": "BOS",
+   "bip_first": 79,
+   "xwoba_first": 0.315,
+   "hr_pct_first": 0.038,
+   "bip_2_6": 381,
+   "xwoba_2_6": 0.363
+  },
+  {
+   "pitcher": "Rogers, Trevor",
+   "team": "BAL",
+   "bip_first": 76,
+   "xwoba_first": 0.323,
+   "hr_pct_first": 0.0263,
+   "bip_2_6": 391,
+   "xwoba_2_6": 0.35
+  },
+  {
+   "pitcher": "Soriano, José",
+   "team": "LAA",
+   "bip_first": 79,
+   "xwoba_first": 0.323,
+   "hr_pct_first": 0.0253,
+   "bip_2_6": 383,
+   "xwoba_2_6": 0.377
+  },
+  {
+   "pitcher": "Mize, Casey",
+   "team": "DET",
+   "bip_first": 73,
+   "xwoba_first": 0.326,
+   "hr_pct_first": 0.0274,
+   "bip_2_6": 316,
+   "xwoba_2_6": 0.356
+  }
+ ]
+}

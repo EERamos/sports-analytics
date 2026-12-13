@@ -1,0 +1,595 @@
+{
+ "meta": {
+  "source": "Baseball Savant / Statcast, caché BIP 2026 (solo contacto)",
+  "bip": 123430,
+  "sac_bunt_excluded": 682,
+  "median_date": "2026-06-26",
+  "league_line_share": 0.238,
+  "limit_label": "Pivote declarado: sin flag de intento de toque ni de infield hit en la caché BIP (solo sac_bunt como evento, excluido); no se fabrica ese proxy. Línea = bb_type Statcast. BIP-only 2026, condicional a contacto, persistencia dentro de la temporada.",
+  "method": "Mitades temporales por fecha mediana 100+ BIP, split alterno, mes a mes 40+, quintiles, lanzadores 150+/mitad."
+ },
+ "by_bb_type": [
+  {
+   "group": "Línea",
+   "bb_type": "line_drive",
+   "n": 29375,
+   "share": 0.238,
+   "xwoba": 0.64,
+   "hit_pct": 0.624,
+   "hr_pct": 0.0152,
+   "ev_mean": 93.6,
+   "la_mean": 16.4
+  },
+  {
+   "group": "Fly",
+   "bb_type": "fly_ball",
+   "n": 33285,
+   "share": 0.2697,
+   "xwoba": 0.411,
+   "hit_pct": 0.2519,
+   "hr_pct": 0.1539,
+   "ev_mean": 91.9,
+   "la_mean": 37.5
+  },
+  {
+   "group": "Rodado",
+   "bb_type": "ground_ball",
+   "n": 51648,
+   "share": 0.4184,
+   "xwoba": 0.23,
+   "hit_pct": 0.2497,
+   "hr_pct": 0.0,
+   "ev_mean": 85.1,
+   "la_mean": -12.4
+  },
+  {
+   "group": "Popup",
+   "bb_type": "popup",
+   "n": 9122,
+   "share": 0.0739,
+   "xwoba": 0.031,
+   "hit_pct": 0.0167,
+   "hr_pct": 0,
+   "ev_mean": 76.6,
+   "la_mean": 65.9
+  }
+ ],
+ "temporal": {
+  "pairs": 218,
+  "corr": 0.198,
+  "slope": 0.218
+ },
+ "alternate": {
+  "pairs": 270,
+  "corr": 0.149,
+  "slope": 0.145
+ },
+ "monthly": {
+  "pairs": 975,
+  "corr": 0.124,
+  "slope": 0.127
+ },
+ "context": [
+  {
+   "group": "Cuota línea",
+   "pairs": 218,
+   "corr": 0.198,
+   "slope": 0.218
+  },
+  {
+   "group": "Cuota fly",
+   "pairs": 218,
+   "corr": 0.595,
+   "slope": 0.593
+  },
+  {
+   "group": "Cuota rodado",
+   "pairs": 218,
+   "corr": 0.668,
+   "slope": 0.669
+  },
+  {
+   "group": "Cuota popup",
+   "pairs": 218,
+   "corr": 0.595,
+   "slope": 0.615
+  },
+  {
+   "group": "EV medio",
+   "pairs": 218,
+   "corr": 0.781,
+   "slope": 0.796
+  }
+ ],
+ "quintiles": [
+  {
+   "group": "Q1 línea mitad 1",
+   "batters": 43,
+   "share_half1": 0.1946,
+   "share_half2": 0.234
+  },
+  {
+   "group": "Q2 línea mitad 1",
+   "batters": 44,
+   "share_half1": 0.2223,
+   "share_half2": 0.2298
+  },
+  {
+   "group": "Q3 línea mitad 1",
+   "batters": 43,
+   "share_half1": 0.2421,
+   "share_half2": 0.2328
+  },
+  {
+   "group": "Q4 línea mitad 1",
+   "batters": 44,
+   "share_half1": 0.2602,
+   "share_half2": 0.2415
+  },
+  {
+   "group": "Q5 línea mitad 1",
+   "batters": 44,
+   "share_half1": 0.2882,
+   "share_half2": 0.2531
+  }
+ ],
+ "pitcher_persistence": {
+  "pairs": 99,
+  "corr": 0.051,
+  "slope": 0.049
+ },
+ "batters_top": [
+  {
+   "batter": "Johnston, Troy",
+   "bip": 316,
+   "line_share": 0.3228,
+   "share_half1": 0.3535,
+   "share_half2": 0.2712,
+   "projected_half2": 0.2632,
+   "xwoba": 0.352,
+   "hit_pct": 0.3449
+  },
+  {
+   "batter": "Kwan, Steven",
+   "bip": 479,
+   "line_share": 0.3132,
+   "share_half1": 0.2825,
+   "share_half2": 0.3398,
+   "projected_half2": 0.2477,
+   "xwoba": 0.303,
+   "hit_pct": 0.3173
+  },
+  {
+   "batter": "Jung, Josh",
+   "bip": 321,
+   "line_share": 0.3115,
+   "share_half1": 0.3125,
+   "share_half2": 0.3086,
+   "projected_half2": 0.2542,
+   "xwoba": 0.387,
+   "hit_pct": 0.3707
+  },
+  {
+   "batter": "Lowe, Nathaniel",
+   "bip": 285,
+   "line_share": 0.3053,
+   "share_half1": 0.2893,
+   "share_half2": 0.3171,
+   "projected_half2": 0.2492,
+   "xwoba": 0.403,
+   "hit_pct": 0.3368
+  },
+  {
+   "batter": "Schanuel, Nolan",
+   "bip": 339,
+   "line_share": 0.3009,
+   "share_half1": 0.2921,
+   "share_half2": 0.3139,
+   "projected_half2": 0.2498,
+   "xwoba": 0.34,
+   "hit_pct": 0.3186
+  },
+  {
+   "batter": "Marsee, Jakob",
+   "bip": 389,
+   "line_share": 0.2931,
+   "share_half1": 0.27,
+   "share_half2": 0.3175,
+   "projected_half2": 0.245,
+   "xwoba": 0.323,
+   "hit_pct": 0.3033
+  },
+  {
+   "batter": "McNeil, Jeff",
+   "bip": 423,
+   "line_share": 0.2931,
+   "share_half1": 0.3054,
+   "share_half2": 0.2818,
+   "projected_half2": 0.2527,
+   "xwoba": 0.308,
+   "hit_pct": 0.2979
+  },
+  {
+   "batter": "Turang, Brice",
+   "bip": 411,
+   "line_share": 0.292,
+   "share_half1": 0.2727,
+   "share_half2": 0.3099,
+   "projected_half2": 0.2456,
+   "xwoba": 0.411,
+   "hit_pct": 0.3796
+  },
+  {
+   "batter": "Lee, Jung Hoo",
+   "bip": 485,
+   "line_share": 0.2907,
+   "share_half1": 0.3346,
+   "share_half2": 0.2424,
+   "projected_half2": 0.2591,
+   "xwoba": 0.324,
+   "hit_pct": 0.3072
+  },
+  {
+   "batter": "Perdomo, Geraldo",
+   "bip": 482,
+   "line_share": 0.2905,
+   "share_half1": 0.2845,
+   "share_half2": 0.296,
+   "projected_half2": 0.2481,
+   "xwoba": 0.315,
+   "hit_pct": 0.305
+  },
+  {
+   "batter": "Stephenson, Tyler",
+   "bip": 283,
+   "line_share": 0.2898,
+   "share_half1": 0.2963,
+   "share_half2": 0.2838,
+   "projected_half2": 0.2507,
+   "xwoba": 0.405,
+   "hit_pct": 0.3463
+  },
+  {
+   "batter": "Caglianone, Jac",
+   "bip": 369,
+   "line_share": 0.2873,
+   "share_half1": 0.3143,
+   "share_half2": 0.2629,
+   "projected_half2": 0.2546,
+   "xwoba": 0.462,
+   "hit_pct": 0.4011
+  },
+  {
+   "batter": "Larnach, Trevor",
+   "bip": 304,
+   "line_share": 0.2862,
+   "share_half1": 0.2699,
+   "share_half2": 0.305,
+   "projected_half2": 0.245,
+   "xwoba": 0.353,
+   "hit_pct": 0.3388
+  },
+  {
+   "batter": "Witt Jr., Bobby",
+   "bip": 448,
+   "line_share": 0.2857,
+   "share_half1": 0.2905,
+   "share_half2": 0.2802,
+   "projected_half2": 0.2494,
+   "xwoba": 0.428,
+   "hit_pct": 0.3482
+  },
+  {
+   "batter": "Hoerner, Nico",
+   "bip": 574,
+   "line_share": 0.284,
+   "share_half1": 0.2905,
+   "share_half2": 0.277,
+   "projected_half2": 0.2494,
+   "xwoba": 0.319,
+   "hit_pct": 0.2822
+  },
+  {
+   "batter": "Merrill, Jackson",
+   "bip": 455,
+   "line_share": 0.2813,
+   "share_half1": 0.2593,
+   "share_half2": 0.3013,
+   "projected_half2": 0.2426,
+   "xwoba": 0.438,
+   "hit_pct": 0.3429
+  },
+  {
+   "batter": "Nimmo, Brandon",
+   "bip": 447,
+   "line_share": 0.2796,
+   "share_half1": 0.2822,
+   "share_half2": 0.2767,
+   "projected_half2": 0.2476,
+   "xwoba": 0.406,
+   "hit_pct": 0.3423
+  },
+  {
+   "batter": "Paredes, Isaac",
+   "bip": 480,
+   "line_share": 0.2792,
+   "share_half1": 0.2699,
+   "share_half2": 0.2874,
+   "projected_half2": 0.2449,
+   "xwoba": 0.311,
+   "hit_pct": 0.3063
+  },
+  {
+   "batter": "Betts, Mookie",
+   "bip": 421,
+   "line_share": 0.2779,
+   "share_half1": 0.2875,
+   "share_half2": 0.272,
+   "projected_half2": 0.2488,
+   "xwoba": 0.347,
+   "hit_pct": 0.2922
+  },
+  {
+   "batter": "Sanoja, Javier",
+   "bip": 421,
+   "line_share": 0.2779,
+   "share_half1": 0.2611,
+   "share_half2": 0.2879,
+   "projected_half2": 0.243,
+   "xwoba": 0.298,
+   "hit_pct": 0.3207
+  },
+  {
+   "batter": "Freeman, Freddie",
+   "bip": 468,
+   "line_share": 0.2778,
+   "share_half1": 0.2438,
+   "share_half2": 0.3142,
+   "projected_half2": 0.2393,
+   "xwoba": 0.404,
+   "hit_pct": 0.3568
+  },
+  {
+   "batter": "Bleday, JJ",
+   "bip": 346,
+   "line_share": 0.2775,
+   "share_half1": 0.3056,
+   "share_half2": 0.2574,
+   "projected_half2": 0.2527,
+   "xwoba": 0.382,
+   "hit_pct": 0.289
+  },
+  {
+   "batter": "McCarthy, Jake",
+   "bip": 455,
+   "line_share": 0.2769,
+   "share_half1": 0.2614,
+   "share_half2": 0.2867,
+   "projected_half2": 0.2431,
+   "xwoba": 0.356,
+   "hit_pct": 0.3495
+  },
+  {
+   "batter": "Palacios, Richie",
+   "bip": 275,
+   "line_share": 0.2764,
+   "share_half1": 0.2812,
+   "share_half2": 0.2721,
+   "projected_half2": 0.2474,
+   "xwoba": 0.308,
+   "hit_pct": 0.2945
+  },
+  {
+   "batter": "Aranda, Jonathan",
+   "bip": 424,
+   "line_share": 0.2759,
+   "share_half1": 0.2783,
+   "share_half2": 0.2736,
+   "projected_half2": 0.2468,
+   "xwoba": 0.407,
+   "hit_pct": 0.375
+  },
+  {
+   "batter": "DeLauter, Chase",
+   "bip": 414,
+   "line_share": 0.2754,
+   "share_half1": 0.2976,
+   "share_half2": 0.2536,
+   "projected_half2": 0.251,
+   "xwoba": 0.362,
+   "hit_pct": 0.343
+  },
+  {
+   "batter": "Young, Jacob",
+   "bip": 345,
+   "line_share": 0.2754,
+   "share_half1": 0.2718,
+   "share_half2": 0.28,
+   "projected_half2": 0.2454,
+   "xwoba": 0.337,
+   "hit_pct": 0.3072
+  },
+  {
+   "batter": "Triolo, Jared",
+   "bip": 252,
+   "line_share": 0.2738,
+   "share_half1": 0.2571,
+   "share_half2": 0.2857,
+   "projected_half2": 0.2422,
+   "xwoba": 0.31,
+   "hit_pct": 0.3056
+  },
+  {
+   "batter": "Arraez, Luis",
+   "bip": 582,
+   "line_share": 0.2715,
+   "share_half1": 0.2669,
+   "share_half2": 0.2762,
+   "projected_half2": 0.2443,
+   "xwoba": 0.298,
+   "hit_pct": 0.3179
+  },
+  {
+   "batter": "Ward, Taylor",
+   "bip": 369,
+   "line_share": 0.271,
+   "share_half1": 0.2759,
+   "share_half2": 0.2628,
+   "projected_half2": 0.2462,
+   "xwoba": 0.348,
+   "hit_pct": 0.3008
+  }
+ ],
+ "batters_bottom": [
+  {
+   "batter": "Murakami, Munetaka",
+   "bip": 257,
+   "line_share": 0.1556,
+   "share_half1": 0.125,
+   "share_half2": 0.1825,
+   "projected_half2": 0.2134,
+   "xwoba": 0.496,
+   "hit_pct": 0.3658
+  },
+  {
+   "batter": "Raleigh, Cal",
+   "bip": 291,
+   "line_share": 0.1753,
+   "share_half1": 0.16,
+   "share_half2": 0.1867,
+   "projected_half2": 0.221,
+   "xwoba": 0.39,
+   "hit_pct": 0.2818
+  },
+  {
+   "batter": "Devers, Rafael",
+   "bip": 400,
+   "line_share": 0.1825,
+   "share_half1": 0.1963,
+   "share_half2": 0.1667,
+   "projected_half2": 0.2289,
+   "xwoba": 0.422,
+   "hit_pct": 0.36
+  },
+  {
+   "batter": "Montgomery, Braden",
+   "bip": 251,
+   "line_share": 0.1873,
+   "share_half1": 0.1842,
+   "share_half2": 0.1878,
+   "projected_half2": 0.2263,
+   "xwoba": 0.356,
+   "hit_pct": 0.2869
+  },
+  {
+   "batter": "Mullins, Cedric",
+   "bip": 345,
+   "line_share": 0.1884,
+   "share_half1": 0.2198,
+   "share_half2": 0.1534,
+   "projected_half2": 0.234,
+   "xwoba": 0.274,
+   "hit_pct": 0.2609
+  },
+  {
+   "batter": "Burger, Jake",
+   "bip": 391,
+   "line_share": 0.1893,
+   "share_half1": 0.2195,
+   "share_half2": 0.1559,
+   "projected_half2": 0.234,
+   "xwoba": 0.389,
+   "hit_pct": 0.3248
+  },
+  {
+   "batter": "Gelof, Zack",
+   "bip": 285,
+   "line_share": 0.1895,
+   "share_half1": 0.2222,
+   "share_half2": 0.1515,
+   "projected_half2": 0.2346,
+   "xwoba": 0.392,
+   "hit_pct": 0.3544
+  },
+  {
+   "batter": "Soto, Juan",
+   "bip": 335,
+   "line_share": 0.191,
+   "share_half1": 0.1771,
+   "share_half2": 0.2098,
+   "projected_half2": 0.2247,
+   "xwoba": 0.436,
+   "hit_pct": 0.3224
+  },
+  {
+   "batter": "Soderstrom, Tyler",
+   "bip": 305,
+   "line_share": 0.1934,
+   "share_half1": 0.1783,
+   "share_half2": 0.24,
+   "projected_half2": 0.225,
+   "xwoba": 0.363,
+   "hit_pct": 0.318
+  },
+  {
+   "batter": "Frelick, Sal",
+   "bip": 304,
+   "line_share": 0.1941,
+   "share_half1": 0.1942,
+   "share_half2": 0.1939,
+   "projected_half2": 0.2284,
+   "xwoba": 0.272,
+   "hit_pct": 0.2566
+  },
+  {
+   "batter": "Jensen, Carter",
+   "bip": 363,
+   "line_share": 0.1956,
+   "share_half1": 0.2216,
+   "share_half2": 0.1685,
+   "projected_half2": 0.2344,
+   "xwoba": 0.395,
+   "hit_pct": 0.3471
+  },
+  {
+   "batter": "Chourio, Jackson",
+   "bip": 389,
+   "line_share": 0.1979,
+   "share_half1": 0.2014,
+   "share_half2": 0.1959,
+   "projected_half2": 0.23,
+   "xwoba": 0.423,
+   "hit_pct": 0.3907
+  },
+  {
+   "batter": "Bolte, Henry",
+   "bip": 282,
+   "line_share": 0.1986,
+   "share_half1": 0.1494,
+   "share_half2": 0.2205,
+   "projected_half2": 0.2187,
+   "xwoba": 0.394,
+   "hit_pct": 0.4078
+  },
+  {
+   "batter": "Fortes, Nick",
+   "bip": 251,
+   "line_share": 0.1992,
+   "share_half1": 0.1806,
+   "share_half2": 0.2292,
+   "projected_half2": 0.2255,
+   "xwoba": 0.288,
+   "hit_pct": 0.3068
+  },
+  {
+   "batter": "Mayo, Coby",
+   "bip": 275,
+   "line_share": 0.2,
+   "share_half1": 0.1894,
+   "share_half2": 0.2098,
+   "projected_half2": 0.2274,
+   "xwoba": 0.451,
+   "hit_pct": 0.3418
+  }
+ ]
+}

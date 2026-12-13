@@ -1,0 +1,1895 @@
+{
+ "meta": {
+  "source": "Baseball Savant/Statcast BIP 2026 (caché local)",
+  "bip": 123430,
+  "train_n": 83871,
+  "test_n": 39559,
+  "cutoff": "2026-07-31",
+  "hit_rate": 0.3221,
+  "coefficients": {
+   "intercepto": -1.116,
+   "EV": 0.59,
+   "EV²": 0.214,
+   "EV³": 0.019,
+   "LA": -0.094,
+   "LA²": -0.265,
+   "LA³": -0.026,
+   "EV×LA": 0.059,
+   "EV×LA²": -0.037,
+   "EV²×LA": 0.023,
+   "cresta15": 1.666,
+   "cresta15×EV": -0.261,
+   "cresta26": 0.364,
+   "cresta26×EV": -0.32
+  },
+  "split_half_resid_r": 0.168,
+  "limit_label": "Condicional a bola en juego (sin whiffs/tomados/ponches en la caché); hit incluye HR; solo 2026; sin spray/defensa/parque en el modelo; superficie no extrapolar fuera de EV 70-110/LA -20..50.",
+  "method": "Logística propia cúbica EV/LA con interacciones (estandarizados); entrena hasta 2026-07-31, calibra después por deciles; baselines solo-EV/solo-LA/tasa global."
+ },
+ "models": [
+  {
+   "group": "Completo EV×LA",
+   "brier": 0.1567,
+   "logloss": 0.4763,
+   "auc": 0.8243
+  },
+  {
+   "group": "Solo EV",
+   "brier": 0.1957,
+   "logloss": 0.5797,
+   "auc": 0.6778
+  },
+  {
+   "group": "Solo ángulo",
+   "brier": 0.1867,
+   "logloss": 0.5644,
+   "auc": 0.7677
+  },
+  {
+   "group": "Tasa global",
+   "brier": 0.2185,
+   "logloss": 0.6287,
+   "auc": 0.5
+  }
+ ],
+ "calibration": [
+  {
+   "group": "Decil 1",
+   "n": 3955,
+   "predicted": 0.012,
+   "observed": 0.0197
+  },
+  {
+   "group": "Decil 2",
+   "n": 3956,
+   "predicted": 0.0694,
+   "observed": 0.0756
+  },
+  {
+   "group": "Decil 3",
+   "n": 3956,
+   "predicted": 0.1206,
+   "observed": 0.0852
+  },
+  {
+   "group": "Decil 4",
+   "n": 3956,
+   "predicted": 0.1633,
+   "observed": 0.132
+  },
+  {
+   "group": "Decil 5",
+   "n": 3956,
+   "predicted": 0.2187,
+   "observed": 0.1888
+  },
+  {
+   "group": "Decil 6",
+   "n": 3956,
+   "predicted": 0.2959,
+   "observed": 0.3069
+  },
+  {
+   "group": "Decil 7",
+   "n": 3956,
+   "predicted": 0.3925,
+   "observed": 0.4373
+  },
+  {
+   "group": "Decil 8",
+   "n": 3956,
+   "predicted": 0.5092,
+   "observed": 0.5622
+  },
+  {
+   "group": "Decil 9",
+   "n": 3956,
+   "predicted": 0.6288,
+   "observed": 0.705
+  },
+  {
+   "group": "Decil 10",
+   "n": 3956,
+   "predicted": 0.7693,
+   "observed": 0.7116
+  }
+ ],
+ "surface": [
+  {
+   "ev": 70,
+   "la_-20": 0.118,
+   "la_-15": 0.13,
+   "la_-10": 0.142,
+   "la_-5": 0.154,
+   "la_0": 0.172,
+   "la_5": 0.245,
+   "la_10": 0.487,
+   "la_15": 0.694,
+   "la_20": 0.615,
+   "la_25": 0.421,
+   "la_30": 0.261,
+   "la_35": 0.144,
+   "la_40": 0.087,
+   "la_45": 0.058,
+   "la_50": 0.037
+  },
+  {
+   "ev": 75,
+   "la_-20": 0.111,
+   "la_-15": 0.125,
+   "la_-10": 0.139,
+   "la_-5": 0.153,
+   "la_0": 0.172,
+   "la_5": 0.241,
+   "la_10": 0.466,
+   "la_15": 0.66,
+   "la_20": 0.57,
+   "la_25": 0.376,
+   "la_30": 0.232,
+   "la_35": 0.132,
+   "la_40": 0.081,
+   "la_45": 0.053,
+   "la_50": 0.034
+  },
+  {
+   "ev": 80,
+   "la_-20": 0.108,
+   "la_-15": 0.125,
+   "la_-10": 0.142,
+   "la_-5": 0.158,
+   "la_0": 0.179,
+   "la_5": 0.248,
+   "la_10": 0.46,
+   "la_15": 0.639,
+   "la_20": 0.54,
+   "la_25": 0.348,
+   "la_30": 0.218,
+   "la_35": 0.131,
+   "la_40": 0.082,
+   "la_45": 0.053,
+   "la_50": 0.033
+  },
+  {
+   "ev": 85,
+   "la_-20": 0.11,
+   "la_-15": 0.13,
+   "la_-10": 0.151,
+   "la_-5": 0.172,
+   "la_0": 0.197,
+   "la_5": 0.268,
+   "la_10": 0.473,
+   "la_15": 0.635,
+   "la_20": 0.531,
+   "la_25": 0.34,
+   "la_30": 0.22,
+   "la_35": 0.139,
+   "la_40": 0.09,
+   "la_45": 0.058,
+   "la_50": 0.035
+  },
+  {
+   "ev": 90,
+   "la_-20": 0.119,
+   "la_-15": 0.145,
+   "la_-10": 0.172,
+   "la_-5": 0.199,
+   "la_0": 0.23,
+   "la_5": 0.307,
+   "la_10": 0.507,
+   "la_15": 0.653,
+   "la_20": 0.546,
+   "la_25": 0.355,
+   "la_30": 0.24,
+   "la_35": 0.163,
+   "la_40": 0.109,
+   "la_45": 0.071,
+   "la_50": 0.043
+  },
+  {
+   "ev": 95,
+   "la_-20": 0.137,
+   "la_-15": 0.172,
+   "la_-10": 0.209,
+   "la_-5": 0.245,
+   "la_0": 0.285,
+   "la_5": 0.373,
+   "la_10": 0.567,
+   "la_15": 0.693,
+   "la_20": 0.587,
+   "la_25": 0.398,
+   "la_30": 0.285,
+   "la_35": 0.209,
+   "la_40": 0.147,
+   "la_45": 0.098,
+   "la_50": 0.058
+  },
+  {
+   "ev": 100,
+   "la_-20": 0.171,
+   "la_-15": 0.22,
+   "la_-10": 0.271,
+   "la_-5": 0.321,
+   "la_0": 0.374,
+   "la_5": 0.471,
+   "la_10": 0.653,
+   "la_15": 0.754,
+   "la_20": 0.656,
+   "la_25": 0.474,
+   "la_30": 0.364,
+   "la_35": 0.291,
+   "la_40": 0.219,
+   "la_45": 0.15,
+   "la_50": 0.091
+  },
+  {
+   "ev": 105,
+   "la_-20": 0.23,
+   "la_-15": 0.299,
+   "la_-10": 0.37,
+   "la_-5": 0.437,
+   "la_0": 0.503,
+   "la_5": 0.603,
+   "la_10": 0.754,
+   "la_15": 0.827,
+   "la_20": 0.747,
+   "la_25": 0.586,
+   "la_30": 0.489,
+   "la_35": 0.426,
+   "la_40": 0.347,
+   "la_45": 0.252,
+   "la_50": 0.16
+  },
+  {
+   "ev": 110,
+   "la_-20": 0.329,
+   "la_-15": 0.424,
+   "la_-10": 0.515,
+   "la_-5": 0.594,
+   "la_0": 0.663,
+   "la_5": 0.749,
+   "la_10": 0.853,
+   "la_15": 0.896,
+   "la_20": 0.841,
+   "la_25": 0.723,
+   "la_30": 0.652,
+   "la_35": 0.613,
+   "la_40": 0.544,
+   "la_45": 0.433,
+   "la_50": 0.301
+  }
+ ],
+ "cells": [
+  {
+   "group": "EV 105+ · LA 20–30",
+   "n": 2089,
+   "hit_pct": 0.9205,
+   "hr_pct": 0.7142
+  },
+  {
+   "group": "EV 105+ · LA 30–40",
+   "n": 805,
+   "hit_pct": 0.8758,
+   "hr_pct": 0.8634
+  },
+  {
+   "group": "EV 80–90 · LA 10–20",
+   "n": 3045,
+   "hit_pct": 0.8013,
+   "hr_pct": 0.0003
+  },
+  {
+   "group": "EV 90–95 · LA 10–20",
+   "n": 2458,
+   "hit_pct": 0.7657,
+   "hr_pct": 0
+  },
+  {
+   "group": "EV 105+ · LA 10–20",
+   "n": 2960,
+   "hit_pct": 0.7385,
+   "hr_pct": 0.0236
+  },
+  {
+   "group": "EV 100–105 · LA 10–20",
+   "n": 3655,
+   "hit_pct": 0.7089,
+   "hr_pct": 0.0014
+  },
+  {
+   "group": "EV <80 · LA 20–30",
+   "n": 2778,
+   "hit_pct": 0.703,
+   "hr_pct": 0.0004
+  },
+  {
+   "group": "EV 95–100 · LA 10–20",
+   "n": 3361,
+   "hit_pct": 0.6971,
+   "hr_pct": 0
+  },
+  {
+   "group": "EV 105+ · LA 0–10",
+   "n": 2542,
+   "hit_pct": 0.6479,
+   "hr_pct": 0
+  },
+  {
+   "group": "EV 100–105 · LA 20–30",
+   "n": 3442,
+   "hit_pct": 0.6403,
+   "hr_pct": 0.3498
+  },
+  {
+   "group": "EV 100–105 · LA 0–10",
+   "n": 3637,
+   "hit_pct": 0.5892,
+   "hr_pct": 0
+  },
+  {
+   "group": "EV 100–105 · LA 30–40",
+   "n": 2010,
+   "hit_pct": 0.5582,
+   "hr_pct": 0.5139
+  },
+  {
+   "group": "EV 95–100 · LA 0–10",
+   "n": 3089,
+   "hit_pct": 0.5196,
+   "hr_pct": 0.0003
+  },
+  {
+   "group": "EV <80 · LA 10–20",
+   "n": 2745,
+   "hit_pct": 0.506,
+   "hr_pct": 0
+  },
+  {
+   "group": "EV 90–95 · LA 0–10",
+   "n": 2225,
+   "hit_pct": 0.4742,
+   "hr_pct": 0
+  },
+  {
+   "group": "EV 80–90 · LA 0–10",
+   "n": 2854,
+   "hit_pct": 0.3602,
+   "hr_pct": 0
+  },
+  {
+   "group": "EV 105+ · LA <0",
+   "n": 1902,
+   "hit_pct": 0.3402,
+   "hr_pct": 0
+  },
+  {
+   "group": "EV <80 · LA 30–40",
+   "n": 2371,
+   "hit_pct": 0.3366,
+   "hr_pct": 0
+  },
+  {
+   "group": "EV 95–100 · LA 20–30",
+   "n": 3255,
+   "hit_pct": 0.3118,
+   "hr_pct": 0.0934
+  },
+  {
+   "group": "EV 100–105 · LA <0",
+   "n": 4063,
+   "hit_pct": 0.2749,
+   "hr_pct": 0.0002
+  },
+  {
+   "group": "EV 80–90 · LA 20–30",
+   "n": 3167,
+   "hit_pct": 0.2621,
+   "hr_pct": 0.0003
+  },
+  {
+   "group": "EV 95–100 · LA 30–40",
+   "n": 2595,
+   "hit_pct": 0.2412,
+   "hr_pct": 0.19
+  },
+  {
+   "group": "EV 95–100 · LA <0",
+   "n": 5203,
+   "hit_pct": 0.2301,
+   "hr_pct": 0
+  },
+  {
+   "group": "EV <80 · LA 0–10",
+   "n": 2778,
+   "hit_pct": 0.1749,
+   "hr_pct": 0
+  },
+  {
+   "group": "EV 90–95 · LA <0",
+   "n": 4782,
+   "hit_pct": 0.1644,
+   "hr_pct": 0
+  },
+  {
+   "group": "EV 90–95 · LA 20–30",
+   "n": 2572,
+   "hit_pct": 0.1606,
+   "hr_pct": 0.0113
+  },
+  {
+   "group": "EV <80 · LA <0",
+   "n": 13093,
+   "hit_pct": 0.1393,
+   "hr_pct": 0
+  },
+  {
+   "group": "EV 80–90 · LA <0",
+   "n": 7251,
+   "hit_pct": 0.1102,
+   "hr_pct": 0
+  },
+  {
+   "group": "EV 100–105 · LA 40+",
+   "n": 909,
+   "hit_pct": 0.088,
+   "hr_pct": 0.0671
+  },
+  {
+   "group": "EV <80 · LA 40+",
+   "n": 6753,
+   "hit_pct": 0.066,
+   "hr_pct": 0
+  },
+  {
+   "group": "EV 90–95 · LA 30–40",
+   "n": 2232,
+   "hit_pct": 0.06,
+   "hr_pct": 0.0318
+  },
+  {
+   "group": "EV 80–90 · LA 30–40",
+   "n": 3008,
+   "hit_pct": 0.0312,
+   "hr_pct": 0.0017
+  },
+  {
+   "group": "EV 95–100 · LA 40+",
+   "n": 2349,
+   "hit_pct": 0.0268,
+   "hr_pct": 0.0162
+  },
+  {
+   "group": "EV 80–90 · LA 40+",
+   "n": 7392,
+   "hit_pct": 0.0118,
+   "hr_pct": 0
+  },
+  {
+   "group": "EV 90–95 · LA 40+",
+   "n": 3879,
+   "hit_pct": 0.0098,
+   "hr_pct": 0.0013
+  }
+ ],
+ "batters": [
+  {
+   "batter": "Simpson, Chandler",
+   "n": 526,
+   "hit_pct": 0.3308,
+   "pred_pct": 0.2601,
+   "resid": 0.0707,
+   "ev_mean": 81.5
+  },
+  {
+   "batter": "Rafaela, Ceddanne",
+   "n": 423,
+   "hit_pct": 0.3593,
+   "pred_pct": 0.3049,
+   "resid": 0.0544,
+   "ev_mean": 86.2
+  },
+  {
+   "batter": "Meidroth, Chase",
+   "n": 426,
+   "hit_pct": 0.3615,
+   "pred_pct": 0.3102,
+   "resid": 0.0513,
+   "ev_mean": 86.2
+  },
+  {
+   "batter": "Suzuki, Seiya",
+   "n": 393,
+   "hit_pct": 0.374,
+   "pred_pct": 0.3265,
+   "resid": 0.0476,
+   "ev_mean": 88.6
+  },
+  {
+   "batter": "Arenado, Nolan",
+   "n": 416,
+   "hit_pct": 0.3269,
+   "pred_pct": 0.2813,
+   "resid": 0.0457,
+   "ev_mean": 85.2
+  },
+  {
+   "batter": "Lowe, Brandon",
+   "n": 402,
+   "hit_pct": 0.3781,
+   "pred_pct": 0.334,
+   "resid": 0.0441,
+   "ev_mean": 91.0
+  },
+  {
+   "batter": "Contreras, Willson",
+   "n": 314,
+   "hit_pct": 0.3917,
+   "pred_pct": 0.3482,
+   "resid": 0.0436,
+   "ev_mean": 89.8
+  },
+  {
+   "batter": "Chourio, Jackson",
+   "n": 389,
+   "hit_pct": 0.3907,
+   "pred_pct": 0.3471,
+   "resid": 0.0436,
+   "ev_mean": 91.6
+  },
+  {
+   "batter": "Hernández, Teoscar",
+   "n": 309,
+   "hit_pct": 0.3819,
+   "pred_pct": 0.3387,
+   "resid": 0.0431,
+   "ev_mean": 90.3
+  },
+  {
+   "batter": "Gonzales, Nick",
+   "n": 451,
+   "hit_pct": 0.3703,
+   "pred_pct": 0.3273,
+   "resid": 0.043,
+   "ev_mean": 86.2
+  },
+  {
+   "batter": "Crow-Armstrong, Pete",
+   "n": 442,
+   "hit_pct": 0.3959,
+   "pred_pct": 0.3532,
+   "resid": 0.0427,
+   "ev_mean": 89.9
+  },
+  {
+   "batter": "Mangum, Jake",
+   "n": 340,
+   "hit_pct": 0.3441,
+   "pred_pct": 0.3028,
+   "resid": 0.0414,
+   "ev_mean": 84.2
+  },
+  {
+   "batter": "Peña, Jeremy",
+   "n": 334,
+   "hit_pct": 0.3713,
+   "pred_pct": 0.3302,
+   "resid": 0.041,
+   "ev_mean": 88.6
+  },
+  {
+   "batter": "Rumfield, TJ",
+   "n": 460,
+   "hit_pct": 0.3543,
+   "pred_pct": 0.3152,
+   "resid": 0.0392,
+   "ev_mean": 84.3
+  },
+  {
+   "batter": "Neto, Zach",
+   "n": 404,
+   "hit_pct": 0.3639,
+   "pred_pct": 0.3268,
+   "resid": 0.0371,
+   "ev_mean": 89.6
+  },
+  {
+   "batter": "France, Ty",
+   "n": 339,
+   "hit_pct": 0.3835,
+   "pred_pct": 0.3465,
+   "resid": 0.0369,
+   "ev_mean": 91.5
+  },
+  {
+   "batter": "Abrams, CJ",
+   "n": 426,
+   "hit_pct": 0.3545,
+   "pred_pct": 0.318,
+   "resid": 0.0364,
+   "ev_mean": 89.6
+  },
+  {
+   "batter": "Torkelson, Spencer",
+   "n": 335,
+   "hit_pct": 0.3612,
+   "pred_pct": 0.3273,
+   "resid": 0.0339,
+   "ev_mean": 89.5
+  },
+  {
+   "batter": "O'Hearn, Ryan",
+   "n": 311,
+   "hit_pct": 0.3473,
+   "pred_pct": 0.3153,
+   "resid": 0.032,
+   "ev_mean": 89.1
+  },
+  {
+   "batter": "Chisholm Jr., Jazz",
+   "n": 316,
+   "hit_pct": 0.3418,
+   "pred_pct": 0.3099,
+   "resid": 0.0319,
+   "ev_mean": 89.1
+  },
+  {
+   "batter": "Moreno, Gabriel",
+   "n": 402,
+   "hit_pct": 0.3657,
+   "pred_pct": 0.3346,
+   "resid": 0.0311,
+   "ev_mean": 89.3
+  },
+  {
+   "batter": "Duran, Ezequiel",
+   "n": 401,
+   "hit_pct": 0.3466,
+   "pred_pct": 0.316,
+   "resid": 0.0307,
+   "ev_mean": 88.0
+  },
+  {
+   "batter": "Keaschall, Luke",
+   "n": 448,
+   "hit_pct": 0.3326,
+   "pred_pct": 0.302,
+   "resid": 0.0306,
+   "ev_mean": 85.1
+  },
+  {
+   "batter": "Langford, Wyatt",
+   "n": 305,
+   "hit_pct": 0.3213,
+   "pred_pct": 0.2912,
+   "resid": 0.0301,
+   "ev_mean": 88.6
+  },
+  {
+   "batter": "Goodman, Hunter",
+   "n": 346,
+   "hit_pct": 0.3642,
+   "pred_pct": 0.3349,
+   "resid": 0.0293,
+   "ev_mean": 89.8
+  },
+  {
+   "batter": "Benge, Carson",
+   "n": 450,
+   "hit_pct": 0.3711,
+   "pred_pct": 0.3418,
+   "resid": 0.0293,
+   "ev_mean": 88.7
+  },
+  {
+   "batter": "Lukes, Nathan",
+   "n": 347,
+   "hit_pct": 0.3256,
+   "pred_pct": 0.2977,
+   "resid": 0.028,
+   "ev_mean": 86.2
+  },
+  {
+   "batter": "Lopez, Otto",
+   "n": 546,
+   "hit_pct": 0.348,
+   "pred_pct": 0.3206,
+   "resid": 0.0274,
+   "ev_mean": 88.6
+  },
+  {
+   "batter": "Happ, Ian",
+   "n": 358,
+   "hit_pct": 0.3324,
+   "pred_pct": 0.3053,
+   "resid": 0.0271,
+   "ev_mean": 89.3
+  },
+  {
+   "batter": "Arozarena, Randy",
+   "n": 430,
+   "hit_pct": 0.3721,
+   "pred_pct": 0.3453,
+   "resid": 0.0268,
+   "ev_mean": 90.8
+  },
+  {
+   "batter": "Aranda, Jonathan",
+   "n": 424,
+   "hit_pct": 0.375,
+   "pred_pct": 0.3484,
+   "resid": 0.0266,
+   "ev_mean": 91.1
+  },
+  {
+   "batter": "Jensen, Carter",
+   "n": 363,
+   "hit_pct": 0.3471,
+   "pred_pct": 0.3223,
+   "resid": 0.0249,
+   "ev_mean": 91.5
+  },
+  {
+   "batter": "McGonigle, Kevin",
+   "n": 508,
+   "hit_pct": 0.3307,
+   "pred_pct": 0.306,
+   "resid": 0.0247,
+   "ev_mean": 87.8
+  },
+  {
+   "batter": "Greene, Riley",
+   "n": 359,
+   "hit_pct": 0.3983,
+   "pred_pct": 0.3737,
+   "resid": 0.0246,
+   "ev_mean": 89.9
+  },
+  {
+   "batter": "Crawford, Justin",
+   "n": 343,
+   "hit_pct": 0.3236,
+   "pred_pct": 0.2992,
+   "resid": 0.0244,
+   "ev_mean": 86.2
+  },
+  {
+   "batter": "Devers, Rafael",
+   "n": 400,
+   "hit_pct": 0.36,
+   "pred_pct": 0.3356,
+   "resid": 0.0244,
+   "ev_mean": 92.8
+  },
+  {
+   "batter": "Sanoja, Javier",
+   "n": 421,
+   "hit_pct": 0.3207,
+   "pred_pct": 0.2965,
+   "resid": 0.0242,
+   "ev_mean": 86.3
+  },
+  {
+   "batter": "Edwards, Xavier",
+   "n": 440,
+   "hit_pct": 0.3295,
+   "pred_pct": 0.3054,
+   "resid": 0.0241,
+   "ev_mean": 85.8
+  },
+  {
+   "batter": "Turang, Brice",
+   "n": 411,
+   "hit_pct": 0.3796,
+   "pred_pct": 0.3557,
+   "resid": 0.0239,
+   "ev_mean": 89.7
+  },
+  {
+   "batter": "Bazzana, Travis",
+   "n": 347,
+   "hit_pct": 0.317,
+   "pred_pct": 0.2942,
+   "resid": 0.0228,
+   "ev_mean": 87.1
+  },
+  {
+   "batter": "Clement, Ernie",
+   "n": 538,
+   "hit_pct": 0.2844,
+   "pred_pct": 0.262,
+   "resid": 0.0223,
+   "ev_mean": 83.8
+  },
+  {
+   "batter": "McCarthy, Jake",
+   "n": 455,
+   "hit_pct": 0.3495,
+   "pred_pct": 0.3274,
+   "resid": 0.022,
+   "ev_mean": 83.2
+  },
+  {
+   "batter": "Altuve, Jose",
+   "n": 410,
+   "hit_pct": 0.3146,
+   "pred_pct": 0.2926,
+   "resid": 0.022,
+   "ev_mean": 84.7
+  },
+  {
+   "batter": "Muncy, Max",
+   "n": 349,
+   "hit_pct": 0.3524,
+   "pred_pct": 0.3316,
+   "resid": 0.0208,
+   "ev_mean": 89.9
+  },
+  {
+   "batter": "Hicks, Liam",
+   "n": 429,
+   "hit_pct": 0.317,
+   "pred_pct": 0.2962,
+   "resid": 0.0208,
+   "ev_mean": 84.4
+  },
+  {
+   "batter": "Adames, Willy",
+   "n": 326,
+   "hit_pct": 0.3282,
+   "pred_pct": 0.3085,
+   "resid": 0.0197,
+   "ev_mean": 87.4
+  },
+  {
+   "batter": "Giménez, Andrés",
+   "n": 378,
+   "hit_pct": 0.3016,
+   "pred_pct": 0.2827,
+   "resid": 0.0188,
+   "ev_mean": 84.4
+  },
+  {
+   "batter": "Caballero, José",
+   "n": 304,
+   "hit_pct": 0.3125,
+   "pred_pct": 0.2943,
+   "resid": 0.0182,
+   "ev_mean": 81.3
+  },
+  {
+   "batter": "Arraez, Luis",
+   "n": 582,
+   "hit_pct": 0.3179,
+   "pred_pct": 0.3,
+   "resid": 0.0179,
+   "ev_mean": 86.2
+  },
+  {
+   "batter": "Bregman, Alex",
+   "n": 511,
+   "hit_pct": 0.3131,
+   "pred_pct": 0.2953,
+   "resid": 0.0178,
+   "ev_mean": 88.2
+  },
+  {
+   "batter": "Peters, Tristan",
+   "n": 347,
+   "hit_pct": 0.3343,
+   "pred_pct": 0.317,
+   "resid": 0.0173,
+   "ev_mean": 84.8
+  },
+  {
+   "batter": "Durbin, Caleb",
+   "n": 431,
+   "hit_pct": 0.2923,
+   "pred_pct": 0.2762,
+   "resid": 0.0162,
+   "ev_mean": 82.3
+  },
+  {
+   "batter": "Busch, Michael",
+   "n": 439,
+   "hit_pct": 0.3303,
+   "pred_pct": 0.3148,
+   "resid": 0.0155,
+   "ev_mean": 88.3
+  },
+  {
+   "batter": "Montgomery, Colson",
+   "n": 342,
+   "hit_pct": 0.3275,
+   "pred_pct": 0.3126,
+   "resid": 0.0149,
+   "ev_mean": 88.6
+  },
+  {
+   "batter": "Yelich, Christian",
+   "n": 310,
+   "hit_pct": 0.3355,
+   "pred_pct": 0.3211,
+   "resid": 0.0144,
+   "ev_mean": 88.3
+  },
+  {
+   "batter": "Larnach, Trevor",
+   "n": 304,
+   "hit_pct": 0.3388,
+   "pred_pct": 0.3246,
+   "resid": 0.0143,
+   "ev_mean": 87.7
+  },
+  {
+   "batter": "Harris II, Michael",
+   "n": 474,
+   "hit_pct": 0.3671,
+   "pred_pct": 0.3549,
+   "resid": 0.0122,
+   "ev_mean": 90.0
+  },
+  {
+   "batter": "Kelly, Carson",
+   "n": 310,
+   "hit_pct": 0.3161,
+   "pred_pct": 0.3041,
+   "resid": 0.0121,
+   "ev_mean": 86.7
+  },
+  {
+   "batter": "Dubón, Mauricio",
+   "n": 499,
+   "hit_pct": 0.3146,
+   "pred_pct": 0.3027,
+   "resid": 0.0119,
+   "ev_mean": 86.4
+  },
+  {
+   "batter": "Okamoto, Kazuma",
+   "n": 388,
+   "hit_pct": 0.3402,
+   "pred_pct": 0.3287,
+   "resid": 0.0115,
+   "ev_mean": 90.6
+  },
+  {
+   "batter": "De La Cruz, Elly",
+   "n": 379,
+   "hit_pct": 0.4116,
+   "pred_pct": 0.4002,
+   "resid": 0.0114,
+   "ev_mean": 94.7
+  },
+  {
+   "batter": "Pages, Andy",
+   "n": 404,
+   "hit_pct": 0.3465,
+   "pred_pct": 0.3357,
+   "resid": 0.0108,
+   "ev_mean": 88.9
+  },
+  {
+   "batter": "Bauers, Jake",
+   "n": 320,
+   "hit_pct": 0.3906,
+   "pred_pct": 0.3807,
+   "resid": 0.01,
+   "ev_mean": 92.1
+  },
+  {
+   "batter": "Benintendi, Andrew",
+   "n": 312,
+   "hit_pct": 0.3237,
+   "pred_pct": 0.3147,
+   "resid": 0.009,
+   "ev_mean": 89.1
+  },
+  {
+   "batter": "Langeliers, Shea",
+   "n": 316,
+   "hit_pct": 0.3513,
+   "pred_pct": 0.3424,
+   "resid": 0.0089,
+   "ev_mean": 91.3
+  },
+  {
+   "batter": "Horwitz, Spencer",
+   "n": 317,
+   "hit_pct": 0.2965,
+   "pred_pct": 0.2886,
+   "resid": 0.0079,
+   "ev_mean": 86.7
+  },
+  {
+   "batter": "Stewart, Sal",
+   "n": 467,
+   "hit_pct": 0.3512,
+   "pred_pct": 0.3434,
+   "resid": 0.0078,
+   "ev_mean": 90.5
+  },
+  {
+   "batter": "Ewing, A.J.",
+   "n": 313,
+   "hit_pct": 0.3514,
+   "pred_pct": 0.3436,
+   "resid": 0.0078,
+   "ev_mean": 89.2
+  },
+  {
+   "batter": "Turner, Trea",
+   "n": 500,
+   "hit_pct": 0.31,
+   "pred_pct": 0.3024,
+   "resid": 0.0076,
+   "ev_mean": 88.4
+  },
+  {
+   "batter": "Kwan, Steven",
+   "n": 479,
+   "hit_pct": 0.3173,
+   "pred_pct": 0.3109,
+   "resid": 0.0064,
+   "ev_mean": 82.8
+  },
+  {
+   "batter": "Lee, Brooks",
+   "n": 487,
+   "hit_pct": 0.3039,
+   "pred_pct": 0.2975,
+   "resid": 0.0064,
+   "ev_mean": 87.9
+  },
+  {
+   "batter": "Springer, George",
+   "n": 369,
+   "hit_pct": 0.3117,
+   "pred_pct": 0.3056,
+   "resid": 0.0061,
+   "ev_mean": 88.6
+  },
+  {
+   "batter": "Baldwin, Drake",
+   "n": 419,
+   "hit_pct": 0.3723,
+   "pred_pct": 0.3668,
+   "resid": 0.0055,
+   "ev_mean": 91.5
+  },
+  {
+   "batter": "Massey, Michael",
+   "n": 353,
+   "hit_pct": 0.3286,
+   "pred_pct": 0.3234,
+   "resid": 0.0052,
+   "ev_mean": 88.8
+  },
+  {
+   "batter": "Alvarez, Yordan",
+   "n": 450,
+   "hit_pct": 0.3978,
+   "pred_pct": 0.3928,
+   "resid": 0.005,
+   "ev_mean": 94.4
+  },
+  {
+   "batter": "Paredes, Isaac",
+   "n": 480,
+   "hit_pct": 0.3063,
+   "pred_pct": 0.3013,
+   "resid": 0.0049,
+   "ev_mean": 86.0
+  },
+  {
+   "batter": "Marsh, Brandon",
+   "n": 386,
+   "hit_pct": 0.3523,
+   "pred_pct": 0.3475,
+   "resid": 0.0048,
+   "ev_mean": 89.0
+  },
+  {
+   "batter": "Schmitt, Casey",
+   "n": 309,
+   "hit_pct": 0.3398,
+   "pred_pct": 0.3353,
+   "resid": 0.0045,
+   "ev_mean": 89.9
+  },
+  {
+   "batter": "Díaz, Yandy",
+   "n": 520,
+   "hit_pct": 0.3462,
+   "pred_pct": 0.3418,
+   "resid": 0.0044,
+   "ev_mean": 90.9
+  },
+  {
+   "batter": "Rocchio, Brayan",
+   "n": 451,
+   "hit_pct": 0.2993,
+   "pred_pct": 0.2949,
+   "resid": 0.0044,
+   "ev_mean": 86.5
+  },
+  {
+   "batter": "Schwarber, Kyle",
+   "n": 366,
+   "hit_pct": 0.3689,
+   "pred_pct": 0.3645,
+   "resid": 0.0044,
+   "ev_mean": 92.3
+  },
+  {
+   "batter": "Young, Jacob",
+   "n": 345,
+   "hit_pct": 0.3072,
+   "pred_pct": 0.3028,
+   "resid": 0.0044,
+   "ev_mean": 87.0
+  },
+  {
+   "batter": "Reynolds, Bryan",
+   "n": 436,
+   "hit_pct": 0.3555,
+   "pred_pct": 0.3523,
+   "resid": 0.0032,
+   "ev_mean": 90.8
+  },
+  {
+   "batter": "Jung, Josh",
+   "n": 321,
+   "hit_pct": 0.3707,
+   "pred_pct": 0.3675,
+   "resid": 0.0032,
+   "ev_mean": 90.7
+  },
+  {
+   "batter": "Antonacci, Sam",
+   "n": 398,
+   "hit_pct": 0.3342,
+   "pred_pct": 0.331,
+   "resid": 0.0032,
+   "ev_mean": 87.5
+  },
+  {
+   "batter": "DeLauter, Chase",
+   "n": 414,
+   "hit_pct": 0.343,
+   "pred_pct": 0.3399,
+   "resid": 0.0031,
+   "ev_mean": 91.3
+  },
+  {
+   "batter": "Harper, Bryce",
+   "n": 436,
+   "hit_pct": 0.3555,
+   "pred_pct": 0.3526,
+   "resid": 0.0029,
+   "ev_mean": 89.7
+  },
+  {
+   "batter": "Walker, Jordan",
+   "n": 439,
+   "hit_pct": 0.3736,
+   "pred_pct": 0.3711,
+   "resid": 0.0025,
+   "ev_mean": 92.6
+  },
+  {
+   "batter": "Rice, Ben",
+   "n": 414,
+   "hit_pct": 0.3647,
+   "pred_pct": 0.3624,
+   "resid": 0.0024,
+   "ev_mean": 91.9
+  },
+  {
+   "batter": "Freeman, Freddie",
+   "n": 468,
+   "hit_pct": 0.3568,
+   "pred_pct": 0.3544,
+   "resid": 0.0024,
+   "ev_mean": 89.5
+  },
+  {
+   "batter": "Olson, Matt",
+   "n": 459,
+   "hit_pct": 0.342,
+   "pred_pct": 0.34,
+   "resid": 0.0021,
+   "ev_mean": 92.5
+  },
+  {
+   "batter": "Carroll, Corbin",
+   "n": 434,
+   "hit_pct": 0.318,
+   "pred_pct": 0.3161,
+   "resid": 0.0019,
+   "ev_mean": 91.7
+  },
+  {
+   "batter": "Riley, Austin",
+   "n": 370,
+   "hit_pct": 0.3351,
+   "pred_pct": 0.3335,
+   "resid": 0.0016,
+   "ev_mean": 91.3
+  },
+  {
+   "batter": "Ohtani, Shohei",
+   "n": 372,
+   "hit_pct": 0.3844,
+   "pred_pct": 0.383,
+   "resid": 0.0014,
+   "ev_mean": 93.3
+  },
+  {
+   "batter": "Bellinger, Cody",
+   "n": 411,
+   "hit_pct": 0.3187,
+   "pred_pct": 0.3179,
+   "resid": 0.0008,
+   "ev_mean": 89.2
+  },
+  {
+   "batter": "Mullins, Cedric",
+   "n": 345,
+   "hit_pct": 0.2609,
+   "pred_pct": 0.2605,
+   "resid": 0.0004,
+   "ev_mean": 86.0
+  },
+  {
+   "batter": "Taveras, Leody",
+   "n": 305,
+   "hit_pct": 0.3082,
+   "pred_pct": 0.3078,
+   "resid": 0.0004,
+   "ev_mean": 85.7
+  },
+  {
+   "batter": "Church, Nathan",
+   "n": 358,
+   "hit_pct": 0.2989,
+   "pred_pct": 0.2986,
+   "resid": 0.0003,
+   "ev_mean": 84.1
+  },
+  {
+   "batter": "Burger, Jake",
+   "n": 391,
+   "hit_pct": 0.3248,
+   "pred_pct": 0.3245,
+   "resid": 0.0003,
+   "ev_mean": 90.1
+  },
+  {
+   "batter": "Soderstrom, Tyler",
+   "n": 305,
+   "hit_pct": 0.318,
+   "pred_pct": 0.3179,
+   "resid": 0.0002,
+   "ev_mean": 90.7
+  },
+  {
+   "batter": "Caglianone, Jac",
+   "n": 369,
+   "hit_pct": 0.4011,
+   "pred_pct": 0.4023,
+   "resid": -0.0012,
+   "ev_mean": 93.3
+  },
+  {
+   "batter": "Albies, Ozzie",
+   "n": 520,
+   "hit_pct": 0.2788,
+   "pred_pct": 0.2802,
+   "resid": -0.0013,
+   "ev_mean": 87.1
+  },
+  {
+   "batter": "Bell, Josh",
+   "n": 450,
+   "hit_pct": 0.3222,
+   "pred_pct": 0.325,
+   "resid": -0.0028,
+   "ev_mean": 89.9
+  },
+  {
+   "batter": "Stott, Bryson",
+   "n": 438,
+   "hit_pct": 0.3128,
+   "pred_pct": 0.3163,
+   "resid": -0.0036,
+   "ev_mean": 89.4
+  },
+  {
+   "batter": "Lile, Daylen",
+   "n": 481,
+   "hit_pct": 0.3077,
+   "pred_pct": 0.3112,
+   "resid": -0.0036,
+   "ev_mean": 88.5
+  },
+  {
+   "batter": "Contreras, William",
+   "n": 481,
+   "hit_pct": 0.3181,
+   "pred_pct": 0.3216,
+   "resid": -0.0036,
+   "ev_mean": 90.3
+  },
+  {
+   "batter": "García Jr., Luis",
+   "n": 418,
+   "hit_pct": 0.3421,
+   "pred_pct": 0.3458,
+   "resid": -0.0037,
+   "ev_mean": 91.3
+  },
+  {
+   "batter": "Caminero, Junior",
+   "n": 490,
+   "hit_pct": 0.3469,
+   "pred_pct": 0.3507,
+   "resid": -0.0037,
+   "ev_mean": 92.7
+  },
+  {
+   "batter": "Loftin, Nick",
+   "n": 302,
+   "hit_pct": 0.2947,
+   "pred_pct": 0.2986,
+   "resid": -0.0039,
+   "ev_mean": 86.1
+  },
+  {
+   "batter": "Nuñez, Nasim",
+   "n": 329,
+   "hit_pct": 0.2675,
+   "pred_pct": 0.2717,
+   "resid": -0.0042,
+   "ev_mean": 83.4
+  },
+  {
+   "batter": "Marsee, Jakob",
+   "n": 389,
+   "hit_pct": 0.3033,
+   "pred_pct": 0.3084,
+   "resid": -0.005,
+   "ev_mean": 86.2
+  },
+  {
+   "batter": "Lewis, Royce",
+   "n": 338,
+   "hit_pct": 0.3107,
+   "pred_pct": 0.3171,
+   "resid": -0.0064,
+   "ev_mean": 89.5
+  },
+  {
+   "batter": "Butler, Lawrence",
+   "n": 334,
+   "hit_pct": 0.3353,
+   "pred_pct": 0.3425,
+   "resid": -0.0072,
+   "ev_mean": 89.6
+  },
+  {
+   "batter": "Hernández, Heriberto",
+   "n": 315,
+   "hit_pct": 0.3238,
+   "pred_pct": 0.3316,
+   "resid": -0.0078,
+   "ev_mean": 91.5
+  },
+  {
+   "batter": "Young, Cole",
+   "n": 471,
+   "hit_pct": 0.3015,
+   "pred_pct": 0.3095,
+   "resid": -0.008,
+   "ev_mean": 88.0
+  },
+  {
+   "batter": "Johnston, Troy",
+   "n": 316,
+   "hit_pct": 0.3449,
+   "pred_pct": 0.3529,
+   "resid": -0.008,
+   "ev_mean": 89.3
+  },
+  {
+   "batter": "Abreu, Wilyer",
+   "n": 462,
+   "hit_pct": 0.3203,
+   "pred_pct": 0.3286,
+   "resid": -0.0082,
+   "ev_mean": 89.8
+  },
+  {
+   "batter": "Perdomo, Geraldo",
+   "n": 482,
+   "hit_pct": 0.305,
+   "pred_pct": 0.3133,
+   "resid": -0.0083,
+   "ev_mean": 86.6
+  },
+  {
+   "batter": "Nimmo, Brandon",
+   "n": 447,
+   "hit_pct": 0.3423,
+   "pred_pct": 0.3507,
+   "resid": -0.0084,
+   "ev_mean": 92.1
+  },
+  {
+   "batter": "Trout, Mike",
+   "n": 349,
+   "hit_pct": 0.3553,
+   "pred_pct": 0.3638,
+   "resid": -0.0085,
+   "ev_mean": 90.1
+  },
+  {
+   "batter": "Herrera, Iván",
+   "n": 468,
+   "hit_pct": 0.312,
+   "pred_pct": 0.3208,
+   "resid": -0.0089,
+   "ev_mean": 89.4
+  },
+  {
+   "batter": "Canzone, Dominic",
+   "n": 370,
+   "hit_pct": 0.3405,
+   "pred_pct": 0.3499,
+   "resid": -0.0093,
+   "ev_mean": 91.1
+  },
+  {
+   "batter": "Merrill, Jackson",
+   "n": 455,
+   "hit_pct": 0.3429,
+   "pred_pct": 0.3524,
+   "resid": -0.0095,
+   "ev_mean": 91.3
+  },
+  {
+   "batter": "Schanuel, Nolan",
+   "n": 339,
+   "hit_pct": 0.3186,
+   "pred_pct": 0.3285,
+   "resid": -0.0099,
+   "ev_mean": 87.3
+  },
+  {
+   "batter": "Varsho, Daulton",
+   "n": 378,
+   "hit_pct": 0.2831,
+   "pred_pct": 0.293,
+   "resid": -0.0099,
+   "ev_mean": 86.1
+  },
+  {
+   "batter": "Acuña Jr., Ronald",
+   "n": 308,
+   "hit_pct": 0.3377,
+   "pred_pct": 0.3481,
+   "resid": -0.0105,
+   "ev_mean": 89.6
+  },
+  {
+   "batter": "Vargas, Miguel",
+   "n": 468,
+   "hit_pct": 0.3141,
+   "pred_pct": 0.3247,
+   "resid": -0.0106,
+   "ev_mean": 90.1
+  },
+  {
+   "batter": "Naylor, Josh",
+   "n": 517,
+   "hit_pct": 0.2998,
+   "pred_pct": 0.3112,
+   "resid": -0.0114,
+   "ev_mean": 86.8
+  },
+  {
+   "batter": "Lee, Jung Hoo",
+   "n": 485,
+   "hit_pct": 0.3072,
+   "pred_pct": 0.3188,
+   "resid": -0.0116,
+   "ev_mean": 87.2
+  },
+  {
+   "batter": "Tatis Jr., Fernando",
+   "n": 502,
+   "hit_pct": 0.3606,
+   "pred_pct": 0.3721,
+   "resid": -0.0116,
+   "ev_mean": 92.4
+  },
+  {
+   "batter": "Vargas, Ildemaro",
+   "n": 406,
+   "hit_pct": 0.2833,
+   "pred_pct": 0.2957,
+   "resid": -0.0124,
+   "ev_mean": 86.8
+  },
+  {
+   "batter": "Burleson, Alec",
+   "n": 487,
+   "hit_pct": 0.347,
+   "pred_pct": 0.3597,
+   "resid": -0.0127,
+   "ev_mean": 91.9
+  },
+  {
+   "batter": "McNeil, Jeff",
+   "n": 423,
+   "hit_pct": 0.2979,
+   "pred_pct": 0.3108,
+   "resid": -0.0129,
+   "ev_mean": 86.2
+  },
+  {
+   "batter": "Tovar, Ezequiel",
+   "n": 343,
+   "hit_pct": 0.2974,
+   "pred_pct": 0.3107,
+   "resid": -0.0133,
+   "ev_mean": 85.9
+  },
+  {
+   "batter": "Soto, Juan",
+   "n": 335,
+   "hit_pct": 0.3224,
+   "pred_pct": 0.3358,
+   "resid": -0.0134,
+   "ev_mean": 92.2
+  },
+  {
+   "batter": "Karros, Kyle",
+   "n": 313,
+   "hit_pct": 0.3323,
+   "pred_pct": 0.346,
+   "resid": -0.0137,
+   "ev_mean": 89.5
+  },
+  {
+   "batter": "Pasquantino, Vinnie",
+   "n": 349,
+   "hit_pct": 0.3009,
+   "pred_pct": 0.3151,
+   "resid": -0.0143,
+   "ev_mean": 89.8
+  },
+  {
+   "batter": "Witt Jr., Bobby",
+   "n": 448,
+   "hit_pct": 0.3482,
+   "pred_pct": 0.3634,
+   "resid": -0.0152,
+   "ev_mean": 92.2
+  },
+  {
+   "batter": "Swanson, Dansby",
+   "n": 315,
+   "hit_pct": 0.2857,
+   "pred_pct": 0.301,
+   "resid": -0.0153,
+   "ev_mean": 89.2
+  },
+  {
+   "batter": "Winn, Masyn",
+   "n": 360,
+   "hit_pct": 0.3028,
+   "pred_pct": 0.3185,
+   "resid": -0.0157,
+   "ev_mean": 88.0
+  },
+  {
+   "batter": "Walker, Christian",
+   "n": 426,
+   "hit_pct": 0.3028,
+   "pred_pct": 0.3187,
+   "resid": -0.0159,
+   "ev_mean": 89.0
+  },
+  {
+   "batter": "Frelick, Sal",
+   "n": 304,
+   "hit_pct": 0.2566,
+   "pred_pct": 0.2729,
+   "resid": -0.0163,
+   "ev_mean": 84.8
+  },
+  {
+   "batter": "Keith, Colt",
+   "n": 301,
+   "hit_pct": 0.3289,
+   "pred_pct": 0.3456,
+   "resid": -0.0167,
+   "ev_mean": 88.7
+  },
+  {
+   "batter": "Baty, Brett",
+   "n": 300,
+   "hit_pct": 0.3333,
+   "pred_pct": 0.351,
+   "resid": -0.0176,
+   "ev_mean": 90.2
+  },
+  {
+   "batter": "Tucker, Kyle",
+   "n": 439,
+   "hit_pct": 0.287,
+   "pred_pct": 0.3046,
+   "resid": -0.0176,
+   "ev_mean": 88.4
+  },
+  {
+   "batter": "Lindor, Francisco",
+   "n": 322,
+   "hit_pct": 0.2919,
+   "pred_pct": 0.3104,
+   "resid": -0.0185,
+   "ev_mean": 91.4
+  },
+  {
+   "batter": "Ward, Taylor",
+   "n": 369,
+   "hit_pct": 0.3008,
+   "pred_pct": 0.3193,
+   "resid": -0.0185,
+   "ev_mean": 88.7
+  },
+  {
+   "batter": "Collins, Isaac",
+   "n": 325,
+   "hit_pct": 0.2892,
+   "pred_pct": 0.308,
+   "resid": -0.0188,
+   "ev_mean": 87.6
+  },
+  {
+   "batter": "Crawford, J.P.",
+   "n": 317,
+   "hit_pct": 0.2871,
+   "pred_pct": 0.3058,
+   "resid": -0.0188,
+   "ev_mean": 87.1
+  },
+  {
+   "batter": "Clemens, Kody",
+   "n": 405,
+   "hit_pct": 0.3111,
+   "pred_pct": 0.3303,
+   "resid": -0.0192,
+   "ev_mean": 91.7
+  },
+  {
+   "batter": "Wetherholt, JJ",
+   "n": 432,
+   "hit_pct": 0.2963,
+   "pred_pct": 0.3158,
+   "resid": -0.0196,
+   "ev_mean": 89.6
+  },
+  {
+   "batter": "Dingler, Dillon",
+   "n": 416,
+   "hit_pct": 0.3221,
+   "pred_pct": 0.3428,
+   "resid": -0.0207,
+   "ev_mean": 88.8
+  },
+  {
+   "batter": "Grissom, Vaughn",
+   "n": 342,
+   "hit_pct": 0.2982,
+   "pred_pct": 0.3195,
+   "resid": -0.0213,
+   "ev_mean": 87.3
+  },
+  {
+   "batter": "Bogaerts, Xander",
+   "n": 415,
+   "hit_pct": 0.2892,
+   "pred_pct": 0.3108,
+   "resid": -0.0216,
+   "ev_mean": 89.6
+  },
+  {
+   "batter": "Rodríguez, Julio",
+   "n": 454,
+   "hit_pct": 0.3238,
+   "pred_pct": 0.3461,
+   "resid": -0.0223,
+   "ev_mean": 90.2
+  },
+  {
+   "batter": "Adell, Jo",
+   "n": 447,
+   "hit_pct": 0.3221,
+   "pred_pct": 0.3447,
+   "resid": -0.0226,
+   "ev_mean": 90.4
+  },
+  {
+   "batter": "Alonso, Pete",
+   "n": 437,
+   "hit_pct": 0.3661,
+   "pred_pct": 0.3887,
+   "resid": -0.0226,
+   "ev_mean": 93.9
+  },
+  {
+   "batter": "Wood, James",
+   "n": 337,
+   "hit_pct": 0.4006,
+   "pred_pct": 0.4236,
+   "resid": -0.023,
+   "ev_mean": 95.4
+  },
+  {
+   "batter": "Semien, Marcus",
+   "n": 393,
+   "hit_pct": 0.2697,
+   "pred_pct": 0.2941,
+   "resid": -0.0244,
+   "ev_mean": 86.6
+  },
+  {
+   "batter": "Bichette, Bo",
+   "n": 517,
+   "hit_pct": 0.3211,
+   "pred_pct": 0.35,
+   "resid": -0.0289,
+   "ev_mean": 89.5
+  },
+  {
+   "batter": "Hoerner, Nico",
+   "n": 574,
+   "hit_pct": 0.2822,
+   "pred_pct": 0.3131,
+   "resid": -0.0309,
+   "ev_mean": 85.9
+  },
+  {
+   "batter": "Betts, Mookie",
+   "n": 421,
+   "hit_pct": 0.2922,
+   "pred_pct": 0.3239,
+   "resid": -0.0317,
+   "ev_mean": 90.2
+  },
+  {
+   "batter": "Bohm, Alec",
+   "n": 483,
+   "hit_pct": 0.2919,
+   "pred_pct": 0.3257,
+   "resid": -0.0338,
+   "ev_mean": 90.6
+  },
+  {
+   "batter": "Marte, Ketel",
+   "n": 478,
+   "hit_pct": 0.2929,
+   "pred_pct": 0.3274,
+   "resid": -0.0346,
+   "ev_mean": 90.0
+  },
+  {
+   "batter": "Henderson, Gunnar",
+   "n": 469,
+   "hit_pct": 0.2985,
+   "pred_pct": 0.3338,
+   "resid": -0.0353,
+   "ev_mean": 89.2
+  },
+  {
+   "batter": "Smith, Cam",
+   "n": 365,
+   "hit_pct": 0.2932,
+   "pred_pct": 0.3323,
+   "resid": -0.0392,
+   "ev_mean": 88.7
+  },
+  {
+   "batter": "Bleday, JJ",
+   "n": 346,
+   "hit_pct": 0.289,
+   "pred_pct": 0.3283,
+   "resid": -0.0393,
+   "ev_mean": 88.2
+  },
+  {
+   "batter": "Duran, Jarren",
+   "n": 390,
+   "hit_pct": 0.2897,
+   "pred_pct": 0.3313,
+   "resid": -0.0416,
+   "ev_mean": 88.9
+  },
+  {
+   "batter": "Guerrero Jr., Vladimir",
+   "n": 467,
+   "hit_pct": 0.3019,
+   "pred_pct": 0.3441,
+   "resid": -0.0421,
+   "ev_mean": 90.3
+  },
+  {
+   "batter": "Ramírez, José",
+   "n": 411,
+   "hit_pct": 0.2701,
+   "pred_pct": 0.3139,
+   "resid": -0.0438,
+   "ev_mean": 88.6
+  },
+  {
+   "batter": "Machado, Manny",
+   "n": 453,
+   "hit_pct": 0.2826,
+   "pred_pct": 0.3276,
+   "resid": -0.0451,
+   "ev_mean": 90.0
+  },
+  {
+   "batter": "Perez, Salvador",
+   "n": 468,
+   "hit_pct": 0.2842,
+   "pred_pct": 0.3299,
+   "resid": -0.0457,
+   "ev_mean": 89.2
+  },
+  {
+   "batter": "Realmuto, J.T.",
+   "n": 318,
+   "hit_pct": 0.2673,
+   "pred_pct": 0.3235,
+   "resid": -0.0562,
+   "ev_mean": 89.3
+  },
+  {
+   "batter": "McKinstry, Zach",
+   "n": 303,
+   "hit_pct": 0.2442,
+   "pred_pct": 0.3009,
+   "resid": -0.0567,
+   "ev_mean": 85.6
+  },
+  {
+   "batter": "Grisham, Trent",
+   "n": 332,
+   "hit_pct": 0.2651,
+   "pred_pct": 0.3266,
+   "resid": -0.0615,
+   "ev_mean": 90.6
+  }
+ ]
+}

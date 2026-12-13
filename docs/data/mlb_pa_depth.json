@@ -1,0 +1,662 @@
+{
+ "meta": {
+  "source": "Baseball Savant / Statcast, caché BIP-only 2026",
+  "license": "Statcast vía Baseball Savant; uso analítico con atribución.",
+  "total_rows": 124611,
+  "bip": 123929,
+  "columns": 119,
+  "tempo_like_columns": [],
+  "field_present": {
+   "pitch_number": 124611,
+   "at_bat_number": 124611,
+   "game_date": 124611
+  },
+  "excluded": {
+   "sac_bunt": 682
+  },
+  "limit_label": "Tempo NO disponible: sin timestamp por pitcheo (tfs_deprecated/tfs_zulu_deprecated/sv_id vacíos en 124,611/124,611; solo game_date) y BIP-only sin secuencia completa. Pivote declarado: profundidad del turno (pitch_number del BIP). BIP-condicional: turnos que terminan en K/BB no aparecen. Una temporada 2026.",
+  "method": "Daño al contacto por pitch_number (1-6, 7+), familia x profundidad, mano x profundidad, pitchers 400+ BIP."
+ },
+ "by_depth": [
+  {
+   "group": "Pitcheo 1 del turno",
+   "n": 20548,
+   "pitch_number_mean": 1.0,
+   "ev_mean": 88.0,
+   "barrel_pct": 0.0881,
+   "hr_pct": 0.0502,
+   "hit_pct": 0.3321,
+   "xwoba": 0.372,
+   "velo_mean": 90.1
+  },
+  {
+   "group": "Pitcheo 2 del turno",
+   "n": 27112,
+   "pitch_number_mean": 2.0,
+   "ev_mean": 88.4,
+   "barrel_pct": 0.0792,
+   "hr_pct": 0.0463,
+   "hit_pct": 0.3229,
+   "xwoba": 0.367,
+   "velo_mean": 89.6
+  },
+  {
+   "group": "Pitcheo 3 del turno",
+   "n": 24282,
+   "pitch_number_mean": 3.0,
+   "ev_mean": 88.3,
+   "barrel_pct": 0.0752,
+   "hr_pct": 0.0449,
+   "hit_pct": 0.317,
+   "xwoba": 0.359,
+   "velo_mean": 89.4
+  },
+  {
+   "group": "Pitcheo 4 del turno",
+   "n": 19669,
+   "pitch_number_mean": 4.0,
+   "ev_mean": 88.1,
+   "barrel_pct": 0.0706,
+   "hr_pct": 0.0387,
+   "hit_pct": 0.316,
+   "xwoba": 0.353,
+   "velo_mean": 89.4
+  },
+  {
+   "group": "Pitcheo 5 del turno",
+   "n": 15241,
+   "pitch_number_mean": 5.0,
+   "ev_mean": 88.6,
+   "barrel_pct": 0.0761,
+   "hr_pct": 0.0462,
+   "hit_pct": 0.3228,
+   "xwoba": 0.36,
+   "velo_mean": 89.8
+  },
+  {
+   "group": "Pitcheo 6 del turno",
+   "n": 9925,
+   "pitch_number_mean": 6.0,
+   "ev_mean": 88.8,
+   "barrel_pct": 0.0708,
+   "hr_pct": 0.0431,
+   "hit_pct": 0.3177,
+   "xwoba": 0.357,
+   "velo_mean": 90.4
+  },
+  {
+   "group": "Pitcheo 7+ del turno",
+   "n": 7152,
+   "pitch_number_mean": 7.63,
+   "ev_mean": 88.9,
+   "barrel_pct": 0.074,
+   "hr_pct": 0.0424,
+   "hit_pct": 0.3195,
+   "xwoba": 0.359,
+   "velo_mean": 90.6
+  }
+ ],
+ "by_family_depth": [
+  {
+   "group": "Recta · pitcheo 1º",
+   "family": "Recta",
+   "n": 13633,
+   "pitch_number_mean": 1.0,
+   "ev_mean": 88.7,
+   "barrel_pct": 0.0888,
+   "hr_pct": 0.0491,
+   "hit_pct": 0.3377,
+   "xwoba": 0.376,
+   "velo_mean": 93.5
+  },
+  {
+   "group": "Recta · pitcheo 2º–3º",
+   "family": "Recta",
+   "n": 28529,
+   "pitch_number_mean": 2.45,
+   "ev_mean": 89.6,
+   "barrel_pct": 0.0826,
+   "hr_pct": 0.0455,
+   "hit_pct": 0.3232,
+   "xwoba": 0.37,
+   "velo_mean": 93.6
+  },
+  {
+   "group": "Recta · pitcheo 4º–6º",
+   "family": "Recta",
+   "n": 24583,
+   "pitch_number_mean": 4.82,
+   "ev_mean": 90.0,
+   "barrel_pct": 0.0805,
+   "hr_pct": 0.0446,
+   "hit_pct": 0.3302,
+   "xwoba": 0.371,
+   "velo_mean": 94.0
+  },
+  {
+   "group": "Recta · pitcheo 7+",
+   "family": "Recta",
+   "n": 4415,
+   "pitch_number_mean": 7.62,
+   "ev_mean": 90.1,
+   "barrel_pct": 0.0743,
+   "hr_pct": 0.0392,
+   "hit_pct": 0.3255,
+   "xwoba": 0.368,
+   "velo_mean": 94.1
+  },
+  {
+   "group": "Rompiente · pitcheo 1º",
+   "family": "Rompiente",
+   "n": 4789,
+   "pitch_number_mean": 1.0,
+   "ev_mean": 86.9,
+   "barrel_pct": 0.0944,
+   "hr_pct": 0.0578,
+   "hit_pct": 0.3249,
+   "xwoba": 0.373,
+   "velo_mean": 83.5
+  },
+  {
+   "group": "Rompiente · pitcheo 2º–3º",
+   "family": "Rompiente",
+   "n": 13487,
+   "pitch_number_mean": 2.51,
+   "ev_mean": 87.1,
+   "barrel_pct": 0.0767,
+   "hr_pct": 0.0516,
+   "hit_pct": 0.3242,
+   "xwoba": 0.361,
+   "velo_mean": 83.9
+  },
+  {
+   "group": "Rompiente · pitcheo 4º–6º",
+   "family": "Rompiente",
+   "n": 12886,
+   "pitch_number_mean": 4.75,
+   "ev_mean": 86.9,
+   "barrel_pct": 0.071,
+   "hr_pct": 0.0431,
+   "hit_pct": 0.3122,
+   "xwoba": 0.345,
+   "velo_mean": 84.1
+  },
+  {
+   "group": "Rompiente · pitcheo 7+",
+   "family": "Rompiente",
+   "n": 1749,
+   "pitch_number_mean": 7.65,
+   "ev_mean": 87.0,
+   "barrel_pct": 0.0818,
+   "hr_pct": 0.0555,
+   "hit_pct": 0.3007,
+   "xwoba": 0.349,
+   "velo_mean": 84.3
+  },
+  {
+   "group": "Cambio · pitcheo 1º",
+   "family": "Cambio",
+   "n": 1922,
+   "pitch_number_mean": 1.0,
+   "ev_mean": 85.5,
+   "barrel_pct": 0.0661,
+   "hr_pct": 0.038,
+   "hit_pct": 0.2997,
+   "xwoba": 0.34,
+   "velo_mean": 86.2
+  },
+  {
+   "group": "Cambio · pitcheo 2º–3º",
+   "family": "Cambio",
+   "n": 8978,
+   "pitch_number_mean": 2.48,
+   "ev_mean": 86.1,
+   "barrel_pct": 0.0597,
+   "hr_pct": 0.0358,
+   "hit_pct": 0.3001,
+   "xwoba": 0.341,
+   "velo_mean": 86.1
+  },
+  {
+   "group": "Cambio · pitcheo 4º–6º",
+   "family": "Cambio",
+   "n": 7179,
+   "pitch_number_mean": 4.71,
+   "ev_mean": 85.7,
+   "barrel_pct": 0.0485,
+   "hr_pct": 0.0319,
+   "hit_pct": 0.2893,
+   "xwoba": 0.326,
+   "velo_mean": 86.3
+  },
+  {
+   "group": "Cambio · pitcheo 7+",
+   "family": "Cambio",
+   "n": 966,
+   "pitch_number_mean": 7.63,
+   "ev_mean": 86.7,
+   "barrel_pct": 0.059,
+   "hr_pct": 0.0311,
+   "hit_pct": 0.3292,
+   "xwoba": 0.335,
+   "velo_mean": 86.5
+  }
+ ],
+ "by_stand_depth": [
+  {
+   "group": "Bateador diestro · pitcheo 1º",
+   "n": 10499,
+   "pitch_number_mean": 1.0,
+   "ev_mean": 87.8,
+   "barrel_pct": 0.0847,
+   "hr_pct": 0.0485,
+   "hit_pct": 0.3264,
+   "xwoba": 0.365,
+   "velo_mean": 90.0
+  },
+  {
+   "group": "Bateador diestro · pitcheo 4º+",
+   "n": 26549,
+   "pitch_number_mean": 5.16,
+   "ev_mean": 88.2,
+   "barrel_pct": 0.0709,
+   "hr_pct": 0.0415,
+   "hit_pct": 0.32,
+   "xwoba": 0.351,
+   "velo_mean": 89.8
+  },
+  {
+   "group": "Bateador zurdo · pitcheo 1º",
+   "n": 10049,
+   "pitch_number_mean": 1.0,
+   "ev_mean": 88.2,
+   "barrel_pct": 0.0917,
+   "hr_pct": 0.052,
+   "hit_pct": 0.3379,
+   "xwoba": 0.38,
+   "velo_mean": 90.2
+  },
+  {
+   "group": "Bateador zurdo · pitcheo 4º+",
+   "n": 25438,
+   "pitch_number_mean": 5.19,
+   "ev_mean": 88.7,
+   "barrel_pct": 0.0746,
+   "hr_pct": 0.043,
+   "hit_pct": 0.3176,
+   "xwoba": 0.362,
+   "velo_mean": 90.0
+  }
+ ],
+ "pitchers": [
+  {
+   "name": "George Kirby",
+   "n": 542,
+   "share_first_pct": 0.1808,
+   "xwoba_first": 0.307,
+   "xwoba_deep": 0.388,
+   "xwoba_gap": 0.081,
+   "pn_mean": 3.27
+  },
+  {
+   "name": "Jesús Luzardo",
+   "n": 442,
+   "share_first_pct": 0.1968,
+   "xwoba_first": 0.262,
+   "xwoba_deep": 0.338,
+   "xwoba_gap": 0.076,
+   "pn_mean": 3.25
+  },
+  {
+   "name": "Emerson Hancock",
+   "n": 401,
+   "share_first_pct": 0.202,
+   "xwoba_first": 0.324,
+   "xwoba_deep": 0.392,
+   "xwoba_gap": 0.068,
+   "pn_mean": 3.34
+  },
+  {
+   "name": "Kyle Bradish",
+   "n": 454,
+   "share_first_pct": 0.1872,
+   "xwoba_first": 0.336,
+   "xwoba_deep": 0.395,
+   "xwoba_gap": 0.059,
+   "pn_mean": 3.26
+  },
+  {
+   "name": "Brandon Young",
+   "n": 467,
+   "share_first_pct": 0.1842,
+   "xwoba_first": 0.356,
+   "xwoba_deep": 0.4,
+   "xwoba_gap": 0.044,
+   "pn_mean": 3.24
+  },
+  {
+   "name": "Will Warren",
+   "n": 458,
+   "share_first_pct": 0.1878,
+   "xwoba_first": 0.351,
+   "xwoba_deep": 0.394,
+   "xwoba_gap": 0.043,
+   "pn_mean": 3.34
+  },
+  {
+   "name": "Aaron Nola",
+   "n": 504,
+   "share_first_pct": 0.1647,
+   "xwoba_first": 0.369,
+   "xwoba_deep": 0.408,
+   "xwoba_gap": 0.039,
+   "pn_mean": 3.42
+  },
+  {
+   "name": "Tanner Bibee",
+   "n": 569,
+   "share_first_pct": 0.1775,
+   "xwoba_first": 0.364,
+   "xwoba_deep": 0.389,
+   "xwoba_gap": 0.025,
+   "pn_mean": 3.33
+  },
+  {
+   "name": "Grant Holmes",
+   "n": 461,
+   "share_first_pct": 0.1735,
+   "xwoba_first": 0.365,
+   "xwoba_deep": 0.381,
+   "xwoba_gap": 0.016,
+   "pn_mean": 3.2
+  },
+  {
+   "name": "Tomoyuki Sugano",
+   "n": 519,
+   "share_first_pct": 0.1541,
+   "xwoba_first": 0.401,
+   "xwoba_deep": 0.415,
+   "xwoba_gap": 0.014,
+   "pn_mean": 3.48
+  },
+  {
+   "name": "Merrill Kelly",
+   "n": 513,
+   "share_first_pct": 0.1813,
+   "xwoba_first": 0.419,
+   "xwoba_deep": 0.428,
+   "xwoba_gap": 0.009,
+   "pn_mean": 3.19
+  },
+  {
+   "name": "Logan Webb",
+   "n": 479,
+   "share_first_pct": 0.1962,
+   "xwoba_first": 0.362,
+   "xwoba_deep": 0.363,
+   "xwoba_gap": 0.001,
+   "pn_mean": 3.22
+  },
+  {
+   "name": "Brandon Pfaadt",
+   "n": 429,
+   "share_first_pct": 0.1981,
+   "xwoba_first": 0.327,
+   "xwoba_deep": 0.326,
+   "xwoba_gap": -0.001,
+   "pn_mean": 3.21
+  },
+  {
+   "name": "Sean Burke",
+   "n": 457,
+   "share_first_pct": 0.1969,
+   "xwoba_first": 0.366,
+   "xwoba_deep": 0.363,
+   "xwoba_gap": -0.003,
+   "pn_mean": 3.45
+  },
+  {
+   "name": "Michael Wacha",
+   "n": 591,
+   "share_first_pct": 0.2064,
+   "xwoba_first": 0.345,
+   "xwoba_deep": 0.331,
+   "xwoba_gap": -0.014,
+   "pn_mean": 3.22
+  },
+  {
+   "name": "Taj Bradley",
+   "n": 461,
+   "share_first_pct": 0.1779,
+   "xwoba_first": 0.373,
+   "xwoba_deep": 0.356,
+   "xwoba_gap": -0.017,
+   "pn_mean": 3.35
+  },
+  {
+   "name": "Ryan Feltner",
+   "n": 400,
+   "share_first_pct": 0.2175,
+   "xwoba_first": 0.372,
+   "xwoba_deep": 0.344,
+   "xwoba_gap": -0.028,
+   "pn_mean": 3.24
+  },
+  {
+   "name": "Freddy Peralta",
+   "n": 499,
+   "share_first_pct": 0.1703,
+   "xwoba_first": 0.366,
+   "xwoba_deep": 0.327,
+   "xwoba_gap": -0.039,
+   "pn_mean": 3.61
+  },
+  {
+   "name": "Eduardo Rodriguez",
+   "n": 578,
+   "share_first_pct": 0.1678,
+   "xwoba_first": 0.399,
+   "xwoba_deep": 0.359,
+   "xwoba_gap": -0.04,
+   "pn_mean": 3.38
+  },
+  {
+   "name": "Sandy Alcantara",
+   "n": 671,
+   "share_first_pct": 0.1714,
+   "xwoba_first": 0.375,
+   "xwoba_deep": 0.334,
+   "xwoba_gap": -0.041,
+   "pn_mean": 3.25
+  },
+  {
+   "name": "Logan Gilbert",
+   "n": 484,
+   "share_first_pct": 0.2004,
+   "xwoba_first": 0.394,
+   "xwoba_deep": 0.351,
+   "xwoba_gap": -0.043,
+   "pn_mean": 3.35
+  },
+  {
+   "name": "Parker Messick",
+   "n": 498,
+   "share_first_pct": 0.1667,
+   "xwoba_first": 0.377,
+   "xwoba_deep": 0.326,
+   "xwoba_gap": -0.051,
+   "pn_mean": 3.42
+  },
+  {
+   "name": "Cristopher Sánchez",
+   "n": 570,
+   "share_first_pct": 0.2,
+   "xwoba_first": 0.414,
+   "xwoba_deep": 0.362,
+   "xwoba_gap": -0.052,
+   "pn_mean": 3.18
+  },
+  {
+   "name": "Nathan Eovaldi",
+   "n": 422,
+   "share_first_pct": 0.1919,
+   "xwoba_first": 0.422,
+   "xwoba_deep": 0.369,
+   "xwoba_gap": -0.053,
+   "pn_mean": 3.07
+  },
+  {
+   "name": "Shane Baz",
+   "n": 544,
+   "share_first_pct": 0.1875,
+   "xwoba_first": 0.395,
+   "xwoba_deep": 0.34,
+   "xwoba_gap": -0.055,
+   "pn_mean": 3.28
+  },
+  {
+   "name": "Noah Cameron",
+   "n": 521,
+   "share_first_pct": 0.1631,
+   "xwoba_first": 0.387,
+   "xwoba_deep": 0.331,
+   "xwoba_gap": -0.056,
+   "pn_mean": 3.36
+  },
+  {
+   "name": "Yoshinobu Yamamoto",
+   "n": 477,
+   "share_first_pct": 0.1719,
+   "xwoba_first": 0.392,
+   "xwoba_deep": 0.333,
+   "xwoba_gap": -0.059,
+   "pn_mean": 3.3
+  },
+  {
+   "name": "Bryce Elder",
+   "n": 455,
+   "share_first_pct": 0.2044,
+   "xwoba_first": 0.412,
+   "xwoba_deep": 0.351,
+   "xwoba_gap": -0.061,
+   "pn_mean": 3.04
+  },
+  {
+   "name": "Braxton Ashcraft",
+   "n": 450,
+   "share_first_pct": 0.22,
+   "xwoba_first": 0.4,
+   "xwoba_deep": 0.338,
+   "xwoba_gap": -0.062,
+   "pn_mean": 3.09
+  },
+  {
+   "name": "Sonny Gray",
+   "n": 481,
+   "share_first_pct": 0.183,
+   "xwoba_first": 0.404,
+   "xwoba_deep": 0.341,
+   "xwoba_gap": -0.063,
+   "pn_mean": 3.08
+  },
+  {
+   "name": "Davis Martin",
+   "n": 438,
+   "share_first_pct": 0.1826,
+   "xwoba_first": 0.416,
+   "xwoba_deep": 0.349,
+   "xwoba_gap": -0.067,
+   "pn_mean": 3.4
+  },
+  {
+   "name": "Framber Valdez",
+   "n": 540,
+   "share_first_pct": 0.1981,
+   "xwoba_first": 0.369,
+   "xwoba_deep": 0.301,
+   "xwoba_gap": -0.068,
+   "pn_mean": 3.17
+  },
+  {
+   "name": "Michael King",
+   "n": 512,
+   "share_first_pct": 0.166,
+   "xwoba_first": 0.43,
+   "xwoba_deep": 0.358,
+   "xwoba_gap": -0.072,
+   "pn_mean": 3.34
+  },
+  {
+   "name": "Colin Rea",
+   "n": 429,
+   "share_first_pct": 0.1935,
+   "xwoba_first": 0.401,
+   "xwoba_deep": 0.317,
+   "xwoba_gap": -0.084,
+   "pn_mean": 3.32
+  },
+  {
+   "name": "David Peterson",
+   "n": 455,
+   "share_first_pct": 0.1912,
+   "xwoba_first": 0.465,
+   "xwoba_deep": 0.364,
+   "xwoba_gap": -0.101,
+   "pn_mean": 3.1
+  },
+  {
+   "name": "Seth Lugo",
+   "n": 551,
+   "share_first_pct": 0.1833,
+   "xwoba_first": 0.467,
+   "xwoba_deep": 0.365,
+   "xwoba_gap": -0.102,
+   "pn_mean": 3.35
+  },
+  {
+   "name": "Nick Martinez",
+   "n": 581,
+   "share_first_pct": 0.1824,
+   "xwoba_first": 0.45,
+   "xwoba_deep": 0.341,
+   "xwoba_gap": -0.109,
+   "pn_mean": 3.15
+  },
+  {
+   "name": "Bryan Woo",
+   "n": 488,
+   "share_first_pct": 0.2029,
+   "xwoba_first": 0.441,
+   "xwoba_deep": 0.325,
+   "xwoba_gap": -0.116,
+   "pn_mean": 3.2
+  },
+  {
+   "name": "Erick Fedde",
+   "n": 449,
+   "share_first_pct": 0.1826,
+   "xwoba_first": 0.454,
+   "xwoba_deep": 0.336,
+   "xwoba_gap": -0.118,
+   "pn_mean": 3.5
+  },
+  {
+   "name": "Reid Detmers",
+   "n": 473,
+   "share_first_pct": 0.1776,
+   "xwoba_first": 0.449,
+   "xwoba_deep": 0.32,
+   "xwoba_gap": -0.129,
+   "pn_mean": 3.45
+  },
+  {
+   "name": "Kyle Freeland",
+   "n": 469,
+   "share_first_pct": 0.1898,
+   "xwoba_first": 0.515,
+   "xwoba_deep": 0.366,
+   "xwoba_gap": -0.149,
+   "pn_mean": 3.16
+  }
+ ]
+}
