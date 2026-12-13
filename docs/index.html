@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La final en xG — Argentina vs Francia, Mundial 2022 · Sports Analytics</title>
+<meta name="description" content="Mapa de tiros y goles esperados (xG) de la final del Mundial 2022, Argentina vs Francia, con datos abiertos de StatsBomb.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="mast-row">
+    <p class="mast-name">Sports&nbsp;Analytics</p>
+    <p class="mast-meta">Eduardo Ramos, CFA · Datos reproducibles</p>
+  </div>
+  <div class="rule-double" aria-hidden="true"></div>
+  <p class="dateline">Lusail, Catar — 18 de diciembre de 2022 · Final del Mundial · Análisis Nº 1: fútbol</p>
+</header>
+
+<main>
+  <section class="lede">
+    <h1>La final que el&nbsp;xG vio <em>antes</em> que el marcador</h1>
+    <div class="lede-grid">
+      <p class="standfirst">Argentina creó casi el triple de peligro en juego abierto que Francia
+      (1.98 vs 0.71 xG sin penales) y, aun así, estuvo a un mano a mano de perderlo todo en el
+      minuto 122. Francia no tiró hasta el 67′ y se mantuvo viva con dos penales. Esto es lo que
+      dicen los 30 tiros de la final, uno por uno.</p>
+      <aside class="verdict" aria-label="Veredicto">
+        <h2>El veredicto</h2>
+        <p>Por ocasiones, Argentina mereció ganar en los 120 minutos. Por penales —tres en el
+        partido, ocho en la tanda— Francia casi se lo lleva. El xG no predice tandas: mide lo
+        que pasó antes de llegar a ellas.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="scoreboard" aria-label="Marcador y totales">
+    <div class="team team-arg">
+      <p class="team-name">Argentina</p>
+      <p class="big-num" id="goals-arg">3</p>
+      <dl class="team-stats">
+        <div><dt>xG</dt><dd id="xg-arg">2.76</dd></div>
+        <div><dt>Tiros</dt><dd id="shots-arg">20</dd></div>
+        <div><dt>xG sin penales</dt><dd id="opxg-arg">1.98</dd></div>
+      </dl>
+    </div>
+    <div class="score-mid">
+      <p class="score-note">tras prórroga<br><span class="mono">tanda: 4–2 ARG</span></p>
+    </div>
+    <div class="team team-fra">
+      <p class="team-name">Francia</p>
+      <p class="big-num" id="goals-fra">3</p>
+      <dl class="team-stats">
+        <div><dt>xG</dt><dd id="xg-fra">2.27</dd></div>
+        <div><dt>Tiros</dt><dd id="shots-fra">10</dd></div>
+        <div><dt>xG sin penales</dt><dd id="opxg-fra">0.71</dd></div>
+      </dl>
+    </div>
+  </section>
+  <p class="filter-note" id="filter-note" role="status">Totales del partido completo (periodos 1–4; la tanda va aparte).</p>
+
+  <section class="controls" aria-label="Filtros del mapa">
+    <fieldset>
+      <legend>Equipo</legend>
+      <label><input type="radio" name="team" value="all" checked> Ambos</label>
+      <label><input type="radio" name="team" value="Argentina"> Argentina</label>
+      <label><input type="radio" name="team" value="France"> Francia</label>
+    </fieldset>
+    <label class="check"><input type="checkbox" id="goals-only"> Solo goles</label>
+    <label class="check"><input type="checkbox" id="penalties" checked> Incluir penales</label>
+  </section>
+
+  <section class="map-section">
+    <div class="section-head">
+      <h2>Mapa de tiros</h2>
+      <p>Cada círculo es un tiro; el tamaño es su xG. Argentina ataca hacia la derecha,
+      Francia hacia la izquierda. Borde rojo: gol. Toca o pasa el cursor sobre un tiro.</p>
+    </div>
+    <div class="map-wrap">
+      <svg id="pitch" viewBox="0 0 1200 800" role="img"
+           aria-label="Mapa de tiros de la final: 20 tiros de Argentina y 10 de Francia"></svg>
+      <div class="tooltip" id="tooltip" hidden></div>
+    </div>
+    <ul class="legend">
+      <li><span class="dot dot-arg"></span> Argentina</li>
+      <li><span class="dot dot-fra"></span> Francia</li>
+      <li><span class="dot dot-goal"></span> Gol</li>
+      <li class="legend-note">El penal vale 0.78 xG: por eso los tres círculos más grandes están en el punto penal.</li>
+    </ul>
+  </section>
+
+  <section class="race-section">
+    <div class="section-head">
+      <h2>La carrera del xG</h2>
+      <p>xG acumulado minuto a minuto. La línea de Francia salta en los penales del 79′ y el 117′;
+      entre salto y salto, casi no se mueve. Pasa el cursor para leer el minuto.</p>
+    </div>
+    <div class="map-wrap">
+      <svg id="race" viewBox="0 0 1200 460" role="img"
+           aria-label="Gráfico de xG acumulado por minuto para Argentina y Francia"></svg>
+      <div class="tooltip" id="race-tooltip" hidden></div>
+    </div>
+  </section>
+
+  <section class="table-section">
+    <div class="section-head">
+      <h2>Quién tiró, quién pesó</h2>
+      <p>Mbappé suma más xG que Messi, pero 1.57 de su total son dos penales. Sin penales,
+      el peso ofensivo fue argentino: Lautaro Martínez acumuló 0.58 xG sin marcar.</p>
+    </div>
+    <div class="table-scroll">
+      <table id="shooters">
+        <thead><tr><th scope="col">Jugador</th><th scope="col">Equipo</th>
+        <th scope="col" class="num">Tiros</th><th scope="col" class="num">xG</th>
+        <th scope="col" class="num">Goles</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="reading">
+    <h2>Cómo leer esta final</h2>
+    <div class="reading-cols">
+      <p><strong>80 minutos de un solo equipo.</strong> Francia no registró su primer tiro hasta
+      el 67′. Al descanso, Argentina ya sumaba 1.29 xG contra 0.00. El 2–0 de Di María (35′,
+      0.30 xG) era, en ocasiones, un marcador corto.</p>
+      <p><strong>Dos penales y un latigazo.</strong> El penal de Mbappé (79′, 0.78 xG) y su volea
+      un minuto después (0.10 xG) empataron un partido que Francia no estaba jugando. En la
+      prórroga, Messi (107′, 0.49 xG, la mejor ocasión en juego abierto) puso el 3–2 y otro
+      penal de Mbappé (117′) lo volvió a empatar.</p>
+      <p><strong>El tiro que casi lo cambia todo.</strong> En el 122′, Kolo Muani quedó mano a
+      mano: 0.28 xG, la mejor ocasión francesa en juego abierto. Lo tapó Emiliano Martínez.
+      Minutos después, Argentina ganó la tanda 4–2 — un desenlace que ningún modelo de xG
+      pretende explicar.</p>
+    </div>
+  </section>
+
+
+  <section class="tournament">
+    <div class="section-head">
+      <h2>Y el torneo entero, ¿qué dice?</h2>
+      <p>La final no fue una excepción. En sus 7 partidos, Argentina sumó 13.94 xG a favor y
+      solo 4.24 en contra; Francia, 11.82 y 9.45. Messi lideró el xG total (6.03), pero 3.91
+      fueron cinco penales; Mbappé marcó 8 goles desde 4.23 xG: la definición más caliente
+      del torneo entre los finalistas.</p>
+    </div>
+    <div class="table-scroll">
+      <table id="tournament-table">
+        <thead><tr><th scope="col">Jugador</th><th scope="col">Equipo</th>
+        <th scope="col" class="num">Tiros</th><th scope="col" class="num">xG</th>
+        <th scope="col" class="num">xG sin penales</th><th scope="col" class="num">Goles</th>
+        <th scope="col" class="num">Goles − xG</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="filter-note">Top 10 por xG entre jugadores de Argentina y Francia, 13 partidos
+    (los 7 de cada equipo; la final se comparte). Tandas excluidas.
+    Data: StatsBomb open data.</p>
+  </section>
+
+  <section class="method">
+    <h2>Metodología y límites</h2>
+    <ul>
+      <li><strong>Datos:</strong> StatsBomb open data, final del Mundial 2022
+        (<span class="mono">match_id 3869685</span>, 18 dic 2022, Lusail).
+        Data: StatsBomb open data — <a href="https://github.com/statsbomb/open-data">github.com/statsbomb/open-data</a>,
+        licencia de uso no comercial con atribución.</li>
+      <li><strong>xG:</strong> es el modelo de StatsBomb (<span class="mono">shot_statsbomb_xg</span>),
+        no uno propio. Cada penal vale 0.78 xG, así que los totales con penales inflan a quien
+        recibe penales: por eso mostramos también el xG sin penales.</li>
+      <li><strong>Alcance:</strong> periodos 1–4 (120 minutos y añadidos). La tanda de penales
+        (periodo 5 en los datos) se excluye de los totales y se reporta aparte: Argentina 4–2.</li>
+      <li><strong>Reproducible:</strong> <span class="mono">football/src/wc2022_final_xg.py</span>
+        descarga los eventos, extrae los 30 tiros y genera
+        <span class="mono">docs/data/wc2022_final.json</span>, que es lo que dibuja esta página.
+        Detalle completo en <span class="mono">AUDIT.md</span> del repositorio.</li>
+      <li><strong>Límite honesto:</strong> el xG resume la calidad de las ocasiones, no el mérito
+        total: no ve el dominio territorial sin tiro ni la tanda que decidió el título.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="rule-double" aria-hidden="true"></div>
+  <p class="foot-name">Sports Analytics — Eduardo Ramos, CFA</p>
+  <nav aria-label="Proyectos hermanos">
+    <a href="https://github.com/EERamos/sports-analytics">Repositorio en GitHub</a>
+    <a href="https://eeramos.github.io/finance-analytics/">Finance Analytics</a>
+    <a href="https://eeramos.github.io/sports-finance-analytics/">Sports + Finance</a>
+  </nav>
+  <p class="foot-note">Data: StatsBomb open data (uso no comercial, con atribución).
+  Análisis con fines educativos; no es consejo de apuestas ni de inversión.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

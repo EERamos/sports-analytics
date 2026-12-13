@@ -1,6 +1,6 @@
+.venv/
 __pycache__/
 *.pyc
-.venv/
 .ipynb_checkpoints/
 # data caches (regenerable, often large)
 **/cache/
@@ -8,3 +8,6 @@ __pycache__/
 *.pkl
 .DS_Store
 .env
+football/outputs/*.png
+data_cache/
+.fastf1_cache/
