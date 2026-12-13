@@ -1,6 +1,11 @@
-# NBA — Shot chart / eficiencia por zona (pendiente, bloqueado por red)
+# NBA — 2026-27 (BoxScore Lab) + shot chart pendiente
 
-**Estado: sin resultados publicados.** No hay números NBA en este repo.
+**Estado: publicado.** `docs/nba/index.html` trae net rating, TS%,
+anotadores y tendencia del triple con CSV de BoxScore Lab (CC BY 4.0,
+sin cuenta ni llave, corte 2026-12-13). Builder: `nba/build_nba.py`.
+BALLDONTLIE exige API key incluso gratis ($0, 5 req/min, datos básicos;
+stats desde $9.99/mes): cuenta opcional pendiente de Eduardo, llave a
+Secure Vault. El shot chart vía stats.nba.com sigue bloqueado por red.
 
 ## Qué se intentó (2026-12-13, wave 2)
 - `nba_api` 1.12.0 instalado en un entorno temporal y llamada real a

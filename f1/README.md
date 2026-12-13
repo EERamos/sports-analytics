@@ -1,7 +1,13 @@
-# F1 — Ritmo corregido (corrected race pace)
+# F1 — Temporada 2026 (Jolpica) + ritmo corregido (FastF1)
 
-**Estado: método implementado, sin resultados publicados.** No hay números
-de F1 en este repo todavía, y no los habrá hasta cargar una sesión real.
+**Estado: publicado.** `docs/f1/index.html` trae la temporada 2026 completa
+con Jolpica-F1 (CC BY-NC-SA 4.0, sin credenciales): Antonelli campeón
+442 pts/10 victorias, evolución por ronda, duelos de clasificación,
+pit stops por equipo. Builder: `f1/build_f1.py`. OpenF1 verificado como
+ruta de telemetría histórica (desde 2023, CC BY-NC-SA).
+El ritmo corregido con FastF1 sigue sin números: Eduardo autorizó usar su
+cuenta F1 el 2026-12-13, pero no hay mecanismo aprobado para inyectar la
+credencial de Secure Vault a un proceso sin exponerla.
 
 ## Qué pasó (2026-12-13)
 - Wave 1: FastF1 3.10.0 en `.venv/` (gitignored). Bahrain 2024 y 2023:
