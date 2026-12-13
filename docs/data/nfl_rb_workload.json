@@ -1,0 +1,437 @@
+{
+ "meta": {
+  "source": "nflverse CC-BY 4.0 (play_by_play + players); REG 2021-2026, 2026 en curso",
+  "date_check": {
+   "2021": {
+    "reg_plays": 47651,
+    "missing_game_date": 0,
+    "distinct_dates": 55,
+    "min": "2021-09-09",
+    "max": "2022-01-09"
+   },
+   "2022": {
+    "reg_plays": 47157,
+    "missing_game_date": 0,
+    "distinct_dates": 54,
+    "min": "2022-09-08",
+    "max": "2023-01-08"
+   },
+   "2023": {
+    "reg_plays": 47399,
+    "missing_game_date": 0,
+    "distinct_dates": 56,
+    "min": "2023-09-07",
+    "max": "2024-01-07"
+   },
+   "2024": {
+    "reg_plays": 47274,
+    "missing_game_date": 0,
+    "distinct_dates": 58,
+    "min": "2024-09-05",
+    "max": "2025-01-05"
+   },
+   "2025": {
+    "reg_plays": 46452,
+    "missing_game_date": 0,
+    "distinct_dates": 57,
+    "min": "2025-09-04",
+    "max": "2026-01-04"
+   },
+   "2026": {
+    "reg_plays": 33773,
+    "missing_game_date": 0,
+    "distinct_dates": 43,
+    "min": "2026-09-09",
+    "max": "2026-12-10"
+   }
+  },
+  "rb_games": 8099,
+  "pairs": 5083,
+  "overall": {
+   "n": 5083,
+   "next_epa_per_touch": 0.014,
+   "next_touches": 13.9,
+   "diff_vs_season": 0.014,
+   "rest_days": 8.8,
+   "share_next_15plus": 0.4307
+  },
+  "limit_label": "game_date completo 2021-2026 (descanso observable); EPA/touch proxy, sin lesiones/snap counts; supervivencia: solo quien juega el siguiente; selección RB1."
+ },
+ "by_prev_touches": [
+  {
+   "group": "0–9 touches",
+   "n": 1834,
+   "next_epa_per_touch": 0.024,
+   "next_touches": 9.7,
+   "diff_vs_season": 0.04,
+   "rest_days": 10.2,
+   "share_next_15plus": 0.151
+  },
+  {
+   "group": "10–14",
+   "n": 1138,
+   "next_epa_per_touch": 0.008,
+   "next_touches": 13.9,
+   "diff_vs_season": 0.005,
+   "rest_days": 8.2,
+   "share_next_15plus": 0.4385
+  },
+  {
+   "group": "15–19",
+   "n": 1078,
+   "next_epa_per_touch": 0.008,
+   "next_touches": 16.5,
+   "diff_vs_season": 0.0,
+   "rest_days": 7.9,
+   "share_next_15plus": 0.6039
+  },
+  {
+   "group": "20–24",
+   "n": 678,
+   "next_epa_per_touch": 0.01,
+   "next_touches": 18.0,
+   "diff_vs_season": -0.007,
+   "rest_days": 8.1,
+   "share_next_15plus": 0.6947
+  },
+  {
+   "group": "25+ touches",
+   "n": 355,
+   "next_epa_per_touch": 0.012,
+   "next_touches": 19.9,
+   "diff_vs_season": -0.011,
+   "rest_days": 8.0,
+   "share_next_15plus": 0.8197
+  }
+ ],
+ "by_cum3": [
+  {
+   "group": "Acumulado 3 partidos <30",
+   "n": 2173,
+   "next_epa_per_touch": 0.022,
+   "next_touches": 10.4,
+   "diff_vs_season": 0.036,
+   "rest_days": 9.6,
+   "share_next_15plus": 0.1997
+  },
+  {
+   "group": "30–44",
+   "n": 1127,
+   "next_epa_per_touch": 0.007,
+   "next_touches": 14.0,
+   "diff_vs_season": 0.005,
+   "rest_days": 8.5,
+   "share_next_15plus": 0.425
+  },
+  {
+   "group": "45–59",
+   "n": 1155,
+   "next_epa_per_touch": 0.005,
+   "next_touches": 17.0,
+   "diff_vs_season": -0.006,
+   "rest_days": 8.0,
+   "share_next_15plus": 0.6606
+  },
+  {
+   "group": "60+ en 3 partidos",
+   "n": 628,
+   "next_epa_per_touch": 0.018,
+   "next_touches": 20.1,
+   "diff_vs_season": -0.009,
+   "rest_days": 8.3,
+   "share_next_15plus": 0.8169
+  }
+ ],
+ "rest_x_load": [
+  {
+   "group": "Descanso corto (≤5 d) tras 20+",
+   "n": 80,
+   "next_epa_per_touch": 0.02,
+   "next_touches": 19.7,
+   "diff_vs_season": -0.005,
+   "rest_days": 4.1,
+   "share_next_15plus": 0.8
+  },
+  {
+   "group": "Descanso corto (≤5 d) tras <20",
+   "n": 258,
+   "next_epa_per_touch": 0.006,
+   "next_touches": 12.6,
+   "diff_vs_season": 0.008,
+   "rest_days": 4.1,
+   "share_next_15plus": 0.3488
+  },
+  {
+   "group": "Descanso normal (6–9 d) tras 20+",
+   "n": 766,
+   "next_epa_per_touch": 0.007,
+   "next_touches": 18.5,
+   "diff_vs_season": -0.011,
+   "rest_days": 7.0,
+   "share_next_15plus": 0.7311
+  },
+  {
+   "group": "Descanso largo (10+ d) tras 20+",
+   "n": 187,
+   "next_epa_per_touch": 0.022,
+   "next_touches": 18.7,
+   "diff_vs_season": 0.0,
+   "rest_days": 14.1,
+   "share_next_15plus": 0.738
+  }
+ ],
+ "players": [
+  {
+   "name": "Travis Etienne",
+   "games_after_20plus": 16,
+   "next_epa_per_touch": 0.06,
+   "diff_vs_season": 0.06,
+   "next_touches": 18.6
+  },
+  {
+   "name": "James Conner",
+   "games_after_20plus": 21,
+   "next_epa_per_touch": 0.102,
+   "diff_vs_season": 0.049,
+   "next_touches": 18.3
+  },
+  {
+   "name": "Rico Dowdle",
+   "games_after_20plus": 11,
+   "next_epa_per_touch": 0.034,
+   "diff_vs_season": 0.033,
+   "next_touches": 19.8
+  },
+  {
+   "name": "Ezekiel Elliott",
+   "games_after_20plus": 11,
+   "next_epa_per_touch": 0.012,
+   "diff_vs_season": 0.024,
+   "next_touches": 19.5
+  },
+  {
+   "name": "Josh Jacobs",
+   "games_after_20plus": 40,
+   "next_epa_per_touch": 0.021,
+   "diff_vs_season": 0.019,
+   "next_touches": 21.0
+  },
+  {
+   "name": "Christian McCaffrey",
+   "games_after_20plus": 37,
+   "next_epa_per_touch": 0.155,
+   "diff_vs_season": 0.018,
+   "next_touches": 19.8
+  },
+  {
+   "name": "Javonte Williams",
+   "games_after_20plus": 19,
+   "next_epa_per_touch": 0.021,
+   "diff_vs_season": 0.016,
+   "next_touches": 18.9
+  },
+  {
+   "name": "Derrick Henry",
+   "games_after_20plus": 46,
+   "next_epa_per_touch": 0.054,
+   "diff_vs_season": 0.015,
+   "next_touches": 22.2
+  },
+  {
+   "name": "Tony Pollard",
+   "games_after_20plus": 25,
+   "next_epa_per_touch": -0.001,
+   "diff_vs_season": 0.014,
+   "next_touches": 18.8
+  },
+  {
+   "name": "Alvin Kamara",
+   "games_after_20plus": 30,
+   "next_epa_per_touch": -0.009,
+   "diff_vs_season": 0.01,
+   "next_touches": 19.9
+  },
+  {
+   "name": "Najee Harris",
+   "games_after_20plus": 26,
+   "next_epa_per_touch": -0.019,
+   "diff_vs_season": 0.009,
+   "next_touches": 21.6
+  },
+  {
+   "name": "David Montgomery",
+   "games_after_20plus": 18,
+   "next_epa_per_touch": -0.003,
+   "diff_vs_season": 0.008,
+   "next_touches": 16.8
+  },
+  {
+   "name": "Chuba Hubbard",
+   "games_after_20plus": 20,
+   "next_epa_per_touch": 0.053,
+   "diff_vs_season": 0.003,
+   "next_touches": 19.8
+  },
+  {
+   "name": "Jahmyr Gibbs",
+   "games_after_20plus": 22,
+   "next_epa_per_touch": 0.147,
+   "diff_vs_season": 0.003,
+   "next_touches": 21.5
+  },
+  {
+   "name": "Kyren Williams",
+   "games_after_20plus": 26,
+   "next_epa_per_touch": 0.059,
+   "diff_vs_season": 0.003,
+   "next_touches": 20.8
+  },
+  {
+   "name": "Chase Brown",
+   "games_after_20plus": 16,
+   "next_epa_per_touch": 0.046,
+   "diff_vs_season": 0.003,
+   "next_touches": 19.5
+  },
+  {
+   "name": "Saquon Barkley",
+   "games_after_20plus": 39,
+   "next_epa_per_touch": 0.032,
+   "diff_vs_season": -0.002,
+   "next_touches": 21.7
+  },
+  {
+   "name": "Bijan Robinson",
+   "games_after_20plus": 32,
+   "next_epa_per_touch": 0.051,
+   "diff_vs_season": -0.003,
+   "next_touches": 20.7
+  },
+  {
+   "name": "Nick Chubb",
+   "games_after_20plus": 17,
+   "next_epa_per_touch": 0.068,
+   "diff_vs_season": -0.006,
+   "next_touches": 17.6
+  },
+  {
+   "name": "Kenneth Walker III",
+   "games_after_20plus": 22,
+   "next_epa_per_touch": 0.037,
+   "diff_vs_season": -0.007,
+   "next_touches": 19.2
+  },
+  {
+   "name": "Dalvin Cook",
+   "games_after_20plus": 15,
+   "next_epa_per_touch": -0.065,
+   "diff_vs_season": -0.018,
+   "next_touches": 18.8
+  },
+  {
+   "name": "Bucky Irving",
+   "games_after_20plus": 12,
+   "next_epa_per_touch": 0.009,
+   "diff_vs_season": -0.022,
+   "next_touches": 20.5
+  },
+  {
+   "name": "De'Von Achane",
+   "games_after_20plus": 14,
+   "next_epa_per_touch": 0.103,
+   "diff_vs_season": -0.023,
+   "next_touches": 16.7
+  },
+  {
+   "name": "James Cook",
+   "games_after_20plus": 26,
+   "next_epa_per_touch": 0.061,
+   "diff_vs_season": -0.025,
+   "next_touches": 19.6
+  },
+  {
+   "name": "Austin Ekeler",
+   "games_after_20plus": 14,
+   "next_epa_per_touch": 0.031,
+   "diff_vs_season": -0.026,
+   "next_touches": 16.1
+  },
+  {
+   "name": "Joe Mixon",
+   "games_after_20plus": 27,
+   "next_epa_per_touch": -0.019,
+   "diff_vs_season": -0.04,
+   "next_touches": 18.4
+  },
+  {
+   "name": "Jonathan Taylor",
+   "games_after_20plus": 46,
+   "next_epa_per_touch": -0.006,
+   "diff_vs_season": -0.048,
+   "next_touches": 22.3
+  },
+  {
+   "name": "D'Andre Swift",
+   "games_after_20plus": 21,
+   "next_epa_per_touch": -0.053,
+   "diff_vs_season": -0.049,
+   "next_touches": 17.3
+  },
+  {
+   "name": "Breece Hall",
+   "games_after_20plus": 19,
+   "next_epa_per_touch": -0.034,
+   "diff_vs_season": -0.052,
+   "next_touches": 18.3
+  },
+  {
+   "name": "Rhamondre Stevenson",
+   "games_after_20plus": 21,
+   "next_epa_per_touch": -0.113,
+   "diff_vs_season": -0.062,
+   "next_touches": 15.5
+  },
+  {
+   "name": "Leonard Fournette",
+   "games_after_20plus": 10,
+   "next_epa_per_touch": -0.041,
+   "diff_vs_season": -0.072,
+   "next_touches": 18.6
+  },
+  {
+   "name": "D'Onta Foreman",
+   "games_after_20plus": 10,
+   "next_epa_per_touch": -0.115,
+   "diff_vs_season": -0.073,
+   "next_touches": 14
+  },
+  {
+   "name": "Brian Robinson",
+   "games_after_20plus": 10,
+   "next_epa_per_touch": -0.067,
+   "diff_vs_season": -0.073,
+   "next_touches": 15
+  },
+  {
+   "name": "Ashton Jeanty",
+   "games_after_20plus": 11,
+   "next_epa_per_touch": -0.135,
+   "diff_vs_season": -0.081,
+   "next_touches": 16.7
+  },
+  {
+   "name": "Rachaad White",
+   "games_after_20plus": 11,
+   "next_epa_per_touch": -0.102,
+   "diff_vs_season": -0.086,
+   "next_touches": 18.9
+  },
+  {
+   "name": "Aaron Jones",
+   "games_after_20plus": 21,
+   "next_epa_per_touch": -0.048,
+   "diff_vs_season": -0.1,
+   "next_touches": 18.1
+  }
+ ]
+}

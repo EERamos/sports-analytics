@@ -1,0 +1,341 @@
+{
+ "meta": {
+  "source": "nflverse play_by_play (CC-BY 4.0), REG 2021-2026",
+  "license": "CC-BY 4.0 (nflverse).",
+  "pbp_columns": 372,
+  "pairs": 4352,
+  "returner_games": 5442,
+  "counts": {
+   "punt_returns": 8404,
+   "ko_returns": 7399,
+   "punt_fair_catch": 3297,
+   "laterales": 14,
+   "ko_fair_catch": 99
+  },
+  "limit_label": "Carga del retornador: retornos punt+kickoff con id por partido -> siguiente partido del jugador misma temporada en que vuelve a retornar. Distinto de 190 (kicker/punter) y 50 (despejes). Fair catch/touchback sin id no cuentan (subconteo); sin lesiones/snaps; selección; 2026 en curso.",
+  "method": "Bandas de retornos/yardas previas y acumulado 3; siguiente yardas/retorno, retornos, TD y retorno largo 30+; tipo previo y descanso x carga."
+ },
+ "by_prev_returns": [
+  {
+   "group": "1 retorno previo",
+   "n": 1060,
+   "next_yards_per_return": 16.96,
+   "next_returns": 2.46,
+   "next_td_pct": 0.0019,
+   "next_long_pct": 0.1315,
+   "rest_days": 14.3
+  },
+  {
+   "group": "2 retornos",
+   "n": 973,
+   "next_yards_per_return": 15.97,
+   "next_returns": 2.7,
+   "next_td_pct": 0.006,
+   "next_long_pct": 0.132,
+   "rest_days": 10.6
+  },
+  {
+   "group": "3 retornos",
+   "n": 821,
+   "next_yards_per_return": 13.8,
+   "next_returns": 2.94,
+   "next_td_pct": 0.0049,
+   "next_long_pct": 0.0898,
+   "rest_days": 10.3
+  },
+  {
+   "group": "4+ retornos",
+   "n": 1498,
+   "next_yards_per_return": 13.52,
+   "next_returns": 3.75,
+   "next_td_pct": 0.0052,
+   "next_long_pct": 0.0968,
+   "rest_days": 9.3
+  }
+ ],
+ "by_prev_yards": [
+  {
+   "group": "<20 yd previas",
+   "n": 1381,
+   "next_yards_per_return": 8.85,
+   "next_returns": 2.9,
+   "next_td_pct": 0.0036,
+   "next_long_pct": 0.048,
+   "rest_days": 11.2
+  },
+  {
+   "group": "20–49 yd",
+   "n": 1426,
+   "next_yards_per_return": 16.92,
+   "next_returns": 2.87,
+   "next_td_pct": 0.0046,
+   "next_long_pct": 0.1332,
+   "rest_days": 11.7
+  },
+  {
+   "group": "50–99 yd",
+   "n": 1098,
+   "next_yards_per_return": 18.45,
+   "next_returns": 3.18,
+   "next_td_pct": 0.0055,
+   "next_long_pct": 0.1445,
+   "rest_days": 10.4
+  },
+  {
+   "group": "100+ yd previas",
+   "n": 447,
+   "next_yards_per_return": 18.98,
+   "next_returns": 3.72,
+   "next_td_pct": 0.0048,
+   "next_long_pct": 0.1604,
+   "rest_days": 9.6
+  }
+ ],
+ "by_cum3": [
+  {
+   "group": "Acum. 3 partidos <5",
+   "n": 1146,
+   "next_yards_per_return": 17.58,
+   "next_returns": 2.37,
+   "next_td_pct": 0.0033,
+   "next_long_pct": 0.1359,
+   "rest_days": 14.9
+  },
+  {
+   "group": "5–7",
+   "n": 1125,
+   "next_yards_per_return": 16.05,
+   "next_returns": 2.65,
+   "next_td_pct": 0.0051,
+   "next_long_pct": 0.1234,
+   "rest_days": 10.4
+  },
+  {
+   "group": "8+ en 3 partidos",
+   "n": 2081,
+   "next_yards_per_return": 12.92,
+   "next_returns": 3.63,
+   "next_td_pct": 0.0049,
+   "next_long_pct": 0.0923,
+   "rest_days": 9.2
+  }
+ ],
+ "by_type": [
+  {
+   "group": "Solo punt previo",
+   "n": 1630,
+   "next_yards_per_return": 7.64,
+   "next_returns": 3.05,
+   "next_td_pct": 0.0058,
+   "next_long_pct": 0.0393,
+   "rest_days": 9.9
+  },
+  {
+   "group": "Solo kickoff previo",
+   "n": 1629,
+   "next_yards_per_return": 23.46,
+   "next_returns": 2.27,
+   "next_td_pct": 0.0036,
+   "next_long_pct": 0.1999,
+   "rest_days": 13.8
+  },
+  {
+   "group": "Ambos tipos previos",
+   "n": 1093,
+   "next_yards_per_return": 13.2,
+   "next_returns": 4.2,
+   "next_td_pct": 0.004,
+   "next_long_pct": 0.0886,
+   "rest_days": 8.5
+  }
+ ],
+ "by_type_load": [
+  {
+   "group": "Solo punt · 1–2 previos",
+   "n": 807,
+   "next_yards_per_return": 7.46,
+   "next_returns": 2.98,
+   "next_td_pct": 0.0043,
+   "next_long_pct": 0.0372,
+   "rest_days": 10.4
+  },
+  {
+   "group": "Solo punt · 3+ previos",
+   "n": 823,
+   "next_yards_per_return": 7.81,
+   "next_returns": 3.12,
+   "next_td_pct": 0.0072,
+   "next_long_pct": 0.0414,
+   "rest_days": 9.5
+  },
+  {
+   "group": "Solo kickoff · 1–2 previos",
+   "n": 1128,
+   "next_yards_per_return": 23.31,
+   "next_returns": 2.18,
+   "next_td_pct": 0.0035,
+   "next_long_pct": 0.2046,
+   "rest_days": 14.4
+  },
+  {
+   "group": "Solo kickoff · 3+ previos",
+   "n": 501,
+   "next_yards_per_return": 23.79,
+   "next_returns": 2.48,
+   "next_td_pct": 0.004,
+   "next_long_pct": 0.1893,
+   "rest_days": 12.4
+  }
+ ],
+ "rest_x_load": [
+  {
+   "group": "Descanso corto (≤5 d) tras 3+",
+   "n": 165,
+   "next_yards_per_return": 13.23,
+   "next_returns": 3.65,
+   "next_td_pct": 0.0086,
+   "next_long_pct": 0.1059,
+   "rest_days": 4.1
+  },
+  {
+   "group": "Descanso normal (6–9 d) tras 3+",
+   "n": 1570,
+   "next_yards_per_return": 13.29,
+   "next_returns": 3.54,
+   "next_td_pct": 0.0049,
+   "next_long_pct": 0.0957,
+   "rest_days": 7.0
+  },
+  {
+   "group": "Descanso largo (10+ d) tras 3+",
+   "n": 584,
+   "next_yards_per_return": 14.59,
+   "next_returns": 3.19,
+   "next_td_pct": 0.0046,
+   "next_long_pct": 0.0873,
+   "rest_days": 18.4
+  }
+ ],
+ "leaders": [
+  {
+   "name": "D.Meyers",
+   "games": 11,
+   "returns": 71,
+   "per_game": 6.45,
+   "yards_per_return": 17.8,
+   "td": 0
+  },
+  {
+   "name": "C.Dike",
+   "games": 28,
+   "returns": 178,
+   "per_game": 6.36,
+   "yards_per_return": 18.97,
+   "td": 2
+  },
+  {
+   "name": "M.Price",
+   "games": 27,
+   "returns": 166,
+   "per_game": 6.15,
+   "yards_per_return": 18.57,
+   "td": 2
+  },
+  {
+   "name": "K.Wetjen",
+   "games": 9,
+   "returns": 55,
+   "per_game": 6.11,
+   "yards_per_return": 16.13,
+   "td": 0
+  },
+  {
+   "name": "B.Brown",
+   "games": 11,
+   "returns": 61,
+   "per_game": 5.55,
+   "yards_per_return": 16.74,
+   "td": 0
+  },
+  {
+   "name": "D.Milne",
+   "games": 15,
+   "returns": 77,
+   "per_game": 5.13,
+   "yards_per_return": 7.94,
+   "td": 0
+  },
+  {
+   "name": "K.Williams",
+   "games": 13,
+   "returns": 65,
+   "per_game": 5.0,
+   "yards_per_return": 16.71,
+   "td": 0
+  },
+  {
+   "name": "J.Noel",
+   "games": 23,
+   "returns": 111,
+   "per_game": 4.83,
+   "yards_per_return": 14.31,
+   "td": 0
+  },
+  {
+   "name": "N.Remigio",
+   "games": 30,
+   "returns": 144,
+   "per_game": 4.8,
+   "yards_per_return": 14.22,
+   "td": 0
+  },
+  {
+   "name": "X.Gipson",
+   "games": 42,
+   "returns": 199,
+   "per_game": 4.74,
+   "yards_per_return": 12.14,
+   "td": 2
+  },
+  {
+   "name": "P.Cooper",
+   "games": 13,
+   "returns": 60,
+   "per_game": 4.62,
+   "yards_per_return": 11.7,
+   "td": 0
+  },
+  {
+   "name": "R.Shaheed",
+   "games": 60,
+   "returns": 275,
+   "per_game": 4.58,
+   "yards_per_return": 11.65,
+   "td": 5
+  },
+  {
+   "name": "J.Darden",
+   "games": 35,
+   "returns": 159,
+   "per_game": 4.54,
+   "yards_per_return": 10.06,
+   "td": 0
+  },
+  {
+   "name": "J.Agnew",
+   "games": 46,
+   "returns": 203,
+   "per_game": 4.41,
+   "yards_per_return": 13.5,
+   "td": 1
+  },
+  {
+   "name": "K.Turpin",
+   "games": 73,
+   "returns": 321,
+   "per_game": 4.4,
+   "yards_per_return": 15.82,
+   "td": 2
+  }
+ ]
+}

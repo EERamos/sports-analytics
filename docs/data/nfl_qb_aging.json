@@ -1,0 +1,3643 @@
+{
+ "meta": {
+  "source": "nflverse open data (pbp 2021-2026 + players); EPA de nflfastR",
+  "seasons": [
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "games_reg": 1553,
+  "first_game_date": "2021-09-09",
+  "last_game_date": "2026-12-10",
+  "dropbacks": 116291,
+  "dropbacks_without_birthdate": 0,
+  "method": "Dropback = qb_dropback con pasador + scrambles; REG; edad exacta al partido; temporada cualificada >=200 dropbacks.",
+  "survivorship": "La curva por edad es transversal: a edades altas solo quedan QBs élite. El cambio intra-QB corrige en parte.",
+  "note_2026": "2026 en curso en los datos (último partido en last_game_date)."
+ },
+ "age_curve": [
+  {
+   "age": 21,
+   "dropbacks": 507,
+   "epa_per_dropback": 0.053,
+   "success_rate": 0.458,
+   "sack_rate": 0.055,
+   "scramble_rate": 0.063,
+   "td_rate": 0.037,
+   "int_rate": 0.02,
+   "cpoe": -4.41
+  },
+  {
+   "age": 22,
+   "dropbacks": 4968,
+   "epa_per_dropback": -0.06,
+   "success_rate": 0.424,
+   "sack_rate": 0.083,
+   "scramble_rate": 0.063,
+   "td_rate": 0.028,
+   "int_rate": 0.022,
+   "cpoe": -2.72
+  },
+  {
+   "age": 23,
+   "dropbacks": 10521,
+   "epa_per_dropback": 0.016,
+   "success_rate": 0.45,
+   "sack_rate": 0.07,
+   "scramble_rate": 0.066,
+   "td_rate": 0.035,
+   "int_rate": 0.02,
+   "cpoe": -0.08
+  },
+  {
+   "age": 24,
+   "dropbacks": 13861,
+   "epa_per_dropback": -0.013,
+   "success_rate": 0.438,
+   "sack_rate": 0.067,
+   "scramble_rate": 0.06,
+   "td_rate": 0.034,
+   "int_rate": 0.021,
+   "cpoe": -0.58
+  },
+  {
+   "age": 25,
+   "dropbacks": 11357,
+   "epa_per_dropback": 0.042,
+   "success_rate": 0.457,
+   "sack_rate": 0.062,
+   "scramble_rate": 0.054,
+   "td_rate": 0.04,
+   "int_rate": 0.019,
+   "cpoe": 0.51
+  },
+  {
+   "age": 26,
+   "dropbacks": 10331,
+   "epa_per_dropback": 0.062,
+   "success_rate": 0.473,
+   "sack_rate": 0.064,
+   "scramble_rate": 0.057,
+   "td_rate": 0.04,
+   "int_rate": 0.018,
+   "cpoe": 1.0
+  },
+  {
+   "age": 27,
+   "dropbacks": 11010,
+   "epa_per_dropback": 0.052,
+   "success_rate": 0.462,
+   "sack_rate": 0.062,
+   "scramble_rate": 0.052,
+   "td_rate": 0.042,
+   "int_rate": 0.02,
+   "cpoe": 0.46
+  },
+  {
+   "age": 28,
+   "dropbacks": 10281,
+   "epa_per_dropback": 0.04,
+   "success_rate": 0.463,
+   "sack_rate": 0.064,
+   "scramble_rate": 0.052,
+   "td_rate": 0.04,
+   "int_rate": 0.021,
+   "cpoe": 0.67
+  },
+  {
+   "age": 29,
+   "dropbacks": 7569,
+   "epa_per_dropback": 0.034,
+   "success_rate": 0.468,
+   "sack_rate": 0.063,
+   "scramble_rate": 0.047,
+   "td_rate": 0.042,
+   "int_rate": 0.023,
+   "cpoe": 0.71
+  },
+  {
+   "age": 30,
+   "dropbacks": 5207,
+   "epa_per_dropback": 0.098,
+   "success_rate": 0.485,
+   "sack_rate": 0.06,
+   "scramble_rate": 0.042,
+   "td_rate": 0.045,
+   "int_rate": 0.021,
+   "cpoe": 1.44
+  },
+  {
+   "age": 31,
+   "dropbacks": 4255,
+   "epa_per_dropback": 0.043,
+   "success_rate": 0.457,
+   "sack_rate": 0.062,
+   "scramble_rate": 0.037,
+   "td_rate": 0.039,
+   "int_rate": 0.019,
+   "cpoe": -0.62
+  },
+  {
+   "age": 32,
+   "dropbacks": 4029,
+   "epa_per_dropback": 0.003,
+   "success_rate": 0.457,
+   "sack_rate": 0.067,
+   "scramble_rate": 0.042,
+   "td_rate": 0.04,
+   "int_rate": 0.02,
+   "cpoe": 0.65
+  },
+  {
+   "age": 33,
+   "dropbacks": 4942,
+   "epa_per_dropback": 0.053,
+   "success_rate": 0.463,
+   "sack_rate": 0.06,
+   "scramble_rate": 0.034,
+   "td_rate": 0.043,
+   "int_rate": 0.02,
+   "cpoe": 0.46
+  },
+  {
+   "age": 34,
+   "dropbacks": 3192,
+   "epa_per_dropback": 0.0,
+   "success_rate": 0.458,
+   "sack_rate": 0.077,
+   "scramble_rate": 0.041,
+   "td_rate": 0.038,
+   "int_rate": 0.023,
+   "cpoe": 1.54
+  },
+  {
+   "age": 35,
+   "dropbacks": 2586,
+   "epa_per_dropback": 0.027,
+   "success_rate": 0.456,
+   "sack_rate": 0.076,
+   "scramble_rate": 0.029,
+   "td_rate": 0.04,
+   "int_rate": 0.019,
+   "cpoe": 1.25
+  },
+  {
+   "age": 36,
+   "dropbacks": 2847,
+   "epa_per_dropback": -0.007,
+   "success_rate": 0.461,
+   "sack_rate": 0.064,
+   "scramble_rate": 0.033,
+   "td_rate": 0.035,
+   "int_rate": 0.021,
+   "cpoe": 0.73
+  },
+  {
+   "age": 37,
+   "dropbacks": 2076,
+   "epa_per_dropback": 0.06,
+   "success_rate": 0.473,
+   "sack_rate": 0.054,
+   "scramble_rate": 0.016,
+   "td_rate": 0.048,
+   "int_rate": 0.016,
+   "cpoe": 0.46
+  },
+  {
+   "age": 38,
+   "dropbacks": 1885,
+   "epa_per_dropback": 0.045,
+   "success_rate": 0.475,
+   "sack_rate": 0.045,
+   "scramble_rate": 0.016,
+   "td_rate": 0.05,
+   "int_rate": 0.024,
+   "cpoe": 0.47
+  },
+  {
+   "age": 39,
+   "dropbacks": 1190,
+   "epa_per_dropback": -0.033,
+   "success_rate": 0.427,
+   "sack_rate": 0.056,
+   "scramble_rate": 0.018,
+   "td_rate": 0.034,
+   "int_rate": 0.02,
+   "cpoe": -1.05
+  },
+  {
+   "age": 40,
+   "dropbacks": 948,
+   "epa_per_dropback": -0.063,
+   "success_rate": 0.415,
+   "sack_rate": 0.052,
+   "scramble_rate": 0.016,
+   "td_rate": 0.038,
+   "int_rate": 0.022,
+   "cpoe": -3.34
+  },
+  {
+   "age": 41,
+   "dropbacks": 523,
+   "epa_per_dropback": 0.021,
+   "success_rate": 0.446,
+   "sack_rate": 0.061,
+   "scramble_rate": 0.025,
+   "td_rate": 0.054,
+   "int_rate": 0.019,
+   "cpoe": -0.87
+  },
+  {
+   "age": 42,
+   "dropbacks": 597,
+   "epa_per_dropback": -0.003,
+   "success_rate": 0.42,
+   "sack_rate": 0.067,
+   "scramble_rate": 0.02,
+   "td_rate": 0.035,
+   "int_rate": 0.01,
+   "cpoe": -0.87
+  },
+  {
+   "age": 44,
+   "dropbacks": 847,
+   "epa_per_dropback": 0.133,
+   "success_rate": 0.504,
+   "sack_rate": 0.032,
+   "scramble_rate": 0.012,
+   "td_rate": 0.055,
+   "int_rate": 0.018,
+   "cpoe": 1.08
+  },
+  {
+   "age": 45,
+   "dropbacks": 762,
+   "epa_per_dropback": 0.038,
+   "success_rate": 0.482,
+   "sack_rate": 0.029,
+   "scramble_rate": 0.005,
+   "td_rate": 0.033,
+   "int_rate": 0.012,
+   "cpoe": 0.51
+  }
+ ],
+ "within_qb_delta": [
+  {
+   "age": 23,
+   "pairs": 7,
+   "mean_delta_epa": 0.119,
+   "median_delta_epa": 0.185
+  },
+  {
+   "age": 24,
+   "pairs": 16,
+   "mean_delta_epa": -0.019,
+   "median_delta_epa": -0.006
+  },
+  {
+   "age": 25,
+   "pairs": 17,
+   "mean_delta_epa": -0.006,
+   "median_delta_epa": -0.003
+  },
+  {
+   "age": 26,
+   "pairs": 15,
+   "mean_delta_epa": 0.011,
+   "median_delta_epa": 0.042
+  },
+  {
+   "age": 27,
+   "pairs": 14,
+   "mean_delta_epa": 0.036,
+   "median_delta_epa": 0.072
+  },
+  {
+   "age": 28,
+   "pairs": 11,
+   "mean_delta_epa": -0.013,
+   "median_delta_epa": -0.014
+  },
+  {
+   "age": 29,
+   "pairs": 13,
+   "mean_delta_epa": -0.039,
+   "median_delta_epa": -0.047
+  },
+  {
+   "age": 30,
+   "pairs": 5,
+   "mean_delta_epa": 0.028,
+   "median_delta_epa": 0.006
+  },
+  {
+   "age": 31,
+   "pairs": 6,
+   "mean_delta_epa": -0.065,
+   "median_delta_epa": -0.047
+  },
+  {
+   "age": 32,
+   "pairs": 3,
+   "mean_delta_epa": 0.074,
+   "median_delta_epa": 0.023
+  },
+  {
+   "age": 33,
+   "pairs": 5,
+   "mean_delta_epa": -0.004,
+   "median_delta_epa": 0.027
+  },
+  {
+   "age": 34,
+   "pairs": 5,
+   "mean_delta_epa": -0.056,
+   "median_delta_epa": -0.023
+  },
+  {
+   "age": 35,
+   "pairs": 5,
+   "mean_delta_epa": 0.003,
+   "median_delta_epa": 0.02
+  },
+  {
+   "age": 36,
+   "pairs": 4,
+   "mean_delta_epa": 0.032,
+   "median_delta_epa": 0.003
+  },
+  {
+   "age": 37,
+   "pairs": 3,
+   "mean_delta_epa": 0.013,
+   "median_delta_epa": -0.05
+  },
+  {
+   "age": 38,
+   "pairs": 4,
+   "mean_delta_epa": -0.042,
+   "median_delta_epa": -0.025
+  }
+ ],
+ "best_season_age": {
+  "qbs_3plus_seasons": 35,
+  "median_best_age": 27.8,
+  "rows": [
+   {
+    "name": "Brock Purdy",
+    "best_age": 26.8,
+    "best_season": 2026,
+    "best_epa": 0.346,
+    "seasons_qualified": 4
+   },
+   {
+    "name": "Lamar Jackson",
+    "best_age": 27.8,
+    "best_season": 2024,
+    "best_epa": 0.302,
+    "seasons_qualified": 5
+   },
+   {
+    "name": "Drake Maye",
+    "best_age": 23.2,
+    "best_season": 2025,
+    "best_epa": 0.256,
+    "seasons_qualified": 3
+   },
+   {
+    "name": "Josh Allen",
+    "best_age": 28.5,
+    "best_season": 2024,
+    "best_epa": 0.253,
+    "seasons_qualified": 6
+   },
+   {
+    "name": "Patrick Mahomes",
+    "best_age": 27.1,
+    "best_season": 2022,
+    "best_epa": 0.244,
+    "seasons_qualified": 6
+   },
+   {
+    "name": "Jared Goff",
+    "best_age": 30.1,
+    "best_season": 2024,
+    "best_epa": 0.234,
+    "seasons_qualified": 6
+   },
+   {
+    "name": "Jordan Love",
+    "best_age": 27.0,
+    "best_season": 2025,
+    "best_epa": 0.211,
+    "seasons_qualified": 4
+   },
+   {
+    "name": "Aaron Rodgers",
+    "best_age": 37.9,
+    "best_season": 2021,
+    "best_epa": 0.208,
+    "seasons_qualified": 5
+   },
+   {
+    "name": "Joe Burrow",
+    "best_age": 29.9,
+    "best_season": 2026,
+    "best_epa": 0.203,
+    "seasons_qualified": 6
+   },
+   {
+    "name": "Matthew Stafford",
+    "best_age": 37.8,
+    "best_season": 2025,
+    "best_epa": 0.201,
+    "seasons_qualified": 6
+   },
+   {
+    "name": "Tua Tagovailoa",
+    "best_age": 24.7,
+    "best_season": 2022,
+    "best_epa": 0.189,
+    "seasons_qualified": 5
+   },
+   {
+    "name": "Dak Prescott",
+    "best_age": 30.3,
+    "best_season": 2023,
+    "best_epa": 0.172,
+    "seasons_qualified": 6
+   },
+   {
+    "name": "Baker Mayfield",
+    "best_age": 29.6,
+    "best_season": 2024,
+    "best_epa": 0.157,
+    "seasons_qualified": 6
+   },
+   {
+    "name": "Justin Herbert",
+    "best_age": 23.7,
+    "best_season": 2021,
+    "best_epa": 0.157,
+    "seasons_qualified": 6
+   },
+   {
+    "name": "Jayden Daniels",
+    "best_age": 23.9,
+    "best_season": 2024,
+    "best_epa": 0.153,
+    "seasons_qualified": 3
+   },
+   {
+    "name": "Trevor Lawrence",
+    "best_age": 27.1,
+    "best_season": 2026,
+    "best_epa": 0.151,
+    "seasons_qualified": 6
+   },
+   {
+    "name": "Jalen Hurts",
+    "best_age": 26.2,
+    "best_season": 2024,
+    "best_epa": 0.146,
+    "seasons_qualified": 5
+   },
+   {
+    "name": "C.J. Stroud",
+    "best_age": 25.1,
+    "best_season": 2026,
+    "best_epa": 0.141,
+    "seasons_qualified": 4
+   },
+   {
+    "name": "Caleb Williams",
+    "best_age": 24.9,
+    "best_season": 2026,
+    "best_epa": 0.126,
+    "seasons_qualified": 3
+   },
+   {
+    "name": "Daniel Jones",
+    "best_age": 28.4,
+    "best_season": 2025,
+    "best_epa": 0.125,
+    "seasons_qualified": 6
+   },
+   {
+    "name": "Mac Jones",
+    "best_age": 27.1,
+    "best_season": 2025,
+    "best_epa": 0.123,
+    "seasons_qualified": 5
+   },
+   {
+    "name": "Kyler Murray",
+    "best_age": 24.3,
+    "best_season": 2021,
+    "best_epa": 0.122,
+    "seasons_qualified": 4
+   },
+   {
+    "name": "Derek Carr",
+    "best_age": 33.6,
+    "best_season": 2024,
+    "best_epa": 0.11,
+    "seasons_qualified": 4
+   },
+   {
+    "name": "Kirk Cousins",
+    "best_age": 33.2,
+    "best_season": 2021,
+    "best_epa": 0.107,
+    "seasons_qualified": 6
+   },
+   {
+    "name": "Sam Darnold",
+    "best_age": 28.4,
+    "best_season": 2025,
+    "best_epa": 0.103,
+    "seasons_qualified": 4
+   },
+   {
+    "name": "Bo Nix",
+    "best_age": 25.7,
+    "best_season": 2025,
+    "best_epa": 0.099,
+    "seasons_qualified": 3
+   },
+   {
+    "name": "Geno Smith",
+    "best_age": 36.0,
+    "best_season": 2026,
+    "best_epa": 0.07,
+    "seasons_qualified": 5
+   },
+   {
+    "name": "Ryan Tannehill",
+    "best_age": 34.3,
+    "best_season": 2022,
+    "best_epa": 0.057,
+    "seasons_qualified": 3
+   },
+   {
+    "name": "Jacoby Brissett",
+    "best_age": 29.9,
+    "best_season": 2022,
+    "best_epa": 0.057,
+    "seasons_qualified": 4
+   },
+   {
+    "name": "Bryce Young",
+    "best_age": 25.2,
+    "best_season": 2026,
+    "best_epa": 0.055,
+    "seasons_qualified": 4
+   },
+   {
+    "name": "Russell Wilson",
+    "best_age": 33.0,
+    "best_season": 2021,
+    "best_epa": 0.045,
+    "seasons_qualified": 4
+   },
+   {
+    "name": "Joe Flacco",
+    "best_age": 39.8,
+    "best_season": 2024,
+    "best_epa": 0.018,
+    "seasons_qualified": 4
+   },
+   {
+    "name": "Deshaun Watson",
+    "best_age": 31.1,
+    "best_season": 2026,
+    "best_epa": 0.011,
+    "seasons_qualified": 4
+   },
+   {
+    "name": "Justin Fields",
+    "best_age": 26.6,
+    "best_season": 2025,
+    "best_epa": -0.025,
+    "seasons_qualified": 4
+   },
+   {
+    "name": "Zach Wilson",
+    "best_age": 23.3,
+    "best_season": 2022,
+    "best_epa": -0.091,
+    "seasons_qualified": 3
+   }
+  ]
+ },
+ "trajectories": [
+  {
+   "name": "Brock Purdy",
+   "points": [
+    [
+     2023,
+     23.9,
+     0.257,
+     486
+    ],
+    [
+     2024,
+     24.8,
+     0.149,
+     526
+    ],
+    [
+     2025,
+     25.9,
+     0.159,
+     316
+    ],
+    [
+     2026,
+     26.8,
+     0.346,
+     363
+    ]
+   ]
+  },
+  {
+   "name": "Lamar Jackson",
+   "points": [
+    [
+     2021,
+     24.8,
+     0.046,
+     470
+    ],
+    [
+     2022,
+     25.8,
+     0.04,
+     378
+    ],
+    [
+     2023,
+     26.8,
+     0.091,
+     560
+    ],
+    [
+     2024,
+     27.8,
+     0.302,
+     540
+    ],
+    [
+     2025,
+     28.8,
+     0.052,
+     368
+    ]
+   ]
+  },
+  {
+   "name": "Josh Allen",
+   "points": [
+    [
+     2021,
+     25.5,
+     0.143,
+     721
+    ],
+    [
+     2022,
+     26.5,
+     0.184,
+     651
+    ],
+    [
+     2023,
+     27.5,
+     0.145,
+     653
+    ],
+    [
+     2024,
+     28.5,
+     0.253,
+     540
+    ],
+    [
+     2025,
+     29.4,
+     0.136,
+     554
+    ],
+    [
+     2026,
+     30.4,
+     0.139,
+     409
+    ]
+   ]
+  },
+  {
+   "name": "Patrick Mahomes",
+   "points": [
+    [
+     2021,
+     26.1,
+     0.181,
+     734
+    ],
+    [
+     2022,
+     27.1,
+     0.244,
+     723
+    ],
+    [
+     2023,
+     28.1,
+     0.079,
+     672
+    ],
+    [
+     2024,
+     29.1,
+     0.13,
+     654
+    ],
+    [
+     2025,
+     30.1,
+     0.136,
+     589
+    ],
+    [
+     2026,
+     31.1,
+     0.184,
+     443
+    ]
+   ]
+  },
+  {
+   "name": "Jared Goff",
+   "points": [
+    [
+     2021,
+     27.0,
+     -0.027,
+     540
+    ],
+    [
+     2022,
+     28.1,
+     0.13,
+     625
+    ],
+    [
+     2023,
+     29.1,
+     0.104,
+     643
+    ],
+    [
+     2024,
+     30.1,
+     0.234,
+     582
+    ],
+    [
+     2025,
+     31.1,
+     0.154,
+     619
+    ],
+    [
+     2026,
+     32.0,
+     0.177,
+     432
+    ]
+   ]
+  },
+  {
+   "name": "Jordan Love",
+   "points": [
+    [
+     2023,
+     25.0,
+     0.109,
+     633
+    ],
+    [
+     2024,
+     26.0,
+     0.111,
+     454
+    ],
+    [
+     2025,
+     27.0,
+     0.211,
+     485
+    ],
+    [
+     2026,
+     28.0,
+     0.103,
+     460
+    ]
+   ]
+  },
+  {
+   "name": "Aaron Rodgers",
+   "points": [
+    [
+     2021,
+     37.9,
+     0.208,
+     576
+    ],
+    [
+     2022,
+     38.9,
+     -0.0,
+     588
+    ],
+    [
+     2024,
+     40.9,
+     0.001,
+     643
+    ],
+    [
+     2025,
+     41.9,
+     0.036,
+     538
+    ],
+    [
+     2026,
+     42.9,
+     -0.057,
+     397
+    ]
+   ]
+  },
+  {
+   "name": "Joe Burrow",
+   "points": [
+    [
+     2021,
+     24.9,
+     0.147,
+     591
+    ],
+    [
+     2022,
+     25.9,
+     0.131,
+     678
+    ],
+    [
+     2023,
+     26.8,
+     0.002,
+     402
+    ],
+    [
+     2024,
+     27.9,
+     0.136,
+     723
+    ],
+    [
+     2025,
+     29.0,
+     0.073,
+     286
+    ],
+    [
+     2026,
+     29.9,
+     0.203,
+     486
+    ]
+   ]
+  },
+  {
+   "name": "Matthew Stafford",
+   "points": [
+    [
+     2021,
+     33.8,
+     0.174,
+     642
+    ],
+    [
+     2022,
+     34.7,
+     -0.06,
+     337
+    ],
+    [
+     2023,
+     35.7,
+     0.084,
+     565
+    ],
+    [
+     2024,
+     36.7,
+     0.055,
+     549
+    ],
+    [
+     2025,
+     37.8,
+     0.201,
+     624
+    ],
+    [
+     2026,
+     38.7,
+     0.073,
+     441
+    ]
+   ]
+  },
+  {
+   "name": "Tua Tagovailoa",
+   "points": [
+    [
+     2021,
+     23.7,
+     0.061,
+     427
+    ],
+    [
+     2022,
+     24.7,
+     0.189,
+     431
+    ],
+    [
+     2023,
+     25.7,
+     0.138,
+     605
+    ],
+    [
+     2024,
+     26.7,
+     0.18,
+     428
+    ],
+    [
+     2025,
+     27.6,
+     0.015,
+     426
+    ]
+   ]
+  },
+  {
+   "name": "Dak Prescott",
+   "points": [
+    [
+     2021,
+     28.3,
+     0.149,
+     651
+    ],
+    [
+     2022,
+     29.3,
+     0.065,
+     429
+    ],
+    [
+     2023,
+     30.3,
+     0.172,
+     658
+    ],
+    [
+     2024,
+     31.2,
+     -0.035,
+     313
+    ],
+    [
+     2025,
+     32.3,
+     0.14,
+     657
+    ],
+    [
+     2026,
+     33.2,
+     0.167,
+     526
+    ]
+   ]
+  },
+  {
+   "name": "Baker Mayfield",
+   "points": [
+    [
+     2021,
+     26.6,
+     -0.018,
+     487
+    ],
+    [
+     2022,
+     27.6,
+     -0.117,
+     386
+    ],
+    [
+     2023,
+     28.6,
+     0.063,
+     640
+    ],
+    [
+     2024,
+     29.6,
+     0.157,
+     654
+    ],
+    [
+     2025,
+     30.6,
+     0.05,
+     626
+    ],
+    [
+     2026,
+     31.5,
+     -0.085,
+     296
+    ]
+   ]
+  },
+  {
+   "name": "Justin Herbert",
+   "points": [
+    [
+     2021,
+     23.7,
+     0.157,
+     745
+    ],
+    [
+     2022,
+     24.7,
+     0.033,
+     758
+    ],
+    [
+     2023,
+     25.6,
+     0.053,
+     517
+    ],
+    [
+     2024,
+     26.7,
+     0.117,
+     576
+    ],
+    [
+     2025,
+     27.6,
+     0.055,
+     615
+    ],
+    [
+     2026,
+     28.6,
+     -0.143,
+     380
+    ]
+   ]
+  },
+  {
+   "name": "Trevor Lawrence",
+   "points": [
+    [
+     2021,
+     22.1,
+     -0.075,
+     668
+    ],
+    [
+     2022,
+     23.1,
+     0.11,
+     639
+    ],
+    [
+     2023,
+     24.1,
+     -0.006,
+     643
+    ],
+    [
+     2024,
+     25.0,
+     0.013,
+     318
+    ],
+    [
+     2025,
+     26.1,
+     0.07,
+     643
+    ],
+    [
+     2026,
+     27.1,
+     0.151,
+     409
+    ]
+   ]
+  },
+  {
+   "name": "Jalen Hurts",
+   "points": [
+    [
+     2021,
+     23.2,
+     0.08,
+     509
+    ],
+    [
+     2022,
+     24.2,
+     0.108,
+     542
+    ],
+    [
+     2023,
+     25.2,
+     0.074,
+     623
+    ],
+    [
+     2024,
+     26.2,
+     0.146,
+     438
+    ],
+    [
+     2025,
+     27.2,
+     0.079,
+     526
+    ]
+   ]
+  },
+  {
+   "name": "C.J. Stroud",
+   "points": [
+    [
+     2023,
+     22.1,
+     0.094,
+     558
+    ],
+    [
+     2024,
+     23.1,
+     -0.004,
+     620
+    ],
+    [
+     2025,
+     24.1,
+     0.083,
+     471
+    ],
+    [
+     2026,
+     25.1,
+     0.141,
+     470
+    ]
+   ]
+  },
+  {
+   "name": "Daniel Jones",
+   "points": [
+    [
+     2021,
+     24.4,
+     -0.039,
+     406
+    ],
+    [
+     2022,
+     25.4,
+     0.044,
+     568
+    ],
+    [
+     2023,
+     26.3,
+     -0.209,
+     211
+    ],
+    [
+     2024,
+     27.4,
+     -0.071,
+     386
+    ],
+    [
+     2025,
+     28.4,
+     0.125,
+     431
+    ],
+    [
+     2026,
+     29.4,
+     -0.195,
+     392
+    ]
+   ]
+  },
+  {
+   "name": "Mac Jones",
+   "points": [
+    [
+     2021,
+     23.2,
+     0.052,
+     565
+    ],
+    [
+     2022,
+     24.2,
+     -0.063,
+     498
+    ],
+    [
+     2023,
+     25.1,
+     -0.152,
+     380
+    ],
+    [
+     2024,
+     26.3,
+     -0.003,
+     293
+    ],
+    [
+     2025,
+     27.1,
+     0.123,
+     312
+    ]
+   ]
+  },
+  {
+   "name": "Kyler Murray",
+   "points": [
+    [
+     2021,
+     24.3,
+     0.122,
+     543
+    ],
+    [
+     2022,
+     25.2,
+     0.007,
+     443
+    ],
+    [
+     2023,
+     26.3,
+     -0.007,
+     306
+    ],
+    [
+     2024,
+     27.3,
+     0.084,
+     611
+    ]
+   ]
+  },
+  {
+   "name": "Derek Carr",
+   "points": [
+    [
+     2021,
+     30.6,
+     0.04,
+     683
+    ],
+    [
+     2022,
+     31.6,
+     0.026,
+     546
+    ],
+    [
+     2023,
+     32.6,
+     0.049,
+     590
+    ],
+    [
+     2024,
+     33.6,
+     0.11,
+     298
+    ]
+   ]
+  },
+  {
+   "name": "Kirk Cousins",
+   "points": [
+    [
+     2021,
+     33.2,
+     0.107,
+     602
+    ],
+    [
+     2022,
+     34.2,
+     0.044,
+     702
+    ],
+    [
+     2023,
+     35.1,
+     0.064,
+     329
+    ],
+    [
+     2024,
+     36.2,
+     0.037,
+     481
+    ],
+    [
+     2025,
+     37.3,
+     -0.013,
+     283
+    ],
+    [
+     2026,
+     38.2,
+     0.078,
+     522
+    ]
+   ]
+  },
+  {
+   "name": "Sam Darnold",
+   "points": [
+    [
+     2021,
+     24.4,
+     -0.121,
+     465
+    ],
+    [
+     2024,
+     27.4,
+     0.075,
+     621
+    ],
+    [
+     2025,
+     28.4,
+     0.103,
+     516
+    ],
+    [
+     2026,
+     29.4,
+     -0.008,
+     290
+    ]
+   ]
+  },
+  {
+   "name": "Geno Smith",
+   "points": [
+    [
+     2022,
+     32.1,
+     0.031,
+     652
+    ],
+    [
+     2023,
+     33.1,
+     0.065,
+     548
+    ],
+    [
+     2024,
+     34.1,
+     0.042,
+     653
+    ],
+    [
+     2025,
+     35.1,
+     -0.081,
+     521
+    ],
+    [
+     2026,
+     36.0,
+     0.07,
+     382
+    ]
+   ]
+  },
+  {
+   "name": "Jacoby Brissett",
+   "points": [
+    [
+     2021,
+     28.8,
+     -0.058,
+     257
+    ],
+    [
+     2022,
+     29.9,
+     0.057,
+     415
+    ],
+    [
+     2025,
+     33.0,
+     0.007,
+     552
+    ],
+    [
+     2026,
+     33.9,
+     -0.033,
+     447
+    ]
+   ]
+  },
+  {
+   "name": "Bryce Young",
+   "points": [
+    [
+     2023,
+     22.3,
+     -0.196,
+     620
+    ],
+    [
+     2024,
+     23.3,
+     -0.011,
+     451
+    ],
+    [
+     2025,
+     24.3,
+     -0.005,
+     539
+    ],
+    [
+     2026,
+     25.2,
+     0.055,
+     482
+    ]
+   ]
+  },
+  {
+   "name": "Russell Wilson",
+   "points": [
+    [
+     2021,
+     33.0,
+     0.045,
+     458
+    ],
+    [
+     2022,
+     33.9,
+     -0.059,
+     566
+    ],
+    [
+     2023,
+     34.9,
+     -0.03,
+     527
+    ],
+    [
+     2024,
+     36.0,
+     0.004,
+     388
+    ]
+   ]
+  },
+  {
+   "name": "Joe Flacco",
+   "points": [
+    [
+     2022,
+     37.7,
+     -0.113,
+     202
+    ],
+    [
+     2023,
+     38.9,
+     -0.035,
+     213
+    ],
+    [
+     2024,
+     39.8,
+     0.018,
+     270
+    ],
+    [
+     2025,
+     40.7,
+     -0.079,
+     436
+    ]
+   ]
+  },
+  {
+   "name": "Deshaun Watson",
+   "points": [
+    [
+     2022,
+     27.3,
+     -0.082,
+     200
+    ],
+    [
+     2023,
+     28.1,
+     -0.096,
+     204
+    ],
+    [
+     2024,
+     29.0,
+     -0.143,
+     271
+    ],
+    [
+     2026,
+     31.1,
+     0.011,
+     395
+    ]
+   ]
+  },
+  {
+   "name": "Justin Fields",
+   "points": [
+    [
+     2021,
+     22.7,
+     -0.103,
+     349
+    ],
+    [
+     2022,
+     23.7,
+     -0.061,
+     443
+    ],
+    [
+     2023,
+     24.7,
+     -0.044,
+     459
+    ],
+    [
+     2025,
+     26.6,
+     -0.025,
+     261
+    ]
+   ]
+  }
+ ],
+ "qb_seasons": [
+  {
+   "player_id": "00-0037834",
+   "name": "Brock Purdy",
+   "season": 2026,
+   "team": "SF",
+   "age": 26.8,
+   "dropbacks": 363,
+   "epa_per_dropback": 0.346
+  },
+  {
+   "player_id": "00-0034796",
+   "name": "Lamar Jackson",
+   "season": 2024,
+   "team": "BAL",
+   "age": 27.8,
+   "dropbacks": 540,
+   "epa_per_dropback": 0.302
+  },
+  {
+   "player_id": "00-0037834",
+   "name": "Brock Purdy",
+   "season": 2023,
+   "team": "SF",
+   "age": 23.9,
+   "dropbacks": 486,
+   "epa_per_dropback": 0.257
+  },
+  {
+   "player_id": "00-0039851",
+   "name": "Drake Maye",
+   "season": 2025,
+   "team": "NE",
+   "age": 23.2,
+   "dropbacks": 602,
+   "epa_per_dropback": 0.256
+  },
+  {
+   "player_id": "00-0034857",
+   "name": "Josh Allen",
+   "season": 2024,
+   "team": "BUF",
+   "age": 28.5,
+   "dropbacks": 540,
+   "epa_per_dropback": 0.253
+  },
+  {
+   "player_id": "00-0033873",
+   "name": "Patrick Mahomes",
+   "season": 2022,
+   "team": "KC",
+   "age": 27.1,
+   "dropbacks": 723,
+   "epa_per_dropback": 0.244
+  },
+  {
+   "player_id": "00-0033106",
+   "name": "Jared Goff",
+   "season": 2024,
+   "team": "DET",
+   "age": 30.1,
+   "dropbacks": 582,
+   "epa_per_dropback": 0.234
+  },
+  {
+   "player_id": "00-0036264",
+   "name": "Jordan Love",
+   "season": 2025,
+   "team": "GB",
+   "age": 27.0,
+   "dropbacks": 485,
+   "epa_per_dropback": 0.211
+  },
+  {
+   "player_id": "00-0023459",
+   "name": "Aaron Rodgers",
+   "season": 2021,
+   "team": "GB",
+   "age": 37.9,
+   "dropbacks": 576,
+   "epa_per_dropback": 0.208
+  },
+  {
+   "player_id": "00-0036442",
+   "name": "Joe Burrow",
+   "season": 2026,
+   "team": "CIN",
+   "age": 29.9,
+   "dropbacks": 486,
+   "epa_per_dropback": 0.203
+  },
+  {
+   "player_id": "00-0026498",
+   "name": "Matthew Stafford",
+   "season": 2025,
+   "team": "LA",
+   "age": 37.8,
+   "dropbacks": 624,
+   "epa_per_dropback": 0.201
+  },
+  {
+   "player_id": "00-0036212",
+   "name": "Tua Tagovailoa",
+   "season": 2022,
+   "team": "MIA",
+   "age": 24.7,
+   "dropbacks": 431,
+   "epa_per_dropback": 0.189
+  },
+  {
+   "player_id": "00-0033873",
+   "name": "Patrick Mahomes",
+   "season": 2026,
+   "team": "KC",
+   "age": 31.1,
+   "dropbacks": 443,
+   "epa_per_dropback": 0.184
+  },
+  {
+   "player_id": "00-0034857",
+   "name": "Josh Allen",
+   "season": 2022,
+   "team": "BUF",
+   "age": 26.5,
+   "dropbacks": 651,
+   "epa_per_dropback": 0.184
+  },
+  {
+   "player_id": "00-0033873",
+   "name": "Patrick Mahomes",
+   "season": 2021,
+   "team": "KC",
+   "age": 26.1,
+   "dropbacks": 734,
+   "epa_per_dropback": 0.181
+  },
+  {
+   "player_id": "00-0036212",
+   "name": "Tua Tagovailoa",
+   "season": 2024,
+   "team": "MIA",
+   "age": 26.7,
+   "dropbacks": 428,
+   "epa_per_dropback": 0.18
+  },
+  {
+   "player_id": "00-0033106",
+   "name": "Jared Goff",
+   "season": 2026,
+   "team": "DET",
+   "age": 32.0,
+   "dropbacks": 432,
+   "epa_per_dropback": 0.177
+  },
+  {
+   "player_id": "00-0026498",
+   "name": "Matthew Stafford",
+   "season": 2021,
+   "team": "LA",
+   "age": 33.8,
+   "dropbacks": 642,
+   "epa_per_dropback": 0.174
+  },
+  {
+   "player_id": "00-0033077",
+   "name": "Dak Prescott",
+   "season": 2023,
+   "team": "DAL",
+   "age": 30.3,
+   "dropbacks": 658,
+   "epa_per_dropback": 0.172
+  },
+  {
+   "player_id": "00-0033077",
+   "name": "Dak Prescott",
+   "season": 2026,
+   "team": "DAL",
+   "age": 33.2,
+   "dropbacks": 526,
+   "epa_per_dropback": 0.167
+  },
+  {
+   "player_id": "00-0019596",
+   "name": "Tom Brady",
+   "season": 2021,
+   "team": "TB",
+   "age": 44.3,
+   "dropbacks": 750,
+   "epa_per_dropback": 0.162
+  },
+  {
+   "player_id": "00-0037834",
+   "name": "Brock Purdy",
+   "season": 2025,
+   "team": "SF",
+   "age": 25.9,
+   "dropbacks": 316,
+   "epa_per_dropback": 0.159
+  },
+  {
+   "player_id": "00-0034855",
+   "name": "Baker Mayfield",
+   "season": 2024,
+   "team": "TB",
+   "age": 29.6,
+   "dropbacks": 654,
+   "epa_per_dropback": 0.157
+  },
+  {
+   "player_id": "00-0036355",
+   "name": "Justin Herbert",
+   "season": 2021,
+   "team": "LAC",
+   "age": 23.7,
+   "dropbacks": 745,
+   "epa_per_dropback": 0.157
+  },
+  {
+   "player_id": "00-0033106",
+   "name": "Jared Goff",
+   "season": 2025,
+   "team": "DET",
+   "age": 31.1,
+   "dropbacks": 619,
+   "epa_per_dropback": 0.154
+  },
+  {
+   "player_id": "00-0039910",
+   "name": "Jayden Daniels",
+   "season": 2024,
+   "team": "WAS",
+   "age": 23.9,
+   "dropbacks": 600,
+   "epa_per_dropback": 0.153
+  },
+  {
+   "player_id": "00-0036971",
+   "name": "Trevor Lawrence",
+   "season": 2026,
+   "team": "JAX",
+   "age": 27.1,
+   "dropbacks": 409,
+   "epa_per_dropback": 0.151
+  },
+  {
+   "player_id": "00-0033077",
+   "name": "Dak Prescott",
+   "season": 2021,
+   "team": "DAL",
+   "age": 28.3,
+   "dropbacks": 651,
+   "epa_per_dropback": 0.149
+  },
+  {
+   "player_id": "00-0037834",
+   "name": "Brock Purdy",
+   "season": 2024,
+   "team": "SF",
+   "age": 24.8,
+   "dropbacks": 526,
+   "epa_per_dropback": 0.149
+  },
+  {
+   "player_id": "00-0036442",
+   "name": "Joe Burrow",
+   "season": 2021,
+   "team": "CIN",
+   "age": 24.9,
+   "dropbacks": 591,
+   "epa_per_dropback": 0.147
+  },
+  {
+   "player_id": "00-0036389",
+   "name": "Jalen Hurts",
+   "season": 2024,
+   "team": "PHI",
+   "age": 26.2,
+   "dropbacks": 438,
+   "epa_per_dropback": 0.146
+  },
+  {
+   "player_id": "00-0034857",
+   "name": "Josh Allen",
+   "season": 2023,
+   "team": "BUF",
+   "age": 27.5,
+   "dropbacks": 653,
+   "epa_per_dropback": 0.145
+  },
+  {
+   "player_id": "00-0031345",
+   "name": "Jimmy Garoppolo",
+   "season": 2021,
+   "team": "SF",
+   "age": 30.0,
+   "dropbacks": 475,
+   "epa_per_dropback": 0.143
+  },
+  {
+   "player_id": "00-0034857",
+   "name": "Josh Allen",
+   "season": 2021,
+   "team": "BUF",
+   "age": 25.5,
+   "dropbacks": 721,
+   "epa_per_dropback": 0.143
+  },
+  {
+   "player_id": "00-0031345",
+   "name": "Jimmy Garoppolo",
+   "season": 2022,
+   "team": "SF",
+   "age": 31.0,
+   "dropbacks": 329,
+   "epa_per_dropback": 0.141
+  },
+  {
+   "player_id": "00-0039163",
+   "name": "C.J. Stroud",
+   "season": 2026,
+   "team": "HOU",
+   "age": 25.1,
+   "dropbacks": 470,
+   "epa_per_dropback": 0.141
+  },
+  {
+   "player_id": "00-0033077",
+   "name": "Dak Prescott",
+   "season": 2025,
+   "team": "DAL",
+   "age": 32.3,
+   "dropbacks": 657,
+   "epa_per_dropback": 0.14
+  },
+  {
+   "player_id": "00-0034857",
+   "name": "Josh Allen",
+   "season": 2026,
+   "team": "BUF",
+   "age": 30.4,
+   "dropbacks": 409,
+   "epa_per_dropback": 0.139
+  },
+  {
+   "player_id": "00-0036212",
+   "name": "Tua Tagovailoa",
+   "season": 2023,
+   "team": "MIA",
+   "age": 25.7,
+   "dropbacks": 605,
+   "epa_per_dropback": 0.138
+  },
+  {
+   "player_id": "00-0033873",
+   "name": "Patrick Mahomes",
+   "season": 2025,
+   "team": "KC",
+   "age": 30.1,
+   "dropbacks": 589,
+   "epa_per_dropback": 0.136
+  },
+  {
+   "player_id": "00-0034857",
+   "name": "Josh Allen",
+   "season": 2025,
+   "team": "BUF",
+   "age": 29.4,
+   "dropbacks": 554,
+   "epa_per_dropback": 0.136
+  },
+  {
+   "player_id": "00-0036442",
+   "name": "Joe Burrow",
+   "season": 2024,
+   "team": "CIN",
+   "age": 27.9,
+   "dropbacks": 723,
+   "epa_per_dropback": 0.136
+  },
+  {
+   "player_id": "00-0039851",
+   "name": "Drake Maye",
+   "season": 2026,
+   "team": "NE",
+   "age": 24.1,
+   "dropbacks": 324,
+   "epa_per_dropback": 0.133
+  },
+  {
+   "player_id": "00-0036442",
+   "name": "Joe Burrow",
+   "season": 2022,
+   "team": "CIN",
+   "age": 25.9,
+   "dropbacks": 678,
+   "epa_per_dropback": 0.131
+  },
+  {
+   "player_id": "00-0033106",
+   "name": "Jared Goff",
+   "season": 2022,
+   "team": "DET",
+   "age": 28.1,
+   "dropbacks": 625,
+   "epa_per_dropback": 0.13
+  },
+  {
+   "player_id": "00-0033873",
+   "name": "Patrick Mahomes",
+   "season": 2024,
+   "team": "KC",
+   "age": 29.1,
+   "dropbacks": 654,
+   "epa_per_dropback": 0.13
+  },
+  {
+   "player_id": "00-0039918",
+   "name": "Caleb Williams",
+   "season": 2026,
+   "team": "CHI",
+   "age": 24.9,
+   "dropbacks": 339,
+   "epa_per_dropback": 0.126
+  },
+  {
+   "player_id": "00-0035710",
+   "name": "Daniel Jones",
+   "season": 2025,
+   "team": "IND",
+   "age": 28.4,
+   "dropbacks": 431,
+   "epa_per_dropback": 0.125
+  },
+  {
+   "player_id": "00-0036972",
+   "name": "Mac Jones",
+   "season": 2025,
+   "team": "SF",
+   "age": 27.1,
+   "dropbacks": 312,
+   "epa_per_dropback": 0.123
+  },
+  {
+   "player_id": "00-0035228",
+   "name": "Kyler Murray",
+   "season": 2021,
+   "team": "ARI",
+   "age": 24.3,
+   "dropbacks": 543,
+   "epa_per_dropback": 0.122
+  },
+  {
+   "player_id": "00-0036355",
+   "name": "Justin Herbert",
+   "season": 2024,
+   "team": "LAC",
+   "age": 26.7,
+   "dropbacks": 576,
+   "epa_per_dropback": 0.117
+  },
+  {
+   "player_id": "00-0036264",
+   "name": "Jordan Love",
+   "season": 2024,
+   "team": "GB",
+   "age": 26.0,
+   "dropbacks": 454,
+   "epa_per_dropback": 0.111
+  },
+  {
+   "player_id": "00-0031280",
+   "name": "Derek Carr",
+   "season": 2024,
+   "team": "NO",
+   "age": 33.6,
+   "dropbacks": 298,
+   "epa_per_dropback": 0.11
+  },
+  {
+   "player_id": "00-0036971",
+   "name": "Trevor Lawrence",
+   "season": 2022,
+   "team": "JAX",
+   "age": 23.1,
+   "dropbacks": 639,
+   "epa_per_dropback": 0.11
+  },
+  {
+   "player_id": "00-0036264",
+   "name": "Jordan Love",
+   "season": 2023,
+   "team": "GB",
+   "age": 25.0,
+   "dropbacks": 633,
+   "epa_per_dropback": 0.109
+  },
+  {
+   "player_id": "00-0036389",
+   "name": "Jalen Hurts",
+   "season": 2022,
+   "team": "PHI",
+   "age": 24.2,
+   "dropbacks": 542,
+   "epa_per_dropback": 0.108
+  },
+  {
+   "player_id": "00-0029604",
+   "name": "Kirk Cousins",
+   "season": 2021,
+   "team": "MIN",
+   "age": 33.2,
+   "dropbacks": 602,
+   "epa_per_dropback": 0.107
+  },
+  {
+   "player_id": "00-0031237",
+   "name": "Teddy Bridgewater",
+   "season": 2021,
+   "team": "DEN",
+   "age": 29.0,
+   "dropbacks": 475,
+   "epa_per_dropback": 0.104
+  },
+  {
+   "player_id": "00-0033106",
+   "name": "Jared Goff",
+   "season": 2023,
+   "team": "DET",
+   "age": 29.1,
+   "dropbacks": 643,
+   "epa_per_dropback": 0.104
+  },
+  {
+   "player_id": "00-0034869",
+   "name": "Sam Darnold",
+   "season": 2025,
+   "team": "SEA",
+   "age": 28.4,
+   "dropbacks": 516,
+   "epa_per_dropback": 0.103
+  },
+  {
+   "player_id": "00-0036264",
+   "name": "Jordan Love",
+   "season": 2026,
+   "team": "GB",
+   "age": 28.0,
+   "dropbacks": 460,
+   "epa_per_dropback": 0.103
+  },
+  {
+   "player_id": "00-0039732",
+   "name": "Bo Nix",
+   "season": 2025,
+   "team": "DEN",
+   "age": 25.7,
+   "dropbacks": 674,
+   "epa_per_dropback": 0.099
+  },
+  {
+   "player_id": "00-0035100",
+   "name": "Jake Browning",
+   "season": 2023,
+   "team": "CIN",
+   "age": 27.7,
+   "dropbacks": 284,
+   "epa_per_dropback": 0.097
+  },
+  {
+   "player_id": "00-0039163",
+   "name": "C.J. Stroud",
+   "season": 2023,
+   "team": "HOU",
+   "age": 22.1,
+   "dropbacks": 558,
+   "epa_per_dropback": 0.094
+  },
+  {
+   "player_id": "00-0039923",
+   "name": "J.J. McCarthy",
+   "season": 2026,
+   "team": "NYG",
+   "age": 23.8,
+   "dropbacks": 221,
+   "epa_per_dropback": 0.092
+  },
+  {
+   "player_id": "00-0034796",
+   "name": "Lamar Jackson",
+   "season": 2023,
+   "team": "BAL",
+   "age": 26.8,
+   "dropbacks": 560,
+   "epa_per_dropback": 0.091
+  },
+  {
+   "player_id": "00-0039918",
+   "name": "Caleb Williams",
+   "season": 2025,
+   "team": "CHI",
+   "age": 24.0,
+   "dropbacks": 637,
+   "epa_per_dropback": 0.09
+  },
+  {
+   "player_id": "00-0026498",
+   "name": "Matthew Stafford",
+   "season": 2023,
+   "team": "LA",
+   "age": 35.7,
+   "dropbacks": 565,
+   "epa_per_dropback": 0.084
+  },
+  {
+   "player_id": "00-0035228",
+   "name": "Kyler Murray",
+   "season": 2024,
+   "team": "ARI",
+   "age": 27.3,
+   "dropbacks": 611,
+   "epa_per_dropback": 0.084
+  },
+  {
+   "player_id": "00-0039163",
+   "name": "C.J. Stroud",
+   "season": 2025,
+   "team": "HOU",
+   "age": 24.1,
+   "dropbacks": 471,
+   "epa_per_dropback": 0.083
+  },
+  {
+   "player_id": "00-0036389",
+   "name": "Jalen Hurts",
+   "season": 2021,
+   "team": "PHI",
+   "age": 23.2,
+   "dropbacks": 509,
+   "epa_per_dropback": 0.08
+  },
+  {
+   "player_id": "00-0033873",
+   "name": "Patrick Mahomes",
+   "season": 2023,
+   "team": "KC",
+   "age": 28.1,
+   "dropbacks": 672,
+   "epa_per_dropback": 0.079
+  },
+  {
+   "player_id": "00-0036389",
+   "name": "Jalen Hurts",
+   "season": 2025,
+   "team": "PHI",
+   "age": 27.2,
+   "dropbacks": 526,
+   "epa_per_dropback": 0.079
+  },
+  {
+   "player_id": "00-0029604",
+   "name": "Kirk Cousins",
+   "season": 2026,
+   "team": "LV",
+   "age": 38.2,
+   "dropbacks": 522,
+   "epa_per_dropback": 0.078
+  },
+  {
+   "player_id": "00-0034869",
+   "name": "Sam Darnold",
+   "season": 2024,
+   "team": "MIN",
+   "age": 27.4,
+   "dropbacks": 621,
+   "epa_per_dropback": 0.075
+  },
+  {
+   "player_id": "00-0036389",
+   "name": "Jalen Hurts",
+   "season": 2023,
+   "team": "PHI",
+   "age": 25.2,
+   "dropbacks": 623,
+   "epa_per_dropback": 0.074
+  },
+  {
+   "player_id": "00-0026498",
+   "name": "Matthew Stafford",
+   "season": 2026,
+   "team": "LA",
+   "age": 38.7,
+   "dropbacks": 441,
+   "epa_per_dropback": 0.073
+  },
+  {
+   "player_id": "00-0036442",
+   "name": "Joe Burrow",
+   "season": 2025,
+   "team": "CIN",
+   "age": 29.0,
+   "dropbacks": 286,
+   "epa_per_dropback": 0.073
+  },
+  {
+   "player_id": "00-0030565",
+   "name": "Geno Smith",
+   "season": 2026,
+   "team": "NYJ",
+   "age": 36.0,
+   "dropbacks": 382,
+   "epa_per_dropback": 0.07
+  },
+  {
+   "player_id": "00-0036971",
+   "name": "Trevor Lawrence",
+   "season": 2025,
+   "team": "JAX",
+   "age": 26.1,
+   "dropbacks": 643,
+   "epa_per_dropback": 0.07
+  },
+  {
+   "player_id": "00-0030565",
+   "name": "Geno Smith",
+   "season": 2023,
+   "team": "SEA",
+   "age": 33.1,
+   "dropbacks": 548,
+   "epa_per_dropback": 0.065
+  },
+  {
+   "player_id": "00-0033077",
+   "name": "Dak Prescott",
+   "season": 2022,
+   "team": "DAL",
+   "age": 29.3,
+   "dropbacks": 429,
+   "epa_per_dropback": 0.065
+  },
+  {
+   "player_id": "00-0029604",
+   "name": "Kirk Cousins",
+   "season": 2023,
+   "team": "MIN",
+   "age": 35.1,
+   "dropbacks": 329,
+   "epa_per_dropback": 0.064
+  },
+  {
+   "player_id": "00-0034855",
+   "name": "Baker Mayfield",
+   "season": 2023,
+   "team": "TB",
+   "age": 28.6,
+   "dropbacks": 640,
+   "epa_per_dropback": 0.063
+  },
+  {
+   "player_id": "00-0036212",
+   "name": "Tua Tagovailoa",
+   "season": 2021,
+   "team": "MIA",
+   "age": 23.7,
+   "dropbacks": 427,
+   "epa_per_dropback": 0.061
+  },
+  {
+   "player_id": "00-0039732",
+   "name": "Bo Nix",
+   "season": 2024,
+   "team": "DEN",
+   "age": 24.7,
+   "dropbacks": 641,
+   "epa_per_dropback": 0.06
+  },
+  {
+   "player_id": "00-0029701",
+   "name": "Ryan Tannehill",
+   "season": 2022,
+   "team": "TEN",
+   "age": 34.3,
+   "dropbacks": 371,
+   "epa_per_dropback": 0.057
+  },
+  {
+   "player_id": "00-0033119",
+   "name": "Jacoby Brissett",
+   "season": 2022,
+   "team": "CLE",
+   "age": 29.9,
+   "dropbacks": 415,
+   "epa_per_dropback": 0.057
+  },
+  {
+   "player_id": "00-0026498",
+   "name": "Matthew Stafford",
+   "season": 2024,
+   "team": "LA",
+   "age": 36.7,
+   "dropbacks": 549,
+   "epa_per_dropback": 0.055
+  },
+  {
+   "player_id": "00-0036355",
+   "name": "Justin Herbert",
+   "season": 2025,
+   "team": "LAC",
+   "age": 27.6,
+   "dropbacks": 615,
+   "epa_per_dropback": 0.055
+  },
+  {
+   "player_id": "00-0039150",
+   "name": "Bryce Young",
+   "season": 2026,
+   "team": "CAR",
+   "age": 25.2,
+   "dropbacks": 482,
+   "epa_per_dropback": 0.055
+  },
+  {
+   "player_id": "00-0036355",
+   "name": "Justin Herbert",
+   "season": 2023,
+   "team": "LAC",
+   "age": 25.6,
+   "dropbacks": 517,
+   "epa_per_dropback": 0.053
+  },
+  {
+   "player_id": "00-0034796",
+   "name": "Lamar Jackson",
+   "season": 2025,
+   "team": "BAL",
+   "age": 28.8,
+   "dropbacks": 368,
+   "epa_per_dropback": 0.052
+  },
+  {
+   "player_id": "00-0036972",
+   "name": "Mac Jones",
+   "season": 2021,
+   "team": "NE",
+   "age": 23.2,
+   "dropbacks": 565,
+   "epa_per_dropback": 0.052
+  },
+  {
+   "player_id": "00-0034855",
+   "name": "Baker Mayfield",
+   "season": 2025,
+   "team": "TB",
+   "age": 30.6,
+   "dropbacks": 626,
+   "epa_per_dropback": 0.05
+  },
+  {
+   "player_id": "00-0031280",
+   "name": "Derek Carr",
+   "season": 2023,
+   "team": "NO",
+   "age": 32.6,
+   "dropbacks": 590,
+   "epa_per_dropback": 0.049
+  },
+  {
+   "player_id": "00-0040691",
+   "name": "Jaxson Dart",
+   "season": 2025,
+   "team": "NYG",
+   "age": 22.5,
+   "dropbacks": 413,
+   "epa_per_dropback": 0.049
+  },
+  {
+   "player_id": "00-0029701",
+   "name": "Ryan Tannehill",
+   "season": 2021,
+   "team": "TEN",
+   "age": 33.3,
+   "dropbacks": 597,
+   "epa_per_dropback": 0.047
+  },
+  {
+   "player_id": "00-0034796",
+   "name": "Lamar Jackson",
+   "season": 2021,
+   "team": "BAL",
+   "age": 24.8,
+   "dropbacks": 470,
+   "epa_per_dropback": 0.046
+  },
+  {
+   "player_id": "00-0029263",
+   "name": "Russell Wilson",
+   "season": 2021,
+   "team": "SEA",
+   "age": 33.0,
+   "dropbacks": 458,
+   "epa_per_dropback": 0.045
+  },
+  {
+   "player_id": "00-0029604",
+   "name": "Kirk Cousins",
+   "season": 2022,
+   "team": "MIN",
+   "age": 34.2,
+   "dropbacks": 702,
+   "epa_per_dropback": 0.044
+  },
+  {
+   "player_id": "00-0035710",
+   "name": "Daniel Jones",
+   "season": 2022,
+   "team": "NYG",
+   "age": 25.4,
+   "dropbacks": 568,
+   "epa_per_dropback": 0.044
+  },
+  {
+   "player_id": "00-0030565",
+   "name": "Geno Smith",
+   "season": 2024,
+   "team": "SEA",
+   "age": 34.1,
+   "dropbacks": 653,
+   "epa_per_dropback": 0.042
+  },
+  {
+   "player_id": "00-0031280",
+   "name": "Derek Carr",
+   "season": 2021,
+   "team": "LV",
+   "age": 30.6,
+   "dropbacks": 683,
+   "epa_per_dropback": 0.04
+  },
+  {
+   "player_id": "00-0034796",
+   "name": "Lamar Jackson",
+   "season": 2022,
+   "team": "BAL",
+   "age": 25.8,
+   "dropbacks": 378,
+   "epa_per_dropback": 0.04
+  },
+  {
+   "player_id": "00-0019596",
+   "name": "Tom Brady",
+   "season": 2022,
+   "team": "TB",
+   "age": 45.3,
+   "dropbacks": 762,
+   "epa_per_dropback": 0.038
+  },
+  {
+   "player_id": "00-0029604",
+   "name": "Kirk Cousins",
+   "season": 2024,
+   "team": "ATL",
+   "age": 36.2,
+   "dropbacks": 481,
+   "epa_per_dropback": 0.037
+  },
+  {
+   "player_id": "00-0023459",
+   "name": "Aaron Rodgers",
+   "season": 2025,
+   "team": "PIT",
+   "age": 41.9,
+   "dropbacks": 538,
+   "epa_per_dropback": 0.036
+  },
+  {
+   "player_id": "00-0039910",
+   "name": "Jayden Daniels",
+   "season": 2025,
+   "team": "WAS",
+   "age": 24.8,
+   "dropbacks": 243,
+   "epa_per_dropback": 0.035
+  },
+  {
+   "player_id": "00-0036355",
+   "name": "Justin Herbert",
+   "season": 2022,
+   "team": "LAC",
+   "age": 24.7,
+   "dropbacks": 758,
+   "epa_per_dropback": 0.033
+  },
+  {
+   "player_id": "00-0039910",
+   "name": "Jayden Daniels",
+   "season": 2026,
+   "team": "WAS",
+   "age": 25.9,
+   "dropbacks": 339,
+   "epa_per_dropback": 0.032
+  },
+  {
+   "player_id": "00-0030565",
+   "name": "Geno Smith",
+   "season": 2022,
+   "team": "SEA",
+   "age": 32.1,
+   "dropbacks": 652,
+   "epa_per_dropback": 0.031
+  },
+  {
+   "player_id": "00-0032950",
+   "name": "Carson Wentz",
+   "season": 2021,
+   "team": "IND",
+   "age": 28.8,
+   "dropbacks": 578,
+   "epa_per_dropback": 0.031
+  },
+  {
+   "player_id": "00-0038579",
+   "name": "Aidan O'Connell",
+   "season": 2024,
+   "team": "LV",
+   "age": 26.2,
+   "dropbacks": 257,
+   "epa_per_dropback": 0.031
+  },
+  {
+   "player_id": "00-0031280",
+   "name": "Derek Carr",
+   "season": 2022,
+   "team": "LV",
+   "age": 31.6,
+   "dropbacks": 546,
+   "epa_per_dropback": 0.026
+  },
+  {
+   "player_id": "00-0032268",
+   "name": "Marcus Mariota",
+   "season": 2025,
+   "team": "WAS",
+   "age": 32.0,
+   "dropbacks": 262,
+   "epa_per_dropback": 0.026
+  },
+  {
+   "player_id": "00-0034771",
+   "name": "Mason Rudolph",
+   "season": 2024,
+   "team": "TEN",
+   "age": 29.3,
+   "dropbacks": 250,
+   "epa_per_dropback": 0.025
+  },
+  {
+   "player_id": "00-0027973",
+   "name": "Andy Dalton",
+   "season": 2022,
+   "team": "NO",
+   "age": 35.0,
+   "dropbacks": 415,
+   "epa_per_dropback": 0.022
+  },
+  {
+   "player_id": "00-0026158",
+   "name": "Joe Flacco",
+   "season": 2024,
+   "team": "IND",
+   "age": 39.8,
+   "dropbacks": 270,
+   "epa_per_dropback": 0.018
+  },
+  {
+   "player_id": "00-0039732",
+   "name": "Bo Nix",
+   "season": 2026,
+   "team": "DEN",
+   "age": 26.7,
+   "dropbacks": 419,
+   "epa_per_dropback": 0.017
+  },
+  {
+   "player_id": "00-0039917",
+   "name": "Michael Penix Jr.",
+   "season": 2025,
+   "team": "ATL",
+   "age": 25.4,
+   "dropbacks": 303,
+   "epa_per_dropback": 0.017
+  },
+  {
+   "player_id": "00-0036212",
+   "name": "Tua Tagovailoa",
+   "season": 2025,
+   "team": "MIA",
+   "age": 27.6,
+   "dropbacks": 426,
+   "epa_per_dropback": 0.015
+  },
+  {
+   "player_id": "00-0036971",
+   "name": "Trevor Lawrence",
+   "season": 2024,
+   "team": "JAX",
+   "age": 25.0,
+   "dropbacks": 318,
+   "epa_per_dropback": 0.013
+  },
+  {
+   "player_id": "00-0033537",
+   "name": "Deshaun Watson",
+   "season": 2026,
+   "team": "CLE",
+   "age": 31.1,
+   "dropbacks": 395,
+   "epa_per_dropback": 0.011
+  },
+  {
+   "player_id": "00-0039851",
+   "name": "Drake Maye",
+   "season": 2024,
+   "team": "NE",
+   "age": 22.2,
+   "dropbacks": 419,
+   "epa_per_dropback": 0.01
+  },
+  {
+   "player_id": "00-0040743",
+   "name": "Tyler Shough",
+   "season": 2025,
+   "team": "NO",
+   "age": 26.2,
+   "dropbacks": 376,
+   "epa_per_dropback": 0.008
+  },
+  {
+   "player_id": "00-0033119",
+   "name": "Jacoby Brissett",
+   "season": 2025,
+   "team": "ARI",
+   "age": 33.0,
+   "dropbacks": 552,
+   "epa_per_dropback": 0.007
+  },
+  {
+   "player_id": "00-0035228",
+   "name": "Kyler Murray",
+   "season": 2022,
+   "team": "ARI",
+   "age": 25.2,
+   "dropbacks": 443,
+   "epa_per_dropback": 0.007
+  },
+  {
+   "player_id": "00-0040743",
+   "name": "Tyler Shough",
+   "season": 2026,
+   "team": "NO",
+   "age": 27.1,
+   "dropbacks": 479,
+   "epa_per_dropback": 0.006
+  },
+  {
+   "player_id": "00-0029263",
+   "name": "Russell Wilson",
+   "season": 2024,
+   "team": "PIT",
+   "age": 36.0,
+   "dropbacks": 388,
+   "epa_per_dropback": 0.004
+  },
+  {
+   "player_id": "00-0036442",
+   "name": "Joe Burrow",
+   "season": 2023,
+   "team": "CIN",
+   "age": 26.8,
+   "dropbacks": 402,
+   "epa_per_dropback": 0.002
+  },
+  {
+   "player_id": "00-0023459",
+   "name": "Aaron Rodgers",
+   "season": 2024,
+   "team": "NYJ",
+   "age": 40.9,
+   "dropbacks": 643,
+   "epa_per_dropback": 0.001
+  },
+  {
+   "player_id": "00-0023459",
+   "name": "Aaron Rodgers",
+   "season": 2022,
+   "team": "GB",
+   "age": 38.9,
+   "dropbacks": 588,
+   "epa_per_dropback": -0.0
+  },
+  {
+   "player_id": "00-0036972",
+   "name": "Mac Jones",
+   "season": 2024,
+   "team": "JAX",
+   "age": 26.3,
+   "dropbacks": 293,
+   "epa_per_dropback": -0.003
+  },
+  {
+   "player_id": "00-0039163",
+   "name": "C.J. Stroud",
+   "season": 2024,
+   "team": "HOU",
+   "age": 23.1,
+   "dropbacks": 620,
+   "epa_per_dropback": -0.004
+  },
+  {
+   "player_id": "00-0039150",
+   "name": "Bryce Young",
+   "season": 2025,
+   "team": "CAR",
+   "age": 24.3,
+   "dropbacks": 539,
+   "epa_per_dropback": -0.005
+  },
+  {
+   "player_id": "00-0036971",
+   "name": "Trevor Lawrence",
+   "season": 2023,
+   "team": "JAX",
+   "age": 24.1,
+   "dropbacks": 643,
+   "epa_per_dropback": -0.006
+  },
+  {
+   "player_id": "00-0035228",
+   "name": "Kyler Murray",
+   "season": 2023,
+   "team": "ARI",
+   "age": 26.3,
+   "dropbacks": 306,
+   "epa_per_dropback": -0.007
+  },
+  {
+   "player_id": "00-0034869",
+   "name": "Sam Darnold",
+   "season": 2026,
+   "team": "SEA",
+   "age": 29.4,
+   "dropbacks": 290,
+   "epa_per_dropback": -0.008
+  },
+  {
+   "player_id": "00-0032268",
+   "name": "Marcus Mariota",
+   "season": 2022,
+   "team": "ATL",
+   "age": 29.0,
+   "dropbacks": 353,
+   "epa_per_dropback": -0.01
+  },
+  {
+   "player_id": "00-0028118",
+   "name": "Tyrod Taylor",
+   "season": 2023,
+   "team": "NYG",
+   "age": 34.3,
+   "dropbacks": 218,
+   "epa_per_dropback": -0.011
+  },
+  {
+   "player_id": "00-0039150",
+   "name": "Bryce Young",
+   "season": 2024,
+   "team": "CAR",
+   "age": 23.3,
+   "dropbacks": 451,
+   "epa_per_dropback": -0.011
+  },
+  {
+   "player_id": "00-0029604",
+   "name": "Kirk Cousins",
+   "season": 2025,
+   "team": "ATL",
+   "age": 37.3,
+   "dropbacks": 283,
+   "epa_per_dropback": -0.013
+  },
+  {
+   "player_id": "00-0038102",
+   "name": "Kenny Pickett",
+   "season": 2022,
+   "team": "PIT",
+   "age": 24.4,
+   "dropbacks": 445,
+   "epa_per_dropback": -0.013
+  },
+  {
+   "player_id": "00-0035289",
+   "name": "Gardner Minshew",
+   "season": 2023,
+   "team": "IND",
+   "age": 27.5,
+   "dropbacks": 548,
+   "epa_per_dropback": -0.015
+  },
+  {
+   "player_id": "00-0034855",
+   "name": "Baker Mayfield",
+   "season": 2021,
+   "team": "CLE",
+   "age": 26.6,
+   "dropbacks": 487,
+   "epa_per_dropback": -0.018
+  },
+  {
+   "player_id": "00-0038128",
+   "name": "Malik Willis",
+   "season": 2026,
+   "team": "MIA",
+   "age": 27.4,
+   "dropbacks": 256,
+   "epa_per_dropback": -0.018
+  },
+  {
+   "player_id": "00-0026143",
+   "name": "Matt Ryan",
+   "season": 2021,
+   "team": "ATL",
+   "age": 36.5,
+   "dropbacks": 618,
+   "epa_per_dropback": -0.019
+  },
+  {
+   "player_id": "00-0040676",
+   "name": "Cam Ward",
+   "season": 2026,
+   "team": "TEN",
+   "age": 24.4,
+   "dropbacks": 428,
+   "epa_per_dropback": -0.019
+  },
+  {
+   "player_id": "00-0039152",
+   "name": "Will Levis",
+   "season": 2023,
+   "team": "TEN",
+   "age": 24.4,
+   "dropbacks": 291,
+   "epa_per_dropback": -0.024
+  },
+  {
+   "player_id": "00-0036945",
+   "name": "Justin Fields",
+   "season": 2025,
+   "team": "NYJ",
+   "age": 26.6,
+   "dropbacks": 261,
+   "epa_per_dropback": -0.025
+  },
+  {
+   "player_id": "00-0039918",
+   "name": "Caleb Williams",
+   "season": 2024,
+   "team": "CHI",
+   "age": 23.0,
+   "dropbacks": 686,
+   "epa_per_dropback": -0.025
+  },
+  {
+   "player_id": "00-0032156",
+   "name": "Trevor Siemian",
+   "season": 2021,
+   "team": "NO",
+   "age": 29.9,
+   "dropbacks": 204,
+   "epa_per_dropback": -0.027
+  },
+  {
+   "player_id": "00-0033106",
+   "name": "Jared Goff",
+   "season": 2021,
+   "team": "DET",
+   "age": 27.0,
+   "dropbacks": 540,
+   "epa_per_dropback": -0.027
+  },
+  {
+   "player_id": "00-0029263",
+   "name": "Russell Wilson",
+   "season": 2023,
+   "team": "DEN",
+   "age": 34.9,
+   "dropbacks": 527,
+   "epa_per_dropback": -0.03
+  },
+  {
+   "player_id": "00-0033119",
+   "name": "Jacoby Brissett",
+   "season": 2026,
+   "team": "ARI",
+   "age": 33.9,
+   "dropbacks": 447,
+   "epa_per_dropback": -0.033
+  },
+  {
+   "player_id": "00-0038579",
+   "name": "Aidan O'Connell",
+   "season": 2023,
+   "team": "LV",
+   "age": 25.2,
+   "dropbacks": 367,
+   "epa_per_dropback": -0.034
+  },
+  {
+   "player_id": "00-0026158",
+   "name": "Joe Flacco",
+   "season": 2023,
+   "team": "CLE",
+   "age": 38.9,
+   "dropbacks": 213,
+   "epa_per_dropback": -0.035
+  },
+  {
+   "player_id": "00-0033077",
+   "name": "Dak Prescott",
+   "season": 2024,
+   "team": "DAL",
+   "age": 31.2,
+   "dropbacks": 313,
+   "epa_per_dropback": -0.035
+  },
+  {
+   "player_id": "00-0031503",
+   "name": "Jameis Winston",
+   "season": 2024,
+   "team": "CLE",
+   "age": 30.9,
+   "dropbacks": 334,
+   "epa_per_dropback": -0.036
+  },
+  {
+   "player_id": "00-0035710",
+   "name": "Daniel Jones",
+   "season": 2021,
+   "team": "NYG",
+   "age": 24.4,
+   "dropbacks": 406,
+   "epa_per_dropback": -0.039
+  },
+  {
+   "player_id": "00-0031800",
+   "name": "Taylor Heinicke",
+   "season": 2021,
+   "team": "WAS",
+   "age": 28.6,
+   "dropbacks": 572,
+   "epa_per_dropback": -0.041
+  },
+  {
+   "player_id": "00-0036945",
+   "name": "Justin Fields",
+   "season": 2023,
+   "team": "CHI",
+   "age": 24.7,
+   "dropbacks": 459,
+   "epa_per_dropback": -0.044
+  },
+  {
+   "player_id": "00-0031800",
+   "name": "Taylor Heinicke",
+   "season": 2022,
+   "team": "WAS",
+   "age": 29.7,
+   "dropbacks": 289,
+   "epa_per_dropback": -0.048
+  },
+  {
+   "player_id": "00-0023459",
+   "name": "Aaron Rodgers",
+   "season": 2026,
+   "team": "PIT",
+   "age": 42.9,
+   "dropbacks": 397,
+   "epa_per_dropback": -0.057
+  },
+  {
+   "player_id": "00-0033119",
+   "name": "Jacoby Brissett",
+   "season": 2021,
+   "team": "MIA",
+   "age": 28.8,
+   "dropbacks": 257,
+   "epa_per_dropback": -0.058
+  },
+  {
+   "player_id": "00-0038122",
+   "name": "Desmond Ridder",
+   "season": 2023,
+   "team": "ATL",
+   "age": 24.2,
+   "dropbacks": 439,
+   "epa_per_dropback": -0.058
+  },
+  {
+   "player_id": "00-0029263",
+   "name": "Russell Wilson",
+   "season": 2022,
+   "team": "DEN",
+   "age": 33.9,
+   "dropbacks": 566,
+   "epa_per_dropback": -0.059
+  },
+  {
+   "player_id": "00-0026498",
+   "name": "Matthew Stafford",
+   "season": 2022,
+   "team": "LA",
+   "age": 34.7,
+   "dropbacks": 337,
+   "epa_per_dropback": -0.06
+  },
+  {
+   "player_id": "00-0035993",
+   "name": "Tyler Huntley",
+   "season": 2021,
+   "team": "BAL",
+   "age": 23.9,
+   "dropbacks": 230,
+   "epa_per_dropback": -0.061
+  },
+  {
+   "player_id": "00-0036945",
+   "name": "Justin Fields",
+   "season": 2022,
+   "team": "CHI",
+   "age": 23.7,
+   "dropbacks": 443,
+   "epa_per_dropback": -0.061
+  },
+  {
+   "player_id": "00-0036972",
+   "name": "Mac Jones",
+   "season": 2022,
+   "team": "NE",
+   "age": 24.2,
+   "dropbacks": 498,
+   "epa_per_dropback": -0.063
+  },
+  {
+   "player_id": "00-0022924",
+   "name": "Ben Roethlisberger",
+   "season": 2021,
+   "team": "PIT",
+   "age": 39.7,
+   "dropbacks": 649,
+   "epa_per_dropback": -0.065
+  },
+  {
+   "player_id": "00-0029701",
+   "name": "Ryan Tannehill",
+   "season": 2023,
+   "team": "TEN",
+   "age": 35.2,
+   "dropbacks": 268,
+   "epa_per_dropback": -0.067
+  },
+  {
+   "player_id": "00-0035710",
+   "name": "Daniel Jones",
+   "season": 2024,
+   "team": "NYG",
+   "age": 27.4,
+   "dropbacks": 386,
+   "epa_per_dropback": -0.071
+  },
+  {
+   "player_id": "00-0026143",
+   "name": "Matt Ryan",
+   "season": 2022,
+   "team": "IND",
+   "age": 37.4,
+   "dropbacks": 512,
+   "epa_per_dropback": -0.075
+  },
+  {
+   "player_id": "00-0027973",
+   "name": "Andy Dalton",
+   "season": 2021,
+   "team": "CHI",
+   "age": 34.1,
+   "dropbacks": 268,
+   "epa_per_dropback": -0.075
+  },
+  {
+   "player_id": "00-0036971",
+   "name": "Trevor Lawrence",
+   "season": 2021,
+   "team": "JAX",
+   "age": 22.1,
+   "dropbacks": 668,
+   "epa_per_dropback": -0.075
+  },
+  {
+   "player_id": "00-0039917",
+   "name": "Michael Penix Jr.",
+   "season": 2026,
+   "team": "ATL",
+   "age": 26.5,
+   "dropbacks": 294,
+   "epa_per_dropback": -0.075
+  },
+  {
+   "player_id": "00-0033662",
+   "name": "Cooper Rush",
+   "season": 2024,
+   "team": "DAL",
+   "age": 31.0,
+   "dropbacks": 325,
+   "epa_per_dropback": -0.077
+  },
+  {
+   "player_id": "00-0026158",
+   "name": "Joe Flacco",
+   "season": 2025,
+   "team": "CIN",
+   "age": 40.7,
+   "dropbacks": 436,
+   "epa_per_dropback": -0.079
+  },
+  {
+   "player_id": "00-0030565",
+   "name": "Geno Smith",
+   "season": 2025,
+   "team": "LV",
+   "age": 35.1,
+   "dropbacks": 521,
+   "epa_per_dropback": -0.081
+  },
+  {
+   "player_id": "00-0033537",
+   "name": "Deshaun Watson",
+   "season": 2022,
+   "team": "CLE",
+   "age": 27.3,
+   "dropbacks": 200,
+   "epa_per_dropback": -0.082
+  },
+  {
+   "player_id": "00-0034855",
+   "name": "Baker Mayfield",
+   "season": 2026,
+   "team": "TB",
+   "age": 31.5,
+   "dropbacks": 296,
+   "epa_per_dropback": -0.085
+  },
+  {
+   "player_id": "00-0039376",
+   "name": "Spencer Rattler",
+   "season": 2025,
+   "team": "NO",
+   "age": 25.0,
+   "dropbacks": 288,
+   "epa_per_dropback": -0.085
+  },
+  {
+   "player_id": "00-0033949",
+   "name": "Joshua Dobbs",
+   "season": 2023,
+   "team": "ARI",
+   "age": 28.7,
+   "dropbacks": 484,
+   "epa_per_dropback": -0.091
+  },
+  {
+   "player_id": "00-0037013",
+   "name": "Zach Wilson",
+   "season": 2022,
+   "team": "NYJ",
+   "age": 23.3,
+   "dropbacks": 278,
+   "epa_per_dropback": -0.091
+  },
+  {
+   "player_id": "00-0035289",
+   "name": "Gardner Minshew",
+   "season": 2024,
+   "team": "LV",
+   "age": 28.4,
+   "dropbacks": 344,
+   "epa_per_dropback": -0.092
+  },
+  {
+   "player_id": "00-0036898",
+   "name": "Davis Mills",
+   "season": 2021,
+   "team": "HOU",
+   "age": 23.1,
+   "dropbacks": 434,
+   "epa_per_dropback": -0.092
+  },
+  {
+   "player_id": "00-0032950",
+   "name": "Carson Wentz",
+   "season": 2022,
+   "team": "WAS",
+   "age": 29.8,
+   "dropbacks": 321,
+   "epa_per_dropback": -0.093
+  },
+  {
+   "player_id": "00-0035704",
+   "name": "Drew Lock",
+   "season": 2024,
+   "team": "NYG",
+   "age": 28.1,
+   "dropbacks": 203,
+   "epa_per_dropback": -0.093
+  },
+  {
+   "player_id": "00-0039164",
+   "name": "Anthony Richardson",
+   "season": 2024,
+   "team": "IND",
+   "age": 22.4,
+   "dropbacks": 298,
+   "epa_per_dropback": -0.095
+  },
+  {
+   "player_id": "00-0033537",
+   "name": "Deshaun Watson",
+   "season": 2023,
+   "team": "CLE",
+   "age": 28.1,
+   "dropbacks": 204,
+   "epa_per_dropback": -0.096
+  },
+  {
+   "player_id": "00-0038102",
+   "name": "Kenny Pickett",
+   "season": 2023,
+   "team": "PIT",
+   "age": 25.4,
+   "dropbacks": 361,
+   "epa_per_dropback": -0.101
+  },
+  {
+   "player_id": "00-0036945",
+   "name": "Justin Fields",
+   "season": 2021,
+   "team": "CHI",
+   "age": 22.7,
+   "dropbacks": 349,
+   "epa_per_dropback": -0.103
+  },
+  {
+   "player_id": "00-0037077",
+   "name": "Sam Howell",
+   "season": 2023,
+   "team": "WAS",
+   "age": 23.1,
+   "dropbacks": 711,
+   "epa_per_dropback": -0.104
+  },
+  {
+   "player_id": "00-0036898",
+   "name": "Davis Mills",
+   "season": 2022,
+   "team": "HOU",
+   "age": 24.0,
+   "dropbacks": 528,
+   "epa_per_dropback": -0.11
+  },
+  {
+   "player_id": "00-0039923",
+   "name": "J.J. McCarthy",
+   "season": 2025,
+   "team": "MIN",
+   "age": 22.8,
+   "dropbacks": 290,
+   "epa_per_dropback": -0.11
+  },
+  {
+   "player_id": "00-0026158",
+   "name": "Joe Flacco",
+   "season": 2022,
+   "team": "NYJ",
+   "age": 37.7,
+   "dropbacks": 202,
+   "epa_per_dropback": -0.113
+  },
+  {
+   "player_id": "00-0034855",
+   "name": "Baker Mayfield",
+   "season": 2022,
+   "team": "CAR",
+   "age": 27.6,
+   "dropbacks": 386,
+   "epa_per_dropback": -0.117
+  },
+  {
+   "player_id": "00-0034869",
+   "name": "Sam Darnold",
+   "season": 2021,
+   "team": "CAR",
+   "age": 24.4,
+   "dropbacks": 465,
+   "epa_per_dropback": -0.121
+  },
+  {
+   "player_id": "00-0040676",
+   "name": "Cam Ward",
+   "season": 2025,
+   "team": "TEN",
+   "age": 23.4,
+   "dropbacks": 615,
+   "epa_per_dropback": -0.133
+  },
+  {
+   "player_id": "00-0039152",
+   "name": "Will Levis",
+   "season": 2024,
+   "team": "TEN",
+   "age": 25.3,
+   "dropbacks": 364,
+   "epa_per_dropback": -0.135
+  },
+  {
+   "player_id": "00-0033537",
+   "name": "Deshaun Watson",
+   "season": 2024,
+   "team": "CLE",
+   "age": 29.0,
+   "dropbacks": 271,
+   "epa_per_dropback": -0.143
+  },
+  {
+   "player_id": "00-0036355",
+   "name": "Justin Herbert",
+   "season": 2026,
+   "team": "LAC",
+   "age": 28.6,
+   "dropbacks": 380,
+   "epa_per_dropback": -0.143
+  },
+  {
+   "player_id": "00-0036972",
+   "name": "Mac Jones",
+   "season": 2023,
+   "team": "NE",
+   "age": 25.1,
+   "dropbacks": 380,
+   "epa_per_dropback": -0.152
+  },
+  {
+   "player_id": "00-0040704",
+   "name": "Dillon Gabriel",
+   "season": 2025,
+   "team": "CLE",
+   "age": 24.8,
+   "dropbacks": 215,
+   "epa_per_dropback": -0.152
+  },
+  {
+   "player_id": "00-0038476",
+   "name": "Tommy DeVito",
+   "season": 2023,
+   "team": "NYG",
+   "age": 25.3,
+   "dropbacks": 237,
+   "epa_per_dropback": -0.158
+  },
+  {
+   "player_id": "00-0037013",
+   "name": "Zach Wilson",
+   "season": 2021,
+   "team": "NYJ",
+   "age": 22.3,
+   "dropbacks": 445,
+   "epa_per_dropback": -0.163
+  },
+  {
+   "player_id": "00-0040668",
+   "name": "Shedeur Sanders",
+   "season": 2025,
+   "team": "CLE",
+   "age": 23.8,
+   "dropbacks": 253,
+   "epa_per_dropback": -0.184
+  },
+  {
+   "player_id": "00-0035710",
+   "name": "Daniel Jones",
+   "season": 2026,
+   "team": "IND",
+   "age": 29.4,
+   "dropbacks": 392,
+   "epa_per_dropback": -0.195
+  },
+  {
+   "player_id": "00-0039150",
+   "name": "Bryce Young",
+   "season": 2023,
+   "team": "CAR",
+   "age": 22.3,
+   "dropbacks": 620,
+   "epa_per_dropback": -0.196
+  },
+  {
+   "player_id": "00-0039376",
+   "name": "Spencer Rattler",
+   "season": 2024,
+   "team": "NO",
+   "age": 24.2,
+   "dropbacks": 264,
+   "epa_per_dropback": -0.203
+  },
+  {
+   "player_id": "00-0037013",
+   "name": "Zach Wilson",
+   "season": 2023,
+   "team": "NYJ",
+   "age": 24.2,
+   "dropbacks": 438,
+   "epa_per_dropback": -0.205
+  },
+  {
+   "player_id": "00-0035710",
+   "name": "Daniel Jones",
+   "season": 2023,
+   "team": "NYG",
+   "age": 26.3,
+   "dropbacks": 211,
+   "epa_per_dropback": -0.209
+  },
+  {
+   "player_id": "00-0038108",
+   "name": "Bailey Zappe",
+   "season": 2023,
+   "team": "NE",
+   "age": 24.6,
+   "dropbacks": 246,
+   "epa_per_dropback": -0.265
+  }
+ ],
+ "draft_rounds": [
+  {
+   "round": "1",
+   "dropbacks": 72582,
+   "qbs": 76,
+   "epa_per_dropback": 0.051
+  },
+  {
+   "round": "2",
+   "dropbacks": 11958,
+   "qbs": 34,
+   "epa_per_dropback": 0.036
+  },
+  {
+   "round": "3",
+   "dropbacks": 7797,
+   "qbs": 31,
+   "epa_per_dropback": -0.049
+  },
+  {
+   "round": "4",
+   "dropbacks": 8115,
+   "qbs": 20,
+   "epa_per_dropback": 0.05
+  },
+  {
+   "round": "5",
+   "dropbacks": 2875,
+   "qbs": 21,
+   "epa_per_dropback": -0.144
+  },
+  {
+   "round": "6",
+   "dropbacks": 4314,
+   "qbs": 24,
+   "epa_per_dropback": -0.011
+  },
+  {
+   "round": "7",
+   "dropbacks": 2655,
+   "qbs": 11,
+   "epa_per_dropback": 0.1
+  },
+  {
+   "round": "Sin draft",
+   "dropbacks": 5995,
+   "qbs": 65,
+   "epa_per_dropback": -0.106
+  }
+ ]
+}
