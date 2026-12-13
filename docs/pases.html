@@ -4,175 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>La red de pases de la final — Argentina vs Francia 2022 · Sports Analytics</title>
-<meta name="description" content="Red de pases y progresión de Argentina y Francia en el Mundial 2022, con datos abiertos de StatsBomb: posiciones medias, volumen de pase y acciones progresivas.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<meta name="description" content="Esta página se mudó a futbol/pases.html. Redirección automática a la URL limpia por deporte.">
+<meta http-equiv="refresh" content="0; url=futbol/pases.html">
+<link rel="canonical" href="https://eeramos.github.io/sports-analytics/futbol/pases.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="masthead">
-  <div class="mast-row">
-    <p class="mast-name">Sports&nbsp;Analytics</p>
-    <p class="mast-meta">Eduardo Ramos, CFA · Datos reproducibles</p>
-  </div>
-  <div class="rule-double" aria-hidden="true"></div>
-  <p class="dateline">Lusail, Catar — 18 de diciembre de 2022 · Final del Mundial · Análisis Nº 2: fútbol</p>
-  <nav class="site-nav" aria-label="Análisis">
-    <a href="index.html">xG de la final</a>
-    <a href="pases.html" aria-current="page">Red de pases</a>
-    <a href="nfl.html">NFL · EPA</a>
-    <a href="mlb.html">MLB · Exit velocity</a>
-  </nav>
-</header>
-
-<main>
-  <section class="lede">
-    <h1 class="small">Argentina tejió; Francia <em>esperó</em> y condujo</h1>
-    <div class="lede-grid">
-      <p class="standfirst">En la final, Argentina completó 560 pases contra 434 de Francia y
-      progresó con el pase (155 pases progresivos contra 113). Francia hizo lo contrario:
-      menos circulación, más conducción (58 conducciones progresivas contra 42). Y, aun así,
-      ambos llegaron casi igual al último tercio por pase: 34 entradas contra 33.</p>
-      <aside class="verdict" aria-label="Veredicto">
-        <h2>El veredicto</h2>
-        <p>La red argentina tenía un centro claro —Enzo Fernández, 79 pases dados y 84
-        recibidos—; la francesa circulaba entre centrales (Varane–Upamecano, 16 pases) y
-        saltaba líneas conduciendo. Dos maneras de llegar al mismo sitio.</p>
-      </aside>
-    </div>
-  </section>
-
-  <dl class="kpi-strip" aria-label="Totales de la final">
-    <div class="kpi"><dt>Pases completados ARG–FRA</dt><dd id="kpi-passes">560–434</dd>
-      <p class="kpi-note">80.8% vs 76.1% de acierto</p></div>
-    <div class="kpi"><dt>Pases progresivos</dt><dd id="kpi-prog-pass">155–113</dd>
-      <p class="kpi-note">avanzan ≥10 unidades, juego abierto</p></div>
-    <div class="kpi"><dt>Conducciones progresivas</dt><dd id="kpi-prog-carry">42–58</dd>
-      <p class="kpi-note">la vía francesa</p></div>
-    <div class="kpi"><dt>Entradas al último tercio</dt><dd id="kpi-ft">34–33</dd>
-      <p class="kpi-note">por pase, en la final</p></div>
-  </dl>
-
-  <section class="controls" aria-label="Filtros de la red">
-    <fieldset>
-      <legend>Equipo</legend>
-      <label><input type="radio" name="net-team" value="Argentina" checked> Argentina</label>
-      <label><input type="radio" name="net-team" value="France"> Francia</label>
-    </fieldset>
-    <label>Periodo
-      <select id="net-period">
-        <option value="all" selected>Todo el partido</option>
-        <option value="1">Primer tiempo</option>
-        <option value="2">Segundo tiempo</option>
-        <option value="et">Prórroga</option>
-      </select>
-    </label>
-    <label>Enlaces con al menos
-      <input type="range" id="net-min-edge" min="1" max="12" step="1" value="4">
-      <span class="range-val" id="net-min-edge-val">4</span> pases
-    </label>
-  </section>
-  <p class="filter-note" id="net-note" role="status"></p>
-
-  <section class="map-section">
-    <div class="section-head">
-      <h2>La red, jugador a jugador</h2>
-      <p>Cada nodo es un jugador en su posición media de pase y recepción; el tamaño es el
-      volumen de pases dados y el grosor del enlace, los pases entre la pareja. El equipo
-      ataca hacia la derecha. Toca o pasa el cursor sobre un jugador.</p>
-    </div>
-    <div class="map-wrap">
-      <svg id="network" viewBox="0 0 1200 800" role="img"
-           aria-label="Red de pases de la final del Mundial 2022"></svg>
-      <div class="tooltip" id="net-tooltip" hidden></div>
-    </div>
-    <ul class="legend">
-      <li><span class="dot dot-arg"></span> Argentina</li>
-      <li><span class="dot dot-fra"></span> Francia</li>
-      <li class="legend-note">Posición media de inicio y recepción de pases completados;
-      no es la posición táctica nominal.</li>
-    </ul>
-  </section>
-
-  <section class="reading">
-    <h2>Cómo leer esta red</h2>
-    <div class="reading-cols">
-      <p><strong>Un primer tiempo de un solo color.</strong> Argentina completó 265 pases en
-      el primer tiempo contra 162 de Francia. En el segundo se invirtió: 208 franceses contra
-      164 argentinos. Filtra por periodo arriba y la red cambia de dueño.</p>
-      <p><strong>Messi recibía donde duele.</strong> Su posición media (x&nbsp;=&nbsp;76) ya
-      está en campo rival, con 60 pases recibidos y 49 dados: Argentina lo buscaba entre
-      líneas, no lo usaba para salir. De Paul le dio 14 pases, uno de los enlaces más
-      repetidos del partido.</p>
-      <p><strong>Mbappé, casi sin tocarla.</strong> Recibió 29 pases y dio 19, con posición
-      media x&nbsp;=&nbsp;81: Francia no construía con él, lo lanzaba. Cuando la red francesa
-      avanzaba, era conduciendo —58 conducciones progresivas— más que combinando.</p>
-    </div>
-  </section>
-
-  <section class="table-section">
-    <div class="section-head">
-      <h2>Progresión en el torneo entero</h2>
-      <p>En sus 7 partidos, Argentina sumó 1,249 acciones progresivas (178 por partido)
-      contra 1,133 de Francia (162). Pero Francia metió más pases al último tercio:
-      265 contra 249. Ojo con el líder: un central que pasa 15 metros desde su área también
-      "progresa" con esta definición; por eso mostramos también las entradas al último tercio.</p>
-    </div>
-    <div class="table-scroll">
-      <table id="progression-table">
-        <thead><tr><th scope="col">Jugador</th><th scope="col">Equipo</th>
-        <th scope="col" class="num">Partidos</th>
-        <th scope="col" class="num">Pases prog.</th>
-        <th scope="col" class="num">Conducc. prog.</th>
-        <th scope="col" class="num">Acciones prog.</th>
-        <th scope="col" class="num">Entradas último tercio</th></tr></thead>
-        <tbody></tbody>
-      </table>
-    </div>
-    <p class="filter-note">Top 12 por acciones progresivas entre Argentina y Francia,
-    13 partidos (los 7 de cada equipo). Data: StatsBomb open data.</p>
-  </section>
-
-  <section class="method">
-    <h2>Metodología y límites</h2>
-    <ul>
-      <li><strong>Datos:</strong> StatsBomb open data, Mundial 2022
-        (<span class="mono">match_id 3869685</span> para la final; 13 partidos ARG/FRA para
-        el torneo). Data: StatsBomb open data —
-        <a href="https://github.com/statsbomb/open-data">github.com/statsbomb/open-data</a>,
-        licencia de uso no comercial con atribución.</li>
-      <li><strong>Pase completado:</strong> evento Pass sin resultado de error y con receptor,
-        periodos 1–4. La tanda de penales queda fuera.</li>
-      <li><strong>Progresivo (definición nuestra, declarada):</strong> pase completado de juego
-        abierto —sin saques de banda, córners, tiros libres ni saques de puerta— que avanza al
-        menos 10 unidades de la cancha 120×80 hacia la portería rival; conducción que avanza
-        al menos 10. Es un umbral editorial, no una métrica de StatsBomb.</li>
-      <li><strong>Posición media:</strong> media de los puntos donde el jugador inicia sus
-        pases completados y donde recibe. Un suplente con pocos minutos puede aparecer lejos
-        de su zona nominal.</li>
-      <li><strong>Reproducible:</strong> <span class="mono">football/src/wc2022_pass_network.py</span>
-        genera <span class="mono">docs/data/wc2022_pass_network.json</span> pase a pase;
-        esta página solo agrega. Detalle en <span class="mono">AUDIT.md</span>.</li>
-      <li><strong>Límite honesto:</strong> progresar desde el área propia no vale lo mismo que
-      progresar en campo rival; la tabla lo compensa mostrando entradas al último tercio.</li>
-    </ul>
-  </section>
+<main id="contenido">
+<section class="lede"><h1 class="small">Esta página se mudó.</h1>
+<p class="standfirst">Ahora vive en <a href="futbol/pases.html">futbol/pases.html</a>. Si tu navegador no redirige solo, entra por ese enlace. Las URLs planas de siempre quedan como redirección para que nada se rompa.</p>
+</section>
 </main>
-
-<footer>
-  <div class="rule-double" aria-hidden="true"></div>
-  <p class="foot-name">Sports Analytics — Eduardo Ramos, CFA</p>
-  <nav aria-label="Proyectos hermanos">
-    <a href="index.html">xG de la final</a>
-    <a href="https://github.com/EERamos/sports-analytics">Repositorio en GitHub</a>
-    <a href="https://eeramos.github.io/finance-analytics/">Finance Analytics</a>
-    <a href="https://eeramos.github.io/sports-finance-analytics/">Sports + Finance</a>
-  </nav>
-  <p class="foot-note">Data: StatsBomb open data (uso no comercial, con atribución).
-  Análisis con fines educativos; no es consejo de apuestas ni de inversión.</p>
-</footer>
-
-<script src="pases.js"></script>
+<script>location.replace("futbol/pases.html"+location.hash);</script>
 </body>
 </html>
