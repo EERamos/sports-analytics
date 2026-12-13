@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carga RB NFL: tras 25+ touches, EPA/touch siguiente +0.012 · Sports Analytics</title>
+<meta name="description" content="5,083 pares RB NFL 2021–2026 con fechas completas: tras 25+ touches el EPA/touch siguiente es +0.012 (dif. −0.011 vs temporada) y repite 19.9 touches. Proxy sin lesiones observables. nflverse CC-BY.">
+<meta name="theme-color" content="#f4efe3">
+<meta property="og:title" content="Carga RB NFL: tras 25+ touches, EPA/touch siguiente +0.012 · Sports Analytics">
+<meta property="og:description" content="5,083 pares RB NFL 2021–2026 con fechas completas: tras 25+ touches el EPA/touch siguiente es +0.012 (dif. −0.011 vs temporada) y repite 19.9 touches. Proxy sin lesiones observables. nflverse CC-BY.">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&amp;family=IBM+Plex+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="canonical" href="https://eeramos.github.io/sports-analytics/nfl/carga-rb.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="masthead">
+  <div class="mast-row"><p class="mast-name">Sports&nbsp;Analytics</p>
+  <p class="mast-meta">Eduardo Ramos, CFA · Datos reproducibles</p></div>
+  <div class="rule-double" aria-hidden="true"></div>
+  <p class="dateline">NFL · 2021–2026 · Análisis Nº 158: carga del RB y semana siguiente · En curso · push en cola</p>
+  <nav class="site-nav" aria-label="Análisis">
+    <a class="nav-home" href="../index.html">★ Inicio · catálogo</a>
+    <details class="nav-group">
+      <summary>Fútbol</summary>
+      <div class="nav-panel">
+        <a href="../futbol/index.html">★ Sección Fútbol · catálogo</a>
+        <a href="../futbol/xg-final.html">xG de la final</a>
+        <a href="../futbol/pases.html">Red de pases</a>
+        <a href="../futbol/xt.html">xT · Amenaza</a>
+        <a href="../futbol/presion.html">Presión y definición</a>
+        <a href="../futbol/porteros.html">Porteros · PSxG</a>
+        <a href="../futbol/balon-parado.html">Balón parado</a>
+        <a href="../futbol/cambios.html">Cambios · Impacto</a>
+        <a href="../futbol/defensa.html">Defensa · Bloqueos</a>
+        <a href="../futbol/formaciones.html">Formaciones</a>
+        <a href="../futbol/arbitros.html">Árbitros · Faltas</a>
+        <a href="../futbol/penales.html">Penales · VAR (hueco)</a>
+        <a href="../futbol/transicion.html">Transición · Contraataque</a>
+        <a href="../futbol/calibracion-xg.html">Calibración xG</a>
+        <a href="../futbol/reinicios.html">Reinicios · Banda y meta</a>
+        <a href="../futbol/compactez.html">Compactez · Freeze frame</a>
+        <a href="../futbol/estado-marcador.html">Estado del marcador</a>
+        <a href="../futbol/cambio-orientacion.html">Cambio de orientación · Conducciones</a>
+        <a href="../futbol/duelos.html">Duelos · Segunda jugada</a>
+        <a href="../futbol/construccion.html">Construcción · Velocidad</a>
+        <a href="../futbol/tercio-final.html">Último tercio · Entradas</a>
+        <a href="../futbol/pase-clave.html">Pase clave · Cutback y centro</a>
+        <a href="../futbol/pie-debil.html">Pie débil · Definición</a>
+        <a href="../futbol/primer-toque.html">Primer toque · Controlado</a>
+        <a href="../futbol/rebote.html">Rebote · Segunda ocasión</a>
+        <a href="../futbol/colocacion-tiro.html">Colocación · Dificultad atajada</a>
+              <a href="../futbol/portero-escoba.html">Portero escoba · Salidas</a>
+        <a href="../futbol/toques-area.html">Toques en el área · Valor</a>
+        <a href="../futbol/pases-progresivos.html">Pases progresivos · Rompelíneas proxy</a>
+        <a href="../futbol/salida-presion.html">Salida bajo presión · Tercio propio</a>
+        <a href="../futbol/cabezazos.html">Cabezazos · Centro y xG</a>
+        <a href="../futbol/field-tilt.html">Field tilt · Estado del marcador</a>
+        <a href="../futbol/banquillo-tardio.html">Banquillo tardío · Cuota xG 75'</a>
+        <a href="../futbol/primer-gol.html">Primer gol · Importancia y xG</a>
+        <a href="../futbol/puntos-remontada.html">Puntos desde perdiendo · Remontadas y xG</a>
+        <a href="../futbol/porteria-cero.html">Portería a cero · xGA y portero</a>
+        <a href="../futbol/tiro-libre.html">Tiro libre · Directo contra indirecto</a>
+        <a href="../futbol/saque-meta.html">Saque de meta · Retención y territorio</a>
+        <a href="../futbol/linea-defensiva.html">Línea defensiva · Altura y fuera de juego proxy</a>
+        <a href="../futbol/entrada-area.html">Entradas al área · Tipo y cutback</a>
+        <a href="../futbol/centros-altura.html">Centros · Altura × zona</a>
+        <a href="../futbol/tiro-lejano.html">Tiro lejano · Distancia × ángulo</a>
+        <a href="../futbol/segunda-bola.html">Segunda bola · Tras la atajada</a>
+        <a href="../futbol/pase-filtrado.html">Pase filtrado · Denominador completo</a>
+        <a href="../futbol/cambio-estricto.html">Switch estricto · Tercio a tercio</a>
+        <a href="../futbol/diagonal-larga.html">Diagonal larga · Denominador completo</a>
+        <a href="../futbol/pase-atras.html">Pase hacia atrás · Denominador completo</a>
+        <a href="../futbol/pase-lateral.html">Pase lateral · Denominador completo</a>
+        <a href="../futbol/pase-adelante-angulo.html">Pase adelante · Bandas de ángulo</a>
+        <a href="../futbol/longitud-pase.html">Pase · Bandas de longitud</a>
+        <a href="../futbol/velocidad-pase.html">Pase · Velocidad proxy (duración)</a>
+        <a href="../futbol/duracion-pase.html">Pase · Bandas de duración</a>
+        <a href="../futbol/zona-receptor.html">Pase · Zona del receptor</a>
+        <a href="../futbol/zona-origen.html">Pase · Zona de origen</a>
+        <a href="../futbol/matriz-pase.html">Pase · Matriz origen-destino</a>
+        <a href="../futbol/entropia-matriz.html">Pase · Entropía de matriz por equipo</a>
+        <a href="../futbol/entropia-jugador.html">Pase · Entropía por jugador</a>
+        <a href="../futbol/entropia-posicion.html">Pase · Entropía por posición</a>
+              <a href="../futbol/entropia-formacion.html">Pase · Entropía por formación</a>
+        <a href="../futbol/entropia-estado.html">Pase · Entropía por estado</a>
+        <a href="../futbol/entropia-minuto.html">Pase · Entropía por minuto</a>
+              <a href="../futbol/entropia-estado-minuto.html">Pase · Entropía estado×minuto</a>
+              <a href="../futbol/entropia-posesion.html">Pase · Entropía por posesión</a>
+              <a href="../futbol/entropia-origen-posesion.html">Pase · Entropía origen posesión</a>
+              <a href="../futbol/entropia-desenlace-posesion.html">Pase · Entropía desenlace posesión</a>
+              <a href="../futbol/entropia-duracion-posesion.html">Pase · Entropía duración posesión</a>
+              <a href="../futbol/entropia-velocidad-posesion.html">Pase · Entropía velocidad posesión</a>
+              <a href="../futbol/entropia-directividad-posesion.html">Pase · Entropía directividad posesión</a>
+              <a href="../futbol/entropia-ancho-posesion.html">Pase · Entropía ancho posesión</a>
+              <a href="../futbol/entropia-profundidad-posesion.html">Pase · Entropía profundidad posesión</a>
+              <a href="../futbol/entropia-area-posesion.html">Pase · Entropía área posesión</a>
+              <a href="../futbol/entropia-compactez-posesion.html">Pase · Entropía compactez posesión</a>
+              <a href="../futbol/entropia-perimetro-posesion.html">Pase · Entropía perímetro posesión</a>
+                    <a href="../futbol/entropia-forma-posesion.html">Pase · Entropía forma posesión</a>
+                    <a href="../futbol/entropia-centroide-posesion.html">Pase · Entropía centroide posesión</a>
+                    <a href="../futbol/entropia-zona-final-posesion.html">Pase · Entropía zona final posesión</a>
+                    <a href="../futbol/entropia-transicion-posesion.html">Pase · Entropía transición posesión</a>
+                    <a href="../futbol/entropia-canal-posesion.html">Pase · Entropía canal posesión</a>
+                    <a href="../futbol/entropia-switches-posesion.html">Pase · Entropía switches posesión</a>
+                    <a href="../futbol/entropia-tasa-switches-posesion.html">Pase · Entropía tasa switches posesión</a>
+                    <a href="../futbol/entropia-cuota-atras-posesion.html">Pase · Entropía cuota atrás posesión</a>
+                    <a href="../futbol/entropia-cuota-adelante-posesion.html">Pase · Entropía cuota adelante posesión</a>
+                    <a href="../futbol/entropia-cuota-lateral-posesion.html">Pase · Entropía cuota lateral posesión</a>
+                    <a href="../futbol/entropia-cuota-diagonal-posesion.html">Pase · Entropía cuota diagonal posesión</a>
+                    <a href="../futbol/entropia-cuota-larga-posesion.html">Pase · Entropía cuota larga posesión</a>
+                    <a href="../futbol/entropia-cuota-corta-posesion.html">Pase · Entropía cuota corta posesión</a>
+                    <a href="../futbol/entropia-cuota-media-posesion.html">Pase · Entropía cuota media posesión</a>
+                    <a href="../futbol/entropia-varianza-longitud-posesion.html">Pase · Entropía varianza longitud posesión</a>
+                    <a href="../futbol/entropia-media-longitud-posesion.html">Pase · Entropía media longitud posesión</a>
+                    <a href="../futbol/entropia-mediana-longitud-posesion.html">Pase · Entropía mediana longitud posesión</a>
+                    <a href="../futbol/entropia-maxima-longitud-posesion.html">Pase · Entropía máxima longitud posesión</a>
+                    <a href="../futbol/entropia-minima-longitud-posesion.html">Pase · Entropía mínima longitud posesión</a>
+                    <a href="../futbol/entropia-iqr-longitud-posesion.html">Pase · Entropía IQR longitud posesión</a>
+                    <a href="../futbol/entropia-rango-longitud-posesion.html">Pase · Entropía rango longitud posesión</a>
+                    <a href="../futbol/entropia-desviacion-longitud-posesion.html">Pase · Entropía desviación longitud posesión</a>
+                    <a href="../futbol/entropia-cv-longitud-posesion.html">Pase · Entropía CV longitud posesión</a>
+                    <a href="../futbol/entropia-asimetria-longitud-posesion.html">Pase · Entropía asimetría longitud posesión</a>
+        <a href="../futbol/entropia-curtosis-longitud-posesion.html">Pase · Entropía curtosis longitud posesión</a>
+        <a href="../futbol/entropia-varianza-duracion-posesion.html">Pase · Entropía varianza duración posesión</a>
+        <a href="../futbol/entropia-intervalo-medio-posesion.html">Pase · Entropía intervalo medio posesión</a>
+        <a href="../futbol/entropia-intervalo-mediano-posesion.html">Pase · Entropía intervalo mediano posesión</a>
+        <a href="../futbol/entropia-intervalo-maximo-posesion.html">Pase · Entropía intervalo máximo posesión</a>
+        <a href="../futbol/entropia-intervalo-minimo-posesion.html">Pase · Entropía intervalo mínimo posesión</a>
+        <a href="../futbol/entropia-intervalo-rango-posesion.html">Pase · Entropía intervalo rango posesión</a>
+        <a href="../futbol/entropia-intervalo-iqr-posesion.html">Pase · Entropía intervalo IQR posesión</a>
+        <a href="../futbol/entropia-intervalo-desviacion-posesion.html">Pase · Entropía intervalo desviación posesión</a>
+        <a href="../futbol/entropia-intervalo-cv-posesion.html">Pase · Entropía intervalo CV posesión</a>
+        </div></details>
+    <details class="nav-group nav-current">
+      <summary>NFL</summary>
+      <div class="nav-panel">
+        <a href="index.html">★ Sección NFL · catálogo</a>
+        <a href="nfl.html">NFL · EPA</a>
+        <a href="cuarto-down.html">NFL · 4º down</a>
+        <a href="qb-edad.html">NFL · Edad del QB</a>
+        <a href="rb-edad.html">NFL · Edad del RB</a>
+        <a href="wr-targets.html">NFL · Targets WR</a>
+        <a href="linea-ofensiva.html">NFL · Línea y sacks</a>
+        <a href="zona-roja.html">NFL · Zona roja</a>
+        <a href="play-action.html">NFL · Play-action</a>
+        <a href="dos-minutos.html">NFL · Two-minute</a>
+        <a href="prorroga.html">NFL · Prórroga</a>
+        <a href="pateadores.html">NFL · Pateadores FG</a>
+        <a href="dos-puntos.html">NFL · Dos puntos</a>
+        <a href="despejes.html">NFL · Despejes</a>
+        <a href="presion-qb.html">NFL · Presión al QB</a>
+        <a href="garbage-time.html">NFL · Garbage time</a>
+        <a href="motion.html">NFL · Motion pre-snap</a>
+        <a href="draft-qb.html">NFL · QB novato y draft</a>
+        <a href="goal-line.html">NFL · Goal-line</a>
+        <a href="blitz.html">NFL · Blitz y rushers</a>
+        <a href="tiro-profundo.html">NFL · Tiro profundo</a>
+        <a href="screen.html">NFL · Pase pantalla</a>
+        <a href="tercera-distancia.html">NFL · 3er down distancia</a>
+        <a href="tempo.html">NFL · Tempo y no-huddle</a>
+        <a href="scramble-qb.html">NFL · Scramble QB</a>
+              <a href="rpo.html">NFL · RPO</a>
+        <a href="timeouts.html">NFL · Timeouts</a>
+        <a href="explosivas.html">NFL · Explosivas</a>
+        <a href="zona-roja-targets.html">NFL · Targets zona roja TE/WR</a>
+        <a href="fuera-bolsa.html">NFL · Fuera de bolsa / bootleg proxy</a>
+        <a href="cuarto-cuarto.html">NFL · Q4 y guion de remontada</a>
+        <a href="tush-push.html">NFL · Tush push (proxy) y corto yardaje</a>
+        <a href="wp-calibracion.html">NFL · Calibración WP y remontadas</a>
+        <a href="spread-calibracion.html">NFL · Calibración del spread</a>
+        <a href="primetime.html">NFL · Primetime y divisional EPA</a>
+        <a href="techo-clima.html">NFL · Techo, superficie y clima EPA</a>
+        <a href="shotgun.html">NFL · Shotgun contra bajo centro</a>
+        <a href="hurry-up.html">NFL · Hurry-up medido por estado</a>
+        <a href="blitz-presion.html">NFL · Blitz × presión</a>
+        <a href="profundidad-cobertura.html">NFL · Profundidad × cobertura proxy</a>
+        <a href="carga-rb.html" aria-current="page">NFL · Carga RB y semana siguiente</a>
+        <a href="carga-wr.html">NFL · Carga WR y semana siguiente</a>
+        <a href="carga-qb.html">NFL · Carga QB y semana siguiente</a>
+        <a href="carga-te.html">NFL · Carga TE y semana siguiente</a>
+        <a href="carga-defensiva.html">NFL · Carga defensiva y semana siguiente</a>
+        <a href="carga-rusher.html">NFL · Carga del pass rusher</a>
+        <a href="carga-secundaria.html">NFL · Carga de la secundaria (proxy)</a>
+        <a href="carga-linea-ofensiva.html">NFL · Carga línea ofensiva (proxy)</a>
+        <a href="carga-equipos-especiales.html">NFL · Carga equipos especiales</a>
+        <a href="carga-retornador.html">NFL · Carga del retornador</a>
+        <a href="carga-gunner.html">NFL · Carga del gunner (proxy)</a>
+        <a href="snapper-holder-proxy.html">NFL · Snapper/holder (proxy)</a>
+        <a href="continuidad-despejes.html">NFL · Continuidad en despejes</a>
+        <a href="retorno-despejes.html">NFL · Retorno en despejes</a>
+        <a href="caida-despeje.html">NFL · Caída del despeje (proxy)</a>
+        <a href="persistencia-caida.html">NFL · Persistencia de la caída</a>
+        <a href="caida-clima.html">NFL · Caída por techo y clima</a>
+              <a href="caida-marcador.html">NFL · Caída por marcador</a>
+        <a href="caida-cuarto.html">NFL · Caída por cuarto y reloj</a>
+        <a href="caida-origen.html">NFL · Caída por origen</a>
+              <a href="caida-diferencial-origen.html">NFL · Caída diferencial×origen</a>
+              <a href="caida-viento-origen.html">NFL · Caída viento×origen</a>
+              <a href="caida-temperatura-origen.html">NFL · Caída temperatura×origen</a>
+              <a href="caida-precipitacion-origen.html">NFL · Caída precipitación×origen</a>
+              <a href="caida-superficie-origen.html">NFL · Caída superficie×origen</a>
+              <a href="caida-techo-superficie.html">NFL · Caída techo×superficie</a>
+              <a href="caida-divisional-origen.html">NFL · Caída divisional×origen</a>
+              <a href="caida-conferencia-origen.html">NFL · Caída conferencia×origen</a>
+              <a href="caida-fase-origen.html">NFL · Caída fase×origen</a>
+              <a href="caida-temporada-origen.html">NFL · Caída temporada×origen</a>
+              <a href="caida-playoff-origen.html">NFL · Caída playoff×origen</a>
+              <a href="caida-ronda-playoff-origen.html">NFL · Caída ronda playoff×origen</a>
+                    <a href="caida-primetime-origen.html">NFL · Caída primetime×origen</a>
+                    <a href="caida-dia-origen.html">NFL · Caída día×origen</a>
+                    <a href="caida-descanso-origen.html">NFL · Caída descanso × origen</a>
+                    <a href="caida-diferencial-descanso-origen.html">NFL · Caída diferencial descanso × origen</a>
+                    <a href="caida-ventana-inicio-origen.html">NFL · Caída ventana inicio × origen</a>
+                    <a href="caida-local-visitante-origen.html">NFL · Caída local/visitante × origen</a>
+                    <a href="caida-sede-neutral-origen.html">NFL · Caída sede neutral × origen</a>
+                    <a href="caida-internacional-origen.html">NFL · Caída internacional × origen</a>
+                    <a href="caida-internacional-manana-origen.html">NFL · Caída internacional mañana × origen</a>
+                    <a href="caida-internacional-ano.html">NFL · Caída internacional × año</a>
+                    <a href="caida-internacional-estadio.html">NFL · Caída internacional × estadio</a>
+                    <a href="caida-internacional-designado-origen.html">NFL · Caída internacional designado × origen</a>
+                    <a href="caida-internacional-fase-origen.html">NFL · Caída internacional fase × origen</a>
+                    <a href="caida-internacional-descanso-origen.html">NFL · Caída internacional descanso × origen</a>
+                    <a href="caida-internacional-techo-origen.html">NFL · Caída internacional techo×origen</a>
+                    <a href="caida-internacional-superficie-origen.html">NFL · Caída internacional superficie×origen</a>
+                    <a href="caida-internacional-clima-texto-origen.html">NFL · Caída internacional clima-texto×origen</a>
+                    <a href="caida-internacional-viento-origen.html">NFL · Caída internacional viento×origen</a>
+                    <a href="caida-internacional-temperatura-origen.html">NFL · Caída internacional temperatura×origen</a>
+                    <a href="caida-internacional-designado-clima-origen.html">NFL · Caída internacional designado×clima×origen</a>
+                    <a href="caida-internacional-designado-viento-origen.html">NFL · Caída internacional designado×viento×origen</a>
+                    <a href="caida-internacional-designado-temperatura-origen.html">NFL · Caída internacional designado×temperatura×origen</a>
+                    <a href="caida-internacional-designado-superficie-origen.html">NFL · Caída internacional designado×superficie×origen</a>
+                    <a href="caida-internacional-designado-techo-origen.html">NFL · Caída internacional designado×techo×origen</a>
+        <a href="caida-internacional-designado-descanso-origen.html">NFL · Caída internacional designado×descanso×origen</a>
+        <a href="caida-internacional-designado-fase-semana-origen.html">NFL · Caída internacional designado×fase×origen</a>
+        <a href="caida-internacional-designado-estadio-origen.html">NFL · Caída internacional designado×estadio×origen</a>
+        <a href="caida-internacional-designado-ventana-inicio-origen.html">NFL · Caída intl designado×ventana inicio</a>
+        <a href="caida-internacional-designado-ano-origen.html">NFL · Caída intl designado×año</a>
+        <a href="caida-internacional-designado-total-origen.html">NFL · Caída intl designado×total</a>
+        <a href="caida-internacional-designado-spread-origen.html">NFL · Caída intl designado×spread</a>
+        <a href="caida-internacional-designado-dia-origen.html">NFL · Caída intl designado×día</a>
+        <a href="caida-internacional-designado-descanso-total-origen.html">NFL · Caída intl designado×descanso×total</a>
+        <a href="caida-internacional-designado-descanso-spread-origen.html">NFL · Caída intl designado×descanso×spread</a>
+        </div></details>
+    <details class="nav-group">
+      <summary>Béisbol</summary>
+      <div class="nav-panel">
+        <a href="../mlb/index.html">★ Sección MLB · Béisbol · catálogo</a>
+        <a href="../mlb/mlb.html">MLB · Exit velocity</a>
+        <a href="../mlb/arsenal.html">MLB · Arsenal y whiff</a>
+        <a href="../mlb/bullpen.html">MLB · Bullpen y leverage</a>
+        <a href="../mlb/framing.html">MLB · Framing (proxy)</a>
+        <a href="../mlb/robo-base.html">MLB · Robo y RE</a>
+        <a href="../mlb/angulo.html">MLB · Ángulo y sweet spot</a>
+        <a href="../mlb/jonrones.html">MLB · Jonrones y parques</a>
+        <a href="../mlb/tercera-vuelta.html">MLB · Tercera vuelta</a>
+        <a href="../mlb/platoon.html">MLB · Platoon</a>
+        <a href="../mlb/spray-defensa.html">MLB · Spray y defensa</a>
+        <a href="../mlb/tipo-conteo.html">MLB · Tipo y conteo</a>
+        <a href="../mlb/consistencia-ev.html">MLB · Consistencia EV</a>
+        <a href="../mlb/barrel.html">MLB · Auditoría barrel</a>
+        <a href="../mlb/rodados.html">MLB · Rodados vs elevados</a>
+        <a href="../mlb/popup.html">MLB · Popup</a>
+        <a href="../mlb/velocidad-lanzamiento.html">MLB · Velocidad del lanzamiento</a>
+        <a href="../mlb/superficie-hit.html">MLB · Superficie de hit</a>
+        <a href="../mlb/persistencia-sweet.html">MLB · Persistencia sweet spot</a>
+        <a href="../mlb/fly-jalado.html">MLB · Fly jalado</a>
+        <a href="../mlb/warning-track.html">MLB · Warning track</a>
+        <a href="../mlb/linea.html">MLB · Línea y persistencia</a>
+              <a href="../mlb/opuesto.html">MLB · Campo opuesto</a>
+        <a href="../mlb/primera-entrada.html">MLB · Primera entrada</a>
+        <a href="../mlb/contacto-duro.html">MLB · Contacto duro por tipo</a>
+        <a href="../mlb/dos-strikes.html">MLB · Dos strikes y EV</a>
+        <a href="../mlb/velocidad-bate.html">MLB · Bat speed vs EV</a>
+        <a href="../mlb/longitud-swing.html">MLB · Longitud del swing</a>
+        <a href="../mlb/squared-up.html">MLB · Squared-up proxy y persistencia</a>
+        <a href="../mlb/xbh-ev.html">MLB · Extra-base por EV y persistencia</a>
+        <a href="../mlb/dobles-spray.html">MLB · Dobles por spray</a>
+        <a href="../mlb/angulo-lanzamiento.html">MLB · Ángulo por tipo de lanzamiento</a>
+        <a href="../mlb/spray-conteo.html">MLB · Spray por lanzamiento y conteo</a>
+        <a href="../mlb/distancia-batazo.html">MLB · Distancia del batazo y persistencia</a>
+        <a href="../mlb/zonas-plato.html">MLB · Jonrón y EV por zona del plato</a>
+        <a href="../mlb/velocidad-ubicacion.html">MLB · Velocidad × ubicación</a>
+        <a href="../mlb/punto-suelta.html">MLB · Punto de suelta y tunneling (hueco)</a>
+        <a href="../mlb/extension-brazo.html">MLB · Extensión y ángulo del brazo</a>
+        <a href="../mlb/spin-dano.html">MLB · Spin y daño al contacto</a>
+        <a href="../mlb/movimiento-dano.html">MLB · Movimiento pfx y daño</a>
+        <a href="../mlb/vaa-proxy.html">MLB · VAA proxy y daño</a>
+        <a href="../mlb/haa-proxy.html">MLB · HAA proxy y daño</a>
+        <a href="../mlb/profundidad-turno.html">MLB · Tempo (hueco) y profundidad del turno</a>
+        <a href="../mlb/profundidad-tipo.html">MLB · Profundidad × tipo (proxy)</a>
+        <a href="../mlb/mezcla-conteo.html">MLB · Mezcla por conteo (BIP)</a>
+        <a href="../mlb/entropia-lanzador.html">MLB · Entropía por lanzador (BIP)</a>
+        <a href="../mlb/entropia-bateador.html">MLB · Entropía por bateador (BIP)</a>
+        <a href="../mlb/entropia-conteo-bateador.html">MLB · Entropía por conteo y bateador (BIP)</a>
+        <a href="../mlb/entropia-conteo-lanzador.html">MLB · Entropía por conteo y lanzador (BIP)</a>
+        <a href="../mlb/entropia-entrada.html">MLB · Entropía por entrada (BIP)</a>
+        <a href="../mlb/entropia-bases.html">MLB · Entropía por bases (BIP)</a>
+        <a href="../mlb/entropia-outs.html">MLB · Entropía por outs (BIP)</a>
+        <a href="../mlb/entropia-marcador.html">MLB · Entropía por marcador (BIP)</a>
+        <a href="../mlb/entropia-leverage.html">MLB · Entropía por leverage proxy (BIP)</a>
+              <a href="../mlb/entropia-parque.html">MLB · Entropía por parque (BIP)</a>
+        <a href="../mlb/entropia-local.html">MLB · Entropía local vs visitante (BIP)</a>
+        <a href="../mlb/entropia-semana.html">MLB · Entropía por día (BIP)</a>
+              <a href="../mlb/entropia-mes.html">MLB · Entropía por mes (BIP)</a>
+              <a href="../mlb/entropia-conteo-outs.html">MLB · Entropía conteo×outs (BIP)</a>
+              <a href="../mlb/entropia-bases-outs.html">MLB · Entropía bases×outs (BIP)</a>
+              <a href="../mlb/entropia-marcador-outs.html">MLB · Entropía marcador×outs (BIP)</a>
+              <a href="../mlb/entropia-entrada-marcador.html">MLB · Entropía entrada×marcador (BIP)</a>
+              <a href="../mlb/entropia-bases-marcador.html">MLB · Entropía bases×marcador (BIP)</a>
+              <a href="../mlb/entropia-conteo-marcador.html">MLB · Entropía conteo×marcador (BIP)</a>
+              <a href="../mlb/entropia-bases-conteo.html">MLB · Entropía bases×conteo (BIP)</a>
+              <a href="../mlb/entropia-entrada-bases.html">MLB · Entropía entrada×bases (BIP)</a>
+              <a href="../mlb/entropia-dia-entrada.html">MLB · Entropía día×entrada (BIP)</a>
+              <a href="../mlb/entropia-mes-entrada.html">MLB · Entropía mes×entrada (BIP)</a>
+              <a href="../mlb/entropia-mes-bases.html">MLB · Entropía mes×bases (BIP)</a>
+                    <a href="../mlb/entropia-mes-outs.html">MLB · Entropía mes×outs (BIP)</a>
+                    <a href="../mlb/entropia-mes-conteo.html">MLB · Entropía mes×conteo (BIP)</a>
+                    <a href="../mlb/entropia-dia-bases.html">MLB · Entropía día × bases</a>
+                    <a href="../mlb/entropia-dia-outs.html">MLB · Entropía día × outs</a>
+                    <a href="../mlb/entropia-dia-conteo.html">MLB · Entropía día × conteo</a>
+                    <a href="../mlb/entropia-dia-marcador.html">MLB · Entropía día × marcador</a>
+                    <a href="../mlb/entropia-mes-marcador.html">MLB · Entropía mes × marcador</a>
+                    <a href="../mlb/entropia-entrada-conteo.html">MLB · Entropía entrada × conteo</a>
+                    <a href="../mlb/entropia-entrada-outs.html">MLB · Entropía entrada×outs</a>
+                    <a href="../mlb/entropia-entrada-exacta-bases.html">MLB · Entropía entrada exacta×bases</a>
+                    <a href="../mlb/entropia-entrada-exacta-outs.html">MLB · Entropía entrada exacta×outs</a>
+                    <a href="../mlb/entropia-entrada-exacta-marcador.html">MLB · Entropía entrada exacta × marcador</a>
+                    <a href="../mlb/entropia-entrada-exacta-conteo.html">MLB · Entropía entrada exacta × conteo</a>
+                    <a href="../mlb/entropia-entrada-exacta-bases-outs.html">MLB · Entropía entrada exacta × bases × outs</a>
+                    <a href="../mlb/entropia-entrada-exacta-marcador-outs.html">MLB · Entropía entrada×marcador×outs</a>
+                    <a href="../mlb/entropia-entrada-exacta-bases-marcador.html">MLB · Entropía entrada×bases×marcador</a>
+                    <a href="../mlb/entropia-entrada-exacta-conteo-outs.html">MLB · Entropía entrada×conteo×outs</a>
+                    <a href="../mlb/entropia-entrada-exacta-conteo-marcador.html">MLB · Entropía entrada×conteo×marcador</a>
+                    <a href="../mlb/entropia-entrada-exacta-bases-conteo.html">MLB · Entropía entrada×bases×conteo</a>
+                    <a href="../mlb/entropia-entrada-exacta-outs-mitad.html">MLB · Entropía entrada×outs×mitad</a>
+                    <a href="../mlb/entropia-entrada-exacta-bases-mitad.html">MLB · Entropía entrada×bases×mitad</a>
+                    <a href="../mlb/entropia-entrada-exacta-conteo-mitad.html">MLB · Entropía entrada×conteo×mitad</a>
+                    <a href="../mlb/entropia-entrada-exacta-marcador-mitad.html">MLB · Entropía entrada×marcador×mitad</a>
+                    <a href="../mlb/entropia-entrada-exacta-marcador-platoon.html">MLB · Entropía entrada×marcador×platoon</a>
+        <a href="../mlb/entropia-entrada-exacta-bases-platoon.html">MLB · Entropía entrada×bases×platoon</a>
+        <a href="../mlb/entropia-entrada-exacta-conteo-platoon.html">MLB · Entropía entrada×conteo×platoon</a>
+        <a href="../mlb/entropia-entrada-exacta-outs-platoon.html">MLB · Entropía entrada×outs×platoon</a>
+        <a href="../mlb/entropia-entrada-exacta-mitad-platoon.html">MLB · Entropía entrada×mitad×platoon</a>
+        <a href="../mlb/entropia-dia-platoon.html">MLB · Entropía día×platoon</a>
+        <a href="../mlb/entropia-mes-platoon.html">MLB · Entropía mes×platoon</a>
+        <a href="../mlb/entropia-mes-mitad.html">MLB · Entropía mes×mitad</a>
+        <a href="../mlb/entropia-mes-outs-mitad.html">MLB · Entropía mes×outs×mitad</a>
+        <a href="../mlb/entropia-mes-bases-mitad.html">MLB · Entropía mes×bases×mitad</a>
+        <a href="../mlb/entropia-mes-conteo-mitad.html">MLB · Entropía mes×conteo×mitad</a>
+        </div></details>
+    <details class="nav-group">
+      <summary>Tenis</summary>
+      <div class="nav-panel">
+        <a href="../tenis/index.html">★ Sección Tenis · catálogo</a>
+        <a href="../tenis/tenis.html">Tenis · Elo</a>
+        <a href="../tenis/tenis-edad.html">Tenis · Edad y superficie</a>
+        <a href="../tenis/clutch.html">Tenis · Clutch</a>
+        <a href="../tenis/segundo-saque.html">Tenis · Segundo saque</a>
+        <a href="../tenis/primer-saque.html">Tenis · Primer saque</a>
+        <a href="../tenis/estilos.html">Tenis · Estilos</a>
+        <a href="../tenis/zurdos-altura.html">Tenis · Zurdos y altura</a>
+        <a href="../tenis/retiros.html">Tenis · Retiros y W/O</a>
+        <a href="../tenis/set-decisivo.html">Tenis · Set decisivo</a>
+        <a href="../tenis/break-points.html">Tenis · Break points</a>
+        <a href="../tenis/superficies.html">Tenis · Superficies</a>
+        <a href="../tenis/tiebreaks.html">Tenis · Tiebreaks a fondo</a>
+        <a href="../tenis/remontadas.html">Tenis · Remontadas</a>
+        <a href="../tenis/h2h.html">Tenis · Head-to-head vs Elo</a>
+        <a href="../tenis/ranking-elo.html">Tenis · Ranking vs Elo</a>
+        <a href="../tenis/entrada-cuadro.html">Tenis · Entrada al cuadro</a>
+        <a href="../tenis/fatiga.html">Tenis · Fatiga y carga</a>
+        <a href="../tenis/bajo-techo.html">Tenis · Bajo techo (proxy)</a>
+        <a href="../tenis/formato-sets.html">Tenis · Bo5 vs Bo3</a>
+        <a href="../tenis/tiebreak-final.html">Tenis · Tiebreak final</a>
+        <a href="../tenis/hold-saque.html">Tenis · Hold por sets</a>
+        <a href="../tenis/doble-falta.html">Tenis · Doble falta</a>
+        <a href="../tenis/aces-dominio.html">Tenis · Aces y dominio</a>
+              <a href="../tenis/ritmo-punto.html">Tenis · Minutos por punto</a>
+        <a href="../tenis/dominancia.html">Tenis · Dominance Ratio</a>
+        <a href="../tenis/win-ugly.html">Tenis · Win ugly</a>
+        <a href="../tenis/saque-decisivo.html">Tenis · Saque y set decisivo (proxy)</a>
+        <a href="../tenis/edad-saque.html">Tenis · Edad pico del saque</a>
+        <a href="../tenis/edad-resto.html">Tenis · Edad pico del resto</a>
+        <a href="../tenis/altura-resto.html">Tenis · Altura contra resto</a>
+        <a href="../tenis/bagels-elo.html">Tenis · Bagels por brecha Elo</a>
+        <a href="../tenis/retiros-ronda.html">Tenis · Retiros y W/O por ronda</a>
+        <a href="../tenis/semillas.html">Tenis · Semillas y sorpresas por ronda</a>
+        <a href="../tenis/primer-set.html">Tenis · Dependencia del primer set</a>
+        <a href="../tenis/duracion-partido.html">Tenis · Duración del partido y cola larga</a>
+        <a href="../tenis/partido-largo.html">Tenis · Partido largo y ronda siguiente</a>
+        <a href="../tenis/edad-superficie.html">Tenis · Edad saque/resto por superficie</a>
+        <a href="../tenis/segundo-marcador.html">Tenis · Segundo saque y marcador (proxy)</a>
+        <a href="../tenis/conversion-break.html">Tenis · Conversión BP y estilo del restador</a>
+        <a href="../tenis/hold-altura-superficie.html">Tenis · Hold altura × superficie</a>
+        <a href="../tenis/resto-zurdo.html">Tenis · Resto contra sacador zurdo (agregado)</a>
+        <a href="../tenis/hold-zurdo-superficie.html">Tenis · Hold zurdo por superficie</a>
+        <a href="../tenis/zurdo-zurdo.html">Tenis · Zurdo contra zurdo (agregado)</a>
+        <a href="../tenis/huella-estilo.html">Tenis · Huella de estilo por superficie</a>
+        <a href="../tenis/huella-split-half.html">Tenis · Huella split-half</a>
+        <a href="../tenis/huella-era.html">Tenis · Huella por era</a>
+        <a href="../tenis/huella-edad.html">Tenis · Huella por cohorte de edad</a>
+        <a href="../tenis/huella-altura.html">Tenis · Huella por cohorte de altura</a>
+        <a href="../tenis/huella-mano.html">Tenis · Huella por mano</a>
+        <a href="../tenis/huella-transicion.html">Tenis · Huella transición superficie</a>
+        <a href="../tenis/huella-ranking.html">Tenis · Huella por ranking</a>
+        <a href="../tenis/huella-semilla.html">Tenis · Huella por siembra</a>
+        <a href="../tenis/huella-entrada.html">Tenis · Huella por entrada</a>
+        <a href="../tenis/huella-ronda.html">Tenis · Huella por ronda</a>
+        <a href="../tenis/huella-cuadro.html">Tenis · Huella por tamaño de cuadro</a>
+              <a href="../tenis/huella-indoor.html">Tenis · Huella indoor (proxy)</a>
+        <a href="../tenis/huella-mes.html">Tenis · Huella por mes (inicio declarado)</a>
+        <a href="../tenis/huella-nivel.html">Tenis · Huella por nivel</a>
+              <a href="../tenis/huella-entrada-superficie.html">Tenis · Huella entrada×superficie</a>
+              <a href="../tenis/huella-entrada-nivel.html">Tenis · Huella entrada×nivel</a>
+              <a href="../tenis/huella-entrada-ronda.html">Tenis · Huella entrada×ronda</a>
+              <a href="../tenis/huella-entrada-cuadro.html">Tenis · Huella entrada×cuadro</a>
+              <a href="../tenis/huella-entrada-temporada.html">Tenis · Huella entrada×temporada</a>
+              <a href="../tenis/huella-entrada-edad.html">Tenis · Huella entrada×edad</a>
+              <a href="../tenis/huella-entrada-altura.html">Tenis · Huella entrada×altura</a>
+              <a href="../tenis/huella-entrada-mano.html">Tenis · Huella entrada×mano</a>
+              <a href="../tenis/huella-entrada-ranking.html">Tenis · Huella entrada×ranking</a>
+              <a href="../tenis/huella-entrada-siembra.html">Tenis · Huella entrada×siembra</a>
+              <a href="../tenis/huella-entrada-ranking-rival.html">Tenis · Huella entrada×ranking rival</a>
+              <a href="../tenis/huella-entrada-edad-rival.html">Tenis · Huella entrada×edad rival</a>
+                    <a href="../tenis/huella-entrada-altura-rival.html">Tenis · Huella entrada×altura rival</a>
+                    <a href="../tenis/huella-entrada-mano-rival.html">Tenis · Huella entrada×mano rival</a>
+                    <a href="../tenis/huella-entrada-siembra-rival.html">Tenis · Huella entrada × siembra rival</a>
+                    <a href="../tenis/huella-entrada-entrada-rival.html">Tenis · Huella entrada × entrada rival</a>
+                    <a href="../tenis/huella-superficie-entrada-rival.html">Tenis · Huella superficie × entrada rival</a>
+                    <a href="../tenis/huella-nivel-entrada-rival.html">Tenis · Huella nivel × entrada rival</a>
+                    <a href="../tenis/huella-ronda-entrada-rival.html">Tenis · Huella ronda × entrada rival</a>
+                    <a href="../tenis/huella-cuadro-entrada-rival.html">Tenis · Huella cuadro × entrada rival</a>
+                    <a href="../tenis/huella-temporada-entrada-rival.html">Tenis · Huella temporada × entrada rival</a>
+                    <a href="../tenis/huella-edad-entrada-rival.html">Tenis · Huella edad × entrada rival</a>
+                    <a href="../tenis/huella-altura-entrada-rival.html">Tenis · Huella altura × entrada rival</a>
+                    <a href="../tenis/huella-mano-entrada-rival.html">Tenis · Huella mano × entrada rival</a>
+                    <a href="../tenis/huella-entrada-mano-rival-superficie.html">Tenis · Huella entrada × mano rival × superficie</a>
+                    <a href="../tenis/huella-entrada-rival-mano-rival.html">Tenis · Huella entrada rival × mano rival</a>
+                    <a href="../tenis/huella-entrada-superficie-entrada-rival.html">Tenis · Huella entrada×superficie×rival</a>
+                    <a href="../tenis/huella-entrada-superficie-mano-propia.html">Tenis · Huella entrada×superficie×mano propia</a>
+                    <a href="../tenis/huella-entrada-superficie-edad-rival.html">Tenis · Huella entrada×superficie×edad rival</a>
+                    <a href="../tenis/huella-entrada-superficie-altura-rival.html">Tenis · Huella entrada×superficie×altura rival</a>
+                    <a href="../tenis/huella-entrada-superficie-altura-propia.html">Tenis · Huella entrada×superficie×altura propia</a>
+                    <a href="../tenis/huella-entrada-superficie-edad-propia.html">Tenis · Huella entrada×superficie×edad propia</a>
+                    <a href="../tenis/huella-entrada-nivel-superficie.html">Tenis · Huella entrada×nivel×superficie</a>
+                    <a href="../tenis/huella-entrada-nivel-mano-propia.html">Tenis · Huella entrada×nivel×mano propia</a>
+                    <a href="../tenis/huella-entrada-nivel-mano-rival.html">Tenis · Huella entrada×nivel×mano rival</a>
+                    <a href="../tenis/huella-entrada-nivel-edad-rival.html">Tenis · Huella entrada×nivel×edad rival</a>
+        <a href="../tenis/huella-entrada-nivel-altura-rival.html">Tenis · Huella entrada×nivel×altura rival</a>
+        <a href="../tenis/huella-entrada-nivel-edad-propia.html">Tenis · Huella entrada×nivel×edad propia</a>
+        <a href="../tenis/huella-entrada-nivel-altura-propia.html">Tenis · Huella entrada×nivel×altura propia</a>
+        <a href="../tenis/huella-entrada-cuadro-superficie.html">Tenis · Huella entrada×cuadro×superficie</a>
+        <a href="../tenis/huella-entrada-cuadro-mano-propia.html">Tenis · Huella entrada×cuadro×mano propia</a>
+        <a href="../tenis/huella-entrada-cuadro-mano-rival.html">Tenis · Huella entrada×cuadro×mano rival</a>
+        <a href="../tenis/huella-entrada-cuadro-altura-propia.html">Tenis · Huella entrada×cuadro×altura propia</a>
+        <a href="../tenis/huella-entrada-cuadro-edad-propia.html">Tenis · Huella entrada×cuadro×edad propia</a>
+        <a href="../tenis/huella-entrada-cuadro-edad-rival.html">Tenis · Huella entrada×cuadro×edad rival</a>
+        <a href="../tenis/huella-entrada-cuadro-altura-rival.html">Tenis · Huella entrada×cuadro×altura rival</a>
+        </div></details>
+    <details class="nav-group">
+      <summary>F1</summary>
+      <div class="nav-panel">
+        <a href="../f1/index.html">★ Sección F1 · catálogo</a>
+        <a href="../f1/f1-ritmo.html">F1 · Ritmo corregido (método)</a>
+      </div></details>
+    <details class="nav-group">
+      <summary>NBA</summary>
+      <div class="nav-panel">
+        <a href="../nba/index.html">★ Sección NBA · bloqueado</a>
+      </div></details>
+  </nav>
+</header>
+<main id="contenido">
+  <section class="lede"><h1 class="small">La paliza no se paga en EPA.</h1>
+    <div class="lede-grid">
+      <p class="standfirst">5,083 pares RB-partido → siguiente partido (NFL 2021–2026, fechas verificadas: game_date completo). Tras 25+ touches, el EPA/touch siguiente es +0.012 y la diferencia contra su media de temporada −0.011: casi nada. Tras 0–9 touches, +0.024 y +0.040. La carga acumulada de 60+ en 3 partidos deja −0.009.</p>
+      <aside class="verdict" aria-label="Veredicto"><h2>El veredicto</h2>
+      <p>Lo que sí persiste es el rol: tras 25+ touches, el siguiente partido trae 19.9 touches y 81.97% de repetir 15+. Ni el descanso corto castiga: tras 20+ con ≤5 días (n=80), EPA/touch +0.020. El desgaste, si existe, no se ve en EPA: se vería en lesiones, y eso no está en la caché.</p></aside>
+    </div></section>
+  <dl class="kpi-strip" aria-label="Cifras clave"><div class="kpi"><dt>Tras 25+ touches</dt><dd>+0.012</dd><p class="kpi-note">EPA/touch siguiente · n=355</p></div><div class="kpi"><dt>Diferencia vs temporada</dt><dd>−0.011</dd><p class="kpi-note">tras 25+ · tras 0–9: +0.040</p></div><div class="kpi"><dt>Touches siguientes</dt><dd>19.9</dd><p class="kpi-note">tras 25+ · 81.97% repite 15+</p></div><div class="kpi"><dt>Descanso corto tras 20+</dt><dd>+0.020</dd><p class="kpi-note">EPA/touch · n=80 · ≤5 días</p></div></dl>
+  <div class="notice" role="note"><strong>Proxy y supervivencia:</strong><p>EPA/touch (acarreos + recepciones) es proxy de rendimiento, no de salud: sin lesiones ni snap counts en la caché. Solo entra quien juega el siguiente partido con 5+ touches; el RB que se rompe no aparece. Selección: 20+ touches es RB1 sano en buen guion. nflverse CC-BY; 2026 en curso.</p></div>
+<section class="controls" aria-label="Vista"><fieldset><legend>Vista</legend><label><input type="radio" name="cr-view" value="previos" checked> EPA siguiente por touches previos</label><label><input type="radio" name="cr-view" value="acumulado"> Carga acumulada 3 partidos</label><label><input type="radio" name="cr-view" value="descanso"> Descanso × carga</label></fieldset></section>
+<p class="filter-note" id="cr-view-note" role="status"></p>
+  <section><div class="section-head"><h2>La semana después de la paliza</h2>
+    <p>n y touches siguientes en cada barra.</p></div>
+    <div id="cr-bars"></div></section>
+  <section><div class="section-head"><h2>Jugadores tras 20+ touches (10+ casos)</h2>
+    <p>Ordenable. Etienne +0.060 sobre su temporada; Aaron Jones −0.100. Muestra chica por jugador: ruido declarado.</p></div>
+    <div class="table-scroll"><table id="cr-table"><caption class="chart-note">RB tras partidos de 20+ touches, NFL 2021–2026</caption><thead><tr><th scope="col">Jugador</th><th scope="col" class="num sortable" data-key="games_after_20plus">Casos</th><th scope="col" class="num sortable" data-key="next_epa_per_touch">EPA/touch siguiente</th><th scope="col" class="num sortable" data-key="diff_vs_season">Dif. vs temporada</th><th scope="col" class="num sortable" data-key="next_touches">Touches siguientes</th></tr></thead><tbody></tbody></table></div></section>
+  <section class="reading"><h2>Cómo leerlo</h2><div class="reading-cols"><p><strong>Regresión, no desgaste.</strong> El grupo 0–9 mejora +0.040 contra su media y el 25+ baja −0.011: extremos que vuelven a la media explican casi todo.</p><p><strong>El rol manda.</strong> Tras 20–24 touches, 18.0 touches siguientes; tras 15–19, 16.5. El coordinador no protege al RB1 la semana siguiente.</p><p><strong>Descanso largo tampoco regala.</strong> Tras 20+ con 10+ días: EPA/touch +0.022 y diferencia 0.000 (n=187). Bye week no convierte al RB en otro.</p></div></section>
+  <section class="method"><h2>Metodología y límites</h2><ul><li><strong>Datos:</strong> nflverse (CC-BY 4.0), REG 2021–2026; game_date presente en el 100% de jugadas REG, descanso observable.</li><li><strong>Método:</strong> RB por position_group; touches = acarreos + recepciones; siguiente partido misma temporada con 5+ touches; diferencia contra media de temporada del jugador.</li><li><strong>Reproducible:</strong> <span class="mono">nfl/src/nfl_rb_workload_next_game.py</span> → <span class="mono">docs/data/nfl_rb_workload.json</span>.</li><li><strong>Límite honesto:</strong> sin lesiones observables; supervivencia; rival y guion no controlados; 2026 en curso.</li></ul></section>
+</main>
+<footer>
+  <div class="rule-double" aria-hidden="true"></div>
+  <p class="foot-name">Sports Analytics — Eduardo Ramos, CFA</p>
+  <nav aria-label="Proyectos hermanos">
+    <a href="https://github.com/EERamos/sports-analytics">Repositorio en GitHub</a>
+    <a href="https://eeramos.github.io/finance-analytics/">Finance Analytics</a>
+    <a href="https://eeramos.github.io/sports-finance-analytics/">Sports + Finance</a>
+  </nav>
+  <p class="foot-note">Datos: nflverse (CC-BY 4.0). Fines educativos; no es consejo de apuestas.</p>
+  <p class="foot-sources">Fuentes y licencias del sitio: StatsBomb open data (no comercial, con atribución) · nflverse (CC-BY 4.0) · Jeff Sackmann / Tennis Abstract (CC BY-NC-SA 4.0) · Baseball Savant / Statcast. Código y datos reproducibles en el repositorio.</p>
+</footer>
+<script src="../common.js"></script>
+<script src="carga-rb.js"></script>
+</body>
+</html>
