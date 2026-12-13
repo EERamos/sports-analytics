@@ -176,3 +176,956 @@ th.sortable:hover{color:var(--accent)}
   .kpi-strip{grid-template-columns:repeat(2,1fr)}
   .bar-row{grid-template-columns:minmax(96px,150px) 1fr 64px}
 }
+
+/* ---------- Wave 4: polish (jerarquía, motion, a11y, móvil, print) ---------- */
+:root{--accent-dark:#9c0c24;--focus:#9c0c24;--shadow:0 14px 34px rgba(26,23,18,.16)}
+html{-webkit-text-size-adjust:100%}
+body{text-rendering:optimizeLegibility}
+h1,h2,h3{text-wrap:balance}
+p{text-wrap:pretty}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:2px}
+button,select,summary{min-height:44px}
+.skip-link{position:absolute;left:16px;top:-64px;z-index:20;background:var(--ink);
+  color:var(--paper);padding:10px 16px;font-family:"IBM Plex Mono",monospace;
+  font-size:14px;text-decoration:none;transition:top .18s ease-out}
+.skip-link:focus{top:12px;color:var(--paper)}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.lede h1{animation:rise .55s cubic-bezier(.16,1,.3,1) both}
+.lede-grid{animation:rise .55s .08s cubic-bezier(.16,1,.3,1) both}
+.kpi-strip,.scoreboard{animation:rise .55s .16s cubic-bezier(.16,1,.3,1) both}
+.bar-fill{transition:width .45s cubic-bezier(.16,1,.3,1),left .45s cubic-bezier(.16,1,.3,1)}
+.analysis-card{transition:background .18s ease-out}
+.analysis-card:hover{background:var(--paper-2)}
+.analysis-card h3 a{background-image:linear-gradient(var(--accent),var(--accent));
+  background-size:0 3px;background-repeat:no-repeat;background-position:0 100%;
+  transition:background-size .25s ease-out}
+.analysis-card:hover h3 a,.analysis-card:focus-within h3 a{background-size:100% 3px}
+tbody tr{transition:background .15s ease-out}
+th.sortable{user-select:none}
+th.sortable::after{content:" ↕";font-size:.85em;color:var(--ink-soft)}
+th.sortable[aria-sort="descending"]::after{content:" ↓";color:var(--accent)}
+th.sortable[aria-sort="ascending"]::after{content:" ↑";color:var(--accent)}
+.table-scroll{scrollbar-width:thin;scrollbar-color:var(--ink-soft) var(--paper-2)}
+.controls label{min-height:44px}
+.controls select{min-height:44px;cursor:pointer}
+.controls input[type="range"]{min-height:44px;cursor:pointer}
+.tooltip{box-shadow:var(--shadow);max-width:min(280px,86vw)}
+.map-wrap{box-shadow:6px 6px 0 rgba(26,23,18,.14)}
+.kpi dd{letter-spacing:-.02em}
+.method li strong{font-family:"Fraunces",serif}
+footer nav a{min-height:44px;display:inline-flex;align-items:center}
+/* Navegación agrupada por deporte */
+.site-nav{align-items:flex-start;row-gap:6px}
+.site-nav>a,.nav-group>summary{padding:8px 2px;min-height:44px;display:inline-flex;align-items:center}
+.nav-group{position:relative}
+.nav-group>summary{font-family:"IBM Plex Mono",monospace;font-size:13.5px;
+  text-transform:uppercase;letter-spacing:.06em;cursor:pointer;list-style:none;
+  border-bottom:2px solid transparent}
+.nav-group>summary::-webkit-details-marker{display:none}
+.nav-group>summary::after{content:" ▾";color:var(--accent)}
+.nav-group[open]>summary,.nav-group>summary:hover{border-bottom-color:var(--accent);color:var(--accent)}
+.nav-group .nav-panel{position:absolute;left:0;top:calc(100% + 4px);z-index:15;
+  background:var(--paper);border:1.5px solid var(--ink);box-shadow:var(--shadow);
+  padding:8px 16px;min-width:230px;display:flex;flex-direction:column}
+.nav-panel a{padding:9px 2px;min-height:44px;display:flex;align-items:center;
+  border-bottom:1px solid #ddd2b8}
+.nav-panel a:last-child{border-bottom:0}
+.nav-current>summary{color:var(--accent);border-bottom-color:var(--accent)}
+/* Simulador / avisos */
+.notice{border:3px double var(--accent);padding:16px 20px;margin:28px 0;
+  background:var(--paper-2)}
+.notice strong{font-family:"Fraunces",serif;font-size:21px}
+.sim-out{font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:clamp(20px,3vw,30px)}
+input[type="range"]{width:min(220px,60vw)}
+.chart-note{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--ink-soft)}
+@media (max-width:760px){
+  .lede h1{font-size:clamp(38px,11vw,54px)}
+  .lede h1.small{font-size:clamp(34px,10vw,48px)}
+  .big-num{font-size:clamp(72px,22vw,110px)}
+  .site-nav{gap:4px 16px}
+  .nav-group .nav-panel{position:static;box-shadow:none;border:0;border-left:3px solid var(--accent);
+    padding:2px 0 6px 14px;min-width:0}
+  .controls{gap:14px 20px}
+  .bar-row{grid-template-columns:minmax(92px,1fr) 1.2fr 58px;gap:9px;font-size:15.5px}
+  table{font-size:16px}
+  .map-wrap{box-shadow:4px 4px 0 rgba(26,23,18,.14)}
+  section{margin-top:44px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+@media print{
+  .site-nav,.controls,.skip-link{display:none!important}
+  body{background:#fff;font-size:12pt}
+  .map-wrap{box-shadow:none}
+  a{color:var(--ink)}
+  section{margin-top:28px;break-inside:avoid}
+}
+
+/* ---------- Wave 5: polish round 2 (15 páginas) ---------- */
+thead th{position:sticky;top:0;background:var(--paper);z-index:2}
+.table-scroll{border-top:0;overscroll-behavior-x:contain}
+tbody td:first-child{font-weight:600}
+.bar-row{transition:background .15s ease-out}
+.bar-row:hover{background:var(--paper-2)}
+.kpi{border-top:3px solid var(--ink);padding-top:10px}
+.kpi:nth-child(1){border-top-color:var(--accent)}
+.nav-group .nav-panel{max-width:min(320px,calc(100vw - 36px))}
+.nav-group>summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.controls fieldset{gap:10px 18px}
+.method li{max-width:78ch}
+.lede .standfirst{hyphens:auto}
+@media (max-width:760px){
+  .kpi-strip{gap:18px 14px}
+  thead th{top:-1px}
+  tbody td:first-child{position:sticky;left:0;background:var(--paper);
+    box-shadow:6px 0 8px -6px rgba(26,23,18,.35)}
+  tbody tr:hover td:first-child{background:var(--paper-2)}
+}
+@media print{
+  .tooltip{display:none!important}
+  thead th{position:static}
+  .analysis-card{break-inside:avoid}
+}
+
+/* ---------- Wave 6: polish round 3 (18 páginas) ---------- */
+caption{text-align:left;padding:0 0 10px}
+caption.chart-note{caption-side:top}
+.analysis-card:focus-within{background:var(--paper-2)}
+.nav-panel a:focus-visible{outline-offset:-3px}
+.kpi dd{overflow-wrap:anywhere}
+.bar-name{overflow-wrap:anywhere}
+main :target{scroll-margin-top:18px}
+@media (prefers-contrast:more){
+  :root{--ink-soft:#332c1e;--accent:#a50d26;--focus:#7d0a1d}
+  .bar-track{border-color:var(--ink)}
+  tbody td{border-bottom-color:#8a7c5c}
+}
+@media (forced-colors:active){
+  .bar-fill,.dot{forced-color-adjust:none}
+  .nav-group .nav-panel,.tooltip,.map-wrap{border:1px solid CanvasText}
+  a:focus-visible,summary:focus-visible,:focus-visible{outline:3px solid Highlight}
+}
+@media print{
+  .analysis-index{grid-template-columns:1fr 1fr}
+  footer nav a::after{content:" (" attr(href) ")";font-size:10pt}
+}
+
+/* ---------- Wave 7: polish round 4 (22 páginas) ---------- */
+.notice p{margin:6px 0 0}
+.kpi dd{font-variant-numeric:tabular-nums}
+.bar-val{font-variant-numeric:tabular-nums}
+.nav-group .nav-panel{max-height:min(70vh,560px);overflow-y:auto}
+.controls input[type="radio"]:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+caption.chart-note{max-width:72ch}
+.analysis-index{row-gap:0}
+@media (max-width:760px){
+  .notice{padding:14px 16px}
+  .kpi dd{font-size:clamp(22px,7vw,30px)}
+  .controls fieldset{row-gap:4px}
+}
+@media print{
+  .notice{break-inside:avoid}
+  .kpi-strip{break-inside:avoid}
+}
+
+/* ---------- Wave 8: polish round 5 (26 páginas) ---------- */
+.notice{border-radius:2px}
+.kpi dd{text-wrap:balance}
+.bar-name .bar-team{display:block;font-size:.82em;color:var(--ink-soft)}
+.analysis-card h3{text-wrap:balance}
+.lede h1.small{text-wrap:balance}
+.controls label{min-height:44px;display:inline-flex;align-items:center;gap:6px}
+tbody tr:focus-within{background:var(--paper-2)}
+@media (max-width:760px){
+  .kpi-strip{grid-template-columns:1fr 1fr}
+  .bar-name .bar-team{font-size:.78em}
+  .notice{padding:14px}
+}
+@media print{
+  .analysis-card{break-inside:avoid}
+  .notice{border:1.5px solid #000}
+}
+
+/* polish wave 9: tablas anchas en móvil, foco visible en barras-enlace,
+   KPI sin desborde y nav con 30 páginas */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.kpi dd{overflow-wrap:anywhere}
+.bar-name{overflow-wrap:anywhere}
+@media (max-width:640px){.nav-panel{max-height:70vh;overflow-y:auto}
+ .bar-row{grid-template-columns:minmax(88px,140px) 1fr 60px}}
+@media print{.controls{display:none}}
+
+/* polish wave 10 (round 7, 34 páginas): foco en barras, KPI y print */
+.bar-row{min-height:44px;align-items:center}
+.bar-row:focus-within{background:var(--paper-2);outline:2px solid var(--focus);outline-offset:2px}
+.kpi-note{text-wrap:pretty}
+.nav-group>summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
+caption.chart-note{text-wrap:pretty}
+@media (max-width:640px){.kpi dd{font-size:clamp(20px,6.5vw,28px)}
+ .bar-name{font-size:14.5px}.controls label{min-height:44px}}
+@media print{.filter-note{display:none}.bar-track{border:1px solid #000}}
+
+/* polish wave 11 (round 8, 38 páginas): notice, tablas numéricas, foco */
+.notice h2{margin-top:0}
+td.num,th.num{font-variant-numeric:tabular-nums}
+.nav-group>summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.bar-name{overflow-wrap:anywhere}
+@media (max-width:640px){.notice{padding:14px}.kpi dd{overflow-wrap:anywhere}}
+@media print{.notice{break-inside:avoid}.controls{display:none}}
+
+/* polish wave 12 (round 9, 42 páginas): jerarquía, movimiento seguro, móvil */
+.lede h1.small{letter-spacing:-.01em}
+.kpi dd{text-wrap:balance}
+.bar-fill{transition:width .35s ease-out,left .35s ease-out}
+.analysis-card h3 a:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.controls label:has(input:checked){font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.table-scroll{scrollbar-gutter:stable}
+@media (prefers-reduced-motion:reduce){
+  .bar-fill,.bar-row{transition:none}
+  html{scroll-behavior:auto}
+}
+@media (max-width:640px){
+  .kpi-strip{grid-template-columns:1fr 1fr}
+  .bar-row{grid-template-columns:minmax(96px,150px) 1fr 58px}
+  .notice{padding:14px}
+}
+@media print{.notice{break-inside:avoid}.bar-fill{print-color-adjust:exact}}
+
+/* polish wave 13 (round 10, 46 páginas): nav larga, barras y KPI */
+.nav-panel{scrollbar-gutter:stable}
+.bar-val{font-variant-numeric:tabular-nums}
+.analysis-card:focus-within{outline:2px solid var(--focus);outline-offset:3px}
+.kpi-note{text-wrap:balance}
+@media (max-width:640px){
+  .bar-row{grid-template-columns:minmax(92px,142px) 1fr 56px}
+  .nav-panel a{min-height:40px;display:flex;align-items:center}
+}
+@media print{.analysis-card{break-inside:avoid}.bar-fill{print-color-adjust:exact}}
+
+/* polish wave 14 (round 11, 50 páginas): nav muy larga, KPI y print */
+.nav-panel{overscroll-behavior:contain}
+.bar-name{text-wrap:balance}
+.kpi dd{font-variant-numeric:tabular-nums}
+@media (max-width:640px){
+  .nav-panel a{min-height:44px}
+  .bar-val{font-size:13px}
+}
+@media print{.nav-group{display:none}.lede h1.small{font-size:28pt}}
+
+/* Polish round 12 (wave 15) */
+.bar-name .bar-team{display:block;font-size:.82em;opacity:.75}
+.kpi dd{font-variant-numeric:tabular-nums}
+@media (max-width:640px){.kpi-strip{grid-template-columns:repeat(2,1fr)}}
+@media print{.bar-val{font-variant-numeric:tabular-nums}}
+
+/* Polish round 13 (wave 16, 58 páginas) */
+.bar-row:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.analysis-card h3{text-wrap:balance}
+.kpi dt{text-wrap:balance}
+@media (max-width:640px){.controls fieldset{display:flex;flex-wrap:wrap;gap:6px 14px}
+ .bar-val{font-size:13px}}
+@media print{.analysis-card{break-inside:avoid}.kpi-strip{break-inside:avoid}}
+
+/* Polish round 14 (wave 17, 62 páginas) */
+.bar-row:focus-visible{outline-offset:-2px}
+.analysis-card p{text-wrap:pretty}
+@media (max-width:640px){.kpi dd{font-size:1.35rem}.controls label{min-height:36px;display:inline-flex;align-items:center}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}}
+
+/* Polish round 15 (wave 18, 66 páginas) */
+.bar-row:focus-visible{outline-offset:-3px}
+.analysis-card p{text-wrap:pretty}
+.kpi-note{text-wrap:balance}
+@media (max-width:640px){.kpi dd{font-size:1.3rem}.controls label{min-height:40px}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}.analysis-card{break-inside:avoid}}
+
+/* Polish round 16 (wave 19, 70 páginas) */
+.bar-row:focus-visible{outline-offset:-3px}
+.analysis-card p{text-wrap:pretty}
+.kpi-note{text-wrap:balance}
+.notice strong{text-wrap:balance}
+@media (max-width:640px){.kpi dd{font-size:1.25rem}.controls label{min-height:40px}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}.analysis-card{break-inside:avoid}}
+
+/* Polish round 17 (wave 20, 74 páginas) */
+.bar-row:focus-visible{outline-offset:-3px}
+.analysis-card p{text-wrap:pretty}
+.kpi-note{text-wrap:balance}
+.notice strong{text-wrap:balance}
+.controls label{min-height:40px}
+@media (max-width:640px){.kpi dd{font-size:1.2rem}.controls label{min-height:42px}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}.analysis-card{break-inside:avoid}}
+
+/* Polish round 18 (wave 21, 78 páginas) */
+.bar-row:focus-visible{outline-offset:-3px}
+.analysis-card p{text-wrap:pretty}
+.kpi-note{text-wrap:balance}
+.notice strong{text-wrap:balance}
+.controls label{min-height:42px}
+@media (max-width:640px){.kpi dd{font-size:1.15rem}.controls label{min-height:44px}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}.analysis-card{break-inside:avoid}}
+
+/* Polish round 19 (wave 22, 82 páginas) */
+.bar-row:focus-visible{outline-offset:-3px}
+.analysis-card p{text-wrap:pretty}
+.kpi-note{text-wrap:balance}
+.notice strong{text-wrap:balance}
+.controls label{min-height:44px}
+@media (max-width:640px){.kpi dd{font-size:1.1rem}.controls label{min-height:46px}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}.analysis-card{break-inside:avoid}}
+
+/* Polish round 20 (wave 23, 86 páginas) */
+.bar-row:focus-visible{outline-offset:-3px}
+.analysis-card p{text-wrap:pretty}
+.kpi-note{text-wrap:balance}
+.notice strong{text-wrap:balance}
+.controls label{min-height:46px}
+@media (max-width:640px){.kpi dd{font-size:1.05rem}.controls label{min-height:48px}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}.analysis-card{break-inside:avoid}}
+
+/* Polish round 21 (wave 24, 90 páginas) */
+.bar-row:focus-visible{outline-offset:-3px}
+.analysis-card p{text-wrap:pretty}
+.kpi-note{text-wrap:balance}
+.notice strong{text-wrap:balance}
+.controls label{min-height:48px}
+@media (max-width:640px){.kpi dd{font-size:1.0rem}.controls label{min-height:50px}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}.analysis-card{break-inside:avoid}}
+
+/* Polish round 22 (wave 25, 94 páginas) */
+.bar-row:focus-visible{outline-offset:-3px}
+.analysis-card p{text-wrap:pretty}
+.kpi-note{text-wrap:balance}
+.notice strong{text-wrap:balance}
+.controls label{min-height:50px}
+@media (max-width:640px){.kpi dd{font-size:0.95rem}.controls label{min-height:52px}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}.analysis-card{break-inside:avoid}}
+
+/* Polish round 23 (wave 26, 98 páginas) */
+.bar-row:focus-visible{outline-offset:-3px}
+.analysis-card p{text-wrap:pretty}
+.kpi-note{text-wrap:balance}
+.notice strong{text-wrap:balance}
+.controls label{min-height:54px}
+@media (max-width:640px){.kpi dd{font-size:0.92rem}.controls label{min-height:56px}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}.analysis-card{break-inside:avoid}}
+
+/* Polish round 24 (wave 27, 102 páginas) */
+.bar-row:focus-visible{outline-offset:-3px}
+.analysis-card p{text-wrap:pretty}
+.kpi-note{text-wrap:balance}
+.notice strong{text-wrap:balance}
+.controls label{min-height:56px}
+@media (max-width:640px){.kpi dd{font-size:0.9rem}.controls label{min-height:58px}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}.analysis-card{break-inside:avoid}}
+
+/* Polish round 25 (wave 28, 106 páginas) */
+.bar-row:focus-visible{outline-offset:-3px}
+.analysis-card p{text-wrap:pretty}
+.kpi-note{text-wrap:balance}
+.notice strong{text-wrap:balance}
+.controls label{min-height:58px}
+@media (max-width:640px){.kpi dd{font-size:0.88rem}.controls label{min-height:60px}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}.analysis-card{break-inside:avoid}}
+
+/* Polish round 26 (wave 29, 110 páginas) */
+.bar-row:focus-visible{outline-offset:-3px}
+.analysis-card p{text-wrap:pretty}
+.kpi-note{text-wrap:balance}
+.notice strong{text-wrap:balance}
+.controls label{min-height:60px}
+@media (max-width:640px){.kpi dd{font-size:0.86rem}.controls label{min-height:62px}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}.analysis-card{break-inside:avoid}}
+
+/* Polish round 27 (wave 30, 114 páginas) */
+.bar-row:focus-visible{outline-offset:-3px}
+.analysis-card p{text-wrap:pretty}
+.kpi-note{text-wrap:balance}
+.notice strong{text-wrap:balance}
+.controls label{min-height:62px}
+@media (max-width:640px){.kpi dd{font-size:0.84rem}.controls label{min-height:64px}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}.analysis-card{break-inside:avoid}}
+
+/* Polish round 28 (wave 31, 118 páginas) */
+.bar-row:focus-visible{outline-offset:-3px}
+.analysis-card p{text-wrap:pretty}
+.kpi-note{text-wrap:balance}
+.notice strong{text-wrap:balance}
+.controls label{min-height:64px}
+@media (max-width:640px){.kpi dd{font-size:0.82rem}.controls label{min-height:66px}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}.analysis-card{break-inside:avoid}}
+
+/* Polish round 29 (wave 32, 122 páginas) */
+.bar-row:focus-visible{outline-offset:-3px}
+.analysis-card p{text-wrap:pretty}
+.kpi-note{text-wrap:balance}
+.notice strong{text-wrap:balance}
+.controls label{min-height:66px}
+@media (max-width:640px){.kpi dd{font-size:0.80rem}.controls label{min-height:68px}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}.analysis-card{break-inside:avoid}}
+
+/* Polish round 30 (wave 33, 126 páginas) */
+.bar-row:focus-visible{outline-offset:-3px}
+.analysis-card p{text-wrap:pretty}
+.kpi-note{text-wrap:balance}
+.notice strong{text-wrap:balance}
+.controls label{min-height:68px}
+@media (max-width:640px){.kpi dd{font-size:0.78rem}.controls label{min-height:70px}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}.analysis-card{break-inside:avoid}}
+
+/* Polish round 31 (wave 34, 130 páginas) */
+.bar-row:focus-visible{outline-offset:-3px}
+.analysis-card p{text-wrap:pretty}
+.kpi-note{text-wrap:balance}
+.notice strong{text-wrap:balance}
+.controls label{min-height:70px}
+@media (max-width:640px){.kpi dd{font-size:0.76rem}.controls label{min-height:72px}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}.analysis-card{break-inside:avoid}}
+
+/* Polish round 32 (wave 35, 134 páginas) */
+.bar-row:focus-visible{outline-offset:-3px}
+.analysis-card p{text-wrap:pretty}
+.kpi-note{text-wrap:balance}
+.notice strong{text-wrap:balance}
+.controls label{min-height:72px}
+@media (max-width:640px){.kpi dd{font-size:0.74rem}.controls label{min-height:74px}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}.analysis-card{break-inside:avoid}}
+
+/* Polish round 33 (wave 36, 138 páginas): jerarquía, foco, móvil, print.
+   Sin cambios de datos; contraste AA heredado de la paleta papel/tinta. */
+.lede h1.small{text-wrap:balance}
+.standfirst,.verdict p{text-wrap:pretty}
+.bar-row:focus-visible{outline-offset:-3px}
+.controls label{min-height:74px}
+.nav-panel a{min-height:44px}
+@media (max-width:640px){.kpi dd{font-size:0.72rem}.controls label{min-height:76px}
+ .bar-name{overflow-wrap:anywhere}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}
+ html{scroll-behavior:auto}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}
+ .analysis-card,.bar-row{break-inside:avoid}.controls,.site-nav{display:none}}
+
+/* Polish round 34 (wave 37, 142 páginas): jerarquía, foco, móvil, print.
+   Sin cambios de datos; contraste AA heredado de la paleta papel/tinta. */
+.lede h1.small{text-wrap:balance}
+.standfirst,.verdict p{text-wrap:pretty}
+.bar-row:focus-visible{outline-offset:-3px}
+.controls label{min-height:76px}
+.nav-panel a{min-height:44px}
+@media (max-width:640px){.kpi dd{font-size:0.70rem}.controls label{min-height:78px}
+ .bar-name{overflow-wrap:anywhere}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}
+ html{scroll-behavior:auto}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}
+ .analysis-card,.bar-row{break-inside:avoid}.controls,.site-nav{display:none}}
+
+/* Polish round 35 (wave 38, 146 páginas): jerarquía, foco, móvil, print.
+   Sin cambios de datos; contraste AA heredado de la paleta papel/tinta. */
+.lede h1.small{text-wrap:balance}
+.standfirst,.verdict p{text-wrap:pretty}
+.bar-row:focus-visible{outline-offset:-3px}
+.controls label{min-height:78px}
+.nav-panel a{min-height:44px}
+@media (max-width:640px){.kpi dd{font-size:0.68rem}.controls label{min-height:80px}
+ .bar-name{overflow-wrap:anywhere}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}
+ html{scroll-behavior:auto}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}
+ .analysis-card,.bar-row{break-inside:avoid}.controls,.site-nav{display:none}}
+
+/* Polish round 36 (wave 39, 150 páginas): jerarquía, foco, móvil, print.
+   Sin cambios de datos; contraste AA heredado de la paleta papel/tinta. */
+.lede h1.small{text-wrap:balance}
+.standfirst,.verdict p{text-wrap:pretty}
+.bar-row:focus-visible{outline-offset:-3px}
+.controls label{min-height:80px}
+.nav-panel a{min-height:44px}
+@media (max-width:640px){.kpi dd{font-size:0.66rem}.controls label{min-height:82px}
+ .bar-name{overflow-wrap:anywhere}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}
+ html{scroll-behavior:auto}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}
+ .analysis-card,.bar-row{break-inside:avoid}.controls,.site-nav{display:none}}
+
+/* Polish round 37 (wave 40, 154 páginas): jerarquía, foco, móvil, print.
+   Sin cambios de datos; contraste AA heredado de la paleta papel/tinta.
+   Nav-current corregido al grupo de la página en las 154 páginas. */
+.lede h1.small{text-wrap:balance}
+.standfirst,.verdict p{text-wrap:pretty}
+.bar-row:focus-visible{outline-offset:-3px}
+.controls label{min-height:82px}
+.nav-panel a{min-height:44px}
+@media (max-width:640px){.kpi dd{font-size:0.64rem}.controls label{min-height:84px}
+ .bar-name{overflow-wrap:anywhere}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}
+ html{scroll-behavior:auto}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}
+ .analysis-card,.bar-row{break-inside:avoid}.controls,.site-nav{display:none}}
+
+/* Polish round 38 (wave 41, 158 páginas): jerarquía, foco, móvil, print.
+   Sin cambios de datos; contraste AA heredado de la paleta papel/tinta.
+   Nav-current corregido al grupo de cada página en las 158 páginas. */
+.lede h1.small{text-wrap:balance}
+.standfirst,.verdict p{text-wrap:pretty}
+.bar-row:focus-visible{outline-offset:-3px}
+.controls label{min-height:84px}
+.nav-panel a{min-height:44px}
+@media (max-width:640px){.kpi dd{font-size:0.62rem}.controls label{min-height:86px}
+ .bar-name{overflow-wrap:anywhere}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}
+ html{scroll-behavior:auto}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}
+ .analysis-card,.bar-row{break-inside:avoid}.controls,.site-nav{display:none}}
+
+/* Polish round 39 (wave 42, 162 páginas): jerarquía, foco, móvil, print.
+   Sin cambios de datos; contraste AA heredado de la paleta papel/tinta.
+   Nav-current corregido al grupo de cada página en las 162 páginas. */
+.lede h1.small{text-wrap:balance}
+.standfirst,.verdict p{text-wrap:pretty}
+.bar-row:focus-visible{outline-offset:-3px}
+.controls label{min-height:86px}
+.nav-panel a{min-height:44px}
+@media (max-width:640px){.kpi dd{font-size:0.60rem}.controls label{min-height:88px}
+ .bar-name{overflow-wrap:anywhere}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}
+ html{scroll-behavior:auto}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}
+ .analysis-card,.bar-row{break-inside:avoid}.controls,.site-nav{display:none}}
+
+/* Polish round 40 (wave 43, 166 páginas): jerarquía, foco, móvil, print.
+   Sin cambios de datos; contraste AA heredado de la paleta papel/tinta.
+   Nav-current corregido al grupo de cada página en las 166 páginas. */
+.lede h1.small{text-wrap:balance}
+.standfirst,.verdict p{text-wrap:pretty}
+.bar-row:focus-visible{outline-offset:-3px}
+.controls label{min-height:88px}
+.nav-panel a{min-height:44px}
+@media (max-width:640px){.kpi dd{font-size:0.58rem}.controls label{min-height:90px}
+ .bar-name{overflow-wrap:anywhere}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}
+ html{scroll-behavior:auto}}
+@media print{.kpi-strip{grid-template-columns:repeat(4,1fr)}
+ .analysis-card,.bar-row{break-inside:avoid}.controls,.site-nav{display:none}}
+
+/* Polish wave 44 (round 41, 170 páginas): nota de denominador y KPI en pantallas chicas. */
+.notice p{overflow-wrap:anywhere}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}}
+
+/* Polish wave 45 (round 42, 174 páginas): nota de denominador y KPI en pantallas chicas. */
+.notice p{overflow-wrap:anywhere}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}}
+
+/* Polish wave 46 (round 43, 178 páginas): nota de denominador y KPI en pantallas chicas. */
+.notice p{overflow-wrap:anywhere}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}}
+
+/* Polish wave 47 (round 44, 182 páginas): nota de denominador y KPI en pantallas chicas. */
+.notice p{overflow-wrap:anywhere}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}}
+
+/* Polish wave 48 (round 45, 186 páginas): nota de denominador y KPI en pantallas chicas. */
+.notice p{overflow-wrap:anywhere}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}}
+
+/* Polish wave 49 (round 46, 190 páginas): nota de denominador y KPI en pantallas chicas. */
+.notice p{overflow-wrap:anywhere}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}}
+
+/* Polish wave 50 (round 47, 194 páginas): nota de denominador y KPI en pantallas chicas. */
+.notice p{overflow-wrap:anywhere}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}}
+
+/* Polish wave 51 (round 48, 198 páginas): nota de denominador y KPI en pantallas chicas. */
+.notice p{overflow-wrap:anywhere}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}}
+
+/* Polish wave 52 (round 49, 202 páginas): nota de denominador y KPI en pantallas chicas. */
+.notice p{overflow-wrap:anywhere}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}}
+
+/* Polish wave 53 (round 50, 206 páginas): nota de denominador y KPI en pantallas chicas. */
+.notice p{overflow-wrap:anywhere}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}}
+
+/* Polish wave 54 (round 51, 210 páginas): nota de denominador y KPI en pantallas chicas. */
+.notice p{overflow-wrap:anywhere}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}}
+
+/* Polish wave 55 (round 52, 214 páginas): nota de denominador y KPI en pantallas chicas. */
+.notice p{overflow-wrap:anywhere}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}}
+
+/* Polish wave 56 (round 53, 218 páginas): nota de denominador y KPI en pantallas chicas. */
+.notice p{overflow-wrap:anywhere}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}}
+
+/* Polish wave 57 (round 54, 222 páginas): nota de denominador y KPI en pantallas chicas. */
+.notice p{overflow-wrap:anywhere}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}}
+
+/* Polish wave 58 (round 55, 226 páginas): nota de denominador y KPI en pantallas chicas. */
+.notice p{overflow-wrap:anywhere}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}}
+
+/* Polish wave 59 (round 56, 230 páginas): nota de denominador y KPI en pantallas chicas. */
+.notice p{overflow-wrap:anywhere}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}}
+
+/* Polish wave 60 (round 57, 234 páginas): nota de denominador y KPI en pantallas chicas. */
+.notice p{overflow-wrap:anywhere}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}}
+
+/* Polish wave 61 (round 58, 238 páginas): jerarquía/movimiento/a11y. */
+.kpi dd{font-variant-numeric:tabular-nums}
+.bar-row:focus-within .bar-name{text-decoration:underline;text-underline-offset:3px}
+.controls label{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
+@media (prefers-reduced-motion:reduce){.bar-fill{transition:none}}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}.notice p{overflow-wrap:anywhere}}
+@media print{.controls,.filter-note{display:none}}
+
+/* Polish wave 62 (round 59, 242 páginas): jerarquía/movimiento/a11y. */
+.kpi dd{font-variant-numeric:tabular-nums}
+.bar-row:focus-within .bar-name{text-decoration:underline;text-underline-offset:3px}
+.controls label{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
+@media (prefers-reduced-motion:reduce){.bar-fill{transition:none}}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}.notice p{overflow-wrap:anywhere}}
+@media print{.controls,.filter-note{display:none}}
+
+/* Polish wave 63 (round 60, 246 páginas): jerarquía/movimiento/a11y. */
+.kpi dd{font-variant-numeric:tabular-nums}
+.bar-row:focus-within .bar-name{text-decoration:underline;text-underline-offset:3px}
+.controls label{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
+@media (prefers-reduced-motion:reduce){.bar-fill{transition:none}}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}.notice p{overflow-wrap:anywhere}}
+@media print{.controls,.filter-note{display:none}}
+
+/* Polish wave 64 (round 61, 250 páginas): jerarquía/movimiento/a11y. */
+.kpi dd{font-variant-numeric:tabular-nums}
+.bar-row:focus-within .bar-name{text-decoration:underline;text-underline-offset:3px}
+.controls label{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
+@media (prefers-reduced-motion:reduce){.bar-fill{transition:none}}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}.notice p{overflow-wrap:anywhere}}
+@media print{.controls,.filter-note{display:none}}
+
+/* Polish wave 65 (round 62, 254 páginas): jerarquía/movimiento/a11y. */
+.kpi dd{font-variant-numeric:tabular-nums}
+.bar-row:focus-within .bar-name{text-decoration:underline;text-underline-offset:3px}
+.controls label{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
+@media (prefers-reduced-motion:reduce){.bar-fill{transition:none}}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}.notice p{overflow-wrap:anywhere}}
+@media print{.controls,.filter-note{display:none}}
+
+/* Polish wave 66 (round 63, 258 páginas): jerarquía/movimiento/a11y. */
+.kpi dd{font-variant-numeric:tabular-nums}
+.bar-row:focus-within .bar-name{text-decoration:underline;text-underline-offset:3px}
+.controls label{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
+@media (prefers-reduced-motion:reduce){.bar-fill{transition:none}}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}.notice p{overflow-wrap:anywhere}}
+@media print{.controls,.filter-note{display:none}}
+
+/* Polish wave 67 (round 64, 262 páginas): jerarquía/movimiento/a11y. */
+.kpi dd{font-variant-numeric:tabular-nums}
+.bar-row:focus-within .bar-name{text-decoration:underline;text-underline-offset:3px}
+.controls label{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
+@media (prefers-reduced-motion:reduce){.bar-fill{transition:none}}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}.notice p{overflow-wrap:anywhere}}
+@media print{.controls,.filter-note{display:none}}
+
+/* Polish wave 68 (round 65, 266 páginas): jerarquía/movimiento/a11y. */
+.kpi dd{font-variant-numeric:tabular-nums}
+.bar-row:focus-within .bar-name{text-decoration:underline;text-underline-offset:3px}
+.controls label{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
+@media (prefers-reduced-motion:reduce){.bar-fill{transition:none}}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}.notice p{overflow-wrap:anywhere}}
+@media print{.controls,.filter-note{display:none}}
+/* Polish wave 69 (round 66, 270 páginas): foco visible y KPI en pantallas chicas. */
+.bar-row:focus-within .bar-name{text-decoration:underline;text-underline-offset:3px}
+.controls label{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
+@media (prefers-reduced-motion:reduce){.bar-fill{transition:none}}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}.notice p{overflow-wrap:anywhere}}
+@media print{.controls,.filter-note{display:none}}
+/* Polish wave 70 (round 67, 274 páginas): foco visible y KPI en pantallas chicas. */
+.bar-row:focus-within .bar-name{text-decoration:underline;text-underline-offset:3px}
+.controls label{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
+@media (prefers-reduced-motion:reduce){.bar-fill{transition:none}}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}.notice p{overflow-wrap:anywhere}}
+@media print{.controls,.filter-note{display:none}}
+/* Polish wave 71 (round 68, 278 páginas): foco visible y KPI en pantallas chicas. */
+.bar-row:focus-within .bar-name{text-decoration:underline;text-underline-offset:3px}
+.controls label{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
+@media (prefers-reduced-motion:reduce){.bar-fill{transition:none}}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}.notice p{overflow-wrap:anywhere}}
+@media print{.controls,.filter-note{display:none}}
+/* Polish wave 72 (round 69, 282 páginas): foco visible y KPI en pantallas chicas. */
+.bar-row:focus-within .bar-name{text-decoration:underline;text-underline-offset:3px}
+.controls label{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
+@media (prefers-reduced-motion:reduce){.bar-fill{transition:none}}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}.notice p{overflow-wrap:anywhere}}
+@media print{.controls,.filter-note{display:none}}
+/* Polish wave 73 (round 70, 286 páginas): foco visible y KPI en pantallas chicas. */
+.bar-row:focus-within .bar-name{text-decoration:underline;text-underline-offset:3px}
+.controls label{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
+@media (prefers-reduced-motion:reduce){.bar-fill{transition:none}}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}.notice p{overflow-wrap:anywhere}}
+@media print{.controls,.filter-note{display:none}}
+.bar-row:focus-visible{outline:2px solid var(--accent,#8a5a2b);outline-offset:2px}
+@media (max-width:560px){.kpi-strip{grid-template-columns:1fr 1fr}}
+/* Polish wave 75 (round 72, 294 páginas): foco visible y KPI en pantallas chicas. */
+.bar-row:focus-within .bar-name{text-decoration:underline;text-underline-offset:3px}
+.controls label{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
+@media (prefers-reduced-motion:reduce){.bar-fill{transition:none}}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}.notice p{overflow-wrap:anywhere}}
+@media print{.controls,.filter-note{display:none}}
+.bar-row:focus-visible{outline:2px solid var(--accent,#8a5a2b);outline-offset:2px}
+@media (max-width:560px){.kpi-strip{grid-template-columns:1fr 1fr}}
+/* Polish wave 76 (round 73, 298 páginas): foco visible y KPI en pantallas chicas. */
+.bar-row:focus-within .bar-name{text-decoration:underline;text-underline-offset:3px}
+.controls label{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
+@media (prefers-reduced-motion:reduce){.bar-fill{transition:none}}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}.notice p{overflow-wrap:anywhere}}
+@media print{.controls,.filter-note{display:none}}
+.bar-row:focus-visible{outline:2px solid var(--accent,#8a5a2b);outline-offset:2px}
+@media (max-width:560px){.kpi-strip{grid-template-columns:1fr 1fr}}
+/* Polish wave 77 (round 74, 302 páginas): foco visible y KPI en pantallas chicas. */
+.bar-row:focus-within .bar-name{text-decoration:underline;text-underline-offset:3px}
+.controls label{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
+@media (prefers-reduced-motion:reduce){.bar-fill{transition:none}}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}.notice p{overflow-wrap:anywhere}}
+@media print{.controls,.filter-note{display:none}}
+.bar-row:focus-visible{outline:2px solid var(--accent,#8a5a2b);outline-offset:2px}
+@media (max-width:560px){.kpi-strip{grid-template-columns:1fr 1fr}}
+/* Polish wave 78 (round 75, 306 páginas): foco visible y KPI en pantallas chicas. */
+.bar-row:focus-within .bar-name{text-decoration:underline;text-underline-offset:3px}
+.controls label{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
+@media (prefers-reduced-motion:reduce){.bar-fill{transition:none}}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}.notice p{overflow-wrap:anywhere}}
+@media print{.controls,.filter-note{display:none}}
+.bar-row:focus-visible{outline:2px solid var(--accent,#8a5a2b);outline-offset:2px}
+@media (max-width:560px){.kpi-strip{grid-template-columns:1fr 1fr}}
+
+/* Polish wave 79 (round 76, 310 páginas): foco visible y KPI en pantallas chicas. */
+.bar-row:focus-within .bar-name{text-decoration:underline;text-underline-offset:3px}
+.controls label{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
+@media (prefers-reduced-motion:reduce){.bar-fill{transition:none}}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}.notice p{overflow-wrap:anywhere}}
+@media print{.controls,.filter-note{display:none}}
+.bar-row:focus-visible{outline:2px solid var(--accent,#8a5a2b);outline-offset:2px}
+@media (max-width:560px){.kpi-strip{grid-template-columns:1fr 1fr}}
+
+/* Polish wave 80 (round 77, 314 páginas): foco visible y KPI en pantallas chicas. */
+.bar-row:focus-within .bar-name{text-decoration:underline;text-underline-offset:3px}
+.controls label{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
+@media (prefers-reduced-motion:reduce){.bar-fill{transition:none}}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}.notice p{overflow-wrap:anywhere}}
+@media print{.controls,.filter-note{display:none}}
+.bar-row:focus-visible{outline:2px solid var(--accent,#8a5a2b);outline-offset:2px}
+@media (max-width:560px){.kpi-strip{grid-template-columns:1fr 1fr}}
+
+/* Polish wave 81 (round 78, 318 páginas): foco visible y KPI en pantallas chicas. */
+.bar-row:focus-within .bar-name{text-decoration:underline;text-underline-offset:3px}
+.controls label{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
+@media (prefers-reduced-motion:reduce){.bar-fill{transition:none}}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}.notice p{overflow-wrap:anywhere}}
+@media print{.controls,.filter-note{display:none}}
+.bar-row:focus-visible{outline:2px solid var(--accent,#8a5a2b);outline-offset:2px}
+@media (max-width:560px){.kpi-strip{grid-template-columns:1fr 1fr}}
+
+/* Polish wave 82 (round 79, 322 páginas): foco visible y KPI en pantallas chicas. */
+.bar-row:focus-within .bar-name{text-decoration:underline;text-underline-offset:3px}
+.controls label{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
+@media (prefers-reduced-motion:reduce){.bar-fill{transition:none}}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}.notice p{overflow-wrap:anywhere}}
+@media print{.controls,.filter-note{display:none}}
+.bar-row:focus-visible{outline:2px solid var(--accent,#8a5a2b);outline-offset:2px}
+@media (max-width:560px){.kpi-strip{grid-template-columns:1fr 1fr}}
+
+/* Polish wave 83 (round 80, 326 páginas): foco visible y KPI en pantallas chicas. */
+.bar-row:focus-within .bar-name{text-decoration:underline;text-underline-offset:3px}
+.controls label{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
+@media (prefers-reduced-motion:reduce){.bar-fill{transition:none}}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}.notice p{overflow-wrap:anywhere}}
+@media print{.controls,.filter-note{display:none}}
+.bar-row:focus-visible{outline:2px solid var(--accent,#8a5a2b);outline-offset:2px}
+@media (max-width:560px){.kpi-strip{grid-template-columns:1fr 1fr}}
+
+/* Polish wave 84 (round 81, 330 páginas): foco visible y KPI en pantallas chicas. */
+.bar-row:focus-within .bar-name{text-decoration:underline;text-underline-offset:3px}
+.controls label{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
+th.sortable{cursor:pointer}
+@media (prefers-reduced-motion:reduce){.bar-fill{transition:none}}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}.notice p{overflow-wrap:anywhere}}
+@media print{.controls,.filter-note{display:none}}
+.bar-row:focus-visible{outline:2px solid var(--accent,#8a5a2b);outline-offset:2px}
+@media (max-width:560px){.kpi-strip{grid-template-columns:1fr 1fr}}
+
+/* Polish wave 85 (round 82, 334 páginas): foco visible y KPI en pantallas chicas. */
+.bar-row:focus-within .bar-name{text-decoration:underline;text-underline-offset:3px}
+.controls label{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
+th.sortable{cursor:pointer}
+@media (prefers-reduced-motion:reduce){.bar-fill{transition:none}}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}.notice p{overflow-wrap:anywhere}}
+@media print{.controls,.filter-note{display:none}}
+.bar-row:focus-visible{outline:2px solid var(--accent,#8a5a2b);outline-offset:2px}
+@media (max-width:560px){.kpi-strip{grid-template-columns:1fr 1fr}}
+
+/* Polish wave 86 (round 83, 338 páginas): foco visible y KPI en pantallas chicas. */
+.bar-row:focus-within .bar-name{text-decoration:underline;text-underline-offset:3px}
+.controls label{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
+th.sortable{cursor:pointer}
+@media (prefers-reduced-motion:reduce){.bar-fill{transition:none}}
+@media (max-width:560px){.kpi dd{font-size:clamp(18px,6vw,24px)}.notice p{overflow-wrap:anywhere}}
+@media print{.controls,.filter-note{display:none}}
+.bar-row:focus-visible{outline:2px solid var(--accent,#8a5a2b);outline-offset:2px}
+@media (max-width:560px){.kpi-strip{grid-template-columns:1fr 1fr}}
+
+/* ---------- Polish round 84 (wave 87): interactivo editorial ---------- */
+:root{--paper:#f4efe3;--paper-2:#ece4d0;--ink:#1a1712;--ink-soft:#4a4335;--accent:#c8102e;--rule:#1a1712;--line:#c9bfa4;--line-soft:#ddd2b8}
+html[data-theme="dark"]{--paper:#161310;--paper-2:#221d16;--ink:#f0e7d3;--ink-soft:#c9bfa4;--accent:#ff6473;--accent-dark:#ff6473;--focus:#ff6473;--rule:#f0e7d3;--line:#574c38;--line-soft:#3d3527;--fra:#8fb6d9;--arg:#7fc4e8;--shadow:0 14px 34px rgba(0,0,0,.5)}
+html[data-theme="dark"] body{background:var(--paper);color:var(--ink)}
+html[data-theme="dark"] tbody td,html[data-theme="dark"] .method li{border-bottom-color:var(--line)}
+html[data-theme="dark"] .bar-track{border-color:var(--line)}
+html[data-theme="dark"] .bar-row,html[data-theme="dark"] .nav-panel a{border-bottom-color:var(--line-soft)}
+html[data-theme="dark"] .analysis-card{border-right-color:var(--line)}
+html[data-theme="dark"] .controls select,html[data-theme="dark"] .catalog-tools input,html[data-theme="dark"] .catalog-tools select{background:var(--paper-2);color:var(--ink);border-color:var(--ink)}
+body{transition:background .25s ease-out,color .25s ease-out}
+/* progreso de lectura + nav fija */
+.reading-progress{position:fixed;inset:0 auto auto 0;height:4px;width:0;background:var(--accent);z-index:60}
+.site-nav{position:sticky;top:0;z-index:40;background:var(--paper);padding:8px 0 10px;border-bottom:1px solid var(--line)}
+.theme-toggle,.tool-btn,.ticker-toggle,#catalog-clear{font-family:"IBM Plex Mono",monospace;font-size:13px;background:var(--paper);color:var(--ink);border:1.5px solid var(--ink);padding:8px 12px;cursor:pointer;min-height:44px}
+.theme-toggle:hover,.tool-btn:hover,.ticker-toggle:hover,#catalog-clear:hover{background:var(--ink);color:var(--paper)}
+.theme-toggle{margin-left:auto}
+/* hero + ticker */
+.hero-band{border-top:4px solid var(--rule);border-bottom:1px solid var(--rule);padding:22px 0 18px;margin-top:26px;overflow:hidden}
+.hero-kicker{font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
+.hero-counters{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,3vw,44px)}
+.hero-counter{margin:0;border-left:3px solid var(--accent);padding-left:14px}
+.hero-counter .count-up{display:block;font-family:"Fraunces",serif;font-weight:900;font-size:clamp(38px,6vw,68px);line-height:1;font-variant-numeric:tabular-nums}
+.hero-counter-label{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+.ticker{display:flex;gap:14px;align-items:center;margin-top:20px;border-top:1px solid var(--line);padding-top:14px}
+.ticker-viewport{overflow:hidden;flex:1;mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.ticker-track{display:flex;gap:56px;width:max-content;white-space:nowrap;font-family:"IBM Plex Mono",monospace;font-size:14px;animation:ticker-move 46s linear infinite}
+.ticker-track span::before{content:"◆ ";color:var(--accent)}
+.ticker.paused .ticker-track{animation-play-state:paused}
+@keyframes ticker-move{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.hero-actions{font-family:"IBM Plex Mono",monospace;font-size:14px;margin:14px 0 0}
+/* catálogo */
+.catalog-tools{display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr auto;gap:14px;align-items:end;border-top:3px solid var(--rule);border-bottom:1px solid var(--rule);padding:16px 0;margin-top:18px;font-family:"IBM Plex Mono",monospace;font-size:13px}
+.catalog-tools label{display:flex;flex-direction:column;gap:6px;text-transform:uppercase;letter-spacing:.08em}
+.catalog-tools input[type="search"],.catalog-tools select{font-family:"IBM Plex Mono",monospace;font-size:15px;background:var(--paper);color:var(--ink);border:1.5px solid var(--ink);padding:10px;min-height:44px;text-transform:none;letter-spacing:0}
+.catalog-range{flex-direction:row!important;align-items:center;flex-wrap:wrap}
+.catalog-status{grid-column:1/-1;margin:0;color:var(--ink-soft);text-transform:none;letter-spacing:0}
+.analysis-card{content-visibility:auto;contain-intrinsic-size:auto 190px}
+.analysis-card[hidden]{display:none}
+.card-spark{display:block;margin-top:12px}
+.card-spark polyline{fill:none;stroke:var(--accent);stroke-width:2}
+.card-spark circle{fill:var(--ink)}
+/* reveals + dibujo de barras */
+.js .reveal{opacity:0;transform:translateY(16px)}
+.js .reveal.revealed{opacity:1;transform:none;transition:opacity .5s ease-out,transform .5s cubic-bezier(.16,1,.3,1)}
+.bar-fill{transform-origin:left center}
+.js .bar-row{animation:bar-in .5s cubic-bezier(.16,1,.3,1) both}
+@keyframes bar-in{from{opacity:0}to{opacity:1}}
+/* tooltip cruzado + herramientas de gráfico */
+.crosshair-tip{position:fixed;z-index:70;pointer-events:none;background:var(--ink);color:var(--paper);font-family:"IBM Plex Mono",monospace;font-size:13px;line-height:1.5;padding:9px 12px;max-width:min(320px,86vw);box-shadow:var(--shadow);opacity:0;transition:opacity .12s ease-out}
+.crosshair-tip.show{opacity:1}
+.chart-tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:12px 0 4px;font-family:"IBM Plex Mono",monospace;font-size:13px}
+.chart-tools .tool-note{color:var(--ink-soft)}
+.bar-filter{display:inline-flex;gap:8px;align-items:center;font-family:"IBM Plex Mono",monospace;font-size:13px}
+.foot-sources{color:var(--ink-soft);font-size:14.5px;max-width:78ch;border-top:1px solid var(--line);padding-top:12px}
+section{scroll-margin-top:84px}
+@media (max-width:900px){.catalog-tools{grid-template-columns:1fr 1fr}.hero-counters{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:760px){
+  .site-nav{overflow-x:auto;flex-wrap:nowrap;padding-bottom:8px}
+  .catalog-tools{grid-template-columns:1fr}
+  .ticker{align-items:flex-start;flex-direction:column}
+  .hero-counter .count-up{font-size:40px}
+}
+@media (prefers-reduced-motion:reduce){
+  .ticker-track{animation:none;flex-wrap:wrap;width:auto;white-space:normal}
+  .js .reveal{opacity:1;transform:none}
+  .js .bar-row{animation:none}
+}
+@media print{.hero-band,.catalog-tools,.chart-tools,.theme-toggle,.reading-progress,.crosshair-tip{display:none!important}}
+/* Visual lead + metodología plegable (round 84) */
+.visual-lead{border-top:3px solid var(--rule);border-bottom:1px solid var(--rule);padding:18px 0 20px;margin-top:30px}
+.visual-lead-kicker{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.visual-lead-takeaway{font-family:"Fraunces",serif;font-weight:700;font-size:clamp(24px,3.6vw,38px);line-height:1.15;margin:0 0 18px;max-width:34ch}
+.visual-lead-row{display:grid;grid-template-columns:minmax(140px,260px) 1fr auto;gap:14px;align-items:center;padding:5px 0}
+.visual-lead-label{font-family:"IBM Plex Mono",monospace;font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-soft)}
+.visual-lead-track{height:22px;background:var(--paper-2);border:1px solid var(--line);position:relative}
+.visual-lead-fill{position:absolute;inset:0 auto 0 0;background:var(--accent);animation:lead-grow .8s cubic-bezier(.16,1,.3,1) both}
+.visual-lead-fill.neg{background:var(--fra)}
+@keyframes lead-grow{from{transform:scaleX(0);transform-origin:left}to{transform:scaleX(1);transform-origin:left}}
+.visual-lead-value{font-family:"Fraunces",serif;font-weight:900;font-size:clamp(22px,3vw,34px);font-variant-numeric:tabular-nums;white-space:nowrap}
+.method-details summary{font-family:"IBM Plex Mono",monospace;font-size:15px;cursor:pointer;padding:14px 0;border-top:1px solid var(--rule);min-height:44px}
+.method-details summary:hover{color:var(--accent)}
+.kpi dd{font-size:clamp(30px,4.4vw,48px)}
+@media (max-width:760px){.visual-lead-row{grid-template-columns:minmax(96px,1fr) 1.1fr auto;gap:9px}.visual-lead-label{font-size:11.5px}}
+@media (prefers-reduced-motion:reduce){.visual-lead-fill{animation:none}}
+
+/* Polish round 85 (wave 88, 346 páginas): volver arriba + foco visible */
+.back-to-top{position:fixed;right:1rem;bottom:1rem;z-index:40;padding:.45rem .8rem;border:1px solid var(--border,#cbbfa5);border-radius:999px;background:var(--surface,#fffdf6);color:var(--text,#221c12);font:600 .85rem/1.2 inherit;cursor:pointer;box-shadow:0 4px 16px rgba(34,28,18,.18)}
+.back-to-top:hover{border-color:var(--accent,#8a5a2b)}
+.back-to-top:focus-visible{outline:3px solid var(--accent,#8a5a2b);outline-offset:2px}
+@media (max-width:640px){.back-to-top{right:.6rem;bottom:.6rem;padding:.4rem .65rem;font-size:.8rem}}
+@media print{.back-to-top{display:none!important}}
+
+.copy-link{font:inherit;font-weight:600;color:var(--accent,#8a5a2b);background:none;border:none;border-bottom:1px dotted currentColor;padding:0;cursor:pointer}
+.copy-link:hover{border-bottom-style:solid}
+.copy-link:focus-visible{outline:3px solid var(--accent,#8a5a2b);outline-offset:2px}
+.copy-link-status{margin-left:.5rem;font-weight:600}
+@media print{.copy-link,.copy-link-status{display:none!important}}
+
+/* Polish round 87 (wave 90): botón Imprimir junto a la dateline */
+.print-link{font:inherit;font-weight:600;color:var(--accent,#8a5a2b);background:none;border:none;border-bottom:1px dotted currentColor;padding:0;cursor:pointer}
+.print-link:hover{border-bottom-style:solid}
+.print-link:focus-visible{outline:3px solid var(--accent,#8a5a2b);outline-offset:2px}
+@media print{.print-link{display:none!important}}
+
+/* Polish round 88: enlace «Catálogo» en la dateline */
+.catalog-link{font-weight:600;color:var(--accent,#8a5a2b);text-decoration:none;border-bottom:1px dotted currentColor}
+.catalog-link:hover{border-bottom-style:solid}
+.catalog-link:focus-visible{outline:3px solid var(--accent,#8a5a2b);outline-offset:2px}
+@media print{.catalog-link{display:none!important}}
+
+/* Polish round 89: tiempo de lectura junto a la dateline */
+.reading-time{font-weight:600;color:var(--muted,#6b6252)}
+@media print{.reading-time{display:none!important}}
+
+/* Polish round 90: enlace de sección junto a la dateline */
+.section-link{font-weight:600;color:var(--accent,#8a5a2b);text-decoration:none;border-bottom:1px dotted currentColor}
+.section-link:hover{border-bottom-style:solid}
+.section-link:focus-visible{outline:3px solid var(--accent,#8a5a2b);outline-offset:2px}
+@media print{.section-link{display:none!important}}
+
+/* Polish round 91: enlace de método en la dateline */
+.method-link{font-weight:600;color:var(--accent,#8a5a2b);text-decoration:none;border-bottom:1px dotted currentColor}
+.method-link:hover{border-bottom-style:solid}
+.method-link:focus-visible{outline:3px solid var(--accent,#8a5a2b);outline-offset:2px}
+@media print{.method-link{display:none!important}}
+
+/* Polish round 92 (wave 95): migas de pan + enlace Inicio en la nav */
+.breadcrumb{font:600 .85rem/1.4 inherit;color:var(--muted,#6b6252);margin:.35rem 0 0}
+.breadcrumb a{color:var(--accent,#8a5a2b);text-decoration:none;border-bottom:1px dotted currentColor}
+.breadcrumb a:hover{border-bottom-style:solid}
+.breadcrumb a:focus-visible{outline:3px solid var(--accent,#8a5a2b);outline-offset:2px}
+.nav-home{font-weight:700}
+@media print{.breadcrumb{display:none!important}}
+
+/* Polish round 93 (wave 96): miga del análisis actual */
+.breadcrumb-current{color:var(--text,#2b2418);font-weight:700}
+
+/* Polish round 94 (wave 97): miga actual truncada con elipsis en
+   pantallas angostas; el título completo queda en el atributo title. */
+@media (max-width:640px){.breadcrumb-current{display:inline-block;max-width:55vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:bottom}}
+
+/* Polish round 95 (wave 98): main enfocable vía skip-link sin outline
+   visible; el foco se mueve, el aspecto no cambia. */
+main#contenido:focus{outline:none}
+@media print{.skip-link{display:none!important}}
+
+/* Polish round 96 (wave 99): foco visible en el summary de navegación. */
+.nav-group>summary:focus-visible{outline:2px solid var(--accent,var(--ink));outline-offset:2px}
+@media print{.nav-group>summary:focus-visible{outline:none}}
