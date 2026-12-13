@@ -54,22 +54,44 @@ def clean_laps(laps):
 
 
 def corrected_pace(laps, fuel_s_per_lap: float = FUEL_S_PER_LAP):
-    """Mediana de residuos por piloto tras corregir combustible y neumático."""
+    """Efecto piloto tras corregir combustible y neumático.
+
+    Modelo: segundos = efecto_piloto + intercepto_compuesto
+    + pendiente_compuesto * edad_neumático + coef * vueltas_restantes.
+    Se resta el término de combustible y el resto se estima alternando
+    mediana por piloto y regresión por compuesto (20 iteraciones).
+    """
     import numpy as np
 
-    df = clean_laps(laps)
+    df = clean_laps(laps).copy()
     total_laps = df["LapNumber"].max()
-    df["fuel_corr"] = df["seconds"] + fuel_s_per_lap * (total_laps - df["LapNumber"])
-    df["resid"] = np.nan
-    for compound, idx in df.groupby("Compound").groups.items():
-        sub = df.loc[idx]
-        if len(sub) >= 10 and sub["TyreLife"].nunique() > 2:
-            slope, intercept = np.polyfit(sub["TyreLife"], sub["fuel_corr"], 1)
-            df.loc[idx, "resid"] = sub["fuel_corr"] - slope * sub["TyreLife"]
-        else:
-            df.loc[idx, "resid"] = sub["fuel_corr"]
-    out = (df.groupby("Driver")["resid"].agg(["median", "count"])
-           .sort_values("median"))
+    df["fuel_corr"] = df["seconds"] - fuel_s_per_lap * (total_laps - df["LapNumber"])
+    drivers = sorted(df["Driver"].unique())
+    compounds = sorted(df["Compound"].dropna().unique())
+    driver_eff = {d: float(df.loc[df["Driver"] == d, "fuel_corr"].median())
+                  for d in drivers}
+    comp = {c: (0.0, 0.0) for c in compounds}  # (intercepto, pendiente)
+    for _ in range(20):
+        for c in compounds:
+            sub = df[df["Compound"] == c]
+            resid = sub["fuel_corr"] - sub["Driver"].map(driver_eff)
+            if len(sub) >= 10 and sub["TyreLife"].nunique() > 2:
+                slope, intercept = np.polyfit(sub["TyreLife"], resid, 1)
+                comp[c] = (float(intercept), float(slope))
+            elif len(sub):
+                comp[c] = (float(resid.median()), 0.0)
+        for d in drivers:
+            sub = df[df["Driver"] == d]
+            adj = sub.apply(
+                lambda r: comp.get(r["Compound"], (0.0, 0.0))[0]
+                + comp.get(r["Compound"], (0.0, 0.0))[1] * (r["TyreLife"] or 0),
+                axis=1)
+            driver_eff[d] = float((sub["fuel_corr"] - adj).median())
+    counts = df.groupby("Driver").size()
+    rows = [{"Driver": d, "median": driver_eff[d], "count": int(counts[d])}
+            for d in drivers]
+    import pandas as pd
+    out = pd.DataFrame(rows).set_index("Driver").sort_values("median")
     out["gap_to_fastest_s"] = out["median"] - out["median"].iloc[0]
     return out
 
@@ -106,7 +128,7 @@ def main(argv: list[str]) -> int:
                 "event": str(session.event.get("EventName", gp)),
                 "session_date": str(session.date),
                 "source": "FastF1 (timing oficial de F1, librería no oficial)",
-                "method": "Vueltas limpias; combustible +0.03 s/vuelta restante; "
+                "method": "Vueltas limpias; combustible -0.03 s/vuelta restante; "
                           "regresión por compuesto/edad; mediana del residuo por piloto. "
                           "Sin corrección de tráfico.",
                 "fuel_sensitivity_gaps_s": sensitivity,

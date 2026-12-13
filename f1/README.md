@@ -35,10 +35,17 @@ Y después, con el GP completado más reciente que cargue:
 ## Método (`src/corrected_pace.py`)
 1. Vueltas limpias: `IsAccurate`, sin pit in/out, bandera verde
    (`TrackStatus == "1"`), sin vuelta 1.
-2. Combustible: +0.03 s por vuelta restante (aproximación editorial;
-   el export incluye sensibilidad a 0.02 y 0.04).
-3. Neumático: regresión tiempo ~ edad por compuesto dentro del propio GP;
-   la mediana del residuo por piloto es el ritmo corregido relativo.
+2. Combustible: se RESTAN 0.03 s por vuelta de combustible restante
+   (aproximación editorial; el export incluye sensibilidad a 0.02 y 0.04).
+   Wave 4 corrigió el signo: la versión anterior sumaba el efecto y lo
+   duplicaba. Nunca se publicaron números, así que no hay cifra que retirar.
+3. Neumático: efecto piloto y degradación por compuesto se estiman
+   alternando (mediana por piloto; regresión por compuesto), para no
+   confundir el intercepto del compuesto con ritmo. Requiere solape de
+   compuestos entre pilotos para identificar ambos efectos. Verificado
+   con datos sintéticos en `tests/test_f1_corrected_pace.py` (ilustrativos,
+   no son datos de F1). Página del método + simulador ilustrativo:
+   `docs/f1-ritmo.html`.
 4. Tráfico: **no** corregido en esta versión (límite declarado).
 
 ## Límites honestos
