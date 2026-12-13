@@ -1,0 +1,829 @@
+{
+ "meta": {
+  "source": "Jeff Sackmann / Tennis Abstract (CC BY-NC-SA 4.0), espejo corte 2026-05-25",
+  "matches_seen": 29122,
+  "matches": 27058,
+  "excluded": {
+   "ret_wo_def": 968,
+   "sin_puntos": 1096
+  },
+  "winner_fewer_points": 1310,
+  "winner_fewer_points_pct": 0.0484,
+  "winner_tpw_mean": 0.5507,
+  "winner_tpw_median": 0.5448,
+  "player_seasons": 1027,
+  "regression_intercept": -3.3256,
+  "regression_slope": 7.657,
+  "corr_tpw_win_seasons": 0.921,
+  "persistence": {
+   "pairs": 688,
+   "tpw_r": 0.741,
+   "win_r": 0.664,
+   "index_r": 0.209,
+   "index_to_next_win_r": 0.037
+  },
+  "limit_label": "Índice descriptivo declarado: residuo de victorias% contra la recta victorias%~puntos% entre jugador-temporadas (20+ partidos). Mezcla tiebreaks, leverage de break points, calendario y azar; no es una habilidad causal medida. TPW trata igual todo punto. Agregados sin secuencia, CC BY-NC-SA corte 2026-05-25; RET/W/O excluidos; 2026 parcial.",
+  "method": "TPW por jugador desde saque/resto agregados; ganador con menos puntos; regresión jugador-temporada y residuo win ugly; persistencia y quintiles año->siguiente; superficie; jugadores 100+ y 2024-2026 40+."
+ },
+ "winner_tpw_dist": [
+  {
+   "group": "Ganador <45% puntos",
+   "n": 1,
+   "share": 0.0
+  },
+  {
+   "group": "45-48%",
+   "n": 143,
+   "share": 0.0053
+  },
+  {
+   "group": "48-50% (win ugly)",
+   "n": 1166,
+   "share": 0.0431
+  },
+  {
+   "group": "50-52%",
+   "n": 4409,
+   "share": 0.1629
+  },
+  {
+   "group": "52-55%",
+   "n": 9325,
+   "share": 0.3446
+  },
+  {
+   "group": "55-60%",
+   "n": 9033,
+   "share": 0.3338
+  },
+  {
+   "group": "60%+",
+   "n": 2981,
+   "share": 0.1102
+  }
+ ],
+ "surfaces": [
+  {
+   "group": "Hard",
+   "matches": 15885,
+   "winner_fewer_points_pct": 0.051
+  },
+  {
+   "group": "Clay",
+   "matches": 8351,
+   "winner_fewer_points_pct": 0.0424
+  },
+  {
+   "group": "Grass",
+   "matches": 2804,
+   "winner_fewer_points_pct": 0.0521
+  }
+ ],
+ "quintiles_tpw": [
+  {
+   "group": "Q1",
+   "n": 205,
+   "tpw_pct": 0.4824,
+   "win_pct": 0.3641,
+   "index": -0.004,
+   "next_win_pct": 0.4394,
+   "next_n": 78
+  },
+  {
+   "group": "Q2",
+   "n": 205,
+   "tpw_pct": 0.4939,
+   "win_pct": 0.4544,
+   "index": -0.0013,
+   "next_win_pct": 0.4618,
+   "next_n": 136
+  },
+  {
+   "group": "Q3",
+   "n": 206,
+   "tpw_pct": 0.5005,
+   "win_pct": 0.5068,
+   "index": 0.0001,
+   "next_win_pct": 0.495,
+   "next_n": 151
+  },
+  {
+   "group": "Q4",
+   "n": 205,
+   "tpw_pct": 0.5078,
+   "win_pct": 0.5623,
+   "index": 0.0003,
+   "next_win_pct": 0.5347,
+   "next_n": 155
+  },
+  {
+   "group": "Q5",
+   "n": 206,
+   "tpw_pct": 0.5252,
+   "win_pct": 0.7007,
+   "index": 0.0049,
+   "next_win_pct": 0.6761,
+   "next_n": 168
+  }
+ ],
+ "quintiles_index": [
+  {
+   "group": "Q1",
+   "n": 205,
+   "tpw_pct": 0.5003,
+   "win_pct": 0.4337,
+   "index": -0.0711,
+   "next_win_pct": 0.5237,
+   "next_n": 122
+  },
+  {
+   "group": "Q2",
+   "n": 205,
+   "tpw_pct": 0.5025,
+   "win_pct": 0.4955,
+   "index": -0.0265,
+   "next_win_pct": 0.5249,
+   "next_n": 132
+  },
+  {
+   "group": "Q3",
+   "n": 206,
+   "tpw_pct": 0.503,
+   "win_pct": 0.5266,
+   "index": 0.001,
+   "next_win_pct": 0.5385,
+   "next_n": 147
+  },
+  {
+   "group": "Q4",
+   "n": 205,
+   "tpw_pct": 0.5045,
+   "win_pct": 0.5641,
+   "index": 0.0272,
+   "next_win_pct": 0.5506,
+   "next_n": 149
+  },
+  {
+   "group": "Q5",
+   "n": 206,
+   "tpw_pct": 0.4996,
+   "win_pct": 0.5689,
+   "index": 0.0692,
+   "next_win_pct": 0.5355,
+   "next_n": 138
+  }
+ ],
+ "players_efficient": [
+  {
+   "player": "Yoshihito Nishioka",
+   "matches": 280,
+   "win_pct": 0.4857,
+   "tpw_pct": 0.489,
+   "points": 44482,
+   "expected_win_pct": 0.4185,
+   "win_ugly_index": 0.0672
+  },
+  {
+   "player": "Nick Kyrgios",
+   "matches": 242,
+   "win_pct": 0.6901,
+   "tpw_pct": 0.5157,
+   "points": 40236,
+   "expected_win_pct": 0.6229,
+   "win_ugly_index": 0.0672
+  },
+  {
+   "player": "Kei Nishikori",
+   "matches": 298,
+   "win_pct": 0.6644,
+   "tpw_pct": 0.5131,
+   "points": 50971,
+   "expected_win_pct": 0.603,
+   "win_ugly_index": 0.0614
+  },
+  {
+   "player": "Flavio Cobolli",
+   "matches": 162,
+   "win_pct": 0.5432,
+   "tpw_pct": 0.4973,
+   "points": 26272,
+   "expected_win_pct": 0.482,
+   "win_ugly_index": 0.0612
+  },
+  {
+   "player": "Alexander Shevchenko",
+   "matches": 127,
+   "win_pct": 0.4331,
+   "tpw_pct": 0.483,
+   "points": 20010,
+   "expected_win_pct": 0.3725,
+   "win_ugly_index": 0.0606
+  },
+  {
+   "player": "Jakub Mensik",
+   "matches": 122,
+   "win_pct": 0.6311,
+   "tpw_pct": 0.5089,
+   "points": 20878,
+   "expected_win_pct": 0.5708,
+   "win_ugly_index": 0.0603
+  },
+  {
+   "player": "Juan Martin del Potro",
+   "matches": 166,
+   "win_pct": 0.7349,
+   "tpw_pct": 0.5232,
+   "points": 26868,
+   "expected_win_pct": 0.6803,
+   "win_ugly_index": 0.0546
+  },
+  {
+   "player": "Tomas Machac",
+   "matches": 136,
+   "win_pct": 0.5882,
+   "tpw_pct": 0.5043,
+   "points": 22764,
+   "expected_win_pct": 0.5356,
+   "win_ugly_index": 0.0526
+  },
+  {
+   "player": "Alexander Bublik",
+   "matches": 365,
+   "win_pct": 0.5397,
+   "tpw_pct": 0.498,
+   "points": 58052,
+   "expected_win_pct": 0.4874,
+   "win_ugly_index": 0.0523
+  },
+  {
+   "player": "Holger Rune",
+   "matches": 257,
+   "win_pct": 0.6304,
+   "tpw_pct": 0.51,
+   "points": 41802,
+   "expected_win_pct": 0.5792,
+   "win_ugly_index": 0.0512
+  },
+  {
+   "player": "Fabio Fognini",
+   "matches": 378,
+   "win_pct": 0.5317,
+   "tpw_pct": 0.4973,
+   "points": 62094,
+   "expected_win_pct": 0.482,
+   "win_ugly_index": 0.0497
+  },
+  {
+   "player": "Nikoloz Basilashvili",
+   "matches": 307,
+   "win_pct": 0.4625,
+   "tpw_pct": 0.4884,
+   "points": 50186,
+   "expected_win_pct": 0.4139,
+   "win_ugly_index": 0.0486
+  },
+  {
+   "player": "Bernard Tomic",
+   "matches": 119,
+   "win_pct": 0.479,
+   "tpw_pct": 0.4908,
+   "points": 19855,
+   "expected_win_pct": 0.4322,
+   "win_ugly_index": 0.0468
+  },
+  {
+   "player": "Arthur Fils",
+   "matches": 159,
+   "win_pct": 0.6101,
+   "tpw_pct": 0.5081,
+   "points": 24692,
+   "expected_win_pct": 0.5647,
+   "win_ugly_index": 0.0454
+  },
+  {
+   "player": "Jiri Lehecka",
+   "matches": 213,
+   "win_pct": 0.5681,
+   "tpw_pct": 0.5031,
+   "points": 33146,
+   "expected_win_pct": 0.5264,
+   "win_ugly_index": 0.0417
+  },
+  {
+   "player": "Ben Shelton",
+   "matches": 207,
+   "win_pct": 0.5942,
+   "tpw_pct": 0.5066,
+   "points": 35613,
+   "expected_win_pct": 0.5532,
+   "win_ugly_index": 0.041
+  },
+  {
+   "player": "Dominic Thiem",
+   "matches": 417,
+   "win_pct": 0.6523,
+   "tpw_pct": 0.5143,
+   "points": 68814,
+   "expected_win_pct": 0.6122,
+   "win_ugly_index": 0.0401
+  },
+  {
+   "player": "Carlos Alcaraz",
+   "matches": 356,
+   "win_pct": 0.8202,
+   "tpw_pct": 0.5363,
+   "points": 58370,
+   "expected_win_pct": 0.7806,
+   "win_ugly_index": 0.0396
+  },
+  {
+   "player": "John Isner",
+   "matches": 333,
+   "win_pct": 0.5976,
+   "tpw_pct": 0.5074,
+   "points": 60122,
+   "expected_win_pct": 0.5593,
+   "win_ugly_index": 0.0383
+  },
+  {
+   "player": "Reilly Opelka",
+   "matches": 242,
+   "win_pct": 0.5165,
+   "tpw_pct": 0.4968,
+   "points": 40236,
+   "expected_win_pct": 0.4782,
+   "win_ugly_index": 0.0383
+  }
+ ],
+ "players_inefficient": [
+  {
+   "player": "Roman Safiullin",
+   "matches": 129,
+   "win_pct": 0.4341,
+   "tpw_pct": 0.5035,
+   "points": 21790,
+   "expected_win_pct": 0.5295,
+   "win_ugly_index": -0.0954
+  },
+  {
+   "player": "Quentin Halys",
+   "matches": 145,
+   "win_pct": 0.3724,
+   "tpw_pct": 0.4932,
+   "points": 25805,
+   "expected_win_pct": 0.4506,
+   "win_ugly_index": -0.0782
+  },
+  {
+   "player": "Jaume Munar",
+   "matches": 284,
+   "win_pct": 0.4296,
+   "tpw_pct": 0.4996,
+   "points": 46547,
+   "expected_win_pct": 0.4996,
+   "win_ugly_index": -0.07
+  },
+  {
+   "player": "Denis Istomin",
+   "matches": 113,
+   "win_pct": 0.3805,
+   "tpw_pct": 0.4925,
+   "points": 18968,
+   "expected_win_pct": 0.4453,
+   "win_ugly_index": -0.0648
+  },
+  {
+   "player": "Marius Copil",
+   "matches": 104,
+   "win_pct": 0.3942,
+   "tpw_pct": 0.492,
+   "points": 17067,
+   "expected_win_pct": 0.4414,
+   "win_ugly_index": -0.0472
+  },
+  {
+   "player": "Mariano Navone",
+   "matches": 107,
+   "win_pct": 0.4579,
+   "tpw_pct": 0.5001,
+   "points": 17223,
+   "expected_win_pct": 0.5034,
+   "win_ugly_index": -0.0455
+  },
+  {
+   "player": "Emil Ruusuvuori",
+   "matches": 203,
+   "win_pct": 0.4975,
+   "tpw_pct": 0.5051,
+   "points": 32432,
+   "expected_win_pct": 0.5417,
+   "win_ugly_index": -0.0442
+  },
+  {
+   "player": "Aleksandar Kovacevic",
+   "matches": 106,
+   "win_pct": 0.3679,
+   "tpw_pct": 0.4881,
+   "points": 16886,
+   "expected_win_pct": 0.4116,
+   "win_ugly_index": -0.0437
+  },
+  {
+   "player": "Thiago Monteiro",
+   "matches": 221,
+   "win_pct": 0.3937,
+   "tpw_pct": 0.4914,
+   "points": 36106,
+   "expected_win_pct": 0.4368,
+   "win_ugly_index": -0.0431
+  },
+  {
+   "player": "Maxime Cressy",
+   "matches": 100,
+   "win_pct": 0.43,
+   "tpw_pct": 0.4961,
+   "points": 17103,
+   "expected_win_pct": 0.4728,
+   "win_ugly_index": -0.0428
+  },
+  {
+   "player": "Fernando Verdasco",
+   "matches": 262,
+   "win_pct": 0.4809,
+   "tpw_pct": 0.5027,
+   "points": 42711,
+   "expected_win_pct": 0.5234,
+   "win_ugly_index": -0.0425
+  },
+  {
+   "player": "Benjamin Bonzi",
+   "matches": 134,
+   "win_pct": 0.4552,
+   "tpw_pct": 0.4993,
+   "points": 23038,
+   "expected_win_pct": 0.4973,
+   "win_ugly_index": -0.0421
+  },
+  {
+   "player": "Brandon Nakashima",
+   "matches": 257,
+   "win_pct": 0.5331,
+   "tpw_pct": 0.5094,
+   "points": 41162,
+   "expected_win_pct": 0.5747,
+   "win_ugly_index": -0.0416
+  },
+  {
+   "player": "Facundo Bagnis",
+   "matches": 113,
+   "win_pct": 0.354,
+   "tpw_pct": 0.4859,
+   "points": 17694,
+   "expected_win_pct": 0.3947,
+   "win_ugly_index": -0.0407
+  },
+  {
+   "player": "Leonardo Mayer",
+   "matches": 133,
+   "win_pct": 0.4586,
+   "tpw_pct": 0.4993,
+   "points": 22075,
+   "expected_win_pct": 0.4973,
+   "win_ugly_index": -0.0387
+  }
+ ],
+ "players_recent": [
+  {
+   "player": "Yoshihito Nishioka",
+   "matches": 53,
+   "win_pct": 0.4906,
+   "tpw_pct": 0.4847,
+   "points": 8077,
+   "expected_win_pct": 0.3855,
+   "win_ugly_index": 0.1051
+  },
+  {
+   "player": "Holger Rune",
+   "matches": 115,
+   "win_pct": 0.6783,
+   "tpw_pct": 0.5121,
+   "points": 19092,
+   "expected_win_pct": 0.5953,
+   "win_ugly_index": 0.083
+  },
+  {
+   "player": "Camilo Ugo Carabelli",
+   "matches": 71,
+   "win_pct": 0.4225,
+   "tpw_pct": 0.4789,
+   "points": 10922,
+   "expected_win_pct": 0.3411,
+   "win_ugly_index": 0.0814
+  },
+  {
+   "player": "Learner Tien",
+   "matches": 93,
+   "win_pct": 0.6022,
+   "tpw_pct": 0.5031,
+   "points": 14966,
+   "expected_win_pct": 0.5264,
+   "win_ugly_index": 0.0758
+  },
+  {
+   "player": "Flavio Cobolli",
+   "matches": 145,
+   "win_pct": 0.5655,
+   "tpw_pct": 0.4989,
+   "points": 23696,
+   "expected_win_pct": 0.4943,
+   "win_ugly_index": 0.0712
+  },
+  {
+   "player": "Tomas Machac",
+   "matches": 109,
+   "win_pct": 0.6239,
+   "tpw_pct": 0.5067,
+   "points": 17945,
+   "expected_win_pct": 0.554,
+   "win_ugly_index": 0.0699
+  },
+  {
+   "player": "Alexander Bublik",
+   "matches": 130,
+   "win_pct": 0.5923,
+   "tpw_pct": 0.5035,
+   "points": 20231,
+   "expected_win_pct": 0.5295,
+   "win_ugly_index": 0.0628
+  },
+  {
+   "player": "Alexander Shevchenko",
+   "matches": 92,
+   "win_pct": 0.4239,
+   "tpw_pct": 0.4821,
+   "points": 14661,
+   "expected_win_pct": 0.3656,
+   "win_ugly_index": 0.0583
+  },
+  {
+   "player": "Jordan Thompson",
+   "matches": 85,
+   "win_pct": 0.5647,
+   "tpw_pct": 0.5006,
+   "points": 14145,
+   "expected_win_pct": 0.5073,
+   "win_ugly_index": 0.0574
+  },
+  {
+   "player": "Jiri Lehecka",
+   "matches": 124,
+   "win_pct": 0.629,
+   "tpw_pct": 0.509,
+   "points": 19180,
+   "expected_win_pct": 0.5716,
+   "win_ugly_index": 0.0574
+  },
+  {
+   "player": "Ben Shelton",
+   "matches": 153,
+   "win_pct": 0.6275,
+   "tpw_pct": 0.5091,
+   "points": 25952,
+   "expected_win_pct": 0.5724,
+   "win_ugly_index": 0.0551
+  },
+  {
+   "player": "Jakub Mensik",
+   "matches": 118,
+   "win_pct": 0.6271,
+   "tpw_pct": 0.5092,
+   "points": 20177,
+   "expected_win_pct": 0.5731,
+   "win_ugly_index": 0.054
+  },
+  {
+   "player": "Juncheng Shang",
+   "matches": 61,
+   "win_pct": 0.5574,
+   "tpw_pct": 0.5004,
+   "points": 10098,
+   "expected_win_pct": 0.5057,
+   "win_ugly_index": 0.0517
+  },
+  {
+   "player": "Vit Kopriva",
+   "matches": 50,
+   "win_pct": 0.44,
+   "tpw_pct": 0.4855,
+   "points": 7950,
+   "expected_win_pct": 0.3917,
+   "win_ugly_index": 0.0483
+  },
+  {
+   "player": "Tallon Griekspoor",
+   "matches": 131,
+   "win_pct": 0.5191,
+   "tpw_pct": 0.496,
+   "points": 21465,
+   "expected_win_pct": 0.4721,
+   "win_ugly_index": 0.047
+  },
+  {
+   "player": "Jenson Brooksby",
+   "matches": 51,
+   "win_pct": 0.4902,
+   "tpw_pct": 0.4923,
+   "points": 7991,
+   "expected_win_pct": 0.4437,
+   "win_ugly_index": 0.0465
+  },
+  {
+   "player": "Reilly Opelka",
+   "matches": 75,
+   "win_pct": 0.5067,
+   "tpw_pct": 0.4947,
+   "points": 12356,
+   "expected_win_pct": 0.4621,
+   "win_ugly_index": 0.0446
+  },
+  {
+   "player": "Frances Tiafoe",
+   "matches": 129,
+   "win_pct": 0.5736,
+   "tpw_pct": 0.5041,
+   "points": 22247,
+   "expected_win_pct": 0.5341,
+   "win_ugly_index": 0.0395
+  },
+  {
+   "player": "Arthur Fils",
+   "matches": 118,
+   "win_pct": 0.6271,
+   "tpw_pct": 0.5111,
+   "points": 18390,
+   "expected_win_pct": 0.5877,
+   "win_ugly_index": 0.0394
+  },
+  {
+   "player": "Valentin Vacherot",
+   "matches": 40,
+   "win_pct": 0.6,
+   "tpw_pct": 0.5076,
+   "points": 6241,
+   "expected_win_pct": 0.5609,
+   "win_ugly_index": 0.0391
+  }
+ ],
+ "seasons_efficient": [
+  {
+   "player": "John Isner",
+   "year": 2021,
+   "matches": 35,
+   "win_pct": 0.6571,
+   "tpw_pct": 0.4985,
+   "points": 5785,
+   "expected_win_pct": 0.4912,
+   "win_ugly_index": 0.1659
+  },
+  {
+   "player": "Arthur Fils",
+   "year": 2026,
+   "matches": 27,
+   "win_pct": 0.7778,
+   "tpw_pct": 0.5162,
+   "points": 3797,
+   "expected_win_pct": 0.6267,
+   "win_ugly_index": 0.1511
+  },
+  {
+   "player": "Tomas Machac",
+   "year": 2026,
+   "matches": 21,
+   "win_pct": 0.619,
+   "tpw_pct": 0.4992,
+   "points": 3578,
+   "expected_win_pct": 0.4966,
+   "win_ugly_index": 0.1224
+  },
+  {
+   "player": "Donald Young",
+   "year": 2017,
+   "matches": 43,
+   "win_pct": 0.4884,
+   "tpw_pct": 0.4823,
+   "points": 6784,
+   "expected_win_pct": 0.3672,
+   "win_ugly_index": 0.1212
+  },
+  {
+   "player": "Flavio Cobolli",
+   "year": 2026,
+   "matches": 30,
+   "win_pct": 0.6,
+   "tpw_pct": 0.4973,
+   "points": 4301,
+   "expected_win_pct": 0.482,
+   "win_ugly_index": 0.118
+  },
+  {
+   "player": "Camilo Ugo Carabelli",
+   "year": 2026,
+   "matches": 24,
+   "win_pct": 0.4583,
+   "tpw_pct": 0.4788,
+   "points": 3582,
+   "expected_win_pct": 0.3404,
+   "win_ugly_index": 0.1179
+  },
+  {
+   "player": "Nick Kyrgios",
+   "year": 2019,
+   "matches": 37,
+   "win_pct": 0.6216,
+   "tpw_pct": 0.5005,
+   "points": 5944,
+   "expected_win_pct": 0.5065,
+   "win_ugly_index": 0.1151
+  },
+  {
+   "player": "Yibing Wu",
+   "year": 2023,
+   "matches": 26,
+   "win_pct": 0.5,
+   "tpw_pct": 0.4849,
+   "points": 4492,
+   "expected_win_pct": 0.3871,
+   "win_ugly_index": 0.1129
+  },
+  {
+   "player": "Yoshihito Nishioka",
+   "year": 2024,
+   "matches": 33,
+   "win_pct": 0.5455,
+   "tpw_pct": 0.491,
+   "points": 5086,
+   "expected_win_pct": 0.4338,
+   "win_ugly_index": 0.1117
+  },
+  {
+   "player": "Alexander Bublik",
+   "year": 2019,
+   "matches": 28,
+   "win_pct": 0.5357,
+   "tpw_pct": 0.4901,
+   "points": 5342,
+   "expected_win_pct": 0.4269,
+   "win_ugly_index": 0.1088
+  },
+  {
+   "player": "Fabio Fognini",
+   "year": 2024,
+   "matches": 26,
+   "win_pct": 0.4615,
+   "tpw_pct": 0.4805,
+   "points": 4264,
+   "expected_win_pct": 0.3534,
+   "win_ugly_index": 0.1081
+  },
+  {
+   "player": "Nick Kyrgios",
+   "year": 2018,
+   "matches": 37,
+   "win_pct": 0.6757,
+   "tpw_pct": 0.5085,
+   "points": 6600,
+   "expected_win_pct": 0.5678,
+   "win_ugly_index": 0.1079
+  },
+  {
+   "player": "Peter Gojowczyk",
+   "year": 2021,
+   "matches": 22,
+   "win_pct": 0.5909,
+   "tpw_pct": 0.4976,
+   "points": 3786,
+   "expected_win_pct": 0.4843,
+   "win_ugly_index": 0.1066
+  },
+  {
+   "player": "Lucas Pouille",
+   "year": 2016,
+   "matches": 56,
+   "win_pct": 0.6071,
+   "tpw_pct": 0.4999,
+   "points": 9910,
+   "expected_win_pct": 0.5019,
+   "win_ugly_index": 0.1052
+  },
+  {
+   "player": "Jeremy Chardy",
+   "year": 2021,
+   "matches": 33,
+   "win_pct": 0.4848,
+   "tpw_pct": 0.4841,
+   "points": 5639,
+   "expected_win_pct": 0.3809,
+   "win_ugly_index": 0.1039
+  }
+ ]
+}

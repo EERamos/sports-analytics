@@ -1,0 +1,3501 @@
+{
+ "meta": {
+  "source": "Jeff Sackmann / Tennis Abstract (CC BY-NC-SA 4.0, espejo de archivo)",
+  "cutoff": "2026-05-25",
+  "matches": 31793,
+  "definition": "Residuo = victorias menos esperadas por Elo general previo (K=32), por 100 partidos en la superficie; encogido con prior de 50 partidos.",
+  "limits": "El Elo general absorbe parte de la especialización (cota inferior); calendario/cuadro no aleatorios; agregado por partido sin punto a punto."
+ },
+ "by_surface": [
+  {
+   "surface": "Hard",
+   "surface_es": "Dura",
+   "player_matches": 34194,
+   "matches": 17097,
+   "league_resid_per100": 0.0,
+   "qualifiers": 145,
+   "min_matches": 80,
+   "sd_resid_shrunk": 2.98,
+   "split_half": {
+    "players": 56,
+    "r": 0.424
+   },
+   "top": [
+    {
+     "player": "Jakub Mensik",
+     "matches": 90,
+     "wins": 58,
+     "expected_wins": 47.4,
+     "resid_per100": 11.79,
+     "resid_shrunk": 7.58,
+     "win_rate": 0.6444
+    },
+    {
+     "player": "Juan Martin del Potro",
+     "matches": 121,
+     "wins": 92,
+     "expected_wins": 80.5,
+     "resid_per100": 9.49,
+     "resid_shrunk": 6.71,
+     "win_rate": 0.7603
+    },
+    {
+     "player": "Ben Shelton",
+     "matches": 145,
+     "wins": 91,
+     "expected_wins": 78.1,
+     "resid_per100": 8.93,
+     "resid_shrunk": 6.64,
+     "win_rate": 0.6276
+    },
+    {
+     "player": "Jannik Sinner",
+     "matches": 300,
+     "wins": 246,
+     "expected_wins": 223.5,
+     "resid_per100": 7.51,
+     "resid_shrunk": 6.44,
+     "win_rate": 0.82
+    },
+    {
+     "player": "Jack Draper",
+     "matches": 113,
+     "wins": 74,
+     "expected_wins": 64.7,
+     "resid_per100": 8.24,
+     "resid_shrunk": 5.71,
+     "win_rate": 0.6549
+    },
+    {
+     "player": "Tomas Machac",
+     "matches": 108,
+     "wins": 62,
+     "expected_wins": 53.3,
+     "resid_per100": 8.07,
+     "resid_shrunk": 5.52,
+     "win_rate": 0.5741
+    },
+    {
+     "player": "Gael Monfils",
+     "matches": 279,
+     "wins": 184,
+     "expected_wins": 165.9,
+     "resid_per100": 6.49,
+     "resid_shrunk": 5.5,
+     "win_rate": 0.6595
+    },
+    {
+     "player": "Thanasi Kokkinakis",
+     "matches": 108,
+     "wins": 54,
+     "expected_wins": 45.4,
+     "resid_per100": 7.96,
+     "resid_shrunk": 5.44,
+     "win_rate": 0.5
+    },
+    {
+     "player": "Ricardas Berankis",
+     "matches": 115,
+     "wins": 56,
+     "expected_wins": 47.2,
+     "resid_per100": 7.62,
+     "resid_shrunk": 5.31,
+     "win_rate": 0.487
+    },
+    {
+     "player": "Ugo Humbert",
+     "matches": 230,
+     "wins": 134,
+     "expected_wins": 119.2,
+     "resid_per100": 6.45,
+     "resid_shrunk": 5.3,
+     "win_rate": 0.5826
+    }
+   ],
+   "bottom": [
+    {
+     "player": "Laslo Djere",
+     "matches": 118,
+     "wins": 44,
+     "expected_wins": 56.7,
+     "resid_per100": -10.73,
+     "resid_shrunk": -7.54,
+     "win_rate": 0.3729
+    },
+    {
+     "player": "Albert Ramos",
+     "matches": 146,
+     "wins": 51,
+     "expected_wins": 64.5,
+     "resid_per100": -9.26,
+     "resid_shrunk": -6.9,
+     "win_rate": 0.3493
+    },
+    {
+     "player": "Nicolas Jarry",
+     "matches": 95,
+     "wins": 39,
+     "expected_wins": 47.6,
+     "resid_per100": -9.1,
+     "resid_shrunk": -5.96,
+     "win_rate": 0.4105
+    },
+    {
+     "player": "Cristian Garin",
+     "matches": 89,
+     "wins": 35,
+     "expected_wins": 43.0,
+     "resid_per100": -8.94,
+     "resid_shrunk": -5.73,
+     "win_rate": 0.3933
+    },
+    {
+     "player": "Sebastian Baez",
+     "matches": 93,
+     "wins": 33,
+     "expected_wins": 40.8,
+     "resid_per100": -8.36,
+     "resid_shrunk": -5.43,
+     "win_rate": 0.3548
+    }
+   ],
+   "players": [
+    {
+     "player": "Jakub Mensik",
+     "matches": 90,
+     "wins": 58,
+     "expected_wins": 47.4,
+     "resid_per100": 11.79,
+     "resid_shrunk": 7.58,
+     "win_rate": 0.6444
+    },
+    {
+     "player": "Juan Martin del Potro",
+     "matches": 121,
+     "wins": 92,
+     "expected_wins": 80.5,
+     "resid_per100": 9.49,
+     "resid_shrunk": 6.71,
+     "win_rate": 0.7603
+    },
+    {
+     "player": "Ben Shelton",
+     "matches": 145,
+     "wins": 91,
+     "expected_wins": 78.1,
+     "resid_per100": 8.93,
+     "resid_shrunk": 6.64,
+     "win_rate": 0.6276
+    },
+    {
+     "player": "Jannik Sinner",
+     "matches": 300,
+     "wins": 246,
+     "expected_wins": 223.5,
+     "resid_per100": 7.51,
+     "resid_shrunk": 6.44,
+     "win_rate": 0.82
+    },
+    {
+     "player": "Jack Draper",
+     "matches": 113,
+     "wins": 74,
+     "expected_wins": 64.7,
+     "resid_per100": 8.24,
+     "resid_shrunk": 5.71,
+     "win_rate": 0.6549
+    },
+    {
+     "player": "Tomas Machac",
+     "matches": 108,
+     "wins": 62,
+     "expected_wins": 53.3,
+     "resid_per100": 8.07,
+     "resid_shrunk": 5.52,
+     "win_rate": 0.5741
+    },
+    {
+     "player": "Gael Monfils",
+     "matches": 279,
+     "wins": 184,
+     "expected_wins": 165.9,
+     "resid_per100": 6.49,
+     "resid_shrunk": 5.5,
+     "win_rate": 0.6595
+    },
+    {
+     "player": "Thanasi Kokkinakis",
+     "matches": 108,
+     "wins": 54,
+     "expected_wins": 45.4,
+     "resid_per100": 7.96,
+     "resid_shrunk": 5.44,
+     "win_rate": 0.5
+    },
+    {
+     "player": "Ricardas Berankis",
+     "matches": 115,
+     "wins": 56,
+     "expected_wins": 47.2,
+     "resid_per100": 7.62,
+     "resid_shrunk": 5.31,
+     "win_rate": 0.487
+    },
+    {
+     "player": "Ugo Humbert",
+     "matches": 230,
+     "wins": 134,
+     "expected_wins": 119.2,
+     "resid_per100": 6.45,
+     "resid_shrunk": 5.3,
+     "win_rate": 0.5826
+    },
+    {
+     "player": "Daniil Medvedev",
+     "matches": 467,
+     "wins": 343,
+     "expected_wins": 316.1,
+     "resid_per100": 5.75,
+     "resid_shrunk": 5.19,
+     "win_rate": 0.7345
+    },
+    {
+     "player": "Emil Ruusuvuori",
+     "matches": 152,
+     "wins": 85,
+     "expected_wins": 74.6,
+     "resid_per100": 6.81,
+     "resid_shrunk": 5.13,
+     "win_rate": 0.5592
+    },
+    {
+     "player": "Reilly Opelka",
+     "matches": 185,
+     "wins": 99,
+     "expected_wins": 88.1,
+     "resid_per100": 5.89,
+     "resid_shrunk": 4.64,
+     "win_rate": 0.5351
+    },
+    {
+     "player": "Ryan Harrison",
+     "matches": 89,
+     "wins": 46,
+     "expected_wins": 39.6,
+     "resid_per100": 7.2,
+     "resid_shrunk": 4.61,
+     "win_rate": 0.5169
+    },
+    {
+     "player": "Alex Michelsen",
+     "matches": 109,
+     "wins": 59,
+     "expected_wins": 51.7,
+     "resid_per100": 6.67,
+     "resid_shrunk": 4.58,
+     "win_rate": 0.5413
+    },
+    {
+     "player": "Alex De Minaur",
+     "matches": 371,
+     "wins": 243,
+     "expected_wins": 224.4,
+     "resid_per100": 5.02,
+     "resid_shrunk": 4.43,
+     "win_rate": 0.655
+    },
+    {
+     "player": "Lloyd Harris",
+     "matches": 117,
+     "wins": 63,
+     "expected_wins": 55.8,
+     "resid_per100": 6.16,
+     "resid_shrunk": 4.31,
+     "win_rate": 0.5385
+    },
+    {
+     "player": "Zizou Bergs",
+     "matches": 97,
+     "wins": 47,
+     "expected_wins": 40.8,
+     "resid_per100": 6.41,
+     "resid_shrunk": 4.23,
+     "win_rate": 0.4845
+    },
+    {
+     "player": "Daniel Evans",
+     "matches": 216,
+     "wins": 112,
+     "expected_wins": 101.2,
+     "resid_per100": 5.01,
+     "resid_shrunk": 4.07,
+     "win_rate": 0.5185
+    },
+    {
+     "player": "Arthur Fils",
+     "matches": 101,
+     "wins": 62,
+     "expected_wins": 56.0,
+     "resid_per100": 5.98,
+     "resid_shrunk": 4.0,
+     "win_rate": 0.6139
+    },
+    {
+     "player": "Frances Tiafoe",
+     "matches": 331,
+     "wins": 180,
+     "expected_wins": 165.1,
+     "resid_per100": 4.51,
+     "resid_shrunk": 3.92,
+     "win_rate": 0.5438
+    },
+    {
+     "player": "Fabian Marozsan",
+     "matches": 93,
+     "wins": 47,
+     "expected_wins": 41.7,
+     "resid_per100": 5.67,
+     "resid_shrunk": 3.69,
+     "win_rate": 0.5054
+    },
+    {
+     "player": "Sebastian Korda",
+     "matches": 185,
+     "wins": 115,
+     "expected_wins": 106.8,
+     "resid_per100": 4.41,
+     "resid_shrunk": 3.47,
+     "win_rate": 0.6216
+    },
+    {
+     "player": "Denis Shapovalov",
+     "matches": 317,
+     "wins": 181,
+     "expected_wins": 168.4,
+     "resid_per100": 3.98,
+     "resid_shrunk": 3.44,
+     "win_rate": 0.571
+    },
+    {
+     "player": "Yoshihito Nishioka",
+     "matches": 237,
+     "wins": 118,
+     "expected_wins": 108.2,
+     "resid_per100": 4.13,
+     "resid_shrunk": 3.41,
+     "win_rate": 0.4979
+    },
+    {
+     "player": "Tommy Paul",
+     "matches": 255,
+     "wins": 157,
+     "expected_wins": 146.6,
+     "resid_per100": 4.07,
+     "resid_shrunk": 3.41,
+     "win_rate": 0.6157
+    },
+    {
+     "player": "Jiri Lehecka",
+     "matches": 163,
+     "wins": 96,
+     "expected_wins": 88.7,
+     "resid_per100": 4.46,
+     "resid_shrunk": 3.41,
+     "win_rate": 0.589
+    },
+    {
+     "player": "Benjamin Bonzi",
+     "matches": 100,
+     "wins": 45,
+     "expected_wins": 39.9,
+     "resid_per100": 5.09,
+     "resid_shrunk": 3.39,
+     "win_rate": 0.45
+    },
+    {
+     "player": "Jenson Brooksby",
+     "matches": 91,
+     "wins": 50,
+     "expected_wins": 45.3,
+     "resid_per100": 5.19,
+     "resid_shrunk": 3.35,
+     "win_rate": 0.5495
+    },
+    {
+     "player": "Holger Rune",
+     "matches": 172,
+     "wins": 108,
+     "expected_wins": 100.8,
+     "resid_per100": 4.18,
+     "resid_shrunk": 3.24,
+     "win_rate": 0.6279
+    },
+    {
+     "player": "Felix Auger Aliassime",
+     "matches": 315,
+     "wins": 199,
+     "expected_wins": 187.5,
+     "resid_per100": 3.66,
+     "resid_shrunk": 3.15,
+     "win_rate": 0.6317
+    },
+    {
+     "player": "Grigor Dimitrov",
+     "matches": 353,
+     "wins": 225,
+     "expected_wins": 212.4,
+     "resid_per100": 3.56,
+     "resid_shrunk": 3.12,
+     "win_rate": 0.6374
+    },
+    {
+     "player": "Christopher Oconnell",
+     "matches": 111,
+     "wins": 46,
+     "expected_wins": 41.0,
+     "resid_per100": 4.52,
+     "resid_shrunk": 3.11,
+     "win_rate": 0.4144
+    },
+    {
+     "player": "Filip Krajinovic",
+     "matches": 145,
+     "wins": 75,
+     "expected_wins": 69.2,
+     "resid_per100": 4.03,
+     "resid_shrunk": 3.0,
+     "win_rate": 0.5172
+    },
+    {
+     "player": "Vasek Pospisil",
+     "matches": 121,
+     "wins": 54,
+     "expected_wins": 48.9,
+     "resid_per100": 4.21,
+     "resid_shrunk": 2.98,
+     "win_rate": 0.4463
+    },
+    {
+     "player": "Nick Kyrgios",
+     "matches": 188,
+     "wins": 126,
+     "expected_wins": 119.0,
+     "resid_per100": 3.74,
+     "resid_shrunk": 2.95,
+     "win_rate": 0.6702
+    },
+    {
+     "player": "Brandon Nakashima",
+     "matches": 184,
+     "wins": 102,
+     "expected_wins": 95.4,
+     "resid_per100": 3.58,
+     "resid_shrunk": 2.82,
+     "win_rate": 0.5543
+    },
+    {
+     "player": "Marcos Baghdatis",
+     "matches": 81,
+     "wins": 45,
+     "expected_wins": 41.4,
+     "resid_per100": 4.42,
+     "resid_shrunk": 2.73,
+     "win_rate": 0.5556
+    },
+    {
+     "player": "Taylor Fritz",
+     "matches": 403,
+     "wins": 248,
+     "expected_wins": 235.7,
+     "resid_per100": 3.05,
+     "resid_shrunk": 2.72,
+     "win_rate": 0.6154
+    },
+    {
+     "player": "Alexander Shevchenko",
+     "matches": 83,
+     "wins": 38,
+     "expected_wins": 34.4,
+     "resid_per100": 4.3,
+     "resid_shrunk": 2.68,
+     "win_rate": 0.4578
+    },
+    {
+     "player": "Kyle Edmund",
+     "matches": 153,
+     "wins": 81,
+     "expected_wins": 75.6,
+     "resid_per100": 3.55,
+     "resid_shrunk": 2.67,
+     "win_rate": 0.5294
+    },
+    {
+     "player": "Jordan Thompson",
+     "matches": 212,
+     "wins": 103,
+     "expected_wins": 96.2,
+     "resid_per100": 3.21,
+     "resid_shrunk": 2.6,
+     "win_rate": 0.4858
+    },
+    {
+     "player": "Tallon Griekspoor",
+     "matches": 164,
+     "wins": 81,
+     "expected_wins": 75.5,
+     "resid_per100": 3.35,
+     "resid_shrunk": 2.57,
+     "win_rate": 0.4939
+    },
+    {
+     "player": "Soon Woo Kwon",
+     "matches": 107,
+     "wins": 53,
+     "expected_wins": 49.6,
+     "resid_per100": 3.14,
+     "resid_shrunk": 2.14,
+     "win_rate": 0.4953
+    },
+    {
+     "player": "Andrey Rublev",
+     "matches": 410,
+     "wins": 264,
+     "expected_wins": 254.3,
+     "resid_per100": 2.37,
+     "resid_shrunk": 2.12,
+     "win_rate": 0.6439
+    },
+    {
+     "player": "Carlos Alcaraz",
+     "matches": 203,
+     "wins": 159,
+     "expected_wins": 153.6,
+     "resid_per100": 2.64,
+     "resid_shrunk": 2.12,
+     "win_rate": 0.7833
+    },
+    {
+     "player": "Dominik Koepfer",
+     "matches": 80,
+     "wins": 37,
+     "expected_wins": 34.3,
+     "resid_per100": 3.43,
+     "resid_shrunk": 2.11,
+     "win_rate": 0.4625
+    },
+    {
+     "player": "Mackenzie Mcdonald",
+     "matches": 190,
+     "wins": 88,
+     "expected_wins": 83.1,
+     "resid_per100": 2.59,
+     "resid_shrunk": 2.05,
+     "win_rate": 0.4632
+    },
+    {
+     "player": "Botic Van De Zandschulp",
+     "matches": 161,
+     "wins": 80,
+     "expected_wins": 75.7,
+     "resid_per100": 2.67,
+     "resid_shrunk": 2.03,
+     "win_rate": 0.4969
+    },
+    {
+     "player": "Radu Albot",
+     "matches": 142,
+     "wins": 60,
+     "expected_wins": 56.1,
+     "resid_per100": 2.72,
+     "resid_shrunk": 2.01,
+     "win_rate": 0.4225
+    },
+    {
+     "player": "Corentin Moutet",
+     "matches": 115,
+     "wins": 53,
+     "expected_wins": 49.7,
+     "resid_per100": 2.85,
+     "resid_shrunk": 1.99,
+     "win_rate": 0.4609
+    },
+    {
+     "player": "Marcos Giron",
+     "matches": 198,
+     "wins": 96,
+     "expected_wins": 91.1,
+     "resid_per100": 2.48,
+     "resid_shrunk": 1.98,
+     "win_rate": 0.4848
+    },
+    {
+     "player": "John Millman",
+     "matches": 170,
+     "wins": 83,
+     "expected_wins": 78.7,
+     "resid_per100": 2.56,
+     "resid_shrunk": 1.97,
+     "win_rate": 0.4882
+    },
+    {
+     "player": "Hubert Hurkacz",
+     "matches": 270,
+     "wins": 160,
+     "expected_wins": 153.8,
+     "resid_per100": 2.31,
+     "resid_shrunk": 1.95,
+     "win_rate": 0.5926
+    },
+    {
+     "player": "Alexander Zverev",
+     "matches": 448,
+     "wins": 316,
+     "expected_wins": 306.4,
+     "resid_per100": 2.15,
+     "resid_shrunk": 1.93,
+     "win_rate": 0.7054
+    },
+    {
+     "player": "Mikael Ymer",
+     "matches": 106,
+     "wins": 52,
+     "expected_wins": 49.0,
+     "resid_per100": 2.82,
+     "resid_shrunk": 1.91,
+     "win_rate": 0.4906
+    },
+    {
+     "player": "Gilles Simon",
+     "matches": 166,
+     "wins": 84,
+     "expected_wins": 80.1,
+     "resid_per100": 2.36,
+     "resid_shrunk": 1.81,
+     "win_rate": 0.506
+    },
+    {
+     "player": "Alejandro Davidovich Fokina",
+     "matches": 201,
+     "wins": 106,
+     "expected_wins": 101.6,
+     "resid_per100": 2.21,
+     "resid_shrunk": 1.77,
+     "win_rate": 0.5274
+    },
+    {
+     "player": "Arthur Rinderknech",
+     "matches": 141,
+     "wins": 68,
+     "expected_wins": 64.8,
+     "resid_per100": 2.29,
+     "resid_shrunk": 1.69,
+     "win_rate": 0.4823
+    },
+    {
+     "player": "Jeremy Chardy",
+     "matches": 132,
+     "wins": 65,
+     "expected_wins": 61.9,
+     "resid_per100": 2.31,
+     "resid_shrunk": 1.68,
+     "win_rate": 0.4924
+    },
+    {
+     "player": "Alexei Popyrin",
+     "matches": 173,
+     "wins": 76,
+     "expected_wins": 72.3,
+     "resid_per100": 2.15,
+     "resid_shrunk": 1.67,
+     "win_rate": 0.4393
+    },
+    {
+     "player": "Robin Haase",
+     "matches": 119,
+     "wins": 53,
+     "expected_wins": 50.2,
+     "resid_per100": 2.36,
+     "resid_shrunk": 1.66,
+     "win_rate": 0.4454
+    },
+    {
+     "player": "Nuno Borges",
+     "matches": 102,
+     "wins": 47,
+     "expected_wins": 44.5,
+     "resid_per100": 2.41,
+     "resid_shrunk": 1.62,
+     "win_rate": 0.4608
+    },
+    {
+     "player": "Miomir Kecmanovic",
+     "matches": 240,
+     "wins": 118,
+     "expected_wins": 113.4,
+     "resid_per100": 1.94,
+     "resid_shrunk": 1.6,
+     "win_rate": 0.4917
+    },
+    {
+     "player": "Malek Jaziri",
+     "matches": 101,
+     "wins": 42,
+     "expected_wins": 39.6,
+     "resid_per100": 2.34,
+     "resid_shrunk": 1.56,
+     "win_rate": 0.4158
+    },
+    {
+     "player": "James Duckworth",
+     "matches": 121,
+     "wins": 47,
+     "expected_wins": 44.4,
+     "resid_per100": 2.16,
+     "resid_shrunk": 1.53,
+     "win_rate": 0.3884
+    },
+    {
+     "player": "Francisco Cerundolo",
+     "matches": 115,
+     "wins": 59,
+     "expected_wins": 56.5,
+     "resid_per100": 2.2,
+     "resid_shrunk": 1.53,
+     "win_rate": 0.513
+    },
+    {
+     "player": "Andreas Seppi",
+     "matches": 126,
+     "wins": 59,
+     "expected_wins": 56.3,
+     "resid_per100": 2.12,
+     "resid_shrunk": 1.52,
+     "win_rate": 0.4683
+    },
+    {
+     "player": "Ilya Ivashka",
+     "matches": 114,
+     "wins": 60,
+     "expected_wins": 57.7,
+     "resid_per100": 2.05,
+     "resid_shrunk": 1.42,
+     "win_rate": 0.5263
+    },
+    {
+     "player": "Roger Federer",
+     "matches": 150,
+     "wins": 127,
+     "expected_wins": 124.5,
+     "resid_per100": 1.68,
+     "resid_shrunk": 1.26,
+     "win_rate": 0.8467
+    },
+    {
+     "player": "Adrian Mannarino",
+     "matches": 358,
+     "wins": 178,
+     "expected_wins": 173.1,
+     "resid_per100": 1.36,
+     "resid_shrunk": 1.2,
+     "win_rate": 0.4972
+    },
+    {
+     "player": "Aslan Karatsev",
+     "matches": 105,
+     "wins": 52,
+     "expected_wins": 50.2,
+     "resid_per100": 1.72,
+     "resid_shrunk": 1.17,
+     "win_rate": 0.4952
+    },
+    {
+     "player": "Pablo Carreno Busta",
+     "matches": 261,
+     "wins": 152,
+     "expected_wins": 148.7,
+     "resid_per100": 1.27,
+     "resid_shrunk": 1.07,
+     "win_rate": 0.5824
+    },
+    {
+     "player": "Taro Daniel",
+     "matches": 138,
+     "wins": 53,
+     "expected_wins": 51.0,
+     "resid_per100": 1.42,
+     "resid_shrunk": 1.05,
+     "win_rate": 0.3841
+    },
+    {
+     "player": "Viktor Troicki",
+     "matches": 108,
+     "wins": 52,
+     "expected_wins": 50.4,
+     "resid_per100": 1.48,
+     "resid_shrunk": 1.01,
+     "win_rate": 0.4815
+    },
+    {
+     "player": "Tomas Martin Etcheverry",
+     "matches": 96,
+     "wins": 44,
+     "expected_wins": 42.5,
+     "resid_per100": 1.51,
+     "resid_shrunk": 0.99,
+     "win_rate": 0.4583
+    },
+    {
+     "player": "Borna Coric",
+     "matches": 237,
+     "wins": 127,
+     "expected_wins": 124.2,
+     "resid_per100": 1.17,
+     "resid_shrunk": 0.97,
+     "win_rate": 0.5359
+    },
+    {
+     "player": "Milos Raonic",
+     "matches": 171,
+     "wins": 114,
+     "expected_wins": 112.0,
+     "resid_per100": 1.15,
+     "resid_shrunk": 0.89,
+     "win_rate": 0.6667
+    },
+    {
+     "player": "Pierre Hugues Herbert",
+     "matches": 134,
+     "wins": 60,
+     "expected_wins": 58.4,
+     "resid_per100": 1.21,
+     "resid_shrunk": 0.88,
+     "win_rate": 0.4478
+    },
+    {
+     "player": "Joao Sousa",
+     "matches": 153,
+     "wins": 64,
+     "expected_wins": 62.4,
+     "resid_per100": 1.05,
+     "resid_shrunk": 0.79,
+     "win_rate": 0.4183
+    },
+    {
+     "player": "Roman Safiullin",
+     "matches": 90,
+     "wins": 40,
+     "expected_wins": 38.9,
+     "resid_per100": 1.23,
+     "resid_shrunk": 0.79,
+     "win_rate": 0.4444
+    },
+    {
+     "player": "Peter Gojowczyk",
+     "matches": 107,
+     "wins": 48,
+     "expected_wins": 46.8,
+     "resid_per100": 1.14,
+     "resid_shrunk": 0.78,
+     "win_rate": 0.4486
+    },
+    {
+     "player": "Lucas Pouille",
+     "matches": 142,
+     "wins": 76,
+     "expected_wins": 74.6,
+     "resid_per100": 0.98,
+     "resid_shrunk": 0.72,
+     "win_rate": 0.5352
+    },
+    {
+     "player": "Alejandro Tabilo",
+     "matches": 81,
+     "wins": 37,
+     "expected_wins": 36.1,
+     "resid_per100": 1.13,
+     "resid_shrunk": 0.7,
+     "win_rate": 0.4568
+    },
+    {
+     "player": "Aleksandar Vukic",
+     "matches": 103,
+     "wins": 42,
+     "expected_wins": 40.9,
+     "resid_per100": 1.03,
+     "resid_shrunk": 0.69,
+     "win_rate": 0.4078
+    },
+    {
+     "player": "Cameron Norrie",
+     "matches": 278,
+     "wins": 156,
+     "expected_wins": 153.8,
+     "resid_per100": 0.78,
+     "resid_shrunk": 0.66,
+     "win_rate": 0.5612
+    },
+    {
+     "player": "Stan Wawrinka",
+     "matches": 229,
+     "wins": 134,
+     "expected_wins": 132.7,
+     "resid_per100": 0.58,
+     "resid_shrunk": 0.47,
+     "win_rate": 0.5852
+    },
+    {
+     "player": "Fernando Verdasco",
+     "matches": 143,
+     "wins": 69,
+     "expected_wins": 68.1,
+     "resid_per100": 0.62,
+     "resid_shrunk": 0.46,
+     "win_rate": 0.4825
+    },
+    {
+     "player": "Hyeon Chung",
+     "matches": 104,
+     "wins": 57,
+     "expected_wins": 56.3,
+     "resid_per100": 0.64,
+     "resid_shrunk": 0.44,
+     "win_rate": 0.5481
+    },
+    {
+     "player": "Matteo Arnaldi",
+     "matches": 87,
+     "wins": 42,
+     "expected_wins": 41.4,
+     "resid_per100": 0.7,
+     "resid_shrunk": 0.44,
+     "win_rate": 0.4828
+    },
+    {
+     "player": "Jack Sock",
+     "matches": 148,
+     "wins": 80,
+     "expected_wins": 79.6,
+     "resid_per100": 0.25,
+     "resid_shrunk": 0.19,
+     "win_rate": 0.5405
+    },
+    {
+     "player": "Quentin Halys",
+     "matches": 102,
+     "wins": 35,
+     "expected_wins": 34.8,
+     "resid_per100": 0.24,
+     "resid_shrunk": 0.16,
+     "win_rate": 0.3431
+    },
+    {
+     "player": "Mikhail Kukushkin",
+     "matches": 146,
+     "wins": 62,
+     "expected_wins": 61.8,
+     "resid_per100": 0.14,
+     "resid_shrunk": 0.1,
+     "win_rate": 0.4247
+    },
+    {
+     "player": "Philipp Kohlschreiber",
+     "matches": 114,
+     "wins": 60,
+     "expected_wins": 59.8,
+     "resid_per100": 0.15,
+     "resid_shrunk": 0.1,
+     "win_rate": 0.5263
+    },
+    {
+     "player": "Damir Dzumhur",
+     "matches": 188,
+     "wins": 84,
+     "expected_wins": 83.8,
+     "resid_per100": 0.12,
+     "resid_shrunk": 0.09,
+     "win_rate": 0.4468
+    },
+    {
+     "player": "Marton Fucsovics",
+     "matches": 213,
+     "wins": 104,
+     "expected_wins": 104.0,
+     "resid_per100": 0.01,
+     "resid_shrunk": 0.0,
+     "win_rate": 0.4883
+    },
+    {
+     "player": "Jo-Wilfried Tsonga",
+     "matches": 132,
+     "wins": 84,
+     "expected_wins": 84.1,
+     "resid_per100": -0.07,
+     "resid_shrunk": -0.05,
+     "win_rate": 0.6364
+    },
+    {
+     "player": "Egor Gerasimov",
+     "matches": 88,
+     "wins": 46,
+     "expected_wins": 46.2,
+     "resid_per100": -0.2,
+     "resid_shrunk": -0.13,
+     "win_rate": 0.5227
+    },
+    {
+     "player": "Stefanos Tsitsipas",
+     "matches": 360,
+     "wins": 230,
+     "expected_wins": 230.6,
+     "resid_per100": -0.16,
+     "resid_shrunk": -0.14,
+     "win_rate": 0.6389
+    },
+    {
+     "player": "Roberto Bautista Agut",
+     "matches": 336,
+     "wins": 206,
+     "expected_wins": 206.7,
+     "resid_per100": -0.21,
+     "resid_shrunk": -0.18,
+     "win_rate": 0.6131
+    },
+    {
+     "player": "Novak Djokovic",
+     "matches": 343,
+     "wins": 292,
+     "expected_wins": 292.8,
+     "resid_per100": -0.24,
+     "resid_shrunk": -0.21,
+     "win_rate": 0.8513
+    },
+    {
+     "player": "Alexander Bublik",
+     "matches": 247,
+     "wins": 126,
+     "expected_wins": 126.7,
+     "resid_per100": -0.3,
+     "resid_shrunk": -0.25,
+     "win_rate": 0.5101
+    },
+    {
+     "player": "Karen Khachanov",
+     "matches": 358,
+     "wins": 205,
+     "expected_wins": 206.2,
+     "resid_per100": -0.35,
+     "resid_shrunk": -0.3,
+     "win_rate": 0.5726
+    },
+    {
+     "player": "Nikoloz Basilashvili",
+     "matches": 193,
+     "wins": 87,
+     "expected_wins": 87.8,
+     "resid_per100": -0.41,
+     "resid_shrunk": -0.33,
+     "win_rate": 0.4508
+    },
+    {
+     "player": "Kei Nishikori",
+     "matches": 200,
+     "wins": 131,
+     "expected_wins": 132.2,
+     "resid_per100": -0.61,
+     "resid_shrunk": -0.49,
+     "win_rate": 0.655
+    },
+    {
+     "player": "Lorenzo Sonego",
+     "matches": 196,
+     "wins": 89,
+     "expected_wins": 90.3,
+     "resid_per100": -0.66,
+     "resid_shrunk": -0.53,
+     "win_rate": 0.4541
+    },
+    {
+     "player": "Tomas Berdych",
+     "matches": 105,
+     "wins": 67,
+     "expected_wins": 68.1,
+     "resid_per100": -1.05,
+     "resid_shrunk": -0.71,
+     "win_rate": 0.6381
+    },
+    {
+     "player": "Diego Schwartzman",
+     "matches": 221,
+     "wins": 115,
+     "expected_wins": 117.2,
+     "resid_per100": -1.0,
+     "resid_shrunk": -0.82,
+     "win_rate": 0.5204
+    },
+    {
+     "player": "Flavio Cobolli",
+     "matches": 93,
+     "wins": 47,
+     "expected_wins": 48.3,
+     "resid_per100": -1.36,
+     "resid_shrunk": -0.89,
+     "win_rate": 0.5054
+    },
+    {
+     "player": "Jan Lennard Struff",
+     "matches": 254,
+     "wins": 115,
+     "expected_wins": 118.1,
+     "resid_per100": -1.21,
+     "resid_shrunk": -1.01,
+     "win_rate": 0.4528
+    },
+    {
+     "player": "Dusan Lajovic",
+     "matches": 179,
+     "wins": 73,
+     "expected_wins": 75.6,
+     "resid_per100": -1.47,
+     "resid_shrunk": -1.15,
+     "win_rate": 0.4078
+    },
+    {
+     "player": "Jaume Munar",
+     "matches": 122,
+     "wins": 48,
+     "expected_wins": 50.1,
+     "resid_per100": -1.75,
+     "resid_shrunk": -1.24,
+     "win_rate": 0.3934
+    },
+    {
+     "player": "Richard Gasquet",
+     "matches": 206,
+     "wins": 110,
+     "expected_wins": 113.4,
+     "resid_per100": -1.63,
+     "resid_shrunk": -1.31,
+     "win_rate": 0.534
+    },
+    {
+     "player": "Denis Kudla",
+     "matches": 91,
+     "wins": 31,
+     "expected_wins": 32.9,
+     "resid_per100": -2.12,
+     "resid_shrunk": -1.37,
+     "win_rate": 0.3407
+    },
+    {
+     "player": "David Goffin",
+     "matches": 305,
+     "wins": 172,
+     "expected_wins": 177.2,
+     "resid_per100": -1.7,
+     "resid_shrunk": -1.46,
+     "win_rate": 0.5639
+    },
+    {
+     "player": "Dominic Thiem",
+     "matches": 227,
+     "wins": 139,
+     "expected_wins": 143.0,
+     "resid_per100": -1.78,
+     "resid_shrunk": -1.46,
+     "win_rate": 0.6123
+    },
+    {
+     "player": "Fabio Fognini",
+     "matches": 189,
+     "wins": 97,
+     "expected_wins": 101.1,
+     "resid_per100": -2.14,
+     "resid_shrunk": -1.7,
+     "win_rate": 0.5132
+    },
+    {
+     "player": "Roberto Carballes Baena",
+     "matches": 97,
+     "wins": 37,
+     "expected_wins": 39.5,
+     "resid_per100": -2.6,
+     "resid_shrunk": -1.71,
+     "win_rate": 0.3814
+    },
+    {
+     "player": "John Isner",
+     "matches": 245,
+     "wins": 140,
+     "expected_wins": 145.2,
+     "resid_per100": -2.12,
+     "resid_shrunk": -1.76,
+     "win_rate": 0.5714
+    },
+    {
+     "player": "Mischa Zverev",
+     "matches": 93,
+     "wins": 38,
+     "expected_wins": 40.9,
+     "resid_per100": -3.09,
+     "resid_shrunk": -2.01,
+     "win_rate": 0.4086
+    },
+    {
+     "player": "Guido Pella",
+     "matches": 105,
+     "wins": 46,
+     "expected_wins": 49.2,
+     "resid_per100": -3.05,
+     "resid_shrunk": -2.07,
+     "win_rate": 0.4381
+    },
+    {
+     "player": "Kevin Anderson",
+     "matches": 155,
+     "wins": 89,
+     "expected_wins": 93.3,
+     "resid_per100": -2.8,
+     "resid_shrunk": -2.12,
+     "win_rate": 0.5742
+    },
+    {
+     "player": "Daniel Altmaier",
+     "matches": 91,
+     "wins": 29,
+     "expected_wins": 32.2,
+     "resid_per100": -3.47,
+     "resid_shrunk": -2.24,
+     "win_rate": 0.3187
+    },
+    {
+     "player": "Pedro Martinez",
+     "matches": 83,
+     "wins": 30,
+     "expected_wins": 33.1,
+     "resid_per100": -3.74,
+     "resid_shrunk": -2.34,
+     "win_rate": 0.3614
+    },
+    {
+     "player": "Marin Cilic",
+     "matches": 289,
+     "wins": 167,
+     "expected_wins": 175.2,
+     "resid_per100": -2.82,
+     "resid_shrunk": -2.41,
+     "win_rate": 0.5779
+    },
+    {
+     "player": "Benoit Paire",
+     "matches": 198,
+     "wins": 84,
+     "expected_wins": 90.2,
+     "resid_per100": -3.15,
+     "resid_shrunk": -2.52,
+     "win_rate": 0.4242
+    },
+    {
+     "player": "Zhizhen Zhang",
+     "matches": 87,
+     "wins": 35,
+     "expected_wins": 38.5,
+     "resid_per100": -4.06,
+     "resid_shrunk": -2.58,
+     "win_rate": 0.4023
+    },
+    {
+     "player": "Andy Murray",
+     "matches": 199,
+     "wins": 129,
+     "expected_wins": 135.9,
+     "resid_per100": -3.49,
+     "resid_shrunk": -2.79,
+     "win_rate": 0.6482
+    },
+    {
+     "player": "Sam Querrey",
+     "matches": 154,
+     "wins": 76,
+     "expected_wins": 82.2,
+     "resid_per100": -4.04,
+     "resid_shrunk": -3.05,
+     "win_rate": 0.4935
+    },
+    {
+     "player": "Ivo Karlovic",
+     "matches": 95,
+     "wins": 43,
+     "expected_wins": 47.5,
+     "resid_per100": -4.75,
+     "resid_shrunk": -3.11,
+     "win_rate": 0.4526
+    },
+    {
+     "player": "Aljaz Bedene",
+     "matches": 89,
+     "wins": 38,
+     "expected_wins": 42.3,
+     "resid_per100": -4.87,
+     "resid_shrunk": -3.12,
+     "win_rate": 0.427
+    },
+    {
+     "player": "Steve Johnson",
+     "matches": 173,
+     "wins": 79,
+     "expected_wins": 86.7,
+     "resid_per100": -4.43,
+     "resid_shrunk": -3.44,
+     "win_rate": 0.4566
+    },
+    {
+     "player": "Jiri Vesely",
+     "matches": 103,
+     "wins": 41,
+     "expected_wins": 46.9,
+     "resid_per100": -5.77,
+     "resid_shrunk": -3.89,
+     "win_rate": 0.3981
+    },
+    {
+     "player": "Lorenzo Musetti",
+     "matches": 174,
+     "wins": 89,
+     "expected_wins": 98.1,
+     "resid_per100": -5.23,
+     "resid_shrunk": -4.06,
+     "win_rate": 0.5115
+    },
+    {
+     "player": "Casper Ruud",
+     "matches": 234,
+     "wins": 136,
+     "expected_wins": 148.0,
+     "resid_per100": -5.12,
+     "resid_shrunk": -4.21,
+     "win_rate": 0.5812
+    },
+    {
+     "player": "Rafael Nadal",
+     "matches": 199,
+     "wins": 155,
+     "expected_wins": 165.6,
+     "resid_per100": -5.33,
+     "resid_shrunk": -4.26,
+     "win_rate": 0.7789
+    },
+    {
+     "player": "Matteo Berrettini",
+     "matches": 186,
+     "wins": 105,
+     "expected_wins": 115.8,
+     "resid_per100": -5.8,
+     "resid_shrunk": -4.57,
+     "win_rate": 0.5645
+    },
+    {
+     "player": "Thiago Monteiro",
+     "matches": 83,
+     "wins": 26,
+     "expected_wins": 32.2,
+     "resid_per100": -7.48,
+     "resid_shrunk": -4.67,
+     "win_rate": 0.3133
+    },
+    {
+     "player": "Gilles Muller",
+     "matches": 82,
+     "wins": 43,
+     "expected_wins": 49.2,
+     "resid_per100": -7.62,
+     "resid_shrunk": -4.73,
+     "win_rate": 0.5244
+    },
+    {
+     "player": "Feliciano Lopez",
+     "matches": 129,
+     "wins": 55,
+     "expected_wins": 64.4,
+     "resid_per100": -7.32,
+     "resid_shrunk": -5.27,
+     "win_rate": 0.4264
+    },
+    {
+     "player": "Sebastian Baez",
+     "matches": 93,
+     "wins": 33,
+     "expected_wins": 40.8,
+     "resid_per100": -8.36,
+     "resid_shrunk": -5.43,
+     "win_rate": 0.3548
+    },
+    {
+     "player": "Cristian Garin",
+     "matches": 89,
+     "wins": 35,
+     "expected_wins": 43.0,
+     "resid_per100": -8.94,
+     "resid_shrunk": -5.73,
+     "win_rate": 0.3933
+    },
+    {
+     "player": "Nicolas Jarry",
+     "matches": 95,
+     "wins": 39,
+     "expected_wins": 47.6,
+     "resid_per100": -9.1,
+     "resid_shrunk": -5.96,
+     "win_rate": 0.4105
+    },
+    {
+     "player": "Albert Ramos",
+     "matches": 146,
+     "wins": 51,
+     "expected_wins": 64.5,
+     "resid_per100": -9.26,
+     "resid_shrunk": -6.9,
+     "win_rate": 0.3493
+    },
+    {
+     "player": "Laslo Djere",
+     "matches": 118,
+     "wins": 44,
+     "expected_wins": 56.7,
+     "resid_per100": -10.73,
+     "resid_shrunk": -7.54,
+     "win_rate": 0.3729
+    }
+   ]
+  },
+  {
+   "surface": "Clay",
+   "surface_es": "Arcilla",
+   "player_matches": 17758,
+   "matches": 8879,
+   "league_resid_per100": 0.0,
+   "qualifiers": 71,
+   "min_matches": 80,
+   "sd_resid_shrunk": 4.5,
+   "split_half": {
+    "players": 32,
+    "r": 0.252
+   },
+   "top": [
+    {
+     "player": "Luciano Darderi",
+     "matches": 88,
+     "wins": 59,
+     "expected_wins": 42.6,
+     "resid_per100": 18.6,
+     "resid_shrunk": 11.86,
+     "win_rate": 0.6705
+    },
+    {
+     "player": "Lorenzo Musetti",
+     "matches": 127,
+     "wins": 83,
+     "expected_wins": 65.6,
+     "resid_per100": 13.72,
+     "resid_shrunk": 9.84,
+     "win_rate": 0.6535
+    },
+    {
+     "player": "Casper Ruud",
+     "matches": 237,
+     "wins": 175,
+     "expected_wins": 147.6,
+     "resid_per100": 11.54,
+     "resid_shrunk": 9.53,
+     "win_rate": 0.7384
+    },
+    {
+     "player": "Laslo Djere",
+     "matches": 177,
+     "wins": 104,
+     "expected_wins": 84.8,
+     "resid_per100": 10.87,
+     "resid_shrunk": 8.48,
+     "win_rate": 0.5876
+    },
+    {
+     "player": "Marco Cecchinato",
+     "matches": 135,
+     "wins": 66,
+     "expected_wins": 50.4,
+     "resid_per100": 11.59,
+     "resid_shrunk": 8.46,
+     "win_rate": 0.4889
+    },
+    {
+     "player": "Carlos Alcaraz",
+     "matches": 128,
+     "wins": 108,
+     "expected_wins": 95.7,
+     "resid_per100": 9.65,
+     "resid_shrunk": 6.94,
+     "win_rate": 0.8438
+    },
+    {
+     "player": "Sebastian Baez",
+     "matches": 146,
+     "wins": 89,
+     "expected_wins": 75.7,
+     "resid_per100": 9.08,
+     "resid_shrunk": 6.76,
+     "win_rate": 0.6096
+    },
+    {
+     "player": "Stefanos Tsitsipas",
+     "matches": 175,
+     "wins": 128,
+     "expected_wins": 113.6,
+     "resid_per100": 8.24,
+     "resid_shrunk": 6.41,
+     "win_rate": 0.7314
+    },
+    {
+     "player": "Matteo Berrettini",
+     "matches": 107,
+     "wins": 75,
+     "expected_wins": 65.3,
+     "resid_per100": 9.05,
+     "resid_shrunk": 6.17,
+     "win_rate": 0.7009
+    },
+    {
+     "player": "Albert Ramos",
+     "matches": 246,
+     "wins": 137,
+     "expected_wins": 120.0,
+     "resid_per100": 6.9,
+     "resid_shrunk": 5.74,
+     "win_rate": 0.5569
+    }
+   ],
+   "bottom": [
+    {
+     "player": "Daniil Medvedev",
+     "matches": 89,
+     "wins": 50,
+     "expected_wins": 65.5,
+     "resid_per100": -17.47,
+     "resid_shrunk": -11.18,
+     "win_rate": 0.5618
+    },
+    {
+     "player": "Gael Monfils",
+     "matches": 80,
+     "wins": 37,
+     "expected_wins": 51.5,
+     "resid_per100": -18.16,
+     "resid_shrunk": -11.17,
+     "win_rate": 0.4625
+    },
+    {
+     "player": "Alex De Minaur",
+     "matches": 89,
+     "wins": 46,
+     "expected_wins": 56.7,
+     "resid_per100": -12.01,
+     "resid_shrunk": -7.69,
+     "win_rate": 0.5169
+    },
+    {
+     "player": "Roberto Bautista Agut",
+     "matches": 135,
+     "wins": 72,
+     "expected_wins": 82.2,
+     "resid_per100": -7.58,
+     "resid_shrunk": -5.53,
+     "win_rate": 0.5333
+    },
+    {
+     "player": "Grigor Dimitrov",
+     "matches": 110,
+     "wins": 62,
+     "expected_wins": 70.6,
+     "resid_per100": -7.81,
+     "resid_shrunk": -5.37,
+     "win_rate": 0.5636
+    }
+   ],
+   "players": [
+    {
+     "player": "Luciano Darderi",
+     "matches": 88,
+     "wins": 59,
+     "expected_wins": 42.6,
+     "resid_per100": 18.6,
+     "resid_shrunk": 11.86,
+     "win_rate": 0.6705
+    },
+    {
+     "player": "Lorenzo Musetti",
+     "matches": 127,
+     "wins": 83,
+     "expected_wins": 65.6,
+     "resid_per100": 13.72,
+     "resid_shrunk": 9.84,
+     "win_rate": 0.6535
+    },
+    {
+     "player": "Casper Ruud",
+     "matches": 237,
+     "wins": 175,
+     "expected_wins": 147.6,
+     "resid_per100": 11.54,
+     "resid_shrunk": 9.53,
+     "win_rate": 0.7384
+    },
+    {
+     "player": "Laslo Djere",
+     "matches": 177,
+     "wins": 104,
+     "expected_wins": 84.8,
+     "resid_per100": 10.87,
+     "resid_shrunk": 8.48,
+     "win_rate": 0.5876
+    },
+    {
+     "player": "Marco Cecchinato",
+     "matches": 135,
+     "wins": 66,
+     "expected_wins": 50.4,
+     "resid_per100": 11.59,
+     "resid_shrunk": 8.46,
+     "win_rate": 0.4889
+    },
+    {
+     "player": "Carlos Alcaraz",
+     "matches": 128,
+     "wins": 108,
+     "expected_wins": 95.7,
+     "resid_per100": 9.65,
+     "resid_shrunk": 6.94,
+     "win_rate": 0.8438
+    },
+    {
+     "player": "Sebastian Baez",
+     "matches": 146,
+     "wins": 89,
+     "expected_wins": 75.7,
+     "resid_per100": 9.08,
+     "resid_shrunk": 6.76,
+     "win_rate": 0.6096
+    },
+    {
+     "player": "Stefanos Tsitsipas",
+     "matches": 175,
+     "wins": 128,
+     "expected_wins": 113.6,
+     "resid_per100": 8.24,
+     "resid_shrunk": 6.41,
+     "win_rate": 0.7314
+    },
+    {
+     "player": "Matteo Berrettini",
+     "matches": 107,
+     "wins": 75,
+     "expected_wins": 65.3,
+     "resid_per100": 9.05,
+     "resid_shrunk": 6.17,
+     "win_rate": 0.7009
+    },
+    {
+     "player": "Albert Ramos",
+     "matches": 246,
+     "wins": 137,
+     "expected_wins": 120.0,
+     "resid_per100": 6.9,
+     "resid_shrunk": 5.74,
+     "win_rate": 0.5569
+    },
+    {
+     "player": "Federico Coria",
+     "matches": 99,
+     "wins": 50,
+     "expected_wins": 42.1,
+     "resid_per100": 8.01,
+     "resid_shrunk": 5.32,
+     "win_rate": 0.5051
+    },
+    {
+     "player": "Rafael Nadal",
+     "matches": 161,
+     "wins": 140,
+     "expected_wins": 129.0,
+     "resid_per100": 6.81,
+     "resid_shrunk": 5.2,
+     "win_rate": 0.8696
+    },
+    {
+     "player": "Federico Delbonis",
+     "matches": 159,
+     "wins": 85,
+     "expected_wins": 74.5,
+     "resid_per100": 6.63,
+     "resid_shrunk": 5.04,
+     "win_rate": 0.5346
+    },
+    {
+     "player": "Tomas Martin Etcheverry",
+     "matches": 117,
+     "wins": 64,
+     "expected_wins": 55.6,
+     "resid_per100": 7.15,
+     "resid_shrunk": 5.01,
+     "win_rate": 0.547
+    },
+    {
+     "player": "Cristian Garin",
+     "matches": 148,
+     "wins": 86,
+     "expected_wins": 76.9,
+     "resid_per100": 6.13,
+     "resid_shrunk": 4.58,
+     "win_rate": 0.5811
+    },
+    {
+     "player": "Pablo Cuevas",
+     "matches": 142,
+     "wins": 83,
+     "expected_wins": 74.2,
+     "resid_per100": 6.18,
+     "resid_shrunk": 4.57,
+     "win_rate": 0.5845
+    },
+    {
+     "player": "Nicolas Jarry",
+     "matches": 128,
+     "wins": 69,
+     "expected_wins": 60.9,
+     "resid_per100": 6.35,
+     "resid_shrunk": 4.57,
+     "win_rate": 0.5391
+    },
+    {
+     "player": "Yannick Hanfmann",
+     "matches": 121,
+     "wins": 66,
+     "expected_wins": 58.6,
+     "resid_per100": 6.15,
+     "resid_shrunk": 4.35,
+     "win_rate": 0.5455
+    },
+    {
+     "player": "Daniel Altmaier",
+     "matches": 88,
+     "wins": 37,
+     "expected_wins": 31.2,
+     "resid_per100": 6.64,
+     "resid_shrunk": 4.23,
+     "win_rate": 0.4205
+    },
+    {
+     "player": "Jan Lennard Struff",
+     "matches": 143,
+     "wins": 77,
+     "expected_wins": 69.0,
+     "resid_per100": 5.6,
+     "resid_shrunk": 4.15,
+     "win_rate": 0.5385
+    },
+    {
+     "player": "Aljaz Bedene",
+     "matches": 94,
+     "wins": 51,
+     "expected_wins": 45.1,
+     "resid_per100": 6.26,
+     "resid_shrunk": 4.09,
+     "win_rate": 0.5426
+    },
+    {
+     "player": "Jaume Munar",
+     "matches": 155,
+     "wins": 74,
+     "expected_wins": 65.6,
+     "resid_per100": 5.41,
+     "resid_shrunk": 4.09,
+     "win_rate": 0.4774
+    },
+    {
+     "player": "Francisco Cerundolo",
+     "matches": 155,
+     "wins": 95,
+     "expected_wins": 87.1,
+     "resid_per100": 5.09,
+     "resid_shrunk": 3.85,
+     "win_rate": 0.6129
+    },
+    {
+     "player": "Alexander Zverev",
+     "matches": 238,
+     "wins": 181,
+     "expected_wins": 170.0,
+     "resid_per100": 4.64,
+     "resid_shrunk": 3.83,
+     "win_rate": 0.7605
+    },
+    {
+     "player": "Thiago Monteiro",
+     "matches": 139,
+     "wins": 65,
+     "expected_wins": 58.0,
+     "resid_per100": 5.03,
+     "resid_shrunk": 3.7,
+     "win_rate": 0.4676
+    },
+    {
+     "player": "Dominic Thiem",
+     "matches": 188,
+     "wins": 131,
+     "expected_wins": 122.9,
+     "resid_per100": 4.32,
+     "resid_shrunk": 3.41,
+     "win_rate": 0.6968
+    },
+    {
+     "player": "Diego Schwartzman",
+     "matches": 187,
+     "wins": 112,
+     "expected_wins": 103.9,
+     "resid_per100": 4.33,
+     "resid_shrunk": 3.41,
+     "win_rate": 0.5989
+    },
+    {
+     "player": "Pablo Carreno Busta",
+     "matches": 163,
+     "wins": 98,
+     "expected_wins": 90.9,
+     "resid_per100": 4.36,
+     "resid_shrunk": 3.33,
+     "win_rate": 0.6012
+    },
+    {
+     "player": "Roberto Carballes Baena",
+     "matches": 170,
+     "wins": 85,
+     "expected_wins": 78.1,
+     "resid_per100": 4.07,
+     "resid_shrunk": 3.14,
+     "win_rate": 0.5
+    },
+    {
+     "player": "Guido Pella",
+     "matches": 117,
+     "wins": 61,
+     "expected_wins": 56.1,
+     "resid_per100": 4.18,
+     "resid_shrunk": 2.93,
+     "win_rate": 0.5214
+    },
+    {
+     "player": "Facundo Bagnis",
+     "matches": 84,
+     "wins": 32,
+     "expected_wins": 28.2,
+     "resid_per100": 4.53,
+     "resid_shrunk": 2.84,
+     "win_rate": 0.381
+    },
+    {
+     "player": "Alejandro Davidovich Fokina",
+     "matches": 102,
+     "wins": 54,
+     "expected_wins": 49.7,
+     "resid_per100": 4.21,
+     "resid_shrunk": 2.83,
+     "win_rate": 0.5294
+    },
+    {
+     "player": "Holger Rune",
+     "matches": 89,
+     "wins": 55,
+     "expected_wins": 51.5,
+     "resid_per100": 3.98,
+     "resid_shrunk": 2.55,
+     "win_rate": 0.618
+    },
+    {
+     "player": "Dusan Lajovic",
+     "matches": 196,
+     "wins": 94,
+     "expected_wins": 88.2,
+     "resid_per100": 2.94,
+     "resid_shrunk": 2.34,
+     "win_rate": 0.4796
+    },
+    {
+     "player": "Karen Khachanov",
+     "matches": 145,
+     "wins": 84,
+     "expected_wins": 80.0,
+     "resid_per100": 2.77,
+     "resid_shrunk": 2.06,
+     "win_rate": 0.5793
+    },
+    {
+     "player": "Nikoloz Basilashvili",
+     "matches": 100,
+     "wins": 47,
+     "expected_wins": 44.1,
+     "resid_per100": 2.93,
+     "resid_shrunk": 1.95,
+     "win_rate": 0.47
+    },
+    {
+     "player": "Jannik Sinner",
+     "matches": 108,
+     "wins": 83,
+     "expected_wins": 80.1,
+     "resid_per100": 2.65,
+     "resid_shrunk": 1.81,
+     "win_rate": 0.7685
+    },
+    {
+     "player": "Cameron Norrie",
+     "matches": 124,
+     "wins": 75,
+     "expected_wins": 72.3,
+     "resid_per100": 2.2,
+     "resid_shrunk": 1.57,
+     "win_rate": 0.6048
+    },
+    {
+     "player": "Pedro Martinez",
+     "matches": 113,
+     "wins": 51,
+     "expected_wins": 48.6,
+     "resid_per100": 2.16,
+     "resid_shrunk": 1.5,
+     "win_rate": 0.4513
+    },
+    {
+     "player": "Taro Daniel",
+     "matches": 80,
+     "wins": 33,
+     "expected_wins": 31.6,
+     "resid_per100": 1.78,
+     "resid_shrunk": 1.1,
+     "win_rate": 0.4125
+    },
+    {
+     "player": "Lorenzo Sonego",
+     "matches": 119,
+     "wins": 56,
+     "expected_wins": 54.7,
+     "resid_per100": 1.11,
+     "resid_shrunk": 0.78,
+     "win_rate": 0.4706
+    },
+    {
+     "player": "Andrey Rublev",
+     "matches": 140,
+     "wins": 94,
+     "expected_wins": 92.9,
+     "resid_per100": 0.79,
+     "resid_shrunk": 0.58,
+     "win_rate": 0.6714
+    },
+    {
+     "player": "Fernando Verdasco",
+     "matches": 99,
+     "wins": 52,
+     "expected_wins": 51.3,
+     "resid_per100": 0.68,
+     "resid_shrunk": 0.45,
+     "win_rate": 0.5253
+    },
+    {
+     "player": "Damir Dzumhur",
+     "matches": 96,
+     "wins": 45,
+     "expected_wins": 44.4,
+     "resid_per100": 0.59,
+     "resid_shrunk": 0.39,
+     "win_rate": 0.4688
+    },
+    {
+     "player": "David Goffin",
+     "matches": 119,
+     "wins": 71,
+     "expected_wins": 70.6,
+     "resid_per100": 0.37,
+     "resid_shrunk": 0.26,
+     "win_rate": 0.5966
+    },
+    {
+     "player": "Fabio Fognini",
+     "matches": 174,
+     "wins": 95,
+     "expected_wins": 94.9,
+     "resid_per100": 0.06,
+     "resid_shrunk": 0.05,
+     "win_rate": 0.546
+    },
+    {
+     "player": "Jiri Vesely",
+     "matches": 83,
+     "wins": 42,
+     "expected_wins": 42.0,
+     "resid_per100": 0.04,
+     "resid_shrunk": 0.03,
+     "win_rate": 0.506
+    },
+    {
+     "player": "Kei Nishikori",
+     "matches": 91,
+     "wins": 59,
+     "expected_wins": 59.3,
+     "resid_per100": -0.33,
+     "resid_shrunk": -0.21,
+     "win_rate": 0.6484
+    },
+    {
+     "player": "Tommy Paul",
+     "matches": 84,
+     "wins": 49,
+     "expected_wins": 49.8,
+     "resid_per100": -0.92,
+     "resid_shrunk": -0.58,
+     "win_rate": 0.5833
+    },
+    {
+     "player": "Alexander Bublik",
+     "matches": 85,
+     "wins": 42,
+     "expected_wins": 42.8,
+     "resid_per100": -0.94,
+     "resid_shrunk": -0.59,
+     "win_rate": 0.4941
+    },
+    {
+     "player": "Marin Cilic",
+     "matches": 95,
+     "wins": 56,
+     "expected_wins": 57.3,
+     "resid_per100": -1.32,
+     "resid_shrunk": -0.86,
+     "win_rate": 0.5895
+    },
+    {
+     "player": "Marton Fucsovics",
+     "matches": 99,
+     "wins": 50,
+     "expected_wins": 51.4,
+     "resid_per100": -1.45,
+     "resid_shrunk": -0.97,
+     "win_rate": 0.5051
+    },
+    {
+     "player": "Felix Auger Aliassime",
+     "matches": 109,
+     "wins": 60,
+     "expected_wins": 61.6,
+     "resid_per100": -1.47,
+     "resid_shrunk": -1.01,
+     "win_rate": 0.5505
+    },
+    {
+     "player": "Borna Coric",
+     "matches": 98,
+     "wins": 53,
+     "expected_wins": 55.4,
+     "resid_per100": -2.42,
+     "resid_shrunk": -1.6,
+     "win_rate": 0.5408
+    },
+    {
+     "player": "Benoit Paire",
+     "matches": 107,
+     "wins": 45,
+     "expected_wins": 47.6,
+     "resid_per100": -2.46,
+     "resid_shrunk": -1.67,
+     "win_rate": 0.4206
+    },
+    {
+     "player": "Corentin Moutet",
+     "matches": 88,
+     "wins": 36,
+     "expected_wins": 38.4,
+     "resid_per100": -2.7,
+     "resid_shrunk": -1.72,
+     "win_rate": 0.4091
+    },
+    {
+     "player": "Miomir Kecmanovic",
+     "matches": 91,
+     "wins": 43,
+     "expected_wins": 45.6,
+     "resid_per100": -2.88,
+     "resid_shrunk": -1.86,
+     "win_rate": 0.4725
+    },
+    {
+     "player": "Joao Sousa",
+     "matches": 124,
+     "wins": 54,
+     "expected_wins": 57.5,
+     "resid_per100": -2.84,
+     "resid_shrunk": -2.02,
+     "win_rate": 0.4355
+    },
+    {
+     "player": "Philipp Kohlschreiber",
+     "matches": 83,
+     "wins": 45,
+     "expected_wins": 47.8,
+     "resid_per100": -3.42,
+     "resid_shrunk": -2.13,
+     "win_rate": 0.5422
+    },
+    {
+     "player": "Richard Gasquet",
+     "matches": 107,
+     "wins": 56,
+     "expected_wins": 59.8,
+     "resid_per100": -3.52,
+     "resid_shrunk": -2.4,
+     "win_rate": 0.5234
+    },
+    {
+     "player": "Novak Djokovic",
+     "matches": 169,
+     "wins": 136,
+     "expected_wins": 142.1,
+     "resid_per100": -3.63,
+     "resid_shrunk": -2.8,
+     "win_rate": 0.8047
+    },
+    {
+     "player": "Hubert Hurkacz",
+     "matches": 85,
+     "wins": 48,
+     "expected_wins": 51.9,
+     "resid_per100": -4.53,
+     "resid_shrunk": -2.86,
+     "win_rate": 0.5647
+    },
+    {
+     "player": "Stan Wawrinka",
+     "matches": 100,
+     "wins": 53,
+     "expected_wins": 59.0,
+     "resid_per100": -6.0,
+     "resid_shrunk": -4.0,
+     "win_rate": 0.53
+    },
+    {
+     "player": "Denis Shapovalov",
+     "matches": 83,
+     "wins": 40,
+     "expected_wins": 45.8,
+     "resid_per100": -7.01,
+     "resid_shrunk": -4.38,
+     "win_rate": 0.4819
+    },
+    {
+     "player": "Taylor Fritz",
+     "matches": 97,
+     "wins": 54,
+     "expected_wins": 60.6,
+     "resid_per100": -6.76,
+     "resid_shrunk": -4.46,
+     "win_rate": 0.5567
+    },
+    {
+     "player": "Frances Tiafoe",
+     "matches": 100,
+     "wins": 52,
+     "expected_wins": 59.3,
+     "resid_per100": -7.28,
+     "resid_shrunk": -4.85,
+     "win_rate": 0.52
+    },
+    {
+     "player": "Grigor Dimitrov",
+     "matches": 110,
+     "wins": 62,
+     "expected_wins": 70.6,
+     "resid_per100": -7.81,
+     "resid_shrunk": -5.37,
+     "win_rate": 0.5636
+    },
+    {
+     "player": "Roberto Bautista Agut",
+     "matches": 135,
+     "wins": 72,
+     "expected_wins": 82.2,
+     "resid_per100": -7.58,
+     "resid_shrunk": -5.53,
+     "win_rate": 0.5333
+    },
+    {
+     "player": "Alex De Minaur",
+     "matches": 89,
+     "wins": 46,
+     "expected_wins": 56.7,
+     "resid_per100": -12.01,
+     "resid_shrunk": -7.69,
+     "win_rate": 0.5169
+    },
+    {
+     "player": "Gael Monfils",
+     "matches": 80,
+     "wins": 37,
+     "expected_wins": 51.5,
+     "resid_per100": -18.16,
+     "resid_shrunk": -11.17,
+     "win_rate": 0.4625
+    },
+    {
+     "player": "Daniil Medvedev",
+     "matches": 89,
+     "wins": 50,
+     "expected_wins": 65.5,
+     "resid_per100": -17.47,
+     "resid_shrunk": -11.18,
+     "win_rate": 0.5618
+    }
+   ]
+  },
+  {
+   "surface": "Grass",
+   "surface_es": "Hierba",
+   "player_matches": 5768,
+   "matches": 2884,
+   "league_resid_per100": 0.0,
+   "qualifiers": 31,
+   "min_matches": 40,
+   "sd_resid_shrunk": 4.12,
+   "split_half": {
+    "players": 10,
+    "r": 0.223
+   },
+   "top": [
+    {
+     "player": "Adrian Mannarino",
+     "matches": 92,
+     "wins": 55,
+     "expected_wins": 42.2,
+     "resid_per100": 13.94,
+     "resid_shrunk": 9.03,
+     "win_rate": 0.5978
+    },
+    {
+     "player": "Sam Querrey",
+     "matches": 56,
+     "wins": 36,
+     "expected_wins": 26.7,
+     "resid_per100": 16.64,
+     "resid_shrunk": 8.79,
+     "win_rate": 0.6429
+    },
+    {
+     "player": "Alexander Bublik",
+     "matches": 58,
+     "wins": 38,
+     "expected_wins": 28.6,
+     "resid_per100": 16.24,
+     "resid_shrunk": 8.72,
+     "win_rate": 0.6552
+    },
+    {
+     "player": "Feliciano Lopez",
+     "matches": 46,
+     "wins": 26,
+     "expected_wins": 18.5,
+     "resid_per100": 16.23,
+     "resid_shrunk": 7.78,
+     "win_rate": 0.5652
+    },
+    {
+     "player": "Matteo Berrettini",
+     "matches": 54,
+     "wins": 42,
+     "expected_wins": 34.3,
+     "resid_per100": 14.18,
+     "resid_shrunk": 7.36,
+     "win_rate": 0.7778
+    },
+    {
+     "player": "Marin Cilic",
+     "matches": 55,
+     "wins": 42,
+     "expected_wins": 34.7,
+     "resid_per100": 13.33,
+     "resid_shrunk": 6.98,
+     "win_rate": 0.7636
+    },
+    {
+     "player": "Roberto Bautista Agut",
+     "matches": 63,
+     "wins": 42,
+     "expected_wins": 34.9,
+     "resid_per100": 11.28,
+     "resid_shrunk": 6.29,
+     "win_rate": 0.6667
+    },
+    {
+     "player": "Jordan Thompson",
+     "matches": 67,
+     "wins": 35,
+     "expected_wins": 29.4,
+     "resid_per100": 8.34,
+     "resid_shrunk": 4.78,
+     "win_rate": 0.5224
+    },
+    {
+     "player": "Novak Djokovic",
+     "matches": 64,
+     "wins": 58,
+     "expected_wins": 53.0,
+     "resid_per100": 7.8,
+     "resid_shrunk": 4.38,
+     "win_rate": 0.9062
+    },
+    {
+     "player": "Ugo Humbert",
+     "matches": 52,
+     "wins": 29,
+     "expected_wins": 24.5,
+     "resid_per100": 8.59,
+     "resid_shrunk": 4.38,
+     "win_rate": 0.5577
+    }
+   ],
+   "bottom": [
+    {
+     "player": "Stefanos Tsitsipas",
+     "matches": 42,
+     "wins": 23,
+     "expected_wins": 31.5,
+     "resid_per100": -20.24,
+     "resid_shrunk": -9.24,
+     "win_rate": 0.5476
+    },
+    {
+     "player": "Alexander Zverev",
+     "matches": 59,
+     "wins": 40,
+     "expected_wins": 45.0,
+     "resid_per100": -8.53,
+     "resid_shrunk": -4.62,
+     "win_rate": 0.678
+    },
+    {
+     "player": "Denis Shapovalov",
+     "matches": 44,
+     "wins": 20,
+     "expected_wins": 23.5,
+     "resid_per100": -7.89,
+     "resid_shrunk": -3.69,
+     "win_rate": 0.4545
+    },
+    {
+     "player": "Grigor Dimitrov",
+     "matches": 41,
+     "wins": 23,
+     "expected_wins": 25.1,
+     "resid_per100": -5.1,
+     "resid_shrunk": -2.3,
+     "win_rate": 0.561
+    },
+    {
+     "player": "Andy Murray",
+     "matches": 42,
+     "wins": 29,
+     "expected_wins": 29.9,
+     "resid_per100": -2.18,
+     "resid_shrunk": -1.0,
+     "win_rate": 0.6905
+    }
+   ],
+   "players": [
+    {
+     "player": "Adrian Mannarino",
+     "matches": 92,
+     "wins": 55,
+     "expected_wins": 42.2,
+     "resid_per100": 13.94,
+     "resid_shrunk": 9.03,
+     "win_rate": 0.5978
+    },
+    {
+     "player": "Sam Querrey",
+     "matches": 56,
+     "wins": 36,
+     "expected_wins": 26.7,
+     "resid_per100": 16.64,
+     "resid_shrunk": 8.79,
+     "win_rate": 0.6429
+    },
+    {
+     "player": "Alexander Bublik",
+     "matches": 58,
+     "wins": 38,
+     "expected_wins": 28.6,
+     "resid_per100": 16.24,
+     "resid_shrunk": 8.72,
+     "win_rate": 0.6552
+    },
+    {
+     "player": "Feliciano Lopez",
+     "matches": 46,
+     "wins": 26,
+     "expected_wins": 18.5,
+     "resid_per100": 16.23,
+     "resid_shrunk": 7.78,
+     "win_rate": 0.5652
+    },
+    {
+     "player": "Matteo Berrettini",
+     "matches": 54,
+     "wins": 42,
+     "expected_wins": 34.3,
+     "resid_per100": 14.18,
+     "resid_shrunk": 7.36,
+     "win_rate": 0.7778
+    },
+    {
+     "player": "Marin Cilic",
+     "matches": 55,
+     "wins": 42,
+     "expected_wins": 34.7,
+     "resid_per100": 13.33,
+     "resid_shrunk": 6.98,
+     "win_rate": 0.7636
+    },
+    {
+     "player": "Roberto Bautista Agut",
+     "matches": 63,
+     "wins": 42,
+     "expected_wins": 34.9,
+     "resid_per100": 11.28,
+     "resid_shrunk": 6.29,
+     "win_rate": 0.6667
+    },
+    {
+     "player": "Jordan Thompson",
+     "matches": 67,
+     "wins": 35,
+     "expected_wins": 29.4,
+     "resid_per100": 8.34,
+     "resid_shrunk": 4.78,
+     "win_rate": 0.5224
+    },
+    {
+     "player": "Novak Djokovic",
+     "matches": 64,
+     "wins": 58,
+     "expected_wins": 53.0,
+     "resid_per100": 7.8,
+     "resid_shrunk": 4.38,
+     "win_rate": 0.9062
+    },
+    {
+     "player": "Ugo Humbert",
+     "matches": 52,
+     "wins": 29,
+     "expected_wins": 24.5,
+     "resid_per100": 8.59,
+     "resid_shrunk": 4.38,
+     "win_rate": 0.5577
+    },
+    {
+     "player": "Hubert Hurkacz",
+     "matches": 40,
+     "wins": 26,
+     "expected_wins": 22.1,
+     "resid_per100": 9.78,
+     "resid_shrunk": 4.35,
+     "win_rate": 0.65
+    },
+    {
+     "player": "Milos Raonic",
+     "matches": 48,
+     "wins": 36,
+     "expected_wins": 32.7,
+     "resid_per100": 6.88,
+     "resid_shrunk": 3.37,
+     "win_rate": 0.75
+    },
+    {
+     "player": "Karen Khachanov",
+     "matches": 50,
+     "wins": 32,
+     "expected_wins": 28.9,
+     "resid_per100": 6.21,
+     "resid_shrunk": 3.11,
+     "win_rate": 0.64
+    },
+    {
+     "player": "John Isner",
+     "matches": 40,
+     "wins": 28,
+     "expected_wins": 25.5,
+     "resid_per100": 6.31,
+     "resid_shrunk": 2.81,
+     "win_rate": 0.7
+    },
+    {
+     "player": "Steve Johnson",
+     "matches": 50,
+     "wins": 29,
+     "expected_wins": 26.3,
+     "resid_per100": 5.32,
+     "resid_shrunk": 2.66,
+     "win_rate": 0.58
+    },
+    {
+     "player": "Lorenzo Sonego",
+     "matches": 47,
+     "wins": 26,
+     "expected_wins": 23.5,
+     "resid_per100": 5.38,
+     "resid_shrunk": 2.61,
+     "win_rate": 0.5532
+    },
+    {
+     "player": "Jan Lennard Struff",
+     "matches": 51,
+     "wins": 26,
+     "expected_wins": 23.4,
+     "resid_per100": 5.15,
+     "resid_shrunk": 2.6,
+     "win_rate": 0.5098
+    },
+    {
+     "player": "Taylor Fritz",
+     "matches": 69,
+     "wins": 45,
+     "expected_wins": 42.3,
+     "resid_per100": 3.98,
+     "resid_shrunk": 2.31,
+     "win_rate": 0.6522
+    },
+    {
+     "player": "Andreas Seppi",
+     "matches": 40,
+     "wins": 22,
+     "expected_wins": 20.2,
+     "resid_per100": 4.54,
+     "resid_shrunk": 2.02,
+     "win_rate": 0.55
+    },
+    {
+     "player": "Alex De Minaur",
+     "matches": 54,
+     "wins": 35,
+     "expected_wins": 33.1,
+     "resid_per100": 3.44,
+     "resid_shrunk": 1.78,
+     "win_rate": 0.6481
+    },
+    {
+     "player": "Frances Tiafoe",
+     "matches": 44,
+     "wins": 24,
+     "expected_wins": 22.4,
+     "resid_per100": 3.66,
+     "resid_shrunk": 1.71,
+     "win_rate": 0.5455
+    },
+    {
+     "player": "Cameron Norrie",
+     "matches": 48,
+     "wins": 26,
+     "expected_wins": 25.1,
+     "resid_per100": 1.98,
+     "resid_shrunk": 0.97,
+     "win_rate": 0.5417
+    },
+    {
+     "player": "Nick Kyrgios",
+     "matches": 42,
+     "wins": 27,
+     "expected_wins": 26.2,
+     "resid_per100": 1.88,
+     "resid_shrunk": 0.86,
+     "win_rate": 0.6429
+    },
+    {
+     "player": "Felix Auger Aliassime",
+     "matches": 45,
+     "wins": 28,
+     "expected_wins": 27.5,
+     "resid_per100": 1.04,
+     "resid_shrunk": 0.49,
+     "win_rate": 0.6222
+    },
+    {
+     "player": "Daniil Medvedev",
+     "matches": 76,
+     "wins": 51,
+     "expected_wins": 51.1,
+     "resid_per100": -0.11,
+     "resid_shrunk": -0.07,
+     "win_rate": 0.6711
+    },
+    {
+     "player": "Roger Federer",
+     "matches": 59,
+     "wins": 50,
+     "expected_wins": 50.2,
+     "resid_per100": -0.29,
+     "resid_shrunk": -0.15,
+     "win_rate": 0.8475
+    },
+    {
+     "player": "Andy Murray",
+     "matches": 42,
+     "wins": 29,
+     "expected_wins": 29.9,
+     "resid_per100": -2.18,
+     "resid_shrunk": -1.0,
+     "win_rate": 0.6905
+    },
+    {
+     "player": "Grigor Dimitrov",
+     "matches": 41,
+     "wins": 23,
+     "expected_wins": 25.1,
+     "resid_per100": -5.1,
+     "resid_shrunk": -2.3,
+     "win_rate": 0.561
+    },
+    {
+     "player": "Denis Shapovalov",
+     "matches": 44,
+     "wins": 20,
+     "expected_wins": 23.5,
+     "resid_per100": -7.89,
+     "resid_shrunk": -3.69,
+     "win_rate": 0.4545
+    },
+    {
+     "player": "Alexander Zverev",
+     "matches": 59,
+     "wins": 40,
+     "expected_wins": 45.0,
+     "resid_per100": -8.53,
+     "resid_shrunk": -4.62,
+     "win_rate": 0.678
+    },
+    {
+     "player": "Stefanos Tsitsipas",
+     "matches": 42,
+     "wins": 23,
+     "expected_wins": 31.5,
+     "resid_per100": -20.24,
+     "resid_shrunk": -9.24,
+     "win_rate": 0.5476
+    }
+   ]
+  }
+ ],
+ "clay_minus_hard": [
+  {
+   "player": "Laslo Djere",
+   "clay_matches": 177,
+   "hard_matches": 118,
+   "grass_matches": 26,
+   "clay_minus_hard_shrunk": 16.02,
+   "clay_shrunk": 8.48,
+   "hard_shrunk": -7.54,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Lorenzo Musetti",
+   "clay_matches": 127,
+   "hard_matches": 174,
+   "grass_matches": 29,
+   "clay_minus_hard_shrunk": 13.91,
+   "clay_shrunk": 9.84,
+   "hard_shrunk": -4.06,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Casper Ruud",
+   "clay_matches": 237,
+   "hard_matches": 234,
+   "grass_matches": 12,
+   "clay_minus_hard_shrunk": 13.75,
+   "clay_shrunk": 9.53,
+   "hard_shrunk": -4.21,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Albert Ramos",
+   "clay_matches": 246,
+   "hard_matches": 146,
+   "grass_matches": 17,
+   "clay_minus_hard_shrunk": 12.64,
+   "clay_shrunk": 5.74,
+   "hard_shrunk": -6.9,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Sebastian Baez",
+   "clay_matches": 146,
+   "hard_matches": 93,
+   "grass_matches": 11,
+   "clay_minus_hard_shrunk": 12.2,
+   "clay_shrunk": 6.76,
+   "hard_shrunk": -5.43,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Federico Delbonis",
+   "clay_matches": 159,
+   "hard_matches": 70,
+   "grass_matches": 8,
+   "clay_minus_hard_shrunk": 10.88,
+   "clay_shrunk": 5.04,
+   "hard_shrunk": -5.84,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Matteo Berrettini",
+   "clay_matches": 107,
+   "hard_matches": 186,
+   "grass_matches": 54,
+   "clay_minus_hard_shrunk": 10.74,
+   "clay_shrunk": 6.17,
+   "hard_shrunk": -4.57,
+   "grass_shrunk": 7.36
+  },
+  {
+   "player": "Pablo Cuevas",
+   "clay_matches": 142,
+   "hard_matches": 76,
+   "grass_matches": 11,
+   "clay_minus_hard_shrunk": 10.73,
+   "clay_shrunk": 4.57,
+   "hard_shrunk": -6.16,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Nicolas Jarry",
+   "clay_matches": 128,
+   "hard_matches": 95,
+   "grass_matches": 24,
+   "clay_minus_hard_shrunk": 10.53,
+   "clay_shrunk": 4.57,
+   "hard_shrunk": -5.96,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Cristian Garin",
+   "clay_matches": 148,
+   "hard_matches": 89,
+   "grass_matches": 21,
+   "clay_minus_hard_shrunk": 10.31,
+   "clay_shrunk": 4.58,
+   "hard_shrunk": -5.73,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Rafael Nadal",
+   "clay_matches": 161,
+   "hard_matches": 199,
+   "grass_matches": 21,
+   "clay_minus_hard_shrunk": 9.46,
+   "clay_shrunk": 5.2,
+   "hard_shrunk": -4.26,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Flavio Cobolli",
+   "clay_matches": 67,
+   "hard_matches": 93,
+   "grass_matches": 16,
+   "clay_minus_hard_shrunk": 9.15,
+   "clay_shrunk": 8.26,
+   "hard_shrunk": -0.89,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Thiago Monteiro",
+   "clay_matches": 139,
+   "hard_matches": 83,
+   "grass_matches": 9,
+   "clay_minus_hard_shrunk": 8.36,
+   "clay_shrunk": 3.7,
+   "hard_shrunk": -4.67,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Aljaz Bedene",
+   "clay_matches": 94,
+   "hard_matches": 89,
+   "grass_matches": 26,
+   "clay_minus_hard_shrunk": 7.21,
+   "clay_shrunk": 4.09,
+   "hard_shrunk": -3.12,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Stefanos Tsitsipas",
+   "clay_matches": 175,
+   "hard_matches": 360,
+   "grass_matches": 42,
+   "clay_minus_hard_shrunk": 6.55,
+   "clay_shrunk": 6.41,
+   "hard_shrunk": -0.14,
+   "grass_shrunk": -9.24
+  },
+  {
+   "player": "Daniel Altmaier",
+   "clay_matches": 88,
+   "hard_matches": 91,
+   "grass_matches": 18,
+   "clay_minus_hard_shrunk": 6.47,
+   "clay_shrunk": 4.23,
+   "hard_shrunk": -2.24,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Jaume Munar",
+   "clay_matches": 155,
+   "hard_matches": 122,
+   "grass_matches": 20,
+   "clay_minus_hard_shrunk": 5.34,
+   "clay_shrunk": 4.09,
+   "hard_shrunk": -1.24,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Jan Lennard Struff",
+   "clay_matches": 143,
+   "hard_matches": 254,
+   "grass_matches": 51,
+   "clay_minus_hard_shrunk": 5.16,
+   "clay_shrunk": 4.15,
+   "hard_shrunk": -1.01,
+   "grass_shrunk": 2.6
+  },
+  {
+   "player": "Guido Pella",
+   "clay_matches": 117,
+   "hard_matches": 105,
+   "grass_matches": 25,
+   "clay_minus_hard_shrunk": 5.0,
+   "clay_shrunk": 2.93,
+   "hard_shrunk": -2.07,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Dominic Thiem",
+   "clay_matches": 188,
+   "hard_matches": 227,
+   "grass_matches": 24,
+   "clay_minus_hard_shrunk": 4.87,
+   "clay_shrunk": 3.41,
+   "hard_shrunk": -1.46,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Roberto Carballes Baena",
+   "clay_matches": 170,
+   "hard_matches": 97,
+   "grass_matches": 18,
+   "clay_minus_hard_shrunk": 4.86,
+   "clay_shrunk": 3.14,
+   "hard_shrunk": -1.71,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Carlos Alcaraz",
+   "clay_matches": 128,
+   "hard_matches": 203,
+   "grass_matches": 39,
+   "clay_minus_hard_shrunk": 4.81,
+   "clay_shrunk": 6.94,
+   "hard_shrunk": 2.12,
+   "grass_shrunk": 3.68
+  },
+  {
+   "player": "Diego Schwartzman",
+   "clay_matches": 187,
+   "hard_matches": 221,
+   "grass_matches": 24,
+   "clay_minus_hard_shrunk": 4.23,
+   "clay_shrunk": 3.41,
+   "hard_shrunk": -0.82,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Tomas Martin Etcheverry",
+   "clay_matches": 117,
+   "hard_matches": 96,
+   "grass_matches": 14,
+   "clay_minus_hard_shrunk": 4.02,
+   "clay_shrunk": 5.01,
+   "hard_shrunk": 0.99,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Jiri Vesely",
+   "clay_matches": 83,
+   "hard_matches": 103,
+   "grass_matches": 32,
+   "clay_minus_hard_shrunk": 3.91,
+   "clay_shrunk": 0.03,
+   "hard_shrunk": -3.89,
+   "grass_shrunk": 8.92
+  },
+  {
+   "player": "Pedro Martinez",
+   "clay_matches": 113,
+   "hard_matches": 83,
+   "grass_matches": 15,
+   "clay_minus_hard_shrunk": 3.84,
+   "clay_shrunk": 1.5,
+   "hard_shrunk": -2.34,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Dusan Lajovic",
+   "clay_matches": 196,
+   "hard_matches": 179,
+   "grass_matches": 20,
+   "clay_minus_hard_shrunk": 3.49,
+   "clay_shrunk": 2.34,
+   "hard_shrunk": -1.15,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Karen Khachanov",
+   "clay_matches": 145,
+   "hard_matches": 358,
+   "grass_matches": 50,
+   "clay_minus_hard_shrunk": 2.37,
+   "clay_shrunk": 2.06,
+   "hard_shrunk": -0.3,
+   "grass_shrunk": 3.11
+  },
+  {
+   "player": "Francisco Cerundolo",
+   "clay_matches": 155,
+   "hard_matches": 115,
+   "grass_matches": 17,
+   "clay_minus_hard_shrunk": 2.32,
+   "clay_shrunk": 3.85,
+   "hard_shrunk": 1.53,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Nikoloz Basilashvili",
+   "clay_matches": 100,
+   "hard_matches": 193,
+   "grass_matches": 32,
+   "clay_minus_hard_shrunk": 2.28,
+   "clay_shrunk": 1.95,
+   "hard_shrunk": -0.33,
+   "grass_shrunk": -0.51
+  },
+  {
+   "player": "Pablo Carreno Busta",
+   "clay_matches": 163,
+   "hard_matches": 261,
+   "grass_matches": 17,
+   "clay_minus_hard_shrunk": 2.26,
+   "clay_shrunk": 3.33,
+   "hard_shrunk": 1.07,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Alejandro Tabilo",
+   "clay_matches": 77,
+   "hard_matches": 81,
+   "grass_matches": 14,
+   "clay_minus_hard_shrunk": 2.11,
+   "clay_shrunk": 2.8,
+   "hard_shrunk": 0.7,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Feliciano Lopez",
+   "clay_matches": 63,
+   "hard_matches": 129,
+   "grass_matches": 46,
+   "clay_minus_hard_shrunk": 2.05,
+   "clay_shrunk": -3.22,
+   "hard_shrunk": -5.27,
+   "grass_shrunk": 7.78
+  },
+  {
+   "player": "Alexander Zverev",
+   "clay_matches": 238,
+   "hard_matches": 448,
+   "grass_matches": 59,
+   "clay_minus_hard_shrunk": 1.9,
+   "clay_shrunk": 3.83,
+   "hard_shrunk": 1.93,
+   "grass_shrunk": -4.62
+  },
+  {
+   "player": "Alexei Popyrin",
+   "clay_matches": 70,
+   "hard_matches": 173,
+   "grass_matches": 24,
+   "clay_minus_hard_shrunk": 1.78,
+   "clay_shrunk": 3.45,
+   "hard_shrunk": 1.67,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Fabio Fognini",
+   "clay_matches": 174,
+   "hard_matches": 189,
+   "grass_matches": 25,
+   "clay_minus_hard_shrunk": 1.74,
+   "clay_shrunk": 0.05,
+   "hard_shrunk": -1.7,
+   "grass_shrunk": null
+  },
+  {
+   "player": "David Goffin",
+   "clay_matches": 119,
+   "hard_matches": 305,
+   "grass_matches": 36,
+   "clay_minus_hard_shrunk": 1.72,
+   "clay_shrunk": 0.26,
+   "hard_shrunk": -1.46,
+   "grass_shrunk": 0.76
+  },
+  {
+   "player": "Marin Cilic",
+   "clay_matches": 95,
+   "hard_matches": 289,
+   "grass_matches": 55,
+   "clay_minus_hard_shrunk": 1.54,
+   "clay_shrunk": -0.86,
+   "hard_shrunk": -2.41,
+   "grass_shrunk": 6.98
+  },
+  {
+   "player": "Lorenzo Sonego",
+   "clay_matches": 119,
+   "hard_matches": 196,
+   "grass_matches": 47,
+   "clay_minus_hard_shrunk": 1.31,
+   "clay_shrunk": 0.78,
+   "hard_shrunk": -0.53,
+   "grass_shrunk": 2.61
+  },
+  {
+   "player": "Alejandro Davidovich Fokina",
+   "clay_matches": 102,
+   "hard_matches": 201,
+   "grass_matches": 23,
+   "clay_minus_hard_shrunk": 1.06,
+   "clay_shrunk": 2.83,
+   "hard_shrunk": 1.77,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Nuno Borges",
+   "clay_matches": 60,
+   "hard_matches": 102,
+   "grass_matches": 14,
+   "clay_minus_hard_shrunk": 1.0,
+   "clay_shrunk": 2.62,
+   "hard_shrunk": 1.62,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Cameron Norrie",
+   "clay_matches": 124,
+   "hard_matches": 278,
+   "grass_matches": 48,
+   "clay_minus_hard_shrunk": 0.91,
+   "clay_shrunk": 1.57,
+   "hard_shrunk": 0.66,
+   "grass_shrunk": 0.97
+  },
+  {
+   "player": "Benoit Paire",
+   "clay_matches": 107,
+   "hard_matches": 198,
+   "grass_matches": 31,
+   "clay_minus_hard_shrunk": 0.84,
+   "clay_shrunk": -1.67,
+   "hard_shrunk": -2.52,
+   "grass_shrunk": 0.6
+  },
+  {
+   "player": "Paolo Lorenzi",
+   "clay_matches": 72,
+   "hard_matches": 71,
+   "grass_matches": 12,
+   "clay_minus_hard_shrunk": 0.41,
+   "clay_shrunk": 1.04,
+   "hard_shrunk": 0.63,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Damir Dzumhur",
+   "clay_matches": 96,
+   "hard_matches": 188,
+   "grass_matches": 20,
+   "clay_minus_hard_shrunk": 0.29,
+   "clay_shrunk": 0.39,
+   "hard_shrunk": 0.09,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Kei Nishikori",
+   "clay_matches": 91,
+   "hard_matches": 200,
+   "grass_matches": 27,
+   "clay_minus_hard_shrunk": 0.28,
+   "clay_shrunk": -0.21,
+   "hard_shrunk": -0.49,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Taro Daniel",
+   "clay_matches": 80,
+   "hard_matches": 138,
+   "grass_matches": 10,
+   "clay_minus_hard_shrunk": 0.05,
+   "clay_shrunk": 1.1,
+   "hard_shrunk": 1.05,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Arthur Rinderknech",
+   "clay_matches": 64,
+   "hard_matches": 141,
+   "grass_matches": 29,
+   "clay_minus_hard_shrunk": 0.03,
+   "clay_shrunk": 1.72,
+   "hard_shrunk": 1.69,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Fernando Verdasco",
+   "clay_matches": 99,
+   "hard_matches": 143,
+   "grass_matches": 25,
+   "clay_minus_hard_shrunk": -0.01,
+   "clay_shrunk": 0.45,
+   "hard_shrunk": 0.46,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Alexander Bublik",
+   "clay_matches": 85,
+   "hard_matches": 247,
+   "grass_matches": 58,
+   "clay_minus_hard_shrunk": -0.34,
+   "clay_shrunk": -0.59,
+   "hard_shrunk": -0.25,
+   "grass_shrunk": 8.72
+  },
+  {
+   "player": "Holger Rune",
+   "clay_matches": 89,
+   "hard_matches": 172,
+   "grass_matches": 21,
+   "clay_minus_hard_shrunk": -0.69,
+   "clay_shrunk": 2.55,
+   "hard_shrunk": 3.24,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Marton Fucsovics",
+   "clay_matches": 99,
+   "hard_matches": 213,
+   "grass_matches": 39,
+   "clay_minus_hard_shrunk": -0.97,
+   "clay_shrunk": -0.97,
+   "hard_shrunk": 0.0,
+   "grass_shrunk": 2.56
+  },
+  {
+   "player": "Richard Gasquet",
+   "clay_matches": 107,
+   "hard_matches": 206,
+   "grass_matches": 39,
+   "clay_minus_hard_shrunk": -1.08,
+   "clay_shrunk": -2.4,
+   "hard_shrunk": -1.31,
+   "grass_shrunk": -0.83
+  },
+  {
+   "player": "Andrey Rublev",
+   "clay_matches": 140,
+   "hard_matches": 410,
+   "grass_matches": 35,
+   "clay_minus_hard_shrunk": -1.54,
+   "clay_shrunk": 0.58,
+   "hard_shrunk": 2.12,
+   "grass_shrunk": -0.25
+  },
+  {
+   "player": "Botic Van De Zandschulp",
+   "clay_matches": 63,
+   "hard_matches": 161,
+   "grass_matches": 21,
+   "clay_minus_hard_shrunk": -1.8,
+   "clay_shrunk": 0.23,
+   "hard_shrunk": 2.03,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Philipp Kohlschreiber",
+   "clay_matches": 83,
+   "hard_matches": 114,
+   "grass_matches": 27,
+   "clay_minus_hard_shrunk": -2.24,
+   "clay_shrunk": -2.13,
+   "hard_shrunk": 0.1,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Jeremy Chardy",
+   "clay_matches": 67,
+   "hard_matches": 132,
+   "grass_matches": 29,
+   "clay_minus_hard_shrunk": -2.4,
+   "clay_shrunk": -0.72,
+   "hard_shrunk": 1.68,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Borna Coric",
+   "clay_matches": 98,
+   "hard_matches": 237,
+   "grass_matches": 21,
+   "clay_minus_hard_shrunk": -2.57,
+   "clay_shrunk": -1.6,
+   "hard_shrunk": 0.97,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Novak Djokovic",
+   "clay_matches": 169,
+   "hard_matches": 343,
+   "grass_matches": 64,
+   "clay_minus_hard_shrunk": -2.59,
+   "clay_shrunk": -2.8,
+   "hard_shrunk": -0.21,
+   "grass_shrunk": 4.38
+  },
+  {
+   "player": "Joao Sousa",
+   "clay_matches": 124,
+   "hard_matches": 153,
+   "grass_matches": 26,
+   "clay_minus_hard_shrunk": -2.82,
+   "clay_shrunk": -2.02,
+   "hard_shrunk": 0.79,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Miomir Kecmanovic",
+   "clay_matches": 91,
+   "hard_matches": 240,
+   "grass_matches": 37,
+   "clay_minus_hard_shrunk": -3.46,
+   "clay_shrunk": -1.86,
+   "hard_shrunk": 1.6,
+   "grass_shrunk": 0.55
+  },
+  {
+   "player": "Corentin Moutet",
+   "clay_matches": 88,
+   "hard_matches": 115,
+   "grass_matches": 27,
+   "clay_minus_hard_shrunk": -3.71,
+   "clay_shrunk": -1.72,
+   "hard_shrunk": 1.99,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Lucas Pouille",
+   "clay_matches": 65,
+   "hard_matches": 142,
+   "grass_matches": 33,
+   "clay_minus_hard_shrunk": -3.72,
+   "clay_shrunk": -2.99,
+   "hard_shrunk": 0.72,
+   "grass_shrunk": 2.94
+  },
+  {
+   "player": "Tommy Paul",
+   "clay_matches": 84,
+   "hard_matches": 255,
+   "grass_matches": 39,
+   "clay_minus_hard_shrunk": -3.98,
+   "clay_shrunk": -0.58,
+   "hard_shrunk": 3.41,
+   "grass_shrunk": 1.35
+  },
+  {
+   "player": "Felix Auger Aliassime",
+   "clay_matches": 109,
+   "hard_matches": 315,
+   "grass_matches": 45,
+   "clay_minus_hard_shrunk": -4.16,
+   "clay_shrunk": -1.01,
+   "hard_shrunk": 3.15,
+   "grass_shrunk": 0.49
+  },
+  {
+   "player": "Stan Wawrinka",
+   "clay_matches": 100,
+   "hard_matches": 229,
+   "grass_matches": 22,
+   "clay_minus_hard_shrunk": -4.47,
+   "clay_shrunk": -4.0,
+   "hard_shrunk": 0.47,
+   "grass_shrunk": null
+  },
+  {
+   "player": "Jannik Sinner",
+   "clay_matches": 108,
+   "hard_matches": 300,
+   "grass_matches": 39,
+   "clay_minus_hard_shrunk": -4.63,
+   "clay_shrunk": 1.81,
+   "hard_shrunk": 6.44,
+   "grass_shrunk": -2.21
+  },
+  {
+   "player": "Hubert Hurkacz",
+   "clay_matches": 85,
+   "hard_matches": 270,
+   "grass_matches": 40,
+   "clay_minus_hard_shrunk": -4.8,
+   "clay_shrunk": -2.86,
+   "hard_shrunk": 1.95,
+   "grass_shrunk": 4.35
+  },
+  {
+   "player": "Roberto Bautista Agut",
+   "clay_matches": 135,
+   "hard_matches": 336,
+   "grass_matches": 63,
+   "clay_minus_hard_shrunk": -5.35,
+   "clay_shrunk": -5.53,
+   "hard_shrunk": -0.18,
+   "grass_shrunk": 6.29
+  },
+  {
+   "player": "Gilles Simon",
+   "clay_matches": 70,
+   "hard_matches": 166,
+   "grass_matches": 34,
+   "clay_minus_hard_shrunk": -5.72,
+   "clay_shrunk": -3.91,
+   "hard_shrunk": 1.81,
+   "grass_shrunk": -2.01
+  },
+  {
+   "player": "Taylor Fritz",
+   "clay_matches": 97,
+   "hard_matches": 403,
+   "grass_matches": 69,
+   "clay_minus_hard_shrunk": -7.17,
+   "clay_shrunk": -4.46,
+   "hard_shrunk": 2.72,
+   "grass_shrunk": 2.31
+  },
+  {
+   "player": "Tallon Griekspoor",
+   "clay_matches": 64,
+   "hard_matches": 164,
+   "grass_matches": 32,
+   "clay_minus_hard_shrunk": -7.58,
+   "clay_shrunk": -5.02,
+   "hard_shrunk": 2.57,
+   "grass_shrunk": 5.36
+  },
+  {
+   "player": "Denis Shapovalov",
+   "clay_matches": 83,
+   "hard_matches": 317,
+   "grass_matches": 44,
+   "clay_minus_hard_shrunk": -7.81,
+   "clay_shrunk": -4.38,
+   "hard_shrunk": 3.44,
+   "grass_shrunk": -3.69
+  },
+  {
+   "player": "Grigor Dimitrov",
+   "clay_matches": 110,
+   "hard_matches": 353,
+   "grass_matches": 41,
+   "clay_minus_hard_shrunk": -8.49,
+   "clay_shrunk": -5.37,
+   "hard_shrunk": 3.12,
+   "grass_shrunk": -2.3
+  },
+  {
+   "player": "Frances Tiafoe",
+   "clay_matches": 100,
+   "hard_matches": 331,
+   "grass_matches": 44,
+   "clay_minus_hard_shrunk": -8.77,
+   "clay_shrunk": -4.85,
+   "hard_shrunk": 3.92,
+   "grass_shrunk": 1.71
+  },
+  {
+   "player": "Alex De Minaur",
+   "clay_matches": 89,
+   "hard_matches": 371,
+   "grass_matches": 54,
+   "clay_minus_hard_shrunk": -12.11,
+   "clay_shrunk": -7.69,
+   "hard_shrunk": 4.43,
+   "grass_shrunk": 1.78
+  },
+  {
+   "player": "Daniil Medvedev",
+   "clay_matches": 89,
+   "hard_matches": 467,
+   "grass_matches": 76,
+   "clay_minus_hard_shrunk": -16.38,
+   "clay_shrunk": -11.18,
+   "hard_shrunk": 5.19,
+   "grass_shrunk": -0.07
+  },
+  {
+   "player": "Gael Monfils",
+   "clay_matches": 80,
+   "hard_matches": 279,
+   "grass_matches": 35,
+   "clay_minus_hard_shrunk": -16.67,
+   "clay_shrunk": -11.17,
+   "hard_shrunk": 5.5,
+   "grass_shrunk": -5.21
+  },
+  {
+   "player": "Adrian Mannarino",
+   "clay_matches": 60,
+   "hard_matches": 358,
+   "grass_matches": 92,
+   "clay_minus_hard_shrunk": -16.81,
+   "clay_shrunk": -15.61,
+   "hard_shrunk": 1.2,
+   "grass_shrunk": 9.03
+  },
+  {
+   "player": "Ugo Humbert",
+   "clay_matches": 61,
+   "hard_matches": 230,
+   "grass_matches": 52,
+   "clay_minus_hard_shrunk": -17.33,
+   "clay_shrunk": -12.03,
+   "hard_shrunk": 5.3,
+   "grass_shrunk": 4.38
+  }
+ ]
+}

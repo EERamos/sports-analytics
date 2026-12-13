@@ -1,0 +1,1292 @@
+{
+ "meta": {
+  "source": "Jeff Sackmann / Tennis Abstract ATP dura 2016-2026 (CC BY-NC-SA 4.0), espejo corte 2026-05-25",
+  "license": "CC BY-NC-SA 4.0: atribución, no comercial, compartir igual.",
+  "matches_hard": 15882,
+  "excluded": {
+   "ret_wo_def": 968,
+   "sin_stats": 1098,
+   "ronda_BR": 4
+  },
+  "matches_by_round": {
+   "R32": 4825,
+   "R16": 2727,
+   "QF": 1356,
+   "SF": 726,
+   "F": 371,
+   "R128": 2051,
+   "R64": 2467,
+   "RR": 1359
+  },
+  "qualified_players": 318,
+  "limit_label": "Huella multivariada por ronda en dura (campo round verificado; corte 2026-05-25), distinta de retiros/sorpresas por ronda (resultado) y de 209/213 (siembra/entrada). Selección: a la final llegan los mejores y R128 solo existe en cuadros grandes; RR aparte. Agregado por partido; asociación.",
+  "method": "Perfil por ronda (R128–F + RR) en dura; brechas contra R32; contraste temprana/tardía por superficie; jugadores calificados mín. 1,000 pts por cuota tardía."
+ },
+ "league": [
+  {
+   "group": "R128 (1ª de Slam)",
+   "cohort": "R128",
+   "label": "R128 (1ª de Slam)",
+   "matches_round": 2051,
+   "matches": 4102,
+   "svpt": 409277,
+   "ret_pts": 409277,
+   "ace_pct": 0.0838,
+   "df_pct": 0.0408,
+   "first_in_pct": 0.6081,
+   "first_won_pct": 0.7196,
+   "second_won_pct": 0.5028,
+   "serve_won_pct": 0.6347,
+   "return_won_pct": 0.3653,
+   "bp_saved_pct": 0.6059,
+   "hold_pct": 0.7899
+  },
+  {
+   "group": "R64",
+   "cohort": "R64",
+   "label": "R64",
+   "matches_round": 2467,
+   "matches": 4934,
+   "svpt": 416000,
+   "ret_pts": 416000,
+   "ace_pct": 0.0865,
+   "df_pct": 0.041,
+   "first_in_pct": 0.6084,
+   "first_won_pct": 0.7238,
+   "second_won_pct": 0.5062,
+   "serve_won_pct": 0.6386,
+   "return_won_pct": 0.3614,
+   "bp_saved_pct": 0.6152,
+   "hold_pct": 0.7968
+  },
+  {
+   "group": "R32",
+   "cohort": "R32",
+   "label": "R32",
+   "matches_round": 4825,
+   "matches": 9650,
+   "svpt": 736658,
+   "ret_pts": 736658,
+   "ace_pct": 0.0878,
+   "df_pct": 0.0375,
+   "first_in_pct": 0.6134,
+   "first_won_pct": 0.7264,
+   "second_won_pct": 0.5083,
+   "serve_won_pct": 0.6421,
+   "return_won_pct": 0.3579,
+   "bp_saved_pct": 0.6139,
+   "hold_pct": 0.8024
+  },
+  {
+   "group": "R16 (octavos)",
+   "cohort": "R16",
+   "label": "R16 (octavos)",
+   "matches_round": 2727,
+   "matches": 5454,
+   "svpt": 413078,
+   "ret_pts": 413078,
+   "ace_pct": 0.092,
+   "df_pct": 0.0356,
+   "first_in_pct": 0.6199,
+   "first_won_pct": 0.7322,
+   "second_won_pct": 0.5099,
+   "serve_won_pct": 0.6477,
+   "return_won_pct": 0.3523,
+   "bp_saved_pct": 0.6154,
+   "hold_pct": 0.8118
+  },
+  {
+   "group": "Cuartos (QF)",
+   "cohort": "QF",
+   "label": "Cuartos (QF)",
+   "matches_round": 1356,
+   "matches": 2712,
+   "svpt": 205688,
+   "ret_pts": 205688,
+   "ace_pct": 0.0924,
+   "df_pct": 0.0339,
+   "first_in_pct": 0.6265,
+   "first_won_pct": 0.7308,
+   "second_won_pct": 0.5061,
+   "serve_won_pct": 0.6469,
+   "return_won_pct": 0.3531,
+   "bp_saved_pct": 0.6237,
+   "hold_pct": 0.8098
+  },
+  {
+   "group": "Semifinal (SF)",
+   "cohort": "SF",
+   "label": "Semifinal (SF)",
+   "matches_round": 726,
+   "matches": 1452,
+   "svpt": 112445,
+   "ret_pts": 112445,
+   "ace_pct": 0.0938,
+   "df_pct": 0.0315,
+   "first_in_pct": 0.6335,
+   "first_won_pct": 0.7325,
+   "second_won_pct": 0.5125,
+   "serve_won_pct": 0.6519,
+   "return_won_pct": 0.3481,
+   "bp_saved_pct": 0.6162,
+   "hold_pct": 0.8192
+  },
+  {
+   "group": "Final (F)",
+   "cohort": "F",
+   "label": "Final (F)",
+   "matches_round": 371,
+   "matches": 742,
+   "svpt": 55626,
+   "ret_pts": 55626,
+   "ace_pct": 0.0958,
+   "df_pct": 0.0316,
+   "first_in_pct": 0.635,
+   "first_won_pct": 0.737,
+   "second_won_pct": 0.5176,
+   "serve_won_pct": 0.6569,
+   "return_won_pct": 0.3431,
+   "bp_saved_pct": 0.6343,
+   "hold_pct": 0.8256
+  },
+  {
+   "group": "Round robin (RR)",
+   "cohort": "RR",
+   "label": "Round robin (RR)",
+   "matches_round": 1359,
+   "matches": 2718,
+   "svpt": 213602,
+   "ret_pts": 213602,
+   "ace_pct": 0.0819,
+   "df_pct": 0.0354,
+   "first_in_pct": 0.629,
+   "first_won_pct": 0.7178,
+   "second_won_pct": 0.5053,
+   "serve_won_pct": 0.6389,
+   "return_won_pct": 0.3611,
+   "bp_saved_pct": 0.607,
+   "hold_pct": 0.7928
+  }
+ ],
+ "gaps": [
+  {
+   "group": "R128 (1ª de Slam) − R32 · Ace %",
+   "cohort": "R128",
+   "metric": "Ace %",
+   "key": "ace_pct",
+   "cohort_value": 0.0838,
+   "base_value": 0.0878,
+   "gap_pp": -0.4
+  },
+  {
+   "group": "R128 (1ª de Slam) − R32 · Doble falta %",
+   "cohort": "R128",
+   "metric": "Doble falta %",
+   "key": "df_pct",
+   "cohort_value": 0.0408,
+   "base_value": 0.0375,
+   "gap_pp": 0.33
+  },
+  {
+   "group": "R128 (1ª de Slam) − R32 · 1º saque dentro",
+   "cohort": "R128",
+   "metric": "1º saque dentro",
+   "key": "first_in_pct",
+   "cohort_value": 0.6081,
+   "base_value": 0.6134,
+   "gap_pp": -0.53
+  },
+  {
+   "group": "R128 (1ª de Slam) − R32 · 1º saque ganado",
+   "cohort": "R128",
+   "metric": "1º saque ganado",
+   "key": "first_won_pct",
+   "cohort_value": 0.7196,
+   "base_value": 0.7264,
+   "gap_pp": -0.68
+  },
+  {
+   "group": "R128 (1ª de Slam) − R32 · 2º saque ganado",
+   "cohort": "R128",
+   "metric": "2º saque ganado",
+   "key": "second_won_pct",
+   "cohort_value": 0.5028,
+   "base_value": 0.5083,
+   "gap_pp": -0.55
+  },
+  {
+   "group": "R128 (1ª de Slam) − R32 · Saque ganado",
+   "cohort": "R128",
+   "metric": "Saque ganado",
+   "key": "serve_won_pct",
+   "cohort_value": 0.6347,
+   "base_value": 0.6421,
+   "gap_pp": -0.74
+  },
+  {
+   "group": "R128 (1ª de Slam) − R32 · Resto ganado",
+   "cohort": "R128",
+   "metric": "Resto ganado",
+   "key": "return_won_pct",
+   "cohort_value": 0.3653,
+   "base_value": 0.3579,
+   "gap_pp": 0.74
+  },
+  {
+   "group": "R128 (1ª de Slam) − R32 · BP salvados",
+   "cohort": "R128",
+   "metric": "BP salvados",
+   "key": "bp_saved_pct",
+   "cohort_value": 0.6059,
+   "base_value": 0.6139,
+   "gap_pp": -0.8
+  },
+  {
+   "group": "R128 (1ª de Slam) − R32 · Hold",
+   "cohort": "R128",
+   "metric": "Hold",
+   "key": "hold_pct",
+   "cohort_value": 0.7899,
+   "base_value": 0.8024,
+   "gap_pp": -1.25
+  },
+  {
+   "group": "R64 − R32 · Ace %",
+   "cohort": "R64",
+   "metric": "Ace %",
+   "key": "ace_pct",
+   "cohort_value": 0.0865,
+   "base_value": 0.0878,
+   "gap_pp": -0.13
+  },
+  {
+   "group": "R64 − R32 · Doble falta %",
+   "cohort": "R64",
+   "metric": "Doble falta %",
+   "key": "df_pct",
+   "cohort_value": 0.041,
+   "base_value": 0.0375,
+   "gap_pp": 0.35
+  },
+  {
+   "group": "R64 − R32 · 1º saque dentro",
+   "cohort": "R64",
+   "metric": "1º saque dentro",
+   "key": "first_in_pct",
+   "cohort_value": 0.6084,
+   "base_value": 0.6134,
+   "gap_pp": -0.5
+  },
+  {
+   "group": "R64 − R32 · 1º saque ganado",
+   "cohort": "R64",
+   "metric": "1º saque ganado",
+   "key": "first_won_pct",
+   "cohort_value": 0.7238,
+   "base_value": 0.7264,
+   "gap_pp": -0.26
+  },
+  {
+   "group": "R64 − R32 · 2º saque ganado",
+   "cohort": "R64",
+   "metric": "2º saque ganado",
+   "key": "second_won_pct",
+   "cohort_value": 0.5062,
+   "base_value": 0.5083,
+   "gap_pp": -0.21
+  },
+  {
+   "group": "R64 − R32 · Saque ganado",
+   "cohort": "R64",
+   "metric": "Saque ganado",
+   "key": "serve_won_pct",
+   "cohort_value": 0.6386,
+   "base_value": 0.6421,
+   "gap_pp": -0.35
+  },
+  {
+   "group": "R64 − R32 · Resto ganado",
+   "cohort": "R64",
+   "metric": "Resto ganado",
+   "key": "return_won_pct",
+   "cohort_value": 0.3614,
+   "base_value": 0.3579,
+   "gap_pp": 0.35
+  },
+  {
+   "group": "R64 − R32 · BP salvados",
+   "cohort": "R64",
+   "metric": "BP salvados",
+   "key": "bp_saved_pct",
+   "cohort_value": 0.6152,
+   "base_value": 0.6139,
+   "gap_pp": 0.13
+  },
+  {
+   "group": "R64 − R32 · Hold",
+   "cohort": "R64",
+   "metric": "Hold",
+   "key": "hold_pct",
+   "cohort_value": 0.7968,
+   "base_value": 0.8024,
+   "gap_pp": -0.56
+  },
+  {
+   "group": "R16 (octavos) − R32 · Ace %",
+   "cohort": "R16",
+   "metric": "Ace %",
+   "key": "ace_pct",
+   "cohort_value": 0.092,
+   "base_value": 0.0878,
+   "gap_pp": 0.42
+  },
+  {
+   "group": "R16 (octavos) − R32 · Doble falta %",
+   "cohort": "R16",
+   "metric": "Doble falta %",
+   "key": "df_pct",
+   "cohort_value": 0.0356,
+   "base_value": 0.0375,
+   "gap_pp": -0.19
+  },
+  {
+   "group": "R16 (octavos) − R32 · 1º saque dentro",
+   "cohort": "R16",
+   "metric": "1º saque dentro",
+   "key": "first_in_pct",
+   "cohort_value": 0.6199,
+   "base_value": 0.6134,
+   "gap_pp": 0.65
+  },
+  {
+   "group": "R16 (octavos) − R32 · 1º saque ganado",
+   "cohort": "R16",
+   "metric": "1º saque ganado",
+   "key": "first_won_pct",
+   "cohort_value": 0.7322,
+   "base_value": 0.7264,
+   "gap_pp": 0.58
+  },
+  {
+   "group": "R16 (octavos) − R32 · 2º saque ganado",
+   "cohort": "R16",
+   "metric": "2º saque ganado",
+   "key": "second_won_pct",
+   "cohort_value": 0.5099,
+   "base_value": 0.5083,
+   "gap_pp": 0.16
+  },
+  {
+   "group": "R16 (octavos) − R32 · Saque ganado",
+   "cohort": "R16",
+   "metric": "Saque ganado",
+   "key": "serve_won_pct",
+   "cohort_value": 0.6477,
+   "base_value": 0.6421,
+   "gap_pp": 0.56
+  },
+  {
+   "group": "R16 (octavos) − R32 · Resto ganado",
+   "cohort": "R16",
+   "metric": "Resto ganado",
+   "key": "return_won_pct",
+   "cohort_value": 0.3523,
+   "base_value": 0.3579,
+   "gap_pp": -0.56
+  },
+  {
+   "group": "R16 (octavos) − R32 · BP salvados",
+   "cohort": "R16",
+   "metric": "BP salvados",
+   "key": "bp_saved_pct",
+   "cohort_value": 0.6154,
+   "base_value": 0.6139,
+   "gap_pp": 0.15
+  },
+  {
+   "group": "R16 (octavos) − R32 · Hold",
+   "cohort": "R16",
+   "metric": "Hold",
+   "key": "hold_pct",
+   "cohort_value": 0.8118,
+   "base_value": 0.8024,
+   "gap_pp": 0.94
+  },
+  {
+   "group": "Cuartos (QF) − R32 · Ace %",
+   "cohort": "QF",
+   "metric": "Ace %",
+   "key": "ace_pct",
+   "cohort_value": 0.0924,
+   "base_value": 0.0878,
+   "gap_pp": 0.46
+  },
+  {
+   "group": "Cuartos (QF) − R32 · Doble falta %",
+   "cohort": "QF",
+   "metric": "Doble falta %",
+   "key": "df_pct",
+   "cohort_value": 0.0339,
+   "base_value": 0.0375,
+   "gap_pp": -0.36
+  },
+  {
+   "group": "Cuartos (QF) − R32 · 1º saque dentro",
+   "cohort": "QF",
+   "metric": "1º saque dentro",
+   "key": "first_in_pct",
+   "cohort_value": 0.6265,
+   "base_value": 0.6134,
+   "gap_pp": 1.31
+  },
+  {
+   "group": "Cuartos (QF) − R32 · 1º saque ganado",
+   "cohort": "QF",
+   "metric": "1º saque ganado",
+   "key": "first_won_pct",
+   "cohort_value": 0.7308,
+   "base_value": 0.7264,
+   "gap_pp": 0.44
+  },
+  {
+   "group": "Cuartos (QF) − R32 · 2º saque ganado",
+   "cohort": "QF",
+   "metric": "2º saque ganado",
+   "key": "second_won_pct",
+   "cohort_value": 0.5061,
+   "base_value": 0.5083,
+   "gap_pp": -0.22
+  },
+  {
+   "group": "Cuartos (QF) − R32 · Saque ganado",
+   "cohort": "QF",
+   "metric": "Saque ganado",
+   "key": "serve_won_pct",
+   "cohort_value": 0.6469,
+   "base_value": 0.6421,
+   "gap_pp": 0.48
+  },
+  {
+   "group": "Cuartos (QF) − R32 · Resto ganado",
+   "cohort": "QF",
+   "metric": "Resto ganado",
+   "key": "return_won_pct",
+   "cohort_value": 0.3531,
+   "base_value": 0.3579,
+   "gap_pp": -0.48
+  },
+  {
+   "group": "Cuartos (QF) − R32 · BP salvados",
+   "cohort": "QF",
+   "metric": "BP salvados",
+   "key": "bp_saved_pct",
+   "cohort_value": 0.6237,
+   "base_value": 0.6139,
+   "gap_pp": 0.98
+  },
+  {
+   "group": "Cuartos (QF) − R32 · Hold",
+   "cohort": "QF",
+   "metric": "Hold",
+   "key": "hold_pct",
+   "cohort_value": 0.8098,
+   "base_value": 0.8024,
+   "gap_pp": 0.74
+  },
+  {
+   "group": "Semifinal (SF) − R32 · Ace %",
+   "cohort": "SF",
+   "metric": "Ace %",
+   "key": "ace_pct",
+   "cohort_value": 0.0938,
+   "base_value": 0.0878,
+   "gap_pp": 0.6
+  },
+  {
+   "group": "Semifinal (SF) − R32 · Doble falta %",
+   "cohort": "SF",
+   "metric": "Doble falta %",
+   "key": "df_pct",
+   "cohort_value": 0.0315,
+   "base_value": 0.0375,
+   "gap_pp": -0.6
+  },
+  {
+   "group": "Semifinal (SF) − R32 · 1º saque dentro",
+   "cohort": "SF",
+   "metric": "1º saque dentro",
+   "key": "first_in_pct",
+   "cohort_value": 0.6335,
+   "base_value": 0.6134,
+   "gap_pp": 2.01
+  },
+  {
+   "group": "Semifinal (SF) − R32 · 1º saque ganado",
+   "cohort": "SF",
+   "metric": "1º saque ganado",
+   "key": "first_won_pct",
+   "cohort_value": 0.7325,
+   "base_value": 0.7264,
+   "gap_pp": 0.61
+  },
+  {
+   "group": "Semifinal (SF) − R32 · 2º saque ganado",
+   "cohort": "SF",
+   "metric": "2º saque ganado",
+   "key": "second_won_pct",
+   "cohort_value": 0.5125,
+   "base_value": 0.5083,
+   "gap_pp": 0.42
+  },
+  {
+   "group": "Semifinal (SF) − R32 · Saque ganado",
+   "cohort": "SF",
+   "metric": "Saque ganado",
+   "key": "serve_won_pct",
+   "cohort_value": 0.6519,
+   "base_value": 0.6421,
+   "gap_pp": 0.98
+  },
+  {
+   "group": "Semifinal (SF) − R32 · Resto ganado",
+   "cohort": "SF",
+   "metric": "Resto ganado",
+   "key": "return_won_pct",
+   "cohort_value": 0.3481,
+   "base_value": 0.3579,
+   "gap_pp": -0.98
+  },
+  {
+   "group": "Semifinal (SF) − R32 · BP salvados",
+   "cohort": "SF",
+   "metric": "BP salvados",
+   "key": "bp_saved_pct",
+   "cohort_value": 0.6162,
+   "base_value": 0.6139,
+   "gap_pp": 0.23
+  },
+  {
+   "group": "Semifinal (SF) − R32 · Hold",
+   "cohort": "SF",
+   "metric": "Hold",
+   "key": "hold_pct",
+   "cohort_value": 0.8192,
+   "base_value": 0.8024,
+   "gap_pp": 1.68
+  },
+  {
+   "group": "Final (F) − R32 · Ace %",
+   "cohort": "F",
+   "metric": "Ace %",
+   "key": "ace_pct",
+   "cohort_value": 0.0958,
+   "base_value": 0.0878,
+   "gap_pp": 0.8
+  },
+  {
+   "group": "Final (F) − R32 · Doble falta %",
+   "cohort": "F",
+   "metric": "Doble falta %",
+   "key": "df_pct",
+   "cohort_value": 0.0316,
+   "base_value": 0.0375,
+   "gap_pp": -0.59
+  },
+  {
+   "group": "Final (F) − R32 · 1º saque dentro",
+   "cohort": "F",
+   "metric": "1º saque dentro",
+   "key": "first_in_pct",
+   "cohort_value": 0.635,
+   "base_value": 0.6134,
+   "gap_pp": 2.16
+  },
+  {
+   "group": "Final (F) − R32 · 1º saque ganado",
+   "cohort": "F",
+   "metric": "1º saque ganado",
+   "key": "first_won_pct",
+   "cohort_value": 0.737,
+   "base_value": 0.7264,
+   "gap_pp": 1.06
+  },
+  {
+   "group": "Final (F) − R32 · 2º saque ganado",
+   "cohort": "F",
+   "metric": "2º saque ganado",
+   "key": "second_won_pct",
+   "cohort_value": 0.5176,
+   "base_value": 0.5083,
+   "gap_pp": 0.93
+  },
+  {
+   "group": "Final (F) − R32 · Saque ganado",
+   "cohort": "F",
+   "metric": "Saque ganado",
+   "key": "serve_won_pct",
+   "cohort_value": 0.6569,
+   "base_value": 0.6421,
+   "gap_pp": 1.48
+  },
+  {
+   "group": "Final (F) − R32 · Resto ganado",
+   "cohort": "F",
+   "metric": "Resto ganado",
+   "key": "return_won_pct",
+   "cohort_value": 0.3431,
+   "base_value": 0.3579,
+   "gap_pp": -1.48
+  },
+  {
+   "group": "Final (F) − R32 · BP salvados",
+   "cohort": "F",
+   "metric": "BP salvados",
+   "key": "bp_saved_pct",
+   "cohort_value": 0.6343,
+   "base_value": 0.6139,
+   "gap_pp": 2.04
+  },
+  {
+   "group": "Final (F) − R32 · Hold",
+   "cohort": "F",
+   "metric": "Hold",
+   "key": "hold_pct",
+   "cohort_value": 0.8256,
+   "base_value": 0.8024,
+   "gap_pp": 2.32
+  },
+  {
+   "group": "Round robin (RR) − R32 · Ace %",
+   "cohort": "RR",
+   "metric": "Ace %",
+   "key": "ace_pct",
+   "cohort_value": 0.0819,
+   "base_value": 0.0878,
+   "gap_pp": -0.59
+  },
+  {
+   "group": "Round robin (RR) − R32 · Doble falta %",
+   "cohort": "RR",
+   "metric": "Doble falta %",
+   "key": "df_pct",
+   "cohort_value": 0.0354,
+   "base_value": 0.0375,
+   "gap_pp": -0.21
+  },
+  {
+   "group": "Round robin (RR) − R32 · 1º saque dentro",
+   "cohort": "RR",
+   "metric": "1º saque dentro",
+   "key": "first_in_pct",
+   "cohort_value": 0.629,
+   "base_value": 0.6134,
+   "gap_pp": 1.56
+  },
+  {
+   "group": "Round robin (RR) − R32 · 1º saque ganado",
+   "cohort": "RR",
+   "metric": "1º saque ganado",
+   "key": "first_won_pct",
+   "cohort_value": 0.7178,
+   "base_value": 0.7264,
+   "gap_pp": -0.86
+  },
+  {
+   "group": "Round robin (RR) − R32 · 2º saque ganado",
+   "cohort": "RR",
+   "metric": "2º saque ganado",
+   "key": "second_won_pct",
+   "cohort_value": 0.5053,
+   "base_value": 0.5083,
+   "gap_pp": -0.3
+  },
+  {
+   "group": "Round robin (RR) − R32 · Saque ganado",
+   "cohort": "RR",
+   "metric": "Saque ganado",
+   "key": "serve_won_pct",
+   "cohort_value": 0.6389,
+   "base_value": 0.6421,
+   "gap_pp": -0.32
+  },
+  {
+   "group": "Round robin (RR) − R32 · Resto ganado",
+   "cohort": "RR",
+   "metric": "Resto ganado",
+   "key": "return_won_pct",
+   "cohort_value": 0.3611,
+   "base_value": 0.3579,
+   "gap_pp": 0.32
+  },
+  {
+   "group": "Round robin (RR) − R32 · BP salvados",
+   "cohort": "RR",
+   "metric": "BP salvados",
+   "key": "bp_saved_pct",
+   "cohort_value": 0.607,
+   "base_value": 0.6139,
+   "gap_pp": -0.69
+  },
+  {
+   "group": "Round robin (RR) − R32 · Hold",
+   "cohort": "RR",
+   "metric": "Hold",
+   "key": "hold_pct",
+   "cohort_value": 0.7928,
+   "base_value": 0.8024,
+   "gap_pp": -0.96
+  }
+ ],
+ "by_surface": [
+  {
+   "group": "Hard · Temprana (R128–R32)",
+   "surface": "Hard",
+   "phase": "temprana",
+   "matches": 18686,
+   "svpt": 1561935,
+   "ret_pts": 1561935,
+   "ace_pct": 0.0864,
+   "df_pct": 0.0393,
+   "first_in_pct": 0.6107,
+   "first_won_pct": 0.724,
+   "second_won_pct": 0.5063,
+   "serve_won_pct": 0.6392,
+   "return_won_pct": 0.3608,
+   "bp_saved_pct": 0.6121,
+   "hold_pct": 0.7976
+  },
+  {
+   "group": "Hard · Media (R16/RR)",
+   "surface": "Hard",
+   "phase": "media",
+   "matches": 8172,
+   "svpt": 626680,
+   "ret_pts": 626680,
+   "ace_pct": 0.0885,
+   "df_pct": 0.0355,
+   "first_in_pct": 0.623,
+   "first_won_pct": 0.7272,
+   "second_won_pct": 0.5084,
+   "serve_won_pct": 0.6447,
+   "return_won_pct": 0.3553,
+   "bp_saved_pct": 0.6124,
+   "hold_pct": 0.8053
+  },
+  {
+   "group": "Hard · Tardía (QF–F)",
+   "surface": "Hard",
+   "phase": "tardia",
+   "matches": 4906,
+   "svpt": 373759,
+   "ret_pts": 373759,
+   "ace_pct": 0.0933,
+   "df_pct": 0.0328,
+   "first_in_pct": 0.6299,
+   "first_won_pct": 0.7322,
+   "second_won_pct": 0.5097,
+   "serve_won_pct": 0.6499,
+   "return_won_pct": 0.3501,
+   "bp_saved_pct": 0.623,
+   "hold_pct": 0.815
+  },
+  {
+   "group": "Clay · Temprana (R128–R32)",
+   "surface": "Clay",
+   "phase": "temprana",
+   "matches": 9790,
+   "svpt": 806784,
+   "ret_pts": 806784,
+   "ace_pct": 0.0546,
+   "df_pct": 0.0342,
+   "first_in_pct": 0.6212,
+   "first_won_pct": 0.6889,
+   "second_won_pct": 0.5051,
+   "serve_won_pct": 0.6192,
+   "return_won_pct": 0.3808,
+   "bp_saved_pct": 0.5989,
+   "hold_pct": 0.762
+  },
+  {
+   "group": "Clay · Media (R16/RR)",
+   "surface": "Clay",
+   "phase": "media",
+   "matches": 4024,
+   "svpt": 312268,
+   "ret_pts": 312268,
+   "ace_pct": 0.0536,
+   "df_pct": 0.0345,
+   "first_in_pct": 0.6267,
+   "first_won_pct": 0.6866,
+   "second_won_pct": 0.5025,
+   "serve_won_pct": 0.6179,
+   "return_won_pct": 0.3821,
+   "bp_saved_pct": 0.5941,
+   "hold_pct": 0.7578
+  },
+  {
+   "group": "Clay · Tardía (QF–F)",
+   "surface": "Clay",
+   "phase": "tardia",
+   "matches": 2884,
+   "svpt": 221184,
+   "ret_pts": 221184,
+   "ace_pct": 0.052,
+   "df_pct": 0.0324,
+   "first_in_pct": 0.6309,
+   "first_won_pct": 0.6872,
+   "second_won_pct": 0.5054,
+   "serve_won_pct": 0.6201,
+   "return_won_pct": 0.3799,
+   "bp_saved_pct": 0.605,
+   "hold_pct": 0.7644
+  },
+  {
+   "group": "Grass · Temprana (R128–R32)",
+   "surface": "Grass",
+   "phase": "temprana",
+   "matches": 3538,
+   "svpt": 344125,
+   "ret_pts": 344125,
+   "ace_pct": 0.0929,
+   "df_pct": 0.0383,
+   "first_in_pct": 0.6265,
+   "first_won_pct": 0.7368,
+   "second_won_pct": 0.5202,
+   "serve_won_pct": 0.6559,
+   "return_won_pct": 0.3441,
+   "bp_saved_pct": 0.6339,
+   "hold_pct": 0.8273
+  },
+  {
+   "group": "Grass · Media (R16/RR)",
+   "surface": "Grass",
+   "phase": "media",
+   "matches": 1134,
+   "svpt": 91967,
+   "ret_pts": 91967,
+   "ace_pct": 0.1024,
+   "df_pct": 0.0404,
+   "first_in_pct": 0.6224,
+   "first_won_pct": 0.7493,
+   "second_won_pct": 0.5205,
+   "serve_won_pct": 0.6629,
+   "return_won_pct": 0.3371,
+   "bp_saved_pct": 0.6397,
+   "hold_pct": 0.8375
+  },
+  {
+   "group": "Grass · Tardía (QF–F)",
+   "surface": "Grass",
+   "phase": "tardia",
+   "matches": 936,
+   "svpt": 77203,
+   "ret_pts": 77203,
+   "ace_pct": 0.1092,
+   "df_pct": 0.0356,
+   "first_in_pct": 0.6353,
+   "first_won_pct": 0.7559,
+   "second_won_pct": 0.522,
+   "serve_won_pct": 0.6706,
+   "return_won_pct": 0.3294,
+   "bp_saved_pct": 0.6551,
+   "hold_pct": 0.8527
+  }
+ ],
+ "surface_gaps": [
+  {
+   "group": "Hard · tardía−temprana · Ace %",
+   "surface": "Hard",
+   "metric": "Ace %",
+   "key": "ace_pct",
+   "gap_pp": 0.69
+  },
+  {
+   "group": "Hard · tardía−temprana · Doble falta %",
+   "surface": "Hard",
+   "metric": "Doble falta %",
+   "key": "df_pct",
+   "gap_pp": -0.65
+  },
+  {
+   "group": "Hard · tardía−temprana · 1º saque dentro",
+   "surface": "Hard",
+   "metric": "1º saque dentro",
+   "key": "first_in_pct",
+   "gap_pp": 1.92
+  },
+  {
+   "group": "Hard · tardía−temprana · 1º saque ganado",
+   "surface": "Hard",
+   "metric": "1º saque ganado",
+   "key": "first_won_pct",
+   "gap_pp": 0.82
+  },
+  {
+   "group": "Hard · tardía−temprana · 2º saque ganado",
+   "surface": "Hard",
+   "metric": "2º saque ganado",
+   "key": "second_won_pct",
+   "gap_pp": 0.34
+  },
+  {
+   "group": "Hard · tardía−temprana · Saque ganado",
+   "surface": "Hard",
+   "metric": "Saque ganado",
+   "key": "serve_won_pct",
+   "gap_pp": 1.07
+  },
+  {
+   "group": "Hard · tardía−temprana · Resto ganado",
+   "surface": "Hard",
+   "metric": "Resto ganado",
+   "key": "return_won_pct",
+   "gap_pp": -1.07
+  },
+  {
+   "group": "Hard · tardía−temprana · BP salvados",
+   "surface": "Hard",
+   "metric": "BP salvados",
+   "key": "bp_saved_pct",
+   "gap_pp": 1.09
+  },
+  {
+   "group": "Hard · tardía−temprana · Hold",
+   "surface": "Hard",
+   "metric": "Hold",
+   "key": "hold_pct",
+   "gap_pp": 1.74
+  },
+  {
+   "group": "Clay · tardía−temprana · Ace %",
+   "surface": "Clay",
+   "metric": "Ace %",
+   "key": "ace_pct",
+   "gap_pp": -0.26
+  },
+  {
+   "group": "Clay · tardía−temprana · Doble falta %",
+   "surface": "Clay",
+   "metric": "Doble falta %",
+   "key": "df_pct",
+   "gap_pp": -0.18
+  },
+  {
+   "group": "Clay · tardía−temprana · 1º saque dentro",
+   "surface": "Clay",
+   "metric": "1º saque dentro",
+   "key": "first_in_pct",
+   "gap_pp": 0.97
+  },
+  {
+   "group": "Clay · tardía−temprana · 1º saque ganado",
+   "surface": "Clay",
+   "metric": "1º saque ganado",
+   "key": "first_won_pct",
+   "gap_pp": -0.17
+  },
+  {
+   "group": "Clay · tardía−temprana · 2º saque ganado",
+   "surface": "Clay",
+   "metric": "2º saque ganado",
+   "key": "second_won_pct",
+   "gap_pp": 0.03
+  },
+  {
+   "group": "Clay · tardía−temprana · Saque ganado",
+   "surface": "Clay",
+   "metric": "Saque ganado",
+   "key": "serve_won_pct",
+   "gap_pp": 0.09
+  },
+  {
+   "group": "Clay · tardía−temprana · Resto ganado",
+   "surface": "Clay",
+   "metric": "Resto ganado",
+   "key": "return_won_pct",
+   "gap_pp": -0.09
+  },
+  {
+   "group": "Clay · tardía−temprana · BP salvados",
+   "surface": "Clay",
+   "metric": "BP salvados",
+   "key": "bp_saved_pct",
+   "gap_pp": 0.61
+  },
+  {
+   "group": "Clay · tardía−temprana · Hold",
+   "surface": "Clay",
+   "metric": "Hold",
+   "key": "hold_pct",
+   "gap_pp": 0.24
+  },
+  {
+   "group": "Grass · tardía−temprana · Ace %",
+   "surface": "Grass",
+   "metric": "Ace %",
+   "key": "ace_pct",
+   "gap_pp": 1.63
+  },
+  {
+   "group": "Grass · tardía−temprana · Doble falta %",
+   "surface": "Grass",
+   "metric": "Doble falta %",
+   "key": "df_pct",
+   "gap_pp": -0.27
+  },
+  {
+   "group": "Grass · tardía−temprana · 1º saque dentro",
+   "surface": "Grass",
+   "metric": "1º saque dentro",
+   "key": "first_in_pct",
+   "gap_pp": 0.88
+  },
+  {
+   "group": "Grass · tardía−temprana · 1º saque ganado",
+   "surface": "Grass",
+   "metric": "1º saque ganado",
+   "key": "first_won_pct",
+   "gap_pp": 1.91
+  },
+  {
+   "group": "Grass · tardía−temprana · 2º saque ganado",
+   "surface": "Grass",
+   "metric": "2º saque ganado",
+   "key": "second_won_pct",
+   "gap_pp": 0.18
+  },
+  {
+   "group": "Grass · tardía−temprana · Saque ganado",
+   "surface": "Grass",
+   "metric": "Saque ganado",
+   "key": "serve_won_pct",
+   "gap_pp": 1.47
+  },
+  {
+   "group": "Grass · tardía−temprana · Resto ganado",
+   "surface": "Grass",
+   "metric": "Resto ganado",
+   "key": "return_won_pct",
+   "gap_pp": -1.47
+  },
+  {
+   "group": "Grass · tardía−temprana · BP salvados",
+   "surface": "Grass",
+   "metric": "BP salvados",
+   "key": "bp_saved_pct",
+   "gap_pp": 2.12
+  },
+  {
+   "group": "Grass · tardía−temprana · Hold",
+   "surface": "Grass",
+   "metric": "Hold",
+   "key": "hold_pct",
+   "gap_pp": 2.54
+  }
+ ],
+ "players_late": [
+  {
+   "matches": 321,
+   "svpt": 24567,
+   "ret_pts": 26515,
+   "ace_pct": 0.0876,
+   "df_pct": 0.0341,
+   "first_in_pct": 0.6458,
+   "first_won_pct": 0.7691,
+   "second_won_pct": 0.5646,
+   "serve_won_pct": 0.6967,
+   "return_won_pct": 0.4129,
+   "bp_saved_pct": 0.6598,
+   "hold_pct": 0.887,
+   "name": "Novak Djokovic",
+   "late_share": 0.3956,
+   "final_share": 0.1153
+  },
+  {
+   "matches": 191,
+   "svpt": 14408,
+   "ret_pts": 15877,
+   "ace_pct": 0.063,
+   "df_pct": 0.0292,
+   "first_in_pct": 0.652,
+   "first_won_pct": 0.7323,
+   "second_won_pct": 0.57,
+   "serve_won_pct": 0.6758,
+   "return_won_pct": 0.4079,
+   "bp_saved_pct": 0.6422,
+   "hold_pct": 0.8599,
+   "name": "Carlos Alcaraz",
+   "late_share": 0.3403,
+   "final_share": 0.0681
+  },
+  {
+   "matches": 289,
+   "svpt": 21609,
+   "ret_pts": 22687,
+   "ace_pct": 0.0886,
+   "df_pct": 0.0255,
+   "first_in_pct": 0.6076,
+   "first_won_pct": 0.7663,
+   "second_won_pct": 0.5564,
+   "serve_won_pct": 0.6839,
+   "return_won_pct": 0.4047,
+   "bp_saved_pct": 0.7013,
+   "hold_pct": 0.8793,
+   "name": "Jannik Sinner",
+   "late_share": 0.3772,
+   "final_share": 0.1003
+  },
+  {
+   "matches": 190,
+   "svpt": 14969,
+   "ret_pts": 15664,
+   "ace_pct": 0.0597,
+   "df_pct": 0.0297,
+   "first_in_pct": 0.6564,
+   "first_won_pct": 0.7442,
+   "second_won_pct": 0.5668,
+   "serve_won_pct": 0.6833,
+   "return_won_pct": 0.4043,
+   "bp_saved_pct": 0.673,
+   "hold_pct": 0.8736,
+   "name": "Rafael Nadal",
+   "late_share": 0.3421,
+   "final_share": 0.0895
+  },
+  {
+   "matches": 450,
+   "svpt": 33942,
+   "ret_pts": 35408,
+   "ace_pct": 0.111,
+   "df_pct": 0.0501,
+   "first_in_pct": 0.6185,
+   "first_won_pct": 0.7605,
+   "second_won_pct": 0.5126,
+   "serve_won_pct": 0.6659,
+   "return_won_pct": 0.4014,
+   "bp_saved_pct": 0.6478,
+   "hold_pct": 0.8457,
+   "name": "Daniil Medvedev",
+   "late_share": 0.36,
+   "final_share": 0.08
+  },
+  {
+   "matches": 142,
+   "svpt": 10999,
+   "ret_pts": 12080,
+   "ace_pct": 0.1154,
+   "df_pct": 0.0249,
+   "first_in_pct": 0.6234,
+   "first_won_pct": 0.7846,
+   "second_won_pct": 0.5763,
+   "serve_won_pct": 0.7062,
+   "return_won_pct": 0.393,
+   "bp_saved_pct": 0.6697,
+   "hold_pct": 0.9003,
+   "name": "Roger Federer",
+   "late_share": 0.4085,
+   "final_share": 0.1127
+  },
+  {
+   "matches": 323,
+   "svpt": 25582,
+   "ret_pts": 26609,
+   "ace_pct": 0.0453,
+   "df_pct": 0.0258,
+   "first_in_pct": 0.655,
+   "first_won_pct": 0.7066,
+   "second_won_pct": 0.5374,
+   "serve_won_pct": 0.6482,
+   "return_won_pct": 0.389,
+   "bp_saved_pct": 0.6176,
+   "hold_pct": 0.8084,
+   "name": "Roberto Bautista Agut",
+   "late_share": 0.257,
+   "final_share": 0.0464
+  },
+  {
+   "matches": 186,
+   "svpt": 14891,
+   "ret_pts": 15297,
+   "ace_pct": 0.042,
+   "df_pct": 0.0277,
+   "first_in_pct": 0.6185,
+   "first_won_pct": 0.7033,
+   "second_won_pct": 0.5423,
+   "serve_won_pct": 0.6419,
+   "return_won_pct": 0.3864,
+   "bp_saved_pct": 0.6079,
+   "hold_pct": 0.8019,
+   "name": "Kei Nishikori",
+   "late_share": 0.3011,
+   "final_share": 0.0484
+  },
+  {
+   "matches": 397,
+   "svpt": 30360,
+   "ret_pts": 32079,
+   "ace_pct": 0.1008,
+   "df_pct": 0.0355,
+   "first_in_pct": 0.6084,
+   "first_won_pct": 0.7635,
+   "second_won_pct": 0.5077,
+   "serve_won_pct": 0.6634,
+   "return_won_pct": 0.3812,
+   "bp_saved_pct": 0.6418,
+   "hold_pct": 0.8388,
+   "name": "Andrey Rublev",
+   "late_share": 0.2796,
+   "final_share": 0.0428
+  },
+  {
+   "matches": 177,
+   "svpt": 13982,
+   "ret_pts": 14295,
+   "ace_pct": 0.1041,
+   "df_pct": 0.029,
+   "first_in_pct": 0.6266,
+   "first_won_pct": 0.7377,
+   "second_won_pct": 0.5214,
+   "serve_won_pct": 0.6569,
+   "return_won_pct": 0.3746,
+   "bp_saved_pct": 0.643,
+   "hold_pct": 0.8327,
+   "name": "Sebastian Korda",
+   "late_share": 0.2542,
+   "final_share": 0.0508
+  },
+  {
+   "matches": 426,
+   "svpt": 33899,
+   "ret_pts": 35619,
+   "ace_pct": 0.1173,
+   "df_pct": 0.0433,
+   "first_in_pct": 0.678,
+   "first_won_pct": 0.7547,
+   "second_won_pct": 0.5114,
+   "serve_won_pct": 0.6763,
+   "return_won_pct": 0.3736,
+   "bp_saved_pct": 0.6404,
+   "hold_pct": 0.8553,
+   "name": "Alexander Zverev",
+   "late_share": 0.3122,
+   "final_share": 0.054
+  },
+  {
+   "matches": 118,
+   "svpt": 9046,
+   "ret_pts": 9462,
+   "ace_pct": 0.1125,
+   "df_pct": 0.0285,
+   "first_in_pct": 0.6433,
+   "first_won_pct": 0.7699,
+   "second_won_pct": 0.5225,
+   "serve_won_pct": 0.6816,
+   "return_won_pct": 0.3736,
+   "bp_saved_pct": 0.613,
+   "hold_pct": 0.8682,
+   "name": "Juan Martin del Potro",
+   "late_share": 0.3644,
+   "final_share": 0.0847
+  }
+ ]
+}

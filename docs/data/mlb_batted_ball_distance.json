@@ -1,0 +1,1656 @@
+{
+ "meta": {
+  "source": "Baseball Savant / Statcast (MLB), caché BIP-only 2026",
+  "rows_cache": 124611,
+  "bip": 123420,
+  "excluded": {
+   "sac_bunt": 682,
+   "sin_distancia": 509
+  },
+  "date_min": "2026-03-25",
+  "date_max": "2026-09-27",
+  "overall": {
+   "n": 123420,
+   "dist_mean": 166.7,
+   "dist_median": 161.0,
+   "dist_p90": 354.0,
+   "over300_pct": 0.2231,
+   "over350_pct": 0.1082,
+   "over400_pct": 0.0247,
+   "ev_mean": 88.3,
+   "hr_pct": 0.0451,
+   "hit_pct": 0.3222
+  },
+  "hr_distance": {
+   "n": 5564,
+   "dist_mean": 396.5,
+   "dist_median": 397.5,
+   "dist_p90": 428.0,
+   "over300_pct": 0.9993,
+   "over350_pct": 0.9732,
+   "over400_pct": 0.4723,
+   "ev_mean": 104.0,
+   "hr_pct": 1.0,
+   "hit_pct": 1.0
+  },
+  "plate_xz_present": 124551,
+  "limit_label": "Condicional a contacto (BIP-only, solo 2026): sin whiff/K/BB, la distancia solo existe si hay batazo. hit_distance_sc es estimación Statcast. Split-half dentro de 2026, no entre temporadas. Parque/clima no ajustados. Nota: plate_x/plate_z sí están en caché (la nota de wave 35 era errónea); EV por ubicación queda candidata, esta pieza es el pivote a distancia. HR por parque ya es la pieza 39.",
+  "method": "BIP sin sac_bunt con hit_distance_sc: distancia por bb_type/resultado/EV/ángulo, cola 300/350/400+, persistencia split-half cronológica por bateador/lanzador y parques por home_team."
+ },
+ "by_bb": [
+  {
+   "group": "Rodado",
+   "n": 51709,
+   "dist_mean": 33.2,
+   "dist_median": 15.0,
+   "dist_p90": 98.0,
+   "over300_pct": 0.0,
+   "over350_pct": 0.0,
+   "over400_pct": 0.0,
+   "ev_mean": 85.1,
+   "hr_pct": 0.0,
+   "hit_pct": 0.2497
+  },
+  {
+   "group": "Línea",
+   "n": 29363,
+   "dist_mean": 249.2,
+   "dist_median": 251.0,
+   "dist_p90": 343.0,
+   "over300_pct": 0.2698,
+   "over350_pct": 0.0818,
+   "over400_pct": 0.0063,
+   "ev_mean": 93.6,
+   "hr_pct": 0.0152,
+   "hit_pct": 0.6242
+  },
+  {
+   "group": "Elevado",
+   "n": 33230,
+   "dist_mean": 313.8,
+   "dist_median": 317.0,
+   "dist_p90": 396.0,
+   "over300_pct": 0.5902,
+   "over350_pct": 0.3295,
+   "over400_pct": 0.0862,
+   "ev_mean": 91.9,
+   "hr_pct": 0.154,
+   "hit_pct": 0.2521
+  },
+  {
+   "group": "Popup",
+   "n": 9118,
+   "dist_mean": 122.3,
+   "dist_median": 129.0,
+   "dist_p90": 185.0,
+   "over300_pct": 0.0,
+   "over350_pct": 0.0,
+   "over400_pct": 0.0,
+   "ev_mean": 76.6,
+   "hr_pct": 0.0,
+   "hit_pct": 0.0167
+  }
+ ],
+ "by_event": [
+  {
+   "group": "Jonrón",
+   "n": 5564,
+   "dist_mean": 396.5,
+   "dist_median": 397.5,
+   "dist_p90": 428.0,
+   "over300_pct": 0.9993,
+   "over350_pct": 0.9732,
+   "over400_pct": 0.4723,
+   "ev_mean": 104.0,
+   "hr_pct": 1.0,
+   "hit_pct": 1.0
+  },
+  {
+   "group": "Triple",
+   "n": 670,
+   "dist_mean": 294.9,
+   "dist_median": 322.0,
+   "dist_p90": 398.0,
+   "over300_pct": 0.5791,
+   "over350_pct": 0.391,
+   "over400_pct": 0.0955,
+   "ev_mean": 98.8,
+   "hr_pct": 0.0,
+   "hit_pct": 1.0
+  },
+  {
+   "group": "Doble",
+   "n": 7485,
+   "dist_mean": 260.0,
+   "dist_median": 281.0,
+   "dist_p90": 377.0,
+   "over300_pct": 0.4414,
+   "over350_pct": 0.2361,
+   "over400_pct": 0.0198,
+   "ev_mean": 97.7,
+   "hr_pct": 0.0,
+   "hit_pct": 1.0
+  },
+  {
+   "group": "Sencillo",
+   "n": 26050,
+   "dist_mean": 143.4,
+   "dist_median": 159.0,
+   "dist_p90": 256.0,
+   "over300_pct": 0.0133,
+   "over350_pct": 0.0031,
+   "over400_pct": 0.0001,
+   "ev_mean": 89.4,
+   "hr_pct": 0.0,
+   "hit_pct": 1.0
+  },
+  {
+   "group": "Out en juego",
+   "n": 73721,
+   "dist_mean": 159.6,
+   "dist_median": 144.0,
+   "dist_p90": 340.0,
+   "over300_pct": 0.2303,
+   "over350_pct": 0.0751,
+   "over400_pct": 0.0027,
+   "ev_mean": 86.0,
+   "hr_pct": 0.0,
+   "hit_pct": 0.0
+  },
+  {
+   "group": "Force out",
+   "n": 3375,
+   "dist_mean": 27.8,
+   "dist_median": 11.0,
+   "dist_p90": 83.0,
+   "over300_pct": 0.0003,
+   "over350_pct": 0.0003,
+   "over400_pct": 0.0,
+   "ev_mean": 83.5,
+   "hr_pct": 0.0,
+   "hit_pct": 0.0
+  },
+  {
+   "group": "Doble play",
+   "n": 3124,
+   "dist_mean": 30.6,
+   "dist_median": 16.0,
+   "dist_p90": 81.0,
+   "over300_pct": 0.0,
+   "over350_pct": 0.0,
+   "over400_pct": 0.0,
+   "ev_mean": 88.6,
+   "hr_pct": 0.0,
+   "hit_pct": 0.0
+  }
+ ],
+ "by_ev": [
+  {
+   "group": "EV <85",
+   "n": 42340,
+   "dist_mean": 107.5,
+   "dist_median": 81.0,
+   "dist_p90": 258.0,
+   "over300_pct": 0.0131,
+   "over350_pct": 0.0,
+   "over400_pct": 0.0,
+   "ev_mean": 71.9,
+   "hr_pct": 0.0,
+   "hit_pct": 0.218
+  },
+  {
+   "group": "85–90",
+   "n": 14867,
+   "dist_mean": 166.8,
+   "dist_median": 185.0,
+   "dist_p90": 313.0,
+   "over300_pct": 0.1711,
+   "over350_pct": 0.0022,
+   "over400_pct": 0.0,
+   "ev_mean": 87.5,
+   "hr_pct": 0.0005,
+   "hit_pct": 0.1979
+  },
+  {
+   "group": "90–95",
+   "n": 18125,
+   "dist_mean": 185.5,
+   "dist_median": 216.0,
+   "dist_p90": 338.0,
+   "over300_pct": 0.2946,
+   "over350_pct": 0.0482,
+   "over400_pct": 0.0001,
+   "ev_mean": 92.5,
+   "hr_pct": 0.0057,
+   "hit_pct": 0.2376
+  },
+  {
+   "group": "95–100",
+   "n": 19838,
+   "dist_mean": 199.5,
+   "dist_median": 228.0,
+   "dist_p90": 366.0,
+   "over300_pct": 0.376,
+   "over350_pct": 0.1898,
+   "over400_pct": 0.0037,
+   "ev_mean": 97.5,
+   "hr_pct": 0.0421,
+   "hit_pct": 0.3452
+  },
+  {
+   "group": "100–105",
+   "n": 17706,
+   "dist_mean": 214.9,
+   "dist_median": 237.0,
+   "dist_p90": 392.0,
+   "over300_pct": 0.4094,
+   "over350_pct": 0.2993,
+   "over400_pct": 0.0663,
+   "ev_mean": 102.3,
+   "hr_pct": 0.13,
+   "hit_pct": 0.5225
+  },
+  {
+   "group": "105+",
+   "n": 10475,
+   "dist_mean": 231.3,
+   "dist_median": 247.0,
+   "dist_p90": 415.0,
+   "over300_pct": 0.4194,
+   "over350_pct": 0.3228,
+   "over400_pct": 0.1721,
+   "ev_mean": 107.7,
+   "hr_pct": 0.221,
+   "hit_pct": 0.6846
+  }
+ ],
+ "by_la": [
+  {
+   "group": "Ángulo <0°",
+   "n": 36356,
+   "dist_mean": 11.8,
+   "dist_median": 8.0,
+   "dist_p90": 28.0,
+   "over300_pct": 0.0,
+   "over350_pct": 0.0,
+   "over400_pct": 0.0,
+   "ev_mean": 83.7,
+   "hr_pct": 0.0,
+   "hit_pct": 0.1757
+  },
+  {
+   "group": "0–10°",
+   "n": 17123,
+   "dist_mean": 95.9,
+   "dist_median": 88.0,
+   "dist_p90": 158.0,
+   "over300_pct": 0.0001,
+   "over350_pct": 0.0,
+   "over400_pct": 0.0,
+   "ev_mean": 93.0,
+   "hr_pct": 0.0001,
+   "hit_pct": 0.465
+  },
+  {
+   "group": "10–25°",
+   "n": 27091,
+   "dist_mean": 260.4,
+   "dist_median": 261.0,
+   "dist_p90": 363.0,
+   "over300_pct": 0.334,
+   "over350_pct": 0.1396,
+   "over400_pct": 0.0224,
+   "ev_mean": 93.2,
+   "hr_pct": 0.0403,
+   "hit_pct": 0.6437
+  },
+  {
+   "group": "25–35°",
+   "n": 15647,
+   "dist_mean": 334.4,
+   "dist_median": 345.0,
+   "dist_p90": 407.0,
+   "over300_pct": 0.7468,
+   "over350_pct": 0.4688,
+   "over400_pct": 0.1402,
+   "ev_mean": 91.4,
+   "hr_pct": 0.2299,
+   "hit_pct": 0.3877
+  },
+  {
+   "group": "35°+",
+   "n": 27203,
+   "dist_mean": 228.6,
+   "dist_median": 242.0,
+   "dist_p90": 342.0,
+   "over300_pct": 0.2501,
+   "over350_pct": 0.0821,
+   "over400_pct": 0.0092,
+   "ev_mean": 85.0,
+   "hr_pct": 0.0321,
+   "hit_pct": 0.0703
+  }
+ ],
+ "persistence": {
+  "batter_dist": {
+   "mid_date": "2026-06-26",
+   "players": 70,
+   "r": 0.724,
+   "table": [
+    {
+     "batter": "670541",
+     "name": "Alvarez, Yordan",
+     "n1": 236,
+     "n2": 214,
+     "first": 218.6,
+     "second": 202.8,
+     "overall": 211.1
+    },
+    {
+     "batter": "678246",
+     "name": "Vargas, Miguel",
+     "n1": 225,
+     "n2": 242,
+     "first": 199.1,
+     "second": 198.2,
+     "overall": 198.6
+    },
+    {
+     "batter": "695734",
+     "name": "Lile, Daylen",
+     "n1": 259,
+     "n2": 222,
+     "first": 179.9,
+     "second": 215.2,
+     "overall": 196.2
+    },
+    {
+     "batter": "677800",
+     "name": "Abreu, Wilyer",
+     "n1": 236,
+     "n2": 226,
+     "first": 192.7,
+     "second": 195.7,
+     "overall": 194.1
+    },
+    {
+     "batter": "691718",
+     "name": "Crow-Armstrong, Pete",
+     "n1": 219,
+     "n2": 224,
+     "first": 181.6,
+     "second": 203.8,
+     "overall": 192.8
+    },
+    {
+     "batter": "621566",
+     "name": "Olson, Matt",
+     "n1": 230,
+     "n2": 229,
+     "first": 187.5,
+     "second": 197.7,
+     "overall": 192.6
+    },
+    {
+     "batter": "700250",
+     "name": "Rice, Ben",
+     "n1": 207,
+     "n2": 207,
+     "first": 182.5,
+     "second": 195.2,
+     "overall": 188.9
+    },
+    {
+     "batter": "666018",
+     "name": "Aranda, Jonathan",
+     "n1": 209,
+     "n2": 215,
+     "first": 181.3,
+     "second": 193.6,
+     "overall": 187.5
+    },
+    {
+     "batter": "670623",
+     "name": "Paredes, Isaac",
+     "n1": 223,
+     "n2": 257,
+     "first": 189.6,
+     "second": 185.4,
+     "overall": 187.4
+    },
+    {
+     "batter": "701538",
+     "name": "Merrill, Jackson",
+     "n1": 213,
+     "n2": 242,
+     "first": 177.7,
+     "second": 195.6,
+     "overall": 187.2
+    },
+    {
+     "batter": "805808",
+     "name": "McGonigle, Kevin",
+     "n1": 247,
+     "n2": 260,
+     "first": 179.9,
+     "second": 192.3,
+     "overall": 186.3
+    },
+    {
+     "batter": "677951",
+     "name": "Witt Jr., Bobby",
+     "n1": 239,
+     "n2": 209,
+     "first": 187.1,
+     "second": 181.9,
+     "overall": 184.7
+    },
+    {
+     "batter": "693307",
+     "name": "Dingler, Dillon",
+     "n1": 212,
+     "n2": 204,
+     "first": 191.1,
+     "second": 174.5,
+     "overall": 182.9
+    },
+    {
+     "batter": "624413",
+     "name": "Alonso, Pete",
+     "n1": 229,
+     "n2": 209,
+     "first": 175.7,
+     "second": 190.7,
+     "overall": 182.8
+    },
+    {
+     "batter": "645277",
+     "name": "Albies, Ozzie",
+     "n1": 268,
+     "n2": 252,
+     "first": 182.2,
+     "second": 179.1,
+     "overall": 180.7
+    },
+    {
+     "batter": "663656",
+     "name": "Tucker, Kyle",
+     "n1": 211,
+     "n2": 229,
+     "first": 169.8,
+     "second": 188.6,
+     "overall": 179.6
+    },
+    {
+     "batter": "683737",
+     "name": "Busch, Michael",
+     "n1": 214,
+     "n2": 225,
+     "first": 175.8,
+     "second": 180.5,
+     "overall": 178.2
+    },
+    {
+     "batter": "807712",
+     "name": "Keaschall, Luke",
+     "n1": 220,
+     "n2": 228,
+     "first": 171.3,
+     "second": 183.5,
+     "overall": 177.5
+    },
+    {
+     "batter": "521692",
+     "name": "Perez, Salvador",
+     "n1": 241,
+     "n2": 227,
+     "first": 176.0,
+     "second": 178.6,
+     "overall": 177.3
+    },
+    {
+     "batter": "682928",
+     "name": "Abrams, CJ",
+     "n1": 225,
+     "n2": 201,
+     "first": 171.3,
+     "second": 181.4,
+     "overall": 176.1
+    },
+    {
+     "batter": "686797",
+     "name": "Lee, Brooks",
+     "n1": 236,
+     "n2": 251,
+     "first": 165.4,
+     "second": 184.0,
+     "overall": 175.0
+    },
+    {
+     "batter": "592518",
+     "name": "Machado, Manny",
+     "n1": 215,
+     "n2": 238,
+     "first": 162.0,
+     "second": 185.7,
+     "overall": 174.5
+    },
+    {
+     "batter": "607043",
+     "name": "Nimmo, Brandon",
+     "n1": 238,
+     "n2": 210,
+     "first": 190.0,
+     "second": 156.9,
+     "overall": 174.4
+    },
+    {
+     "batter": "681082",
+     "name": "Stott, Bryson",
+     "n1": 213,
+     "n2": 224,
+     "first": 176.1,
+     "second": 172.6,
+     "overall": 174.3
+    },
+    {
+     "batter": "681198",
+     "name": "Rumfield, TJ",
+     "n1": 229,
+     "n2": 229,
+     "first": 177.2,
+     "second": 171.2,
+     "overall": 174.2
+    }
+   ]
+  },
+  "batter_air_dist": {
+   "mid_date": "2026-06-26",
+   "players": 67,
+   "r": 0.512,
+   "table": [
+    {
+     "batter": "621566",
+     "name": "Olson, Matt",
+     "n1": 125,
+     "n2": 130,
+     "first": 303.9,
+     "second": 310.5,
+     "overall": 307.3
+    },
+    {
+     "batter": "646240",
+     "name": "Devers, Rafael",
+     "n1": 111,
+     "n2": 103,
+     "first": 296.4,
+     "second": 315.7,
+     "overall": 305.7
+    },
+    {
+     "batter": "695600",
+     "name": "Jensen, Carter",
+     "n1": 103,
+     "n2": 109,
+     "first": 289.5,
+     "second": 311.9,
+     "overall": 301.0
+    },
+    {
+     "batter": "700250",
+     "name": "Rice, Ben",
+     "n1": 109,
+     "n2": 121,
+     "first": 299.9,
+     "second": 299.4,
+     "overall": 299.7
+    },
+    {
+     "batter": "656941",
+     "name": "Schwarber, Kyle",
+     "n1": 110,
+     "n2": 103,
+     "first": 305.1,
+     "second": 289.3,
+     "overall": 297.5
+    },
+    {
+     "batter": "624413",
+     "name": "Alonso, Pete",
+     "n1": 119,
+     "n2": 116,
+     "first": 290.8,
+     "second": 301.3,
+     "overall": 296.0
+    },
+    {
+     "batter": "670541",
+     "name": "Alvarez, Yordan",
+     "n1": 159,
+     "n2": 132,
+     "first": 296.6,
+     "second": 295.0,
+     "overall": 295.9
+    },
+    {
+     "batter": "668804",
+     "name": "Reynolds, Bryan",
+     "n1": 107,
+     "n2": 115,
+     "first": 294.5,
+     "second": 295.2,
+     "overall": 294.8
+    },
+    {
+     "batter": "682998",
+     "name": "Carroll, Corbin",
+     "n1": 107,
+     "n2": 114,
+     "first": 296.4,
+     "second": 293.3,
+     "overall": 294.8
+    },
+    {
+     "batter": "665487",
+     "name": "Tatis Jr., Fernando",
+     "n1": 109,
+     "n2": 114,
+     "first": 277.0,
+     "second": 311.0,
+     "overall": 294.3
+    },
+    {
+     "batter": "607208",
+     "name": "Turner, Trea",
+     "n1": 115,
+     "n2": 119,
+     "first": 286.3,
+     "second": 299.3,
+     "overall": 292.9
+    },
+    {
+     "batter": "678246",
+     "name": "Vargas, Miguel",
+     "n1": 134,
+     "n2": 143,
+     "first": 296.6,
+     "second": 288.9,
+     "overall": 292.6
+    },
+    {
+     "batter": "677800",
+     "name": "Abreu, Wilyer",
+     "n1": 140,
+     "n2": 130,
+     "first": 290.5,
+     "second": 294.8,
+     "overall": 292.6
+    },
+    {
+     "batter": "592518",
+     "name": "Machado, Manny",
+     "n1": 105,
+     "n2": 134,
+     "first": 291.5,
+     "second": 292.9,
+     "overall": 292.3
+    },
+    {
+     "batter": "691023",
+     "name": "Walker, Jordan",
+     "n1": 114,
+     "n2": 101,
+     "first": 293.6,
+     "second": 289.7,
+     "overall": 291.8
+    },
+    {
+     "batter": "691718",
+     "name": "Crow-Armstrong, Pete",
+     "n1": 118,
+     "n2": 135,
+     "first": 289.3,
+     "second": 293.8,
+     "overall": 291.7
+    },
+    {
+     "batter": "676475",
+     "name": "Burleson, Alec",
+     "n1": 130,
+     "n2": 110,
+     "first": 289.1,
+     "second": 293.8,
+     "overall": 291.3
+    },
+    {
+     "batter": "605137",
+     "name": "Bell, Josh",
+     "n1": 111,
+     "n2": 113,
+     "first": 285.9,
+     "second": 296.4,
+     "overall": 291.2
+    },
+    {
+     "batter": "682928",
+     "name": "Abrams, CJ",
+     "n1": 120,
+     "n2": 101,
+     "first": 280.0,
+     "second": 304.0,
+     "overall": 291.0
+    },
+    {
+     "batter": "677951",
+     "name": "Witt Jr., Bobby",
+     "n1": 135,
+     "n2": 114,
+     "first": 288.5,
+     "second": 293.9,
+     "overall": 291.0
+    },
+    {
+     "batter": "701538",
+     "name": "Merrill, Jackson",
+     "n1": 115,
+     "n2": 150,
+     "first": 290.8,
+     "second": 288.6,
+     "overall": 289.6
+    },
+    {
+     "batter": "664040",
+     "name": "Lowe, Brandon",
+     "n1": 125,
+     "n2": 104,
+     "first": 291.4,
+     "second": 287.2,
+     "overall": 289.5
+    },
+    {
+     "batter": "661388",
+     "name": "Contreras, William",
+     "n1": 128,
+     "n2": 115,
+     "first": 280.4,
+     "second": 299.6,
+     "overall": 289.5
+    },
+    {
+     "batter": "681082",
+     "name": "Stott, Bryson",
+     "n1": 108,
+     "n2": 121,
+     "first": 298.6,
+     "second": 281.2,
+     "overall": 289.4
+    },
+    {
+     "batter": "607043",
+     "name": "Nimmo, Brandon",
+     "n1": 138,
+     "n2": 106,
+     "first": 300.3,
+     "second": 275.2,
+     "overall": 289.4
+    }
+   ]
+  },
+  "batter_over400": {
+   "mid_date": "2026-06-26",
+   "players": 70,
+   "r": 0.52,
+   "table": [
+    {
+     "batter": "621566",
+     "name": "Olson, Matt",
+     "n1": 230,
+     "n2": 229,
+     "first": 6.1,
+     "second": 6.6,
+     "overall": 6.3
+    },
+    {
+     "batter": "691406",
+     "name": "Caminero, Junior",
+     "n1": 236,
+     "n2": 254,
+     "first": 4.2,
+     "second": 8.3,
+     "overall": 6.3
+    },
+    {
+     "batter": "624413",
+     "name": "Alonso, Pete",
+     "n1": 229,
+     "n2": 209,
+     "first": 4.4,
+     "second": 7.7,
+     "overall": 5.9
+    },
+    {
+     "batter": "670541",
+     "name": "Alvarez, Yordan",
+     "n1": 236,
+     "n2": 214,
+     "first": 6.4,
+     "second": 5.1,
+     "overall": 5.8
+    },
+    {
+     "batter": "691718",
+     "name": "Crow-Armstrong, Pete",
+     "n1": 219,
+     "n2": 224,
+     "first": 3.7,
+     "second": 7.1,
+     "overall": 5.4
+    },
+    {
+     "batter": "701538",
+     "name": "Merrill, Jackson",
+     "n1": 213,
+     "n2": 242,
+     "first": 2.8,
+     "second": 7.0,
+     "overall": 5.1
+    },
+    {
+     "batter": "671277",
+     "name": "García Jr., Luis",
+     "n1": 204,
+     "n2": 214,
+     "first": 3.4,
+     "second": 5.1,
+     "overall": 4.3
+    },
+    {
+     "batter": "691023",
+     "name": "Walker, Jordan",
+     "n1": 221,
+     "n2": 218,
+     "first": 5.0,
+     "second": 3.7,
+     "overall": 4.3
+    },
+    {
+     "batter": "693307",
+     "name": "Dingler, Dillon",
+     "n1": 212,
+     "n2": 204,
+     "first": 5.7,
+     "second": 2.9,
+     "overall": 4.3
+    },
+    {
+     "batter": "547180",
+     "name": "Harper, Bryce",
+     "n1": 223,
+     "n2": 213,
+     "first": 4.9,
+     "second": 3.3,
+     "overall": 4.1
+    },
+    {
+     "batter": "700250",
+     "name": "Rice, Ben",
+     "n1": 207,
+     "n2": 207,
+     "first": 4.8,
+     "second": 3.4,
+     "overall": 4.1
+    },
+    {
+     "batter": "682998",
+     "name": "Carroll, Corbin",
+     "n1": 215,
+     "n2": 219,
+     "first": 5.1,
+     "second": 3.2,
+     "overall": 4.1
+    },
+    {
+     "batter": "682928",
+     "name": "Abrams, CJ",
+     "n1": 225,
+     "n2": 201,
+     "first": 3.1,
+     "second": 5.0,
+     "overall": 4.0
+    },
+    {
+     "batter": "677800",
+     "name": "Abreu, Wilyer",
+     "n1": 236,
+     "n2": 226,
+     "first": 2.1,
+     "second": 5.8,
+     "overall": 3.9
+    },
+    {
+     "batter": "666176",
+     "name": "Adell, Jo",
+     "n1": 241,
+     "n2": 206,
+     "first": 3.3,
+     "second": 4.4,
+     "overall": 3.8
+    },
+    {
+     "batter": "606466",
+     "name": "Marte, Ketel",
+     "n1": 258,
+     "n2": 219,
+     "first": 4.7,
+     "second": 2.7,
+     "overall": 3.8
+    },
+    {
+     "batter": "677594",
+     "name": "Rodríguez, Julio",
+     "n1": 250,
+     "n2": 204,
+     "first": 4.8,
+     "second": 2.5,
+     "overall": 3.7
+    },
+    {
+     "batter": "676475",
+     "name": "Burleson, Alec",
+     "n1": 255,
+     "n2": 232,
+     "first": 3.9,
+     "second": 3.4,
+     "overall": 3.7
+    },
+    {
+     "batter": "683737",
+     "name": "Busch, Michael",
+     "n1": 214,
+     "n2": 225,
+     "first": 2.8,
+     "second": 4.4,
+     "overall": 3.6
+    },
+    {
+     "batter": "701398",
+     "name": "Stewart, Sal",
+     "n1": 217,
+     "n2": 250,
+     "first": 2.3,
+     "second": 4.4,
+     "overall": 3.4
+    },
+    {
+     "batter": "665487",
+     "name": "Tatis Jr., Fernando",
+     "n1": 236,
+     "n2": 265,
+     "first": 0.8,
+     "second": 5.7,
+     "overall": 3.4
+    },
+    {
+     "batter": "521692",
+     "name": "Perez, Salvador",
+     "n1": 241,
+     "n2": 227,
+     "first": 1.2,
+     "second": 5.7,
+     "overall": 3.4
+    },
+    {
+     "batter": "695734",
+     "name": "Lile, Daylen",
+     "n1": 259,
+     "n2": 222,
+     "first": 1.9,
+     "second": 5.0,
+     "overall": 3.3
+    },
+    {
+     "batter": "666018",
+     "name": "Aranda, Jonathan",
+     "n1": 209,
+     "n2": 215,
+     "first": 4.3,
+     "second": 2.3,
+     "overall": 3.3
+    },
+    {
+     "batter": "605137",
+     "name": "Bell, Josh",
+     "n1": 216,
+     "n2": 233,
+     "first": 2.3,
+     "second": 4.3,
+     "overall": 3.3
+    }
+   ]
+  },
+  "pitcher_dist": {
+   "mid_date": "2026-06-26",
+   "players": 58,
+   "r": 0.564,
+   "table": [
+    {
+     "pitcher": "608372",
+     "name": null,
+     "n1": 265,
+     "n2": 254,
+     "first": 187.2,
+     "second": 193.0,
+     "overall": 190.0
+    },
+    {
+     "pitcher": "680732",
+     "name": null,
+     "n1": 239,
+     "n2": 218,
+     "first": 176.6,
+     "second": 189.8,
+     "overall": 182.9
+    },
+    {
+     "pitcher": "622491",
+     "name": null,
+     "n1": 214,
+     "n2": 209,
+     "first": 172.7,
+     "second": 192.1,
+     "overall": 182.3
+    },
+    {
+     "pitcher": "592662",
+     "name": null,
+     "n1": 240,
+     "n2": 231,
+     "first": 187.9,
+     "second": 176.5,
+     "overall": 182.3
+    },
+    {
+     "pitcher": "669461",
+     "name": null,
+     "n1": 246,
+     "n2": 213,
+     "first": 182.4,
+     "second": 179.2,
+     "overall": 180.9
+    },
+    {
+     "pitcher": "641927",
+     "name": null,
+     "n1": 213,
+     "n2": 211,
+     "first": 170.0,
+     "second": 191.4,
+     "overall": 180.7
+    },
+    {
+     "pitcher": "671737",
+     "name": null,
+     "n1": 211,
+     "n2": 249,
+     "first": 188.1,
+     "second": 174.0,
+     "overall": 180.4
+    },
+    {
+     "pitcher": "608379",
+     "name": null,
+     "n1": 297,
+     "n2": 293,
+     "first": 166.9,
+     "second": 194.0,
+     "overall": 180.3
+    },
+    {
+     "pitcher": "684007",
+     "name": null,
+     "n1": 255,
+     "n2": 232,
+     "first": 177.0,
+     "second": 183.6,
+     "overall": 180.2
+    },
+    {
+     "pitcher": "681190",
+     "name": null,
+     "n1": 246,
+     "n2": 211,
+     "first": 193.6,
+     "second": 162.6,
+     "overall": 179.3
+    },
+    {
+     "pitcher": "607200",
+     "name": null,
+     "n1": 242,
+     "n2": 206,
+     "first": 174.1,
+     "second": 184.5,
+     "overall": 178.9
+    },
+    {
+     "pitcher": "607536",
+     "name": null,
+     "n1": 249,
+     "n2": 218,
+     "first": 185.9,
+     "second": 170.8,
+     "overall": 178.9
+    },
+    {
+     "pitcher": "676440",
+     "name": null,
+     "n1": 271,
+     "n2": 295,
+     "first": 174.2,
+     "second": 181.7,
+     "overall": 178.1
+    },
+    {
+     "pitcher": "663903",
+     "name": null,
+     "n1": 230,
+     "n2": 277,
+     "first": 181.8,
+     "second": 174.8,
+     "overall": 177.9
+    },
+    {
+     "pitcher": "607625",
+     "name": null,
+     "n1": 278,
+     "n2": 271,
+     "first": 184.3,
+     "second": 171.0,
+     "overall": 177.7
+    },
+    {
+     "pitcher": "671096",
+     "name": null,
+     "n1": 251,
+     "n2": 257,
+     "first": 174.7,
+     "second": 179.6,
+     "overall": 177.2
+    },
+    {
+     "pitcher": "518876",
+     "name": null,
+     "n1": 255,
+     "n2": 257,
+     "first": 189.4,
+     "second": 165.0,
+     "overall": 177.1
+    },
+    {
+     "pitcher": "607259",
+     "name": null,
+     "n1": 288,
+     "n2": 293,
+     "first": 179.4,
+     "second": 174.0,
+     "overall": 176.7
+    },
+    {
+     "pitcher": "672282",
+     "name": null,
+     "n1": 244,
+     "n2": 228,
+     "first": 171.3,
+     "second": 179.8,
+     "overall": 175.4
+    },
+    {
+     "pitcher": "669302",
+     "name": null,
+     "n1": 241,
+     "n2": 243,
+     "first": 187.3,
+     "second": 162.9,
+     "overall": 175.1
+    },
+    {
+     "pitcher": "642547",
+     "name": null,
+     "n1": 272,
+     "n2": 227,
+     "first": 157.2,
+     "second": 195.8,
+     "overall": 174.8
+    },
+    {
+     "pitcher": "669358",
+     "name": null,
+     "n1": 287,
+     "n2": 256,
+     "first": 175.5,
+     "second": 172.2,
+     "overall": 173.9
+    },
+    {
+     "pitcher": "669022",
+     "name": null,
+     "n1": 246,
+     "n2": 250,
+     "first": 180.8,
+     "second": 166.7,
+     "overall": 173.7
+    },
+    {
+     "pitcher": "702070",
+     "name": null,
+     "n1": 245,
+     "n2": 273,
+     "first": 175.3,
+     "second": 171.6,
+     "overall": 173.4
+    },
+    {
+     "pitcher": "693433",
+     "name": null,
+     "n1": 261,
+     "n2": 226,
+     "first": 177.1,
+     "second": 167.4,
+     "overall": 172.6
+    }
+   ]
+  }
+ },
+ "parks": [
+  {
+   "team": "CIN",
+   "n": 3778,
+   "dist_mean": 181.7,
+   "dist_median": 187.0,
+   "dist_p90": 355.0,
+   "over300_pct": 0.2517,
+   "over350_pct": 0.1138,
+   "over400_pct": 0.0246,
+   "ev_mean": 89.5,
+   "hr_pct": 0.0548,
+   "hit_pct": 0.3261
+  },
+  {
+   "team": "COL",
+   "n": 4504,
+   "dist_mean": 177.0,
+   "dist_median": 174.0,
+   "dist_p90": 369.0,
+   "over300_pct": 0.2547,
+   "over350_pct": 0.1425,
+   "over400_pct": 0.0504,
+   "ev_mean": 88.4,
+   "hr_pct": 0.0468,
+   "hit_pct": 0.3559
+  },
+  {
+   "team": "MIN",
+   "n": 4242,
+   "dist_mean": 174.6,
+   "dist_median": 177.0,
+   "dist_p90": 353.0,
+   "over300_pct": 0.236,
+   "over350_pct": 0.1089,
+   "over400_pct": 0.0222,
+   "ev_mean": 88.5,
+   "hr_pct": 0.0389,
+   "hit_pct": 0.319
+  },
+  {
+   "team": "KC",
+   "n": 4383,
+   "dist_mean": 173.5,
+   "dist_median": 173.0,
+   "dist_p90": 361.0,
+   "over300_pct": 0.2412,
+   "over350_pct": 0.1214,
+   "over400_pct": 0.034,
+   "ev_mean": 88.9,
+   "hr_pct": 0.0445,
+   "hit_pct": 0.3281
+  },
+  {
+   "team": "ATH",
+   "n": 4392,
+   "dist_mean": 172.8,
+   "dist_median": 171.0,
+   "dist_p90": 363.0,
+   "over300_pct": 0.2409,
+   "over350_pct": 0.1259,
+   "over400_pct": 0.0355,
+   "ev_mean": 88.2,
+   "hr_pct": 0.0608,
+   "hit_pct": 0.36
+  },
+  {
+   "team": "NYY",
+   "n": 3843,
+   "dist_mean": 172.6,
+   "dist_median": 175.0,
+   "dist_p90": 356.0,
+   "over300_pct": 0.2332,
+   "over350_pct": 0.115,
+   "over400_pct": 0.0226,
+   "ev_mean": 89.0,
+   "hr_pct": 0.0562,
+   "hit_pct": 0.3208
+  },
+  {
+   "team": "ATL",
+   "n": 4236,
+   "dist_mean": 170.8,
+   "dist_median": 168.0,
+   "dist_p90": 360.0,
+   "over300_pct": 0.2335,
+   "over350_pct": 0.1209,
+   "over400_pct": 0.0264,
+   "ev_mean": 88.8,
+   "hr_pct": 0.047,
+   "hit_pct": 0.3206
+  },
+  {
+   "team": "TEX",
+   "n": 4067,
+   "dist_mean": 170.6,
+   "dist_median": 168.0,
+   "dist_p90": 359.0,
+   "over300_pct": 0.2402,
+   "over350_pct": 0.1193,
+   "over400_pct": 0.029,
+   "ev_mean": 88.5,
+   "hr_pct": 0.0445,
+   "hit_pct": 0.3105
+  },
+  {
+   "team": "CHC",
+   "n": 4264,
+   "dist_mean": 169.5,
+   "dist_median": 164.5,
+   "dist_p90": 355.0,
+   "over300_pct": 0.2251,
+   "over350_pct": 0.1109,
+   "over400_pct": 0.0237,
+   "ev_mean": 88.5,
+   "hr_pct": 0.0558,
+   "hit_pct": 0.3227
+  },
+  {
+   "team": "BAL",
+   "n": 4060,
+   "dist_mean": 169.2,
+   "dist_median": 162.5,
+   "dist_p90": 356.0,
+   "over300_pct": 0.2259,
+   "over350_pct": 0.1128,
+   "over400_pct": 0.0224,
+   "ev_mean": 88.9,
+   "hr_pct": 0.0463,
+   "hit_pct": 0.3145
+  },
+  {
+   "team": "HOU",
+   "n": 3928,
+   "dist_mean": 168.7,
+   "dist_median": 162.0,
+   "dist_p90": 353.0,
+   "over300_pct": 0.2281,
+   "over350_pct": 0.1064,
+   "over400_pct": 0.0191,
+   "ev_mean": 88.1,
+   "hr_pct": 0.0547,
+   "hit_pct": 0.3182
+  },
+  {
+   "team": "DET",
+   "n": 4040,
+   "dist_mean": 167.9,
+   "dist_median": 161.0,
+   "dist_p90": 355.0,
+   "over300_pct": 0.2181,
+   "over350_pct": 0.1129,
+   "over400_pct": 0.0235,
+   "ev_mean": 88.3,
+   "hr_pct": 0.0421,
+   "hit_pct": 0.3082
+  },
+  {
+   "team": "CWS",
+   "n": 4047,
+   "dist_mean": 167.7,
+   "dist_median": 162.0,
+   "dist_p90": 350.0,
+   "over300_pct": 0.2224,
+   "over350_pct": 0.1001,
+   "over400_pct": 0.0193,
+   "ev_mean": 89.0,
+   "hr_pct": 0.0479,
+   "hit_pct": 0.3165
+  },
+  {
+   "team": "NYM",
+   "n": 4066,
+   "dist_mean": 167.4,
+   "dist_median": 165.0,
+   "dist_p90": 350.0,
+   "over300_pct": 0.2209,
+   "over350_pct": 0.1013,
+   "over400_pct": 0.0214,
+   "ev_mean": 88.2,
+   "hr_pct": 0.0453,
+   "hit_pct": 0.318
+  },
+  {
+   "team": "AZ",
+   "n": 4381,
+   "dist_mean": 167.2,
+   "dist_median": 161.0,
+   "dist_p90": 355.0,
+   "over300_pct": 0.2262,
+   "over350_pct": 0.1132,
+   "over400_pct": 0.0322,
+   "ev_mean": 88.3,
+   "hr_pct": 0.0406,
+   "hit_pct": 0.3123
+  },
+  {
+   "team": "LAD",
+   "n": 3922,
+   "dist_mean": 166.4,
+   "dist_median": 164.0,
+   "dist_p90": 350.0,
+   "over300_pct": 0.2203,
+   "over350_pct": 0.1022,
+   "over400_pct": 0.0214,
+   "ev_mean": 88.6,
+   "hr_pct": 0.0484,
+   "hit_pct": 0.3159
+  },
+  {
+   "team": "WSH",
+   "n": 4274,
+   "dist_mean": 166.3,
+   "dist_median": 156.0,
+   "dist_p90": 360.0,
+   "over300_pct": 0.2307,
+   "over350_pct": 0.12,
+   "over400_pct": 0.0323,
+   "ev_mean": 88.4,
+   "hr_pct": 0.0555,
+   "hit_pct": 0.3299
+  },
+  {
+   "team": "TB",
+   "n": 4161,
+   "dist_mean": 166.2,
+   "dist_median": 162.0,
+   "dist_p90": 356.0,
+   "over300_pct": 0.2194,
+   "over350_pct": 0.1127,
+   "over400_pct": 0.0284,
+   "ev_mean": 87.2,
+   "hr_pct": 0.0466,
+   "hit_pct": 0.3172
+  },
+  {
+   "team": "PIT",
+   "n": 4129,
+   "dist_mean": 163.6,
+   "dist_median": 152.0,
+   "dist_p90": 351.0,
+   "over300_pct": 0.2206,
+   "over350_pct": 0.1029,
+   "over400_pct": 0.0235,
+   "ev_mean": 88.2,
+   "hr_pct": 0.0412,
+   "hit_pct": 0.3439
+  },
+  {
+   "team": "MIL",
+   "n": 3886,
+   "dist_mean": 163.2,
+   "dist_median": 155.0,
+   "dist_p90": 352.0,
+   "over300_pct": 0.2231,
+   "over350_pct": 0.105,
+   "over400_pct": 0.0226,
+   "ev_mean": 88.2,
+   "hr_pct": 0.0437,
+   "hit_pct": 0.332
+  },
+  {
+   "team": "LAA",
+   "n": 3899,
+   "dist_mean": 162.6,
+   "dist_median": 155.0,
+   "dist_p90": 347.0,
+   "over300_pct": 0.2116,
+   "over350_pct": 0.0962,
+   "over400_pct": 0.0172,
+   "ev_mean": 88.0,
+   "hr_pct": 0.0336,
+   "hit_pct": 0.3155
+  },
+  {
+   "team": "PHI",
+   "n": 4107,
+   "dist_mean": 161.9,
+   "dist_median": 148.0,
+   "dist_p90": 352.0,
+   "over300_pct": 0.2182,
+   "over350_pct": 0.1047,
+   "over400_pct": 0.0248,
+   "ev_mean": 88.2,
+   "hr_pct": 0.0489,
+   "hit_pct": 0.3358
+  },
+  {
+   "team": "SEA",
+   "n": 3907,
+   "dist_mean": 160.9,
+   "dist_median": 150.0,
+   "dist_p90": 347.0,
+   "over300_pct": 0.204,
+   "over350_pct": 0.0934,
+   "over400_pct": 0.0202,
+   "ev_mean": 88.4,
+   "hr_pct": 0.0497,
+   "hit_pct": 0.3125
+  },
+  {
+   "team": "SF",
+   "n": 4178,
+   "dist_mean": 160.9,
+   "dist_median": 149.0,
+   "dist_p90": 349.0,
+   "over300_pct": 0.2085,
+   "over350_pct": 0.0998,
+   "over400_pct": 0.0215,
+   "ev_mean": 87.9,
+   "hr_pct": 0.0352,
+   "hit_pct": 0.3045
+  },
+  {
+   "team": "CLE",
+   "n": 4059,
+   "dist_mean": 160.8,
+   "dist_median": 153.0,
+   "dist_p90": 346.0,
+   "over300_pct": 0.2062,
+   "over350_pct": 0.0916,
+   "over400_pct": 0.0172,
+   "ev_mean": 88.1,
+   "hr_pct": 0.0397,
+   "hit_pct": 0.3247
+  },
+  {
+   "team": "TOR",
+   "n": 4094,
+   "dist_mean": 159.9,
+   "dist_median": 152.0,
+   "dist_p90": 347.0,
+   "over300_pct": 0.2044,
+   "over350_pct": 0.0953,
+   "over400_pct": 0.0188,
+   "ev_mean": 87.2,
+   "hr_pct": 0.0393,
+   "hit_pct": 0.3175
+  },
+  {
+   "team": "SD",
+   "n": 4035,
+   "dist_mean": 159.8,
+   "dist_median": 146.0,
+   "dist_p90": 348.0,
+   "over300_pct": 0.2047,
+   "over350_pct": 0.0967,
+   "over400_pct": 0.0188,
+   "ev_mean": 88.3,
+   "hr_pct": 0.0424,
+   "hit_pct": 0.3046
+  },
+  {
+   "team": "MIA",
+   "n": 4074,
+   "dist_mean": 159.7,
+   "dist_median": 147.0,
+   "dist_p90": 350.0,
+   "over300_pct": 0.2052,
+   "over350_pct": 0.1001,
+   "over400_pct": 0.0204,
+   "ev_mean": 88.1,
+   "hr_pct": 0.0361,
+   "hit_pct": 0.311
+  },
+  {
+   "team": "STL",
+   "n": 4316,
+   "dist_mean": 159.1,
+   "dist_median": 146.0,
+   "dist_p90": 350.0,
+   "over300_pct": 0.212,
+   "over350_pct": 0.1024,
+   "over400_pct": 0.0215,
+   "ev_mean": 89.0,
+   "hr_pct": 0.0306,
+   "hit_pct": 0.3149
+  },
+  {
+   "team": "BOS",
+   "n": 4148,
+   "dist_mean": 158.0,
+   "dist_median": 147.0,
+   "dist_p90": 343.0,
+   "over300_pct": 0.2018,
+   "over350_pct": 0.0894,
+   "over400_pct": 0.0205,
+   "ev_mean": 87.3,
+   "hr_pct": 0.0362,
+   "hit_pct": 0.3288
+  }
+ ]
+}
