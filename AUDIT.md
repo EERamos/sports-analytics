@@ -10052,3 +10052,16 @@ for f in docs/common.js docs/*/*.js; do node --check "$f"; done
 python3 scripts/audit_site.py --strict
 python3 -m http.server --directory docs
 ```
+
+## Cierre wave 3 + reestructura + polish (2026-12-13)
+- Push completado en lotes por el límite del conector (último lote 29,
+  head remoto 02f3d19b45 al verificar). URLs limpias vivas y verificadas
+  HTTP 200: /futbol/ /nfl/ /mlb/ /tenis/ /f1/ /nba/ y raíz con catálogo
+  buscable; stubs planos con meta refresh + canonical preservan URLs viejas.
+- 848 HTML en docs: 425 canónicas (Fútbol 106, NFL 105, MLB 102,
+  Tenis 104, F1 1 método, NBA 0 bloqueado) + 423 stubs.
+- Verificación de cierre: `python3 scripts/audit_site.py --strict` →
+  425 canónicas + 423 stubs, 0 errores, 0 avisos; node --check common.js OK;
+  spot-check humanizer en raíz y landing Fútbol: cero muletillas.
+- Bloqueos sin cambio: F1 sin inyección de credencial (cero números),
+  NBA red bloqueada, sin captura visual en la VM.
