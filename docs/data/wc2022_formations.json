@@ -1,0 +1,783 @@
+{
+ "meta": {
+  "source": "StatsBomb open data (no comercial, con atribución)",
+  "matches": 64,
+  "teams": 32,
+  "team_matches": 128,
+  "starting_formations": {
+   "4-3-3": 36,
+   "4-2-3-1": 32,
+   "4-4-2": 17,
+   "3-5-2": 11,
+   "3-4-3": 8,
+   "3-4-2-1": 7,
+   "3-4-1-2": 6,
+   "4-1-4-1": 6,
+   "4-4-1-1": 4,
+   "4-1-2-1-2": 1
+  },
+  "tactical_shifts": 243,
+  "shifts_changing_formation": 90,
+  "shifts_same_formation": 153,
+  "median_first_change_minute": 60.0,
+  "matches_with_formation_change": 48,
+  "total_team_minutes": 12722.5,
+  "xg_non_penalty_total": 137.88,
+  "shot_goals": 169,
+  "method": "segmentos Starting XI/Tactical Shift; xG sin penales atribuido a la formación activa; duelo/estado en rejilla de 10 s",
+  "limits": "formación nominal StatsBomb, no posiciones medias; un torneo; descriptivo, no causal"
+ },
+ "formations": [
+  {
+   "formation": "4-3-3",
+   "starts": 36,
+   "segments": 87,
+   "minutes": 3275.2,
+   "share": 0.2574,
+   "xg_for_per90": 0.989,
+   "xg_against_per90": 0.834,
+   "xg_diff_per90": 0.154,
+   "shots_for": 379,
+   "shots_against": 310,
+   "goals_for": 45,
+   "goals_against": 35,
+   "min_losing_share": 0.1731,
+   "min_winning_share": 0.231
+  },
+  {
+   "formation": "4-2-3-1",
+   "starts": 32,
+   "segments": 88,
+   "minutes": 3265.5,
+   "share": 0.2567,
+   "xg_for_per90": 1.236,
+   "xg_against_per90": 0.798,
+   "xg_diff_per90": 0.438,
+   "shots_for": 458,
+   "shots_against": 331,
+   "goals_for": 51,
+   "goals_against": 44,
+   "min_losing_share": 0.222,
+   "min_winning_share": 0.281
+  },
+  {
+   "formation": "4-4-2",
+   "starts": 17,
+   "segments": 53,
+   "minutes": 1731.5,
+   "share": 0.1361,
+   "xg_for_per90": 0.804,
+   "xg_against_per90": 1.002,
+   "xg_diff_per90": -0.198,
+   "shots_for": 179,
+   "shots_against": 205,
+   "goals_for": 22,
+   "goals_against": 22,
+   "min_losing_share": 0.2859,
+   "min_winning_share": 0.2443
+  },
+  {
+   "formation": "3-5-2",
+   "starts": 11,
+   "segments": 34,
+   "minutes": 1116.0,
+   "share": 0.0877,
+   "xg_for_per90": 0.905,
+   "xg_against_per90": 0.995,
+   "xg_diff_per90": -0.09,
+   "shots_for": 105,
+   "shots_against": 125,
+   "goals_for": 13,
+   "goals_against": 23,
+   "min_losing_share": 0.3634,
+   "min_winning_share": 0.1711
+  },
+  {
+   "formation": "3-4-3",
+   "starts": 8,
+   "segments": 41,
+   "minutes": 1019.1,
+   "share": 0.0801,
+   "xg_for_per90": 0.805,
+   "xg_against_per90": 1.404,
+   "xg_diff_per90": -0.599,
+   "shots_for": 90,
+   "shots_against": 169,
+   "goals_for": 10,
+   "goals_against": 17,
+   "min_losing_share": 0.29,
+   "min_winning_share": 0.2133
+  },
+  {
+   "formation": "3-4-2-1",
+   "starts": 7,
+   "segments": 20,
+   "minutes": 637.2,
+   "share": 0.0501,
+   "xg_for_per90": 1.008,
+   "xg_against_per90": 1.143,
+   "xg_diff_per90": -0.135,
+   "shots_for": 75,
+   "shots_against": 88,
+   "goals_for": 8,
+   "goals_against": 10,
+   "min_losing_share": 0.2461,
+   "min_winning_share": 0.2178
+  },
+  {
+   "formation": "3-4-1-2",
+   "starts": 6,
+   "segments": 14,
+   "minutes": 586.0,
+   "share": 0.0461,
+   "xg_for_per90": 0.837,
+   "xg_against_per90": 1.423,
+   "xg_diff_per90": -0.586,
+   "shots_for": 52,
+   "shots_against": 83,
+   "goals_for": 9,
+   "goals_against": 8,
+   "min_losing_share": 0.2198,
+   "min_winning_share": 0.3741
+  },
+  {
+   "formation": "4-4-1-1",
+   "starts": 4,
+   "segments": 19,
+   "minutes": 550.6,
+   "share": 0.0433,
+   "xg_for_per90": 0.936,
+   "xg_against_per90": 0.78,
+   "xg_diff_per90": 0.155,
+   "shots_for": 70,
+   "shots_against": 64,
+   "goals_for": 6,
+   "goals_against": 3,
+   "min_losing_share": 0.1289,
+   "min_winning_share": 0.2128
+  },
+  {
+   "formation": "4-1-4-1",
+   "starts": 6,
+   "segments": 13,
+   "minutes": 480.7,
+   "share": 0.0378,
+   "xg_for_per90": 0.428,
+   "xg_against_per90": 1.518,
+   "xg_diff_per90": -1.09,
+   "shots_for": 34,
+   "shots_against": 73,
+   "goals_for": 4,
+   "goals_against": 7,
+   "min_losing_share": 0.3817,
+   "min_winning_share": 0.0849
+  },
+  {
+   "formation": "4-1-2-1-2",
+   "starts": 1,
+   "segments": 1,
+   "minutes": 55.5,
+   "share": 0.0044,
+   "xg_for_per90": 0.426,
+   "xg_against_per90": 1.069,
+   "xg_diff_per90": -0.643,
+   "shots_for": 10,
+   "shots_against": 4,
+   "goals_for": 1,
+   "goals_against": 0,
+   "min_losing_share": 0.0,
+   "min_winning_share": 0.0301
+  },
+  {
+   "formation": "3-5-1-1",
+   "starts": 0,
+   "segments": 1,
+   "minutes": 5.2,
+   "share": 0.0004,
+   "xg_for_per90": 6.813,
+   "xg_against_per90": 2.6,
+   "xg_diff_per90": 4.212,
+   "shots_for": 1,
+   "shots_against": 1,
+   "goals_for": 0,
+   "goals_against": 0,
+   "min_losing_share": 0.0,
+   "min_winning_share": 0.9742
+  }
+ ],
+ "back_lines": [
+  {
+   "back_line": 3,
+   "minutes": 3363.4,
+   "share": 0.2644,
+   "xg_for_per90": 0.892,
+   "xg_against_per90": 1.224,
+   "xg_diff_per90": -0.333,
+   "shots_for": 0,
+   "shots_against": 0,
+   "goals_for": 0,
+   "goals_against": 0
+  },
+  {
+   "back_line": 4,
+   "minutes": 9359.0,
+   "share": 0.7356,
+   "xg_for_per90": 1.006,
+   "xg_against_per90": 0.886,
+   "xg_diff_per90": 0.12,
+   "shots_for": 0,
+   "shots_against": 0,
+   "goals_for": 0,
+   "goals_against": 0
+  }
+ ],
+ "matchups": [
+  {
+   "back_for": 3,
+   "back_against": 3,
+   "minutes": 992.5,
+   "xg_diff_per90": 0.0
+  },
+  {
+   "back_for": 3,
+   "back_against": 4,
+   "minutes": 2370.4,
+   "xg_diff_per90": -0.472
+  },
+  {
+   "back_for": 4,
+   "back_against": 3,
+   "minutes": 2370.4,
+   "xg_diff_per90": 0.472
+  },
+  {
+   "back_for": 4,
+   "back_against": 4,
+   "minutes": 6986.6,
+   "xg_diff_per90": 0.0
+  }
+ ],
+ "by_score_state": [
+  {
+   "state": "empatando",
+   "minutes": 6663.4,
+   "share": 0.5238,
+   "xg_for_per90": 0.887
+  },
+  {
+   "state": "ganando",
+   "minutes": 3028.2,
+   "share": 0.238,
+   "xg_for_per90": 1.133
+  },
+  {
+   "state": "perdiendo",
+   "minutes": 3028.2,
+   "share": 0.238,
+   "xg_for_per90": 1.013
+  }
+ ],
+ "teams": [
+  {
+   "team": "Spain",
+   "matches": 4,
+   "modal_formation": "4-3-3",
+   "modal_share": 1.0,
+   "distinct_formations": 1,
+   "distinct_starts": 1,
+   "shifts": 7,
+   "starts": {
+    "4-3-3": 4
+   },
+   "xg_diff_per90": 0.238
+  },
+  {
+   "team": "Qatar",
+   "matches": 3,
+   "modal_formation": "3-5-2",
+   "modal_share": 1.0,
+   "distinct_formations": 1,
+   "distinct_starts": 1,
+   "shifts": 7,
+   "starts": {
+    "3-5-2": 3
+   },
+   "xg_diff_per90": -0.495
+  },
+  {
+   "team": "Costa Rica",
+   "matches": 3,
+   "modal_formation": "3-4-3",
+   "modal_share": 0.8871,
+   "distinct_formations": 3,
+   "distinct_starts": 2,
+   "shifts": 9,
+   "starts": {
+    "3-4-3": 2,
+    "4-4-2": 1
+   },
+   "xg_diff_per90": -1.783
+  },
+  {
+   "team": "Netherlands",
+   "matches": 5,
+   "modal_formation": "3-4-1-2",
+   "modal_share": 0.8755,
+   "distinct_formations": 4,
+   "distinct_starts": 1,
+   "shifts": 8,
+   "starts": {
+    "3-4-1-2": 5
+   },
+   "xg_diff_per90": -0.053
+  },
+  {
+   "team": "Senegal",
+   "matches": 4,
+   "modal_formation": "4-2-3-1",
+   "modal_share": 0.8235,
+   "distinct_formations": 3,
+   "distinct_starts": 1,
+   "shifts": 8,
+   "starts": {
+    "4-2-3-1": 4
+   },
+   "xg_diff_per90": -0.143
+  },
+  {
+   "team": "Germany",
+   "matches": 3,
+   "modal_formation": "4-2-3-1",
+   "modal_share": 0.8127,
+   "distinct_formations": 3,
+   "distinct_starts": 1,
+   "shifts": 6,
+   "starts": {
+    "4-2-3-1": 3
+   },
+   "xg_diff_per90": 1.385
+  },
+  {
+   "team": "Japan",
+   "matches": 4,
+   "modal_formation": "3-4-3",
+   "modal_share": 0.8001,
+   "distinct_formations": 3,
+   "distinct_starts": 3,
+   "shifts": 8,
+   "starts": {
+    "3-4-3": 2,
+    "4-2-3-1": 1,
+    "4-4-2": 1
+   },
+   "xg_diff_per90": 0.077
+  },
+  {
+   "team": "France",
+   "matches": 7,
+   "modal_formation": "4-2-3-1",
+   "modal_share": 0.7758,
+   "distinct_formations": 3,
+   "distinct_starts": 2,
+   "shifts": 9,
+   "starts": {
+    "4-2-3-1": 6,
+    "4-3-3": 1
+   },
+   "xg_diff_per90": 0.495
+  },
+  {
+   "team": "Switzerland",
+   "matches": 4,
+   "modal_formation": "4-2-3-1",
+   "modal_share": 0.766,
+   "distinct_formations": 3,
+   "distinct_starts": 2,
+   "shifts": 6,
+   "starts": {
+    "4-2-3-1": 3,
+    "3-5-2": 1
+   },
+   "xg_diff_per90": 0.252
+  },
+  {
+   "team": "Croatia",
+   "matches": 7,
+   "modal_formation": "4-3-3",
+   "modal_share": 0.7638,
+   "distinct_formations": 3,
+   "distinct_starts": 2,
+   "shifts": 9,
+   "starts": {
+    "4-3-3": 6,
+    "4-2-3-1": 1
+   },
+   "xg_diff_per90": -0.136
+  },
+  {
+   "team": "Portugal",
+   "matches": 5,
+   "modal_formation": "4-3-3",
+   "modal_share": 0.7334,
+   "distinct_formations": 3,
+   "distinct_starts": 2,
+   "shifts": 13,
+   "starts": {
+    "4-3-3": 4,
+    "4-1-2-1-2": 1
+   },
+   "xg_diff_per90": 0.02
+  },
+  {
+   "team": "Belgium",
+   "matches": 3,
+   "modal_formation": "4-2-3-1",
+   "modal_share": 0.6656,
+   "distinct_formations": 2,
+   "distinct_starts": 2,
+   "shifts": 7,
+   "starts": {
+    "4-2-3-1": 2,
+    "3-4-2-1": 1
+   },
+   "xg_diff_per90": 0.078
+  },
+  {
+   "team": "United States",
+   "matches": 4,
+   "modal_formation": "4-3-3",
+   "modal_share": 0.6356,
+   "distinct_formations": 3,
+   "distinct_starts": 2,
+   "shifts": 5,
+   "starts": {
+    "4-3-3": 3,
+    "4-4-2": 1
+   },
+   "xg_diff_per90": 0.107
+  },
+  {
+   "team": "Morocco",
+   "matches": 7,
+   "modal_formation": "4-3-3",
+   "modal_share": 0.6131,
+   "distinct_formations": 5,
+   "distinct_starts": 3,
+   "shifts": 16,
+   "starts": {
+    "4-3-3": 4,
+    "4-1-4-1": 2,
+    "3-4-3": 1
+   },
+   "xg_diff_per90": -0.146
+  },
+  {
+   "team": "Ghana",
+   "matches": 3,
+   "modal_formation": "4-2-3-1",
+   "modal_share": 0.6067,
+   "distinct_formations": 4,
+   "distinct_starts": 2,
+   "shifts": 7,
+   "starts": {
+    "4-2-3-1": 2,
+    "3-5-2": 1
+   },
+   "xg_diff_per90": -0.522
+  },
+  {
+   "team": "Australia",
+   "matches": 4,
+   "modal_formation": "4-4-2",
+   "modal_share": 0.5886,
+   "distinct_formations": 4,
+   "distinct_starts": 2,
+   "shifts": 10,
+   "starts": {
+    "4-4-2": 3,
+    "4-1-4-1": 1
+   },
+   "xg_diff_per90": -1.131
+  },
+  {
+   "team": "Uruguay",
+   "matches": 3,
+   "modal_formation": "4-4-2",
+   "modal_share": 0.5788,
+   "distinct_formations": 3,
+   "distinct_starts": 3,
+   "shifts": 3,
+   "starts": {
+    "3-5-2": 1,
+    "4-3-3": 1,
+    "4-4-2": 1
+   },
+   "xg_diff_per90": 0.525
+  },
+  {
+   "team": "England",
+   "matches": 5,
+   "modal_formation": "4-3-3",
+   "modal_share": 0.572,
+   "distinct_formations": 2,
+   "distinct_starts": 2,
+   "shifts": 4,
+   "starts": {
+    "4-3-3": 3,
+    "4-2-3-1": 2
+   },
+   "xg_diff_per90": 0.733
+  },
+  {
+   "team": "Brazil",
+   "matches": 5,
+   "modal_formation": "4-2-3-1",
+   "modal_share": 0.5451,
+   "distinct_formations": 3,
+   "distinct_starts": 3,
+   "shifts": 9,
+   "starts": {
+    "4-2-3-1": 3,
+    "4-3-3": 1,
+    "4-4-1-1": 1
+   },
+   "xg_diff_per90": 1.397
+  },
+  {
+   "team": "Cameroon",
+   "matches": 3,
+   "modal_formation": "4-3-3",
+   "modal_share": 0.5307,
+   "distinct_formations": 3,
+   "distinct_starts": 2,
+   "shifts": 4,
+   "starts": {
+    "4-3-3": 2,
+    "4-4-2": 1
+   },
+   "xg_diff_per90": -0.762
+  },
+  {
+   "team": "South Korea",
+   "matches": 4,
+   "modal_formation": "4-2-3-1",
+   "modal_share": 0.5099,
+   "distinct_formations": 5,
+   "distinct_starts": 3,
+   "shifts": 7,
+   "starts": {
+    "4-2-3-1": 2,
+    "4-3-3": 1,
+    "4-4-2": 1
+   },
+   "xg_diff_per90": -0.334
+  },
+  {
+   "team": "Tunisia",
+   "matches": 3,
+   "modal_formation": "3-4-2-1",
+   "modal_share": 0.498,
+   "distinct_formations": 4,
+   "distinct_starts": 2,
+   "shifts": 5,
+   "starts": {
+    "3-4-2-1": 2,
+    "3-4-3": 1
+   },
+   "xg_diff_per90": 0.002
+  },
+  {
+   "team": "Serbia",
+   "matches": 3,
+   "modal_formation": "3-4-2-1",
+   "modal_share": 0.4946,
+   "distinct_formations": 3,
+   "distinct_starts": 2,
+   "shifts": 5,
+   "starts": {
+    "3-4-2-1": 2,
+    "3-4-1-2": 1
+   },
+   "xg_diff_per90": -1.289
+  },
+  {
+   "team": "Wales",
+   "matches": 3,
+   "modal_formation": "3-5-2",
+   "modal_share": 0.4698,
+   "distinct_formations": 3,
+   "distinct_starts": 2,
+   "shifts": 4,
+   "starts": {
+    "3-5-2": 2,
+    "4-2-3-1": 1
+   },
+   "xg_diff_per90": -1.073
+  },
+  {
+   "team": "Ecuador",
+   "matches": 3,
+   "modal_formation": "4-4-2",
+   "modal_share": 0.4465,
+   "distinct_formations": 4,
+   "distinct_starts": 3,
+   "shifts": 3,
+   "starts": {
+    "4-3-3": 1,
+    "3-4-2-1": 1,
+    "4-4-2": 1
+   },
+   "xg_diff_per90": 0.528
+  },
+  {
+   "team": "Iran",
+   "matches": 3,
+   "modal_formation": "4-4-1-1",
+   "modal_share": 0.4305,
+   "distinct_formations": 7,
+   "distinct_starts": 2,
+   "shifts": 13,
+   "starts": {
+    "4-4-1-1": 2,
+    "3-4-3": 1
+   },
+   "xg_diff_per90": -0.212
+  },
+  {
+   "team": "Poland",
+   "matches": 4,
+   "modal_formation": "4-4-2",
+   "modal_share": 0.4236,
+   "distinct_formations": 4,
+   "distinct_starts": 2,
+   "shifts": 7,
+   "starts": {
+    "4-4-2": 2,
+    "4-1-4-1": 2
+   },
+   "xg_diff_per90": -0.471
+  },
+  {
+   "team": "Mexico",
+   "matches": 3,
+   "modal_formation": "4-2-3-1",
+   "modal_share": 0.4019,
+   "distinct_formations": 4,
+   "distinct_starts": 3,
+   "shifts": 6,
+   "starts": {
+    "4-2-3-1": 1,
+    "4-3-3": 1,
+    "3-5-2": 1
+   },
+   "xg_diff_per90": 0.402
+  },
+  {
+   "team": "Argentina",
+   "matches": 7,
+   "modal_formation": "4-4-2",
+   "modal_share": 0.3522,
+   "distinct_formations": 4,
+   "distinct_starts": 3,
+   "shifts": 15,
+   "starts": {
+    "4-3-3": 3,
+    "4-4-2": 3,
+    "3-5-2": 1
+   },
+   "xg_diff_per90": 0.901
+  },
+  {
+   "team": "Saudi Arabia",
+   "matches": 3,
+   "modal_formation": "4-2-3-1",
+   "modal_share": 0.3181,
+   "distinct_formations": 5,
+   "distinct_starts": 3,
+   "shifts": 10,
+   "starts": {
+    "4-4-2": 1,
+    "4-2-3-1": 1,
+    "4-1-4-1": 1
+   },
+   "xg_diff_per90": -1.009
+  },
+  {
+   "team": "Canada",
+   "matches": 3,
+   "modal_formation": "4-4-2",
+   "modal_share": 0.3044,
+   "distinct_formations": 5,
+   "distinct_starts": 3,
+   "shifts": 9,
+   "starts": {
+    "3-4-2-1": 1,
+    "4-4-1-1": 1,
+    "4-4-2": 1
+   },
+   "xg_diff_per90": -0.177
+  },
+  {
+   "team": "Denmark",
+   "matches": 3,
+   "modal_formation": "3-4-3",
+   "modal_share": 0.2913,
+   "distinct_formations": 6,
+   "distinct_starts": 3,
+   "shifts": 4,
+   "starts": {
+    "3-5-2": 1,
+    "4-3-3": 1,
+    "3-4-3": 1
+   },
+   "xg_diff_per90": -0.084
+  }
+ ],
+ "final_timeline": [
+  {
+   "team": "Argentina",
+   "minute": 0.0,
+   "formation": "4-3-3"
+  },
+  {
+   "team": "France",
+   "minute": 0.0,
+   "formation": "4-2-3-1"
+  },
+  {
+   "team": "France",
+   "minute": 41.3,
+   "formation": "4-2-3-1"
+  },
+  {
+   "team": "France",
+   "minute": 64.2,
+   "formation": "4-2-3-1"
+  },
+  {
+   "team": "France",
+   "minute": 72.9,
+   "formation": "4-4-2"
+  },
+  {
+   "team": "France",
+   "minute": 74.1,
+   "formation": "4-4-2"
+  },
+  {
+   "team": "Argentina",
+   "minute": 102.3,
+   "formation": "4-3-3"
+  },
+  {
+   "team": "Argentina",
+   "minute": 115.5,
+   "formation": "3-5-2"
+  },
+  {
+   "team": "Argentina",
+   "minute": 120.8,
+   "formation": "3-5-2"
+  }
+ ]
+}

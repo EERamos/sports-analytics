@@ -1,0 +1,714 @@
+{
+ "meta": {
+  "source": "StatsBomb open data (no comercial, con atribución); periodo 5 y penales excluidos",
+  "matches": 64,
+  "shots": 1430,
+  "penalties_excluded": 23,
+  "period5_shots": 41,
+  "overall": {
+   "n": 1430,
+   "share_pct": 1.0,
+   "xg_per_shot": 0.0964,
+   "goal_pct": 0.1063,
+   "on_target_pct": 0.3399,
+   "goals_minus_xg_100": 0.99,
+   "mean_dist": 18.5,
+   "mean_angle": 24.0
+  },
+  "long_shots": 700,
+  "long": {
+   "n": 700,
+   "share_pct": 0.4895,
+   "xg_per_shot": 0.0374,
+   "goal_pct": 0.0343,
+   "on_target_pct": 0.2871,
+   "goals_minus_xg_100": -0.32,
+   "mean_dist": 25.4,
+   "mean_angle": 14.9
+  },
+  "outside_box": {
+   "n": 542,
+   "share_pct": 0.379,
+   "xg_per_shot": 0.0344,
+   "goal_pct": 0.0221,
+   "on_target_pct": 0.2731,
+   "goals_minus_xg_100": -1.23,
+   "mean_dist": 26.8,
+   "mean_angle": 14.9
+  },
+  "limit_label": "Denominador completo sin penal (44 por xG, 92 al arco, 112 cabeza); distancia/ángulo ya dentro del xG; un torneo; selección de quién tira de lejos."
+ },
+ "by_distance": [
+  {
+   "group": "Menos de 6 yd",
+   "n": 50,
+   "share_pct": 0.035,
+   "xg_per_shot": 0.4313,
+   "goal_pct": 0.44,
+   "on_target_pct": 0.58,
+   "goals_minus_xg_100": 0.87,
+   "mean_dist": 4.7,
+   "mean_angle": 74.5
+  },
+  {
+   "group": "6–12 yd",
+   "n": 314,
+   "share_pct": 0.2196,
+   "xg_per_shot": 0.1645,
+   "goal_pct": 0.1911,
+   "on_target_pct": 0.379,
+   "goals_minus_xg_100": 2.66,
+   "mean_dist": 9.3,
+   "mean_angle": 37.9
+  },
+  {
+   "group": "12–18 yd",
+   "n": 366,
+   "share_pct": 0.2559,
+   "xg_per_shot": 0.1051,
+   "goal_pct": 0.1257,
+   "on_target_pct": 0.3743,
+   "goals_minus_xg_100": 2.06,
+   "mean_dist": 14.9,
+   "mean_angle": 22.8
+  },
+  {
+   "group": "18–25 yd",
+   "n": 366,
+   "share_pct": 0.2559,
+   "xg_per_shot": 0.0515,
+   "goal_pct": 0.041,
+   "on_target_pct": 0.3087,
+   "goals_minus_xg_100": -1.06,
+   "mean_dist": 21.5,
+   "mean_angle": 16.7
+  },
+  {
+   "group": "25+ yd",
+   "n": 334,
+   "share_pct": 0.2336,
+   "xg_per_shot": 0.022,
+   "goal_pct": 0.0269,
+   "on_target_pct": 0.2635,
+   "goals_minus_xg_100": 0.5,
+   "mean_dist": 29.7,
+   "mean_angle": 12.9
+  }
+ ],
+ "by_angle": [
+  {
+   "group": "Ángulo <10°",
+   "n": 43,
+   "share_pct": 0.0301,
+   "xg_per_shot": 0.0099,
+   "goal_pct": 0.0233,
+   "on_target_pct": 0.4651,
+   "goals_minus_xg_100": 1.34,
+   "mean_dist": 27.3,
+   "mean_angle": 7.0
+  },
+  {
+   "group": "Ángulo 10–20°",
+   "n": 734,
+   "share_pct": 0.5133,
+   "xg_per_shot": 0.0416,
+   "goal_pct": 0.0368,
+   "on_target_pct": 0.2875,
+   "goals_minus_xg_100": -0.48,
+   "mean_dist": 23.8,
+   "mean_angle": 14.9
+  },
+  {
+   "group": "Ángulo 20–35°",
+   "n": 405,
+   "share_pct": 0.2832,
+   "xg_per_shot": 0.1136,
+   "goal_pct": 0.1407,
+   "on_target_pct": 0.3679,
+   "goals_minus_xg_100": 2.71,
+   "mean_dist": 14.4,
+   "mean_angle": 26.1
+  },
+  {
+   "group": "Ángulo 35°+",
+   "n": 248,
+   "share_pct": 0.1734,
+   "xg_per_shot": 0.2456,
+   "goal_pct": 0.2702,
+   "on_target_pct": 0.4274,
+   "goals_minus_xg_100": 2.46,
+   "mean_dist": 7.8,
+   "mean_angle": 50.7
+  }
+ ],
+ "distance_x_angle": [
+  {
+   "group": "Menos de 6 yd · Ángulo 35°+",
+   "dband": "Menos de 6 yd",
+   "aband": "Ángulo 35°+",
+   "n": 49,
+   "share_pct": 0.0343,
+   "xg_per_shot": 0.4385,
+   "goal_pct": 0.449,
+   "on_target_pct": 0.5918,
+   "goals_minus_xg_100": 1.05,
+   "mean_dist": 4.6,
+   "mean_angle": 75.7
+  },
+  {
+   "group": "6–12 yd · Ángulo 10–20°",
+   "dband": "6–12 yd",
+   "aband": "Ángulo 10–20°",
+   "n": 23,
+   "share_pct": 0.0161,
+   "xg_per_shot": 0.0744,
+   "goal_pct": 0.0435,
+   "on_target_pct": 0.2609,
+   "goals_minus_xg_100": -3.09,
+   "mean_dist": 10.3,
+   "mean_angle": 15.3
+  },
+  {
+   "group": "6–12 yd · Ángulo 20–35°",
+   "dband": "6–12 yd",
+   "aband": "Ángulo 20–35°",
+   "n": 89,
+   "share_pct": 0.0622,
+   "xg_per_shot": 0.1176,
+   "goal_pct": 0.1573,
+   "on_target_pct": 0.382,
+   "goals_minus_xg_100": 3.97,
+   "mean_dist": 10.6,
+   "mean_angle": 29.8
+  },
+  {
+   "group": "6–12 yd · Ángulo 35°+",
+   "dband": "6–12 yd",
+   "aband": "Ángulo 35°+",
+   "n": 199,
+   "share_pct": 0.1392,
+   "xg_per_shot": 0.1981,
+   "goal_pct": 0.2261,
+   "on_target_pct": 0.3869,
+   "goals_minus_xg_100": 2.81,
+   "mean_dist": 8.6,
+   "mean_angle": 44.6
+  },
+  {
+   "group": "12–18 yd · Ángulo 10–20°",
+   "dband": "12–18 yd",
+   "aband": "Ángulo 10–20°",
+   "n": 97,
+   "share_pct": 0.0678,
+   "xg_per_shot": 0.0749,
+   "goal_pct": 0.0722,
+   "on_target_pct": 0.3711,
+   "goals_minus_xg_100": -0.28,
+   "mean_dist": 15.3,
+   "mean_angle": 15.9
+  },
+  {
+   "group": "12–18 yd · Ángulo 20–35°",
+   "dband": "12–18 yd",
+   "aband": "Ángulo 20–35°",
+   "n": 261,
+   "share_pct": 0.1825,
+   "xg_per_shot": 0.119,
+   "goal_pct": 0.1494,
+   "on_target_pct": 0.3793,
+   "goals_minus_xg_100": 3.04,
+   "mean_dist": 14.7,
+   "mean_angle": 25.9
+  },
+  {
+   "group": "18–25 yd · Ángulo 10–20°",
+   "dband": "18–25 yd",
+   "aband": "Ángulo 10–20°",
+   "n": 302,
+   "share_pct": 0.2112,
+   "xg_per_shot": 0.0473,
+   "goal_pct": 0.0364,
+   "on_target_pct": 0.3013,
+   "goals_minus_xg_100": -1.08,
+   "mean_dist": 21.9,
+   "mean_angle": 16.1
+  },
+  {
+   "group": "18–25 yd · Ángulo 20–35°",
+   "dband": "18–25 yd",
+   "aband": "Ángulo 20–35°",
+   "n": 55,
+   "share_pct": 0.0385,
+   "xg_per_shot": 0.0819,
+   "goal_pct": 0.0727,
+   "on_target_pct": 0.2909,
+   "goals_minus_xg_100": -0.92,
+   "mean_dist": 19.2,
+   "mean_angle": 21.2
+  },
+  {
+   "group": "25+ yd · Ángulo <10°",
+   "dband": "25+ yd",
+   "aband": "Ángulo <10°",
+   "n": 23,
+   "share_pct": 0.0161,
+   "xg_per_shot": 0.0066,
+   "goal_pct": 0.0435,
+   "on_target_pct": 0.4348,
+   "goals_minus_xg_100": 3.69,
+   "mean_dist": 35.8,
+   "mean_angle": 7.3
+  },
+  {
+   "group": "25+ yd · Ángulo 10–20°",
+   "dband": "25+ yd",
+   "aband": "Ángulo 10–20°",
+   "n": 311,
+   "share_pct": 0.2175,
+   "xg_per_shot": 0.0231,
+   "goal_pct": 0.0257,
+   "on_target_pct": 0.2508,
+   "goals_minus_xg_100": 0.26,
+   "mean_dist": 29.3,
+   "mean_angle": 13.3
+  }
+ ],
+ "long_by_body": [
+  {
+   "group": "Right Foot",
+   "n": 447,
+   "share_pct": 0.3126,
+   "xg_per_shot": 0.0371,
+   "goal_pct": 0.0336,
+   "on_target_pct": 0.2841,
+   "goals_minus_xg_100": -0.36,
+   "mean_dist": 25.7,
+   "mean_angle": 14.6
+  },
+  {
+   "group": "Left Foot",
+   "n": 250,
+   "share_pct": 0.1748,
+   "xg_per_shot": 0.0381,
+   "goal_pct": 0.036,
+   "on_target_pct": 0.288,
+   "goals_minus_xg_100": -0.21,
+   "mean_dist": 24.9,
+   "mean_angle": 15.3
+  }
+ ],
+ "long_by_pattern": [
+  {
+   "group": "Regular Play",
+   "n": 240,
+   "share_pct": 0.1678,
+   "xg_per_shot": 0.0397,
+   "goal_pct": 0.0375,
+   "on_target_pct": 0.3333,
+   "goals_minus_xg_100": -0.22,
+   "mean_dist": 24.8,
+   "mean_angle": 15.3
+  },
+  {
+   "group": "From Counter",
+   "n": 20,
+   "share_pct": 0.014,
+   "xg_per_shot": 0.0439,
+   "goal_pct": 0.0,
+   "on_target_pct": 0.2,
+   "goals_minus_xg_100": -4.39,
+   "mean_dist": 23.0,
+   "mean_angle": 15.3
+  },
+  {
+   "group": "From Corner",
+   "n": 64,
+   "share_pct": 0.0448,
+   "xg_per_shot": 0.0266,
+   "goal_pct": 0.0156,
+   "on_target_pct": 0.2031,
+   "goals_minus_xg_100": -1.1,
+   "mean_dist": 26.0,
+   "mean_angle": 14.7
+  },
+  {
+   "group": "From Free Kick",
+   "n": 154,
+   "share_pct": 0.1077,
+   "xg_per_shot": 0.0371,
+   "goal_pct": 0.039,
+   "on_target_pct": 0.2662,
+   "goals_minus_xg_100": 0.19,
+   "mean_dist": 26.3,
+   "mean_angle": 14.4
+  },
+  {
+   "group": "From Throw In",
+   "n": 166,
+   "share_pct": 0.1161,
+   "xg_per_shot": 0.0349,
+   "goal_pct": 0.0361,
+   "on_target_pct": 0.2711,
+   "goals_minus_xg_100": 0.13,
+   "mean_dist": 25.6,
+   "mean_angle": 14.9
+  },
+  {
+   "group": "From Goal Kick",
+   "n": 34,
+   "share_pct": 0.0238,
+   "xg_per_shot": 0.0391,
+   "goal_pct": 0.0588,
+   "on_target_pct": 0.2941,
+   "goals_minus_xg_100": 1.97,
+   "mean_dist": 24.9,
+   "mean_angle": 14.4
+  }
+ ],
+ "teams": [
+  {
+   "name": "Wales",
+   "shots": 23,
+   "long_share_pct": 0.7391,
+   "xg_per_shot": 0.0624,
+   "long_xg_per_shot": 0.0296,
+   "long_goal_pct": 0.0,
+   "goal_pct": 0.0
+  },
+  {
+   "name": "Mexico",
+   "shots": 41,
+   "long_share_pct": 0.6829,
+   "xg_per_shot": 0.0746,
+   "long_xg_per_shot": 0.0434,
+   "long_goal_pct": 0.0357,
+   "goal_pct": 0.0488
+  },
+  {
+   "name": "Qatar",
+   "shots": 20,
+   "long_share_pct": 0.65,
+   "xg_per_shot": 0.0704,
+   "long_xg_per_shot": 0.0359,
+   "long_goal_pct": 0.0,
+   "goal_pct": 0.05
+  },
+  {
+   "name": "Costa Rica",
+   "shots": 11,
+   "long_share_pct": 0.6364,
+   "xg_per_shot": 0.1122,
+   "long_xg_per_shot": 0.0471,
+   "long_goal_pct": 0.1429,
+   "goal_pct": 0.1818
+  },
+  {
+   "name": "Iran",
+   "shots": 32,
+   "long_share_pct": 0.5938,
+   "xg_per_shot": 0.0952,
+   "long_xg_per_shot": 0.0316,
+   "long_goal_pct": 0.0526,
+   "goal_pct": 0.0938
+  },
+  {
+   "name": "Ghana",
+   "shots": 24,
+   "long_share_pct": 0.5833,
+   "xg_per_shot": 0.1071,
+   "long_xg_per_shot": 0.0427,
+   "long_goal_pct": 0.0,
+   "goal_pct": 0.2083
+  },
+  {
+   "name": "Portugal",
+   "shots": 64,
+   "long_share_pct": 0.5781,
+   "xg_per_shot": 0.0898,
+   "long_xg_per_shot": 0.0319,
+   "long_goal_pct": 0.0541,
+   "goal_pct": 0.1562
+  },
+  {
+   "name": "Croatia",
+   "shots": 79,
+   "long_share_pct": 0.5696,
+   "xg_per_shot": 0.0874,
+   "long_xg_per_shot": 0.0363,
+   "long_goal_pct": 0.0444,
+   "goal_pct": 0.1013
+  },
+  {
+   "name": "South Korea",
+   "shots": 48,
+   "long_share_pct": 0.5417,
+   "xg_per_shot": 0.0751,
+   "long_xg_per_shot": 0.0304,
+   "long_goal_pct": 0.0385,
+   "goal_pct": 0.1042
+  },
+  {
+   "name": "Morocco",
+   "shots": 62,
+   "long_share_pct": 0.5323,
+   "xg_per_shot": 0.0894,
+   "long_xg_per_shot": 0.0452,
+   "long_goal_pct": 0.0606,
+   "goal_pct": 0.0968
+  },
+  {
+   "name": "Tunisia",
+   "shots": 32,
+   "long_share_pct": 0.5312,
+   "xg_per_shot": 0.0753,
+   "long_xg_per_shot": 0.0284,
+   "long_goal_pct": 0.0,
+   "goal_pct": 0.0312
+  },
+  {
+   "name": "Japan",
+   "shots": 44,
+   "long_share_pct": 0.5227,
+   "xg_per_shot": 0.0966,
+   "long_xg_per_shot": 0.0493,
+   "long_goal_pct": 0.0435,
+   "goal_pct": 0.1136
+  },
+  {
+   "name": "Ecuador",
+   "shots": 29,
+   "long_share_pct": 0.5172,
+   "xg_per_shot": 0.1042,
+   "long_xg_per_shot": 0.0399,
+   "long_goal_pct": 0.0,
+   "goal_pct": 0.1034
+  },
+  {
+   "name": "Denmark",
+   "shots": 35,
+   "long_share_pct": 0.5143,
+   "xg_per_shot": 0.0912,
+   "long_xg_per_shot": 0.0368,
+   "long_goal_pct": 0.0,
+   "goal_pct": 0.0286
+  },
+  {
+   "name": "Senegal",
+   "shots": 49,
+   "long_share_pct": 0.5102,
+   "xg_per_shot": 0.0712,
+   "long_xg_per_shot": 0.0294,
+   "long_goal_pct": 0.0,
+   "goal_pct": 0.0816
+  },
+  {
+   "name": "Cameroon",
+   "shots": 28,
+   "long_share_pct": 0.5,
+   "xg_per_shot": 0.1095,
+   "long_xg_per_shot": 0.0469,
+   "long_goal_pct": 0.0714,
+   "goal_pct": 0.1429
+  },
+  {
+   "name": "Serbia",
+   "shots": 32,
+   "long_share_pct": 0.5,
+   "xg_per_shot": 0.0966,
+   "long_xg_per_shot": 0.0436,
+   "long_goal_pct": 0.0625,
+   "goal_pct": 0.1562
+  },
+  {
+   "name": "Australia",
+   "shots": 26,
+   "long_share_pct": 0.5,
+   "xg_per_shot": 0.0607,
+   "long_xg_per_shot": 0.0258,
+   "long_goal_pct": 0.0,
+   "goal_pct": 0.1154
+  },
+  {
+   "name": "Argentina",
+   "shots": 96,
+   "long_share_pct": 0.4896,
+   "xg_per_shot": 0.1044,
+   "long_xg_per_shot": 0.0401,
+   "long_goal_pct": 0.0638,
+   "goal_pct": 0.1146
+  },
+  {
+   "name": "Saudi Arabia",
+   "shots": 29,
+   "long_share_pct": 0.4828,
+   "xg_per_shot": 0.0834,
+   "long_xg_per_shot": 0.0327,
+   "long_goal_pct": 0.0714,
+   "goal_pct": 0.1034
+  },
+  {
+   "name": "United States",
+   "shots": 46,
+   "long_share_pct": 0.4783,
+   "xg_per_shot": 0.0856,
+   "long_xg_per_shot": 0.0375,
+   "long_goal_pct": 0.0,
+   "goal_pct": 0.0652
+  },
+  {
+   "name": "Canada",
+   "shots": 34,
+   "long_share_pct": 0.4706,
+   "xg_per_shot": 0.0925,
+   "long_xg_per_shot": 0.0353,
+   "long_goal_pct": 0.0,
+   "goal_pct": 0.0294
+  },
+  {
+   "name": "Spain",
+   "shots": 47,
+   "long_share_pct": 0.4681,
+   "xg_per_shot": 0.0845,
+   "long_xg_per_shot": 0.0353,
+   "long_goal_pct": 0.0,
+   "goal_pct": 0.1702
+  },
+  {
+   "name": "Brazil",
+   "shots": 94,
+   "long_share_pct": 0.4362,
+   "xg_per_shot": 0.1034,
+   "long_xg_per_shot": 0.0332,
+   "long_goal_pct": 0.0,
+   "goal_pct": 0.0745
+  },
+  {
+   "name": "Switzerland",
+   "shots": 37,
+   "long_share_pct": 0.4324,
+   "xg_per_shot": 0.1646,
+   "long_xg_per_shot": 0.0544,
+   "long_goal_pct": 0.0,
+   "goal_pct": 0.1351
+  },
+  {
+   "name": "Belgium",
+   "shots": 35,
+   "long_share_pct": 0.4286,
+   "xg_per_shot": 0.1056,
+   "long_xg_per_shot": 0.0303,
+   "long_goal_pct": 0.0,
+   "goal_pct": 0.0286
+  },
+  {
+   "name": "Netherlands",
+   "shots": 43,
+   "long_share_pct": 0.4186,
+   "xg_per_shot": 0.1161,
+   "long_xg_per_shot": 0.0464,
+   "long_goal_pct": 0.0556,
+   "goal_pct": 0.2326
+  },
+  {
+   "name": "Germany",
+   "shots": 67,
+   "long_share_pct": 0.403,
+   "xg_per_shot": 0.1112,
+   "long_xg_per_shot": 0.0393,
+   "long_goal_pct": 0.0,
+   "goal_pct": 0.0746
+  },
+  {
+   "name": "Uruguay",
+   "shots": 33,
+   "long_share_pct": 0.3939,
+   "xg_per_shot": 0.0991,
+   "long_xg_per_shot": 0.0259,
+   "long_goal_pct": 0.0,
+   "goal_pct": 0.0606
+  },
+  {
+   "name": "England",
+   "shots": 61,
+   "long_share_pct": 0.3934,
+   "xg_per_shot": 0.1175,
+   "long_xg_per_shot": 0.0405,
+   "long_goal_pct": 0.0833,
+   "goal_pct": 0.1967
+  },
+  {
+   "name": "France",
+   "shots": 100,
+   "long_share_pct": 0.36,
+   "xg_per_shot": 0.1025,
+   "long_xg_per_shot": 0.0385,
+   "long_goal_pct": 0.1111,
+   "goal_pct": 0.14
+  },
+  {
+   "name": "Poland",
+   "shots": 29,
+   "long_share_pct": 0.3103,
+   "xg_per_shot": 0.1068,
+   "long_xg_per_shot": 0.0347,
+   "long_goal_pct": 0.0,
+   "goal_pct": 0.069
+  }
+ ],
+ "players": [
+  {
+   "name": "Kylian Mbappé Lottin",
+   "team": "France",
+   "long_shots": 13,
+   "xg_per_shot": 0.0425,
+   "goals": 3,
+   "goal_pct": 0.2308,
+   "mean_dist": 23.8
+  },
+  {
+   "name": "Lionel Andrés Messi Cuccittini",
+   "team": "Argentina",
+   "long_shots": 16,
+   "xg_per_shot": 0.0471,
+   "goals": 2,
+   "goal_pct": 0.125,
+   "mean_dist": 22.8
+  },
+  {
+   "name": "Hakim Ziyech",
+   "team": "Morocco",
+   "long_shots": 10,
+   "xg_per_shot": 0.0312,
+   "goals": 1,
+   "goal_pct": 0.1,
+   "mean_dist": 28.2
+  },
+  {
+   "name": "Luis Gerardo Chávez Magallón",
+   "team": "Mexico",
+   "long_shots": 10,
+   "xg_per_shot": 0.0216,
+   "goals": 1,
+   "goal_pct": 0.1,
+   "mean_dist": 30.9
+  },
+  {
+   "name": "Mislav Oršić",
+   "team": "Croatia",
+   "long_shots": 8,
+   "xg_per_shot": 0.0204,
+   "goals": 1,
+   "goal_pct": 0.125,
+   "mean_dist": 25.6
+  },
+  {
+   "name": "Ivan Perišić",
+   "team": "Croatia",
+   "long_shots": 9,
+   "xg_per_shot": 0.0195,
+   "goals": 0,
+   "goal_pct": 0.0,
+   "mean_dist": 29.3
+  }
+ ]
+}

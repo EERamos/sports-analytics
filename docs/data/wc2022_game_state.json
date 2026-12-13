@@ -1,0 +1,534 @@
+{
+ "meta": {
+  "matches": 64,
+  "et_matches": 5,
+  "goals": 172,
+  "shots_non_penalty": 1430,
+  "penalties": 23,
+  "team_minutes": 13315.8,
+  "source": "StatsBomb open data (no comercial, con atribución)",
+  "limit_label": "64 partidos, un torneo; liderar correlaciona con ser mejor equipo; prórroga solo en eliminatorias empatadas (selección); exposición con fin de periodo = último evento."
+ },
+ "by_state": [
+  {
+   "group": "≤−2",
+   "minutes": 1140.0,
+   "shots": 112,
+   "xg": 8.74,
+   "goals": 10,
+   "shots_per30": 2.95,
+   "xg_per30": 0.23,
+   "xg_per_shot": 0.078,
+   "shot_x": 102.6,
+   "goal_rate": 0.0893
+  },
+  {
+   "group": "−1",
+   "minutes": 2074.3,
+   "shots": 249,
+   "xg": 25.34,
+   "goals": 23,
+   "shots_per30": 3.6,
+   "xg_per30": 0.367,
+   "xg_per_shot": 0.1018,
+   "shot_x": 105.5,
+   "goal_rate": 0.0924
+  },
+  {
+   "group": "0 empatado",
+   "minutes": 6887.2,
+   "shots": 747,
+   "xg": 65.66,
+   "goals": 67,
+   "shots_per30": 3.25,
+   "xg_per30": 0.286,
+   "xg_per_shot": 0.0879,
+   "shot_x": 104.1,
+   "goal_rate": 0.0897
+  },
+  {
+   "group": "+1",
+   "minutes": 2074.3,
+   "shots": 192,
+   "xg": 21.97,
+   "goals": 32,
+   "shots_per30": 2.78,
+   "xg_per30": 0.318,
+   "xg_per_shot": 0.1144,
+   "shot_x": 105.2,
+   "goal_rate": 0.1667
+  },
+  {
+   "group": "≥+2",
+   "minutes": 1140.0,
+   "shots": 130,
+   "xg": 16.17,
+   "goals": 20,
+   "shots_per30": 3.42,
+   "xg_per30": 0.426,
+   "xg_per_shot": 0.1244,
+   "shot_x": 104.6,
+   "goal_rate": 0.1538
+  }
+ ],
+ "by_phase": [
+  {
+   "group": "0–30",
+   "minutes": 3840.0,
+   "shots": 333,
+   "xg": 28.93,
+   "goals": 27,
+   "shots_per30": 2.6,
+   "xg_per30": 0.226,
+   "xg_per_shot": 0.0869,
+   "shot_x": 104.1,
+   "goal_rate": 0.0811
+  },
+  {
+   "group": "30–60",
+   "minutes": 4351.5,
+   "shots": 483,
+   "xg": 47.75,
+   "goals": 58,
+   "shots_per30": 3.33,
+   "xg_per30": 0.329,
+   "xg_per_shot": 0.0989,
+   "shot_x": 104.6,
+   "goal_rate": 0.1201
+  },
+  {
+   "group": "60–75",
+   "minutes": 1920.0,
+   "shots": 230,
+   "xg": 24.4,
+   "goals": 28,
+   "shots_per30": 3.59,
+   "xg_per30": 0.381,
+   "xg_per_shot": 0.1061,
+   "shot_x": 104.6,
+   "goal_rate": 0.1217
+  },
+  {
+   "group": "75–90+",
+   "minutes": 2866.0,
+   "shots": 340,
+   "xg": 32.93,
+   "goals": 36,
+   "shots_per30": 3.56,
+   "xg_per30": 0.345,
+   "xg_per_shot": 0.0969,
+   "shot_x": 104.4,
+   "goal_rate": 0.1059
+  },
+  {
+   "group": "Prórroga 90+",
+   "minutes": 338.3,
+   "shots": 44,
+   "xg": 3.86,
+   "goals": 3,
+   "shots_per30": 3.9,
+   "xg_per30": 0.342,
+   "xg_per_shot": 0.0877,
+   "shot_x": 103.1,
+   "goal_rate": 0.0682
+  }
+ ],
+ "matrix": [
+  {
+   "group": "≤−2",
+   "cells": {
+    "0–30": {
+     "group": "≤−2",
+     "minutes": 34.6,
+     "shots": 3,
+     "xg": 0.05,
+     "goals": 0,
+     "shots_per30": 2.6,
+     "xg_per30": 0.043,
+     "xg_per_shot": 0.0165,
+     "shot_x": 88.3,
+     "goal_rate": 0
+    },
+    "30–60": {
+     "group": "≤−2",
+     "minutes": 383.7,
+     "shots": 27,
+     "xg": 2.81,
+     "goals": 2,
+     "shots_per30": 2.11,
+     "xg_per30": 0.22,
+     "xg_per_shot": 0.104,
+     "shot_x": 105.7,
+     "goal_rate": 0.0741
+    },
+    "60–75": {
+     "group": "≤−2",
+     "minutes": 254.8,
+     "shots": 28,
+     "xg": 1.68,
+     "goals": 2,
+     "shots_per30": 3.3,
+     "xg_per30": 0.197,
+     "xg_per_shot": 0.0599,
+     "shot_x": 100.5,
+     "goal_rate": 0.0714
+    },
+    "75–90+": {
+     "group": "≤−2",
+     "minutes": 466.9,
+     "shots": 54,
+     "xg": 4.2,
+     "goals": 6,
+     "shots_per30": 3.47,
+     "xg_per30": 0.27,
+     "xg_per_shot": 0.0779,
+     "shot_x": 102.9,
+     "goal_rate": 0.1111
+    },
+    "Prórroga 90+": {
+     "group": "≤−2",
+     "minutes": 0.0,
+     "shots": 0,
+     "xg": 0,
+     "goals": 0,
+     "shots_per30": null,
+     "xg_per30": null,
+     "xg_per_shot": null,
+     "shot_x": null,
+     "goal_rate": null
+    }
+   }
+  },
+  {
+   "group": "−1",
+   "cells": {
+    "0–30": {
+     "group": "−1",
+     "minutes": 314.9,
+     "shots": 23,
+     "xg": 2.86,
+     "goals": 4,
+     "shots_per30": 2.19,
+     "xg_per30": 0.273,
+     "xg_per_shot": 0.1245,
+     "shot_x": 105.5,
+     "goal_rate": 0.1739
+    },
+    "30–60": {
+     "group": "−1",
+     "minutes": 775.1,
+     "shots": 68,
+     "xg": 7.72,
+     "goals": 8,
+     "shots_per30": 2.63,
+     "xg_per30": 0.299,
+     "xg_per_shot": 0.1135,
+     "shot_x": 106.1,
+     "goal_rate": 0.1176
+    },
+    "60–75": {
+     "group": "−1",
+     "minutes": 383.1,
+     "shots": 64,
+     "xg": 8.32,
+     "goals": 7,
+     "shots_per30": 5.01,
+     "xg_per30": 0.651,
+     "xg_per_shot": 0.1299,
+     "shot_x": 106.3,
+     "goal_rate": 0.1094
+    },
+    "75–90+": {
+     "group": "−1",
+     "minutes": 578.6,
+     "shots": 92,
+     "xg": 6.31,
+     "goals": 3,
+     "shots_per30": 4.77,
+     "xg_per30": 0.327,
+     "xg_per_shot": 0.0686,
+     "shot_x": 104.7,
+     "goal_rate": 0.0326
+    },
+    "Prórroga 90+": {
+     "group": "−1",
+     "minutes": 22.7,
+     "shots": 2,
+     "xg": 0.13,
+     "goals": 1,
+     "shots_per30": 2.65,
+     "xg_per30": 0.173,
+     "xg_per_shot": 0.0653,
+     "shot_x": 102.3,
+     "goal_rate": 0.5
+    }
+   }
+  },
+  {
+   "group": "0 empatado",
+   "cells": {
+    "0–30": {
+     "group": "0 empatado",
+     "minutes": 3141.0,
+     "shots": 286,
+     "xg": 24.32,
+     "goals": 20,
+     "shots_per30": 2.73,
+     "xg_per30": 0.232,
+     "xg_per_shot": 0.085,
+     "shot_x": 104.2,
+     "goal_rate": 0.0699
+    },
+    "30–60": {
+     "group": "0 empatado",
+     "minutes": 2034.0,
+     "shots": 257,
+     "xg": 22.47,
+     "goals": 27,
+     "shots_per30": 3.79,
+     "xg_per30": 0.331,
+     "xg_per_shot": 0.0874,
+     "shot_x": 104.1,
+     "goal_rate": 0.1051
+    },
+    "60–75": {
+     "group": "0 empatado",
+     "minutes": 644.3,
+     "shots": 72,
+     "xg": 7.18,
+     "goals": 7,
+     "shots_per30": 3.35,
+     "xg_per30": 0.334,
+     "xg_per_shot": 0.0997,
+     "shot_x": 103.5,
+     "goal_rate": 0.0972
+    },
+    "75–90+": {
+     "group": "0 empatado",
+     "minutes": 775.0,
+     "shots": 90,
+     "xg": 7.97,
+     "goals": 11,
+     "shots_per30": 3.48,
+     "xg_per30": 0.309,
+     "xg_per_shot": 0.0886,
+     "shot_x": 104.4,
+     "goal_rate": 0.1222
+    },
+    "Prórroga 90+": {
+     "group": "0 empatado",
+     "minutes": 292.9,
+     "shots": 42,
+     "xg": 3.73,
+     "goals": 2,
+     "shots_per30": 4.3,
+     "xg_per30": 0.382,
+     "xg_per_shot": 0.0888,
+     "shot_x": 103.1,
+     "goal_rate": 0.0476
+    }
+   }
+  },
+  {
+   "group": "+1",
+   "cells": {
+    "0–30": {
+     "group": "+1",
+     "minutes": 314.9,
+     "shots": 20,
+     "xg": 1.17,
+     "goals": 2,
+     "shots_per30": 1.91,
+     "xg_per30": 0.111,
+     "xg_per_shot": 0.0583,
+     "shot_x": 103.4,
+     "goal_rate": 0.1
+    },
+    "30–60": {
+     "group": "+1",
+     "minutes": 775.1,
+     "shots": 88,
+     "xg": 10.3,
+     "goals": 15,
+     "shots_per30": 3.41,
+     "xg_per30": 0.399,
+     "xg_per_shot": 0.1171,
+     "shot_x": 104.4,
+     "goal_rate": 0.1705
+    },
+    "60–75": {
+     "group": "+1",
+     "minutes": 383.1,
+     "shots": 35,
+     "xg": 3.54,
+     "goals": 5,
+     "shots_per30": 2.74,
+     "xg_per30": 0.277,
+     "xg_per_shot": 0.101,
+     "shot_x": 107.1,
+     "goal_rate": 0.1429
+    },
+    "75–90+": {
+     "group": "+1",
+     "minutes": 578.6,
+     "shots": 49,
+     "xg": 6.96,
+     "goals": 10,
+     "shots_per30": 2.54,
+     "xg_per30": 0.361,
+     "xg_per_shot": 0.1421,
+     "shot_x": 105.9,
+     "goal_rate": 0.2041
+    },
+    "Prórroga 90+": {
+     "group": "+1",
+     "minutes": 22.7,
+     "shots": 0,
+     "xg": 0,
+     "goals": 0,
+     "shots_per30": 0.0,
+     "xg_per30": 0.0,
+     "xg_per_shot": null,
+     "shot_x": null,
+     "goal_rate": null
+    }
+   }
+  },
+  {
+   "group": "≥+2",
+   "cells": {
+    "0–30": {
+     "group": "≥+2",
+     "minutes": 34.6,
+     "shots": 1,
+     "xg": 0.54,
+     "goals": 1,
+     "shots_per30": 0.87,
+     "xg_per30": 0.467,
+     "xg_per_shot": 0.5379,
+     "shot_x": 110.7,
+     "goal_rate": 1
+    },
+    "30–60": {
+     "group": "≥+2",
+     "minutes": 383.7,
+     "shots": 43,
+     "xg": 4.46,
+     "goals": 6,
+     "shots_per30": 3.36,
+     "xg_per30": 0.348,
+     "xg_per_shot": 0.1036,
+     "shot_x": 105.4,
+     "goal_rate": 0.1395
+    },
+    "60–75": {
+     "group": "≥+2",
+     "minutes": 254.8,
+     "shots": 31,
+     "xg": 3.69,
+     "goals": 7,
+     "shots_per30": 3.65,
+     "xg_per30": 0.435,
+     "xg_per_shot": 0.1192,
+     "shot_x": 104.5,
+     "goal_rate": 0.2258
+    },
+    "75–90+": {
+     "group": "≥+2",
+     "minutes": 466.9,
+     "shots": 55,
+     "xg": 7.48,
+     "goals": 6,
+     "shots_per30": 3.53,
+     "xg_per30": 0.481,
+     "xg_per_shot": 0.136,
+     "shot_x": 103.9,
+     "goal_rate": 0.1091
+    },
+    "Prórroga 90+": {
+     "group": "≥+2",
+     "minutes": 0.0,
+     "shots": 0,
+     "xg": 0,
+     "goals": 0,
+     "shots_per30": null,
+     "xg_per30": null,
+     "xg_per_shot": null,
+     "shot_x": null,
+     "goal_rate": null
+    }
+   }
+  }
+ ],
+ "leading": {
+  "group": "Liderando (+)",
+  "minutes": 3214.3,
+  "shots": 322,
+  "xg": 38.14,
+  "goals": 52,
+  "shots_per30": 3.01,
+  "xg_per30": 0.356,
+  "xg_per_shot": 0.1184,
+  "shot_x": 105.0,
+  "goal_rate": 0.1615
+ },
+ "trailing": {
+  "group": "Perdiendo (−)",
+  "minutes": 3214.3,
+  "shots": 361,
+  "xg": 34.08,
+  "goals": 33,
+  "shots_per30": 3.37,
+  "xg_per30": 0.318,
+  "xg_per_shot": 0.0944,
+  "shot_x": 104.6,
+  "goal_rate": 0.0914
+ },
+ "tied": {
+  "group": "Empatado",
+  "minutes": 6887.2,
+  "shots": 747,
+  "xg": 65.66,
+  "goals": 67,
+  "shots_per30": 3.25,
+  "xg_per30": 0.286,
+  "xg_per_shot": 0.0879,
+  "shot_x": 104.1,
+  "goal_rate": 0.0897
+ },
+ "late_75": {
+  "leading": {
+   "minutes": 1045.5,
+   "shots": 104,
+   "shots_per30": 2.98,
+   "xg_per30": 0.414,
+   "xg_per_shot": 0.1389
+  },
+  "trailing": {
+   "minutes": 1045.5,
+   "shots": 146,
+   "shots_per30": 4.19,
+   "xg_per30": 0.302,
+   "xg_per_shot": 0.072
+  },
+  "tied": {
+   "minutes": 775.0,
+   "shots": 90,
+   "shots_per30": 3.48,
+   "xg_per30": 0.309,
+   "xg_per_shot": 0.0886
+  }
+ },
+ "extra_time": {
+  "group": "Prórroga 90+",
+  "minutes": 338.3,
+  "shots": 44,
+  "xg": 3.86,
+  "goals": 3,
+  "shots_per30": 3.9,
+  "xg_per30": 0.342,
+  "xg_per_shot": 0.0877,
+  "shot_x": 103.1,
+  "goal_rate": 0.0682
+ }
+}

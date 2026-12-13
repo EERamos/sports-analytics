@@ -1,0 +1,5199 @@
+{
+ "meta": {
+  "source": "StatsBomb open data (uso no comercial, con atribución)",
+  "competition": "FIFA World Cup 2022 (43/106)",
+  "matches": 64,
+  "cutoff": "2022-12-18 (final)",
+  "on_target_nonpen_with_gk": 486,
+  "goals_nonpen_on_target": 152,
+  "base_goal_rate_on_target": 0.313,
+  "penalties_in_match": 23,
+  "penalty_goals": 17,
+  "model": "logística propia: logit(xG), |y-40|, z destino, |y destino - y portero| (freeze frame), distancia del tiro; L2=1.0, estandarizado",
+  "features": [
+   "logit_xg",
+   "abs_y_center",
+   "end_z",
+   "abs_y_gk",
+   "shot_dist"
+  ],
+  "coef_standardized": [
+   0.969,
+   0.903,
+   -0.731,
+   0.43,
+   -0.674
+  ],
+  "validation_5fold_by_match": {
+   "psxg_brier_logloss": [
+    0.1332,
+    0.445
+   ],
+   "xg_only_brier_logloss": [
+    0.1743,
+    0.5249
+   ],
+   "base_rate_brier_logloss": [
+    0.2149,
+    0.6213
+   ]
+  },
+  "note": "PSxG propio de un torneo (486 tiros); no es PSxG de proveedor. Penales y tanda excluidos del modelo."
+ },
+ "keepers_by_goals_prevented": [
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "team_matches": 7,
+   "on_target_faced": 30,
+   "goals_conceded": 6,
+   "saves": 24,
+   "save_pct": 0.8,
+   "xg_faced": 4.4,
+   "psxg_faced": 8.36,
+   "goals_prevented": 2.36,
+   "goals_prevented_per_10_ont": 0.79
+  },
+  {
+   "gk": "Andries Noppert",
+   "team": "Netherlands",
+   "team_matches": 5,
+   "on_target_faced": 21,
+   "goals_conceded": 3,
+   "saves": 18,
+   "save_pct": 0.857,
+   "xg_faced": 2.77,
+   "psxg_faced": 4.77,
+   "goals_prevented": 1.77,
+   "goals_prevented_per_10_ont": 0.84
+  },
+  {
+   "gk": "Devis Rogers Epassy Mboka",
+   "team": "Cameroon",
+   "team_matches": 3,
+   "on_target_faced": 13,
+   "goals_conceded": 3,
+   "saves": 10,
+   "save_pct": 0.769,
+   "xg_faced": 1.98,
+   "psxg_faced": 4.76,
+   "goals_prevented": 1.76,
+   "goals_prevented_per_10_ont": 1.35
+  },
+  {
+   "gk": "Hugo Lloris",
+   "team": "France",
+   "team_matches": 7,
+   "on_target_faced": 21,
+   "goals_conceded": 4,
+   "saves": 17,
+   "save_pct": 0.81,
+   "xg_faced": 2.28,
+   "psxg_faced": 5.65,
+   "goals_prevented": 1.65,
+   "goals_prevented_per_10_ont": 0.79
+  },
+  {
+   "gk": "Shūichi Gonda",
+   "team": "Japan",
+   "team_matches": 4,
+   "on_target_faced": 18,
+   "goals_conceded": 3,
+   "saves": 15,
+   "save_pct": 0.833,
+   "xg_faced": 1.6,
+   "psxg_faced": 4.43,
+   "goals_prevented": 1.43,
+   "goals_prevented_per_10_ont": 0.8
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "team_matches": 4,
+   "on_target_faced": 28,
+   "goals_conceded": 5,
+   "saves": 23,
+   "save_pct": 0.821,
+   "xg_faced": 2.67,
+   "psxg_faced": 5.97,
+   "goals_prevented": 0.97,
+   "goals_prevented_per_10_ont": 0.35
+  },
+  {
+   "gk": "Matthew Charles Turner",
+   "team": "United States",
+   "team_matches": 4,
+   "on_target_faced": 12,
+   "goals_conceded": 3,
+   "saves": 9,
+   "save_pct": 0.75,
+   "xg_faced": 1.69,
+   "psxg_faced": 3.97,
+   "goals_prevented": 0.97,
+   "goals_prevented_per_10_ont": 0.81
+  },
+  {
+   "gk": "Vanja Milinković Savić",
+   "team": "Serbia",
+   "team_matches": 3,
+   "on_target_faced": 24,
+   "goals_conceded": 8,
+   "saves": 16,
+   "save_pct": 0.667,
+   "xg_faced": 4.93,
+   "psxg_faced": 8.88,
+   "goals_prevented": 0.88,
+   "goals_prevented_per_10_ont": 0.37
+  },
+  {
+   "gk": "Alireza Safar Beiranvand",
+   "team": "Iran",
+   "team_matches": 3,
+   "on_target_faced": 5,
+   "goals_conceded": 1,
+   "saves": 4,
+   "save_pct": 0.8,
+   "xg_faced": 0.85,
+   "psxg_faced": 1.65,
+   "goals_prevented": 0.65,
+   "goals_prevented_per_10_ont": 1.31
+  },
+  {
+   "gk": "Wayne Hennessey",
+   "team": "Wales",
+   "team_matches": 3,
+   "on_target_faced": 5,
+   "goals_conceded": 1,
+   "saves": 4,
+   "save_pct": 0.8,
+   "xg_faced": 0.51,
+   "psxg_faced": 1.58,
+   "goals_prevented": 0.58,
+   "goals_prevented_per_10_ont": 1.16
+  },
+  {
+   "gk": "Thibaut Courtois",
+   "team": "Belgium",
+   "team_matches": 3,
+   "on_target_faced": 10,
+   "goals_conceded": 2,
+   "saves": 8,
+   "save_pct": 0.8,
+   "xg_faced": 1.24,
+   "psxg_faced": 2.55,
+   "goals_prevented": 0.55,
+   "goals_prevented_per_10_ont": 0.55
+  },
+  {
+   "gk": "André Onana",
+   "team": "Cameroon",
+   "team_matches": 3,
+   "on_target_faced": 3,
+   "goals_conceded": 1,
+   "saves": 2,
+   "save_pct": 0.667,
+   "xg_faced": 0.8,
+   "psxg_faced": 1.54,
+   "goals_prevented": 0.54,
+   "goals_prevented_per_10_ont": 1.81
+  },
+  {
+   "gk": "Aymen Dahmen",
+   "team": "Tunisia",
+   "team_matches": 3,
+   "on_target_faced": 10,
+   "goals_conceded": 1,
+   "saves": 9,
+   "save_pct": 0.9,
+   "xg_faced": 0.41,
+   "psxg_faced": 1.52,
+   "goals_prevented": 0.52,
+   "goals_prevented_per_10_ont": 0.52
+  },
+  {
+   "gk": "Munir Mohand Mohamedi",
+   "team": "Morocco",
+   "team_matches": 7,
+   "on_target_faced": 4,
+   "goals_conceded": 0,
+   "saves": 4,
+   "save_pct": 1.0,
+   "xg_faced": 0.26,
+   "psxg_faced": 0.46,
+   "goals_prevented": 0.46,
+   "goals_prevented_per_10_ont": 1.15
+  },
+  {
+   "gk": "Keylor Navas Gamboa",
+   "team": "Costa Rica",
+   "team_matches": 3,
+   "on_target_faced": 21,
+   "goals_conceded": 10,
+   "saves": 11,
+   "save_pct": 0.524,
+   "xg_faced": 3.83,
+   "psxg_faced": 10.38,
+   "goals_prevented": 0.38,
+   "goals_prevented_per_10_ont": 0.18
+  },
+  {
+   "gk": "Steve Mandanda",
+   "team": "France",
+   "team_matches": 7,
+   "on_target_faced": 3,
+   "goals_conceded": 1,
+   "saves": 2,
+   "save_pct": 0.667,
+   "xg_faced": 0.27,
+   "psxg_faced": 1.32,
+   "goals_prevented": 0.32,
+   "goals_prevented_per_10_ont": 1.07
+  },
+  {
+   "gk": "Mohammed Khalil Al Owais",
+   "team": "Saudi Arabia",
+   "team_matches": 3,
+   "on_target_faced": 18,
+   "goals_conceded": 4,
+   "saves": 14,
+   "save_pct": 0.778,
+   "xg_faced": 3.04,
+   "psxg_faced": 4.25,
+   "goals_prevented": 0.25,
+   "goals_prevented_per_10_ont": 0.14
+  },
+  {
+   "gk": "Ederson Santana de Moraes",
+   "team": "Brazil",
+   "team_matches": 5,
+   "on_target_faced": 3,
+   "goals_conceded": 1,
+   "saves": 2,
+   "save_pct": 0.667,
+   "xg_faced": 0.21,
+   "psxg_faced": 1.23,
+   "goals_prevented": 0.23,
+   "goals_prevented_per_10_ont": 0.78
+  },
+  {
+   "gk": "Diogo Meireles Costa",
+   "team": "Portugal",
+   "team_matches": 5,
+   "on_target_faced": 18,
+   "goals_conceded": 6,
+   "saves": 12,
+   "save_pct": 0.667,
+   "xg_faced": 4.31,
+   "psxg_faced": 6.13,
+   "goals_prevented": 0.13,
+   "goals_prevented_per_10_ont": 0.07
+  },
+  {
+   "gk": "Gregor Kobel",
+   "team": "Switzerland",
+   "team_matches": 4,
+   "on_target_faced": 4,
+   "goals_conceded": 2,
+   "saves": 2,
+   "save_pct": 0.5,
+   "xg_faced": 0.83,
+   "psxg_faced": 2.05,
+   "goals_prevented": 0.05,
+   "goals_prevented_per_10_ont": 0.14
+  },
+  {
+   "gk": "Mathew Ryan",
+   "team": "Australia",
+   "team_matches": 4,
+   "on_target_faced": 19,
+   "goals_conceded": 6,
+   "saves": 13,
+   "save_pct": 0.684,
+   "xg_faced": 2.65,
+   "psxg_faced": 6.02,
+   "goals_prevented": 0.02,
+   "goals_prevented_per_10_ont": 0.01
+  },
+  {
+   "gk": "Saad Abdullah Al Sheeb",
+   "team": "Qatar",
+   "team_matches": 3,
+   "on_target_faced": 2,
+   "goals_conceded": 1,
+   "saves": 1,
+   "save_pct": 0.5,
+   "xg_faced": 0.17,
+   "psxg_faced": 0.96,
+   "goals_prevented": -0.04,
+   "goals_prevented_per_10_ont": -0.18
+  },
+  {
+   "gk": "Seung-Gyu Kim",
+   "team": "South Korea",
+   "team_matches": 4,
+   "on_target_faced": 19,
+   "goals_conceded": 7,
+   "saves": 12,
+   "save_pct": 0.632,
+   "xg_faced": 3.23,
+   "psxg_faced": 6.93,
+   "goals_prevented": -0.07,
+   "goals_prevented_per_10_ont": -0.03
+  },
+  {
+   "gk": "Yassine Bounou",
+   "team": "Morocco",
+   "team_matches": 7,
+   "on_target_faced": 11,
+   "goals_conceded": 4,
+   "saves": 7,
+   "save_pct": 0.636,
+   "xg_faced": 1.93,
+   "psxg_faced": 3.9,
+   "goals_prevented": -0.1,
+   "goals_prevented_per_10_ont": -0.09
+  },
+  {
+   "gk": "Unai Simón Mendibil",
+   "team": "Spain",
+   "team_matches": 4,
+   "on_target_faced": 9,
+   "goals_conceded": 3,
+   "saves": 6,
+   "save_pct": 0.667,
+   "xg_faced": 1.66,
+   "psxg_faced": 2.74,
+   "goals_prevented": -0.26,
+   "goals_prevented_per_10_ont": -0.28
+  },
+  {
+   "gk": "Sergio Rochet Álvarez",
+   "team": "Uruguay",
+   "team_matches": 3,
+   "on_target_faced": 5,
+   "goals_conceded": 1,
+   "saves": 4,
+   "save_pct": 0.8,
+   "xg_faced": 0.25,
+   "psxg_faced": 0.68,
+   "goals_prevented": -0.32,
+   "goals_prevented_per_10_ont": -0.65
+  },
+  {
+   "gk": "Kasper Schmeichel",
+   "team": "Denmark",
+   "team_matches": 3,
+   "on_target_faced": 11,
+   "goals_conceded": 3,
+   "saves": 8,
+   "save_pct": 0.727,
+   "xg_faced": 1.23,
+   "psxg_faced": 2.51,
+   "goals_prevented": -0.49,
+   "goals_prevented_per_10_ont": -0.44
+  },
+  {
+   "gk": "Alisson Ramsés Becker",
+   "team": "Brazil",
+   "team_matches": 5,
+   "on_target_faced": 7,
+   "goals_conceded": 2,
+   "saves": 5,
+   "save_pct": 0.714,
+   "xg_faced": 0.36,
+   "psxg_faced": 1.45,
+   "goals_prevented": -0.55,
+   "goals_prevented_per_10_ont": -0.79
+  },
+  {
+   "gk": "Edouard Mendy",
+   "team": "Senegal",
+   "team_matches": 4,
+   "on_target_faced": 14,
+   "goals_conceded": 7,
+   "saves": 7,
+   "save_pct": 0.5,
+   "xg_faced": 2.62,
+   "psxg_faced": 6.42,
+   "goals_prevented": -0.58,
+   "goals_prevented_per_10_ont": -0.41
+  },
+  {
+   "gk": "Lawrence Ati-Zigi",
+   "team": "Ghana",
+   "team_matches": 3,
+   "on_target_faced": 16,
+   "goals_conceded": 6,
+   "saves": 10,
+   "save_pct": 0.625,
+   "xg_faced": 2.69,
+   "psxg_faced": 5.19,
+   "goals_prevented": -0.81,
+   "goals_prevented_per_10_ont": -0.51
+  },
+  {
+   "gk": "Milan Borjan",
+   "team": "Canada",
+   "team_matches": 3,
+   "on_target_faced": 15,
+   "goals_conceded": 7,
+   "saves": 8,
+   "save_pct": 0.533,
+   "xg_faced": 2.8,
+   "psxg_faced": 6.13,
+   "goals_prevented": -0.87,
+   "goals_prevented_per_10_ont": -0.58
+  },
+  {
+   "gk": "Meshaal Aissa Barsham",
+   "team": "Qatar",
+   "team_matches": 3,
+   "on_target_faced": 8,
+   "goals_conceded": 5,
+   "saves": 3,
+   "save_pct": 0.375,
+   "xg_faced": 1.66,
+   "psxg_faced": 3.92,
+   "goals_prevented": -1.08,
+   "goals_prevented_per_10_ont": -1.35
+  },
+  {
+   "gk": "Manuel Neuer",
+   "team": "Germany",
+   "team_matches": 3,
+   "on_target_faced": 12,
+   "goals_conceded": 4,
+   "saves": 8,
+   "save_pct": 0.667,
+   "xg_faced": 1.9,
+   "psxg_faced": 2.91,
+   "goals_prevented": -1.09,
+   "goals_prevented_per_10_ont": -0.91
+  },
+  {
+   "gk": "Hernán Ismael Galíndez",
+   "team": "Ecuador",
+   "team_matches": 3,
+   "on_target_faced": 3,
+   "goals_conceded": 2,
+   "saves": 1,
+   "save_pct": 0.333,
+   "xg_faced": 0.33,
+   "psxg_faced": 0.89,
+   "goals_prevented": -1.11,
+   "goals_prevented_per_10_ont": -3.72
+  },
+  {
+   "gk": "Jordan Pickford",
+   "team": "England",
+   "team_matches": 5,
+   "on_target_faced": 10,
+   "goals_conceded": 3,
+   "saves": 7,
+   "save_pct": 0.7,
+   "xg_faced": 1.14,
+   "psxg_faced": 1.85,
+   "goals_prevented": -1.15,
+   "goals_prevented_per_10_ont": -1.15
+  },
+  {
+   "gk": "Yann Sommer",
+   "team": "Switzerland",
+   "team_matches": 4,
+   "on_target_faced": 19,
+   "goals_conceded": 7,
+   "saves": 12,
+   "save_pct": 0.632,
+   "xg_faced": 2.77,
+   "psxg_faced": 5.79,
+   "goals_prevented": -1.21,
+   "goals_prevented_per_10_ont": -0.64
+  },
+  {
+   "gk": "Damián Emiliano Martínez",
+   "team": "Argentina",
+   "team_matches": 7,
+   "on_target_faced": 11,
+   "goals_conceded": 5,
+   "saves": 6,
+   "save_pct": 0.545,
+   "xg_faced": 1.2,
+   "psxg_faced": 3.76,
+   "goals_prevented": -1.24,
+   "goals_prevented_per_10_ont": -1.12
+  },
+  {
+   "gk": "Francisco Guillermo Ochoa Magaña",
+   "team": "Mexico",
+   "team_matches": 3,
+   "on_target_faced": 5,
+   "goals_conceded": 3,
+   "saves": 2,
+   "save_pct": 0.4,
+   "xg_faced": 0.66,
+   "psxg_faced": 1.47,
+   "goals_prevented": -1.53,
+   "goals_prevented_per_10_ont": -3.06
+  },
+  {
+   "gk": "Daniel Ward",
+   "team": "Wales",
+   "team_matches": 3,
+   "on_target_faced": 9,
+   "goals_conceded": 5,
+   "saves": 4,
+   "save_pct": 0.444,
+   "xg_faced": 1.5,
+   "psxg_faced": 3.15,
+   "goals_prevented": -1.85,
+   "goals_prevented_per_10_ont": -2.06
+  },
+  {
+   "gk": "Seyed Hossein Hosseini",
+   "team": "Iran",
+   "team_matches": 3,
+   "on_target_faced": 10,
+   "goals_conceded": 6,
+   "saves": 4,
+   "save_pct": 0.4,
+   "xg_faced": 1.68,
+   "psxg_faced": 3.88,
+   "goals_prevented": -2.12,
+   "goals_prevented_per_10_ont": -2.12
+  }
+ ],
+ "teams_by_ont_per_match": [
+  {
+   "team": "Ecuador",
+   "matches": 3,
+   "shots_faced_nonpen": 19,
+   "on_target_faced": 3,
+   "ont_share": 0.158,
+   "ont_per_match": 1.0
+  },
+  {
+   "team": "Argentina",
+   "matches": 7,
+   "shots_faced_nonpen": 43,
+   "on_target_faced": 11,
+   "ont_share": 0.256,
+   "ont_per_match": 1.57
+  },
+  {
+   "team": "Mexico",
+   "matches": 3,
+   "shots_faced_nonpen": 20,
+   "on_target_faced": 5,
+   "ont_share": 0.25,
+   "ont_per_match": 1.67
+  },
+  {
+   "team": "Uruguay",
+   "matches": 3,
+   "shots_faced_nonpen": 29,
+   "on_target_faced": 5,
+   "ont_share": 0.172,
+   "ont_per_match": 1.67
+  },
+  {
+   "team": "Brazil",
+   "matches": 5,
+   "shots_faced_nonpen": 35,
+   "on_target_faced": 10,
+   "ont_share": 0.286,
+   "ont_per_match": 2.0
+  },
+  {
+   "team": "England",
+   "matches": 5,
+   "shots_faced_nonpen": 42,
+   "on_target_faced": 10,
+   "ont_share": 0.238,
+   "ont_per_match": 2.0
+  },
+  {
+   "team": "Morocco",
+   "matches": 7,
+   "shots_faced_nonpen": 70,
+   "on_target_faced": 15,
+   "ont_share": 0.214,
+   "ont_per_match": 2.14
+  },
+  {
+   "team": "Spain",
+   "matches": 4,
+   "shots_faced_nonpen": 23,
+   "on_target_faced": 9,
+   "ont_share": 0.391,
+   "ont_per_match": 2.25
+  },
+  {
+   "team": "United States",
+   "matches": 4,
+   "shots_faced_nonpen": 29,
+   "on_target_faced": 12,
+   "ont_share": 0.414,
+   "ont_per_match": 3.0
+  },
+  {
+   "team": "Tunisia",
+   "matches": 3,
+   "shots_faced_nonpen": 30,
+   "on_target_faced": 10,
+   "ont_share": 0.333,
+   "ont_per_match": 3.33
+  },
+  {
+   "team": "Belgium",
+   "matches": 3,
+   "shots_faced_nonpen": 42,
+   "on_target_faced": 10,
+   "ont_share": 0.238,
+   "ont_per_match": 3.33
+  },
+  {
+   "team": "Qatar",
+   "matches": 3,
+   "shots_faced_nonpen": 30,
+   "on_target_faced": 10,
+   "ont_share": 0.333,
+   "ont_per_match": 3.33
+  },
+  {
+   "team": "France",
+   "matches": 7,
+   "shots_faced_nonpen": 76,
+   "on_target_faced": 24,
+   "ont_share": 0.316,
+   "ont_per_match": 3.43
+  },
+  {
+   "team": "Senegal",
+   "matches": 4,
+   "shots_faced_nonpen": 37,
+   "on_target_faced": 14,
+   "ont_share": 0.378,
+   "ont_per_match": 3.5
+  },
+  {
+   "team": "Portugal",
+   "matches": 5,
+   "shots_faced_nonpen": 51,
+   "on_target_faced": 18,
+   "ont_share": 0.353,
+   "ont_per_match": 3.6
+  },
+  {
+   "team": "Denmark",
+   "matches": 3,
+   "shots_faced_nonpen": 42,
+   "on_target_faced": 11,
+   "ont_share": 0.262,
+   "ont_per_match": 3.67
+  },
+  {
+   "team": "Germany",
+   "matches": 3,
+   "shots_faced_nonpen": 26,
+   "on_target_faced": 12,
+   "ont_share": 0.462,
+   "ont_per_match": 4.0
+  },
+  {
+   "team": "Netherlands",
+   "matches": 5,
+   "shots_faced_nonpen": 66,
+   "on_target_faced": 21,
+   "ont_share": 0.318,
+   "ont_per_match": 4.2
+  },
+  {
+   "team": "Croatia",
+   "matches": 7,
+   "shots_faced_nonpen": 82,
+   "on_target_faced": 30,
+   "ont_share": 0.366,
+   "ont_per_match": 4.29
+  },
+  {
+   "team": "Japan",
+   "matches": 4,
+   "shots_faced_nonpen": 58,
+   "on_target_faced": 18,
+   "ont_share": 0.31,
+   "ont_per_match": 4.5
+  },
+  {
+   "team": "Wales",
+   "matches": 3,
+   "shots_faced_nonpen": 45,
+   "on_target_faced": 14,
+   "ont_share": 0.311,
+   "ont_per_match": 4.67
+  },
+  {
+   "team": "Australia",
+   "matches": 4,
+   "shots_faced_nonpen": 65,
+   "on_target_faced": 19,
+   "ont_share": 0.292,
+   "ont_per_match": 4.75
+  },
+  {
+   "team": "South Korea",
+   "matches": 4,
+   "shots_faced_nonpen": 47,
+   "on_target_faced": 19,
+   "ont_share": 0.404,
+   "ont_per_match": 4.75
+  },
+  {
+   "team": "Canada",
+   "matches": 3,
+   "shots_faced_nonpen": 29,
+   "on_target_faced": 15,
+   "ont_share": 0.517,
+   "ont_per_match": 5.0
+  },
+  {
+   "team": "Iran",
+   "matches": 3,
+   "shots_faced_nonpen": 35,
+   "on_target_faced": 15,
+   "ont_share": 0.429,
+   "ont_per_match": 5.0
+  },
+  {
+   "team": "Cameroon",
+   "matches": 3,
+   "shots_faced_nonpen": 43,
+   "on_target_faced": 16,
+   "ont_share": 0.372,
+   "ont_per_match": 5.33
+  },
+  {
+   "team": "Ghana",
+   "matches": 3,
+   "shots_faced_nonpen": 43,
+   "on_target_faced": 16,
+   "ont_share": 0.372,
+   "ont_per_match": 5.33
+  },
+  {
+   "team": "Switzerland",
+   "matches": 4,
+   "shots_faced_nonpen": 48,
+   "on_target_faced": 23,
+   "ont_share": 0.479,
+   "ont_per_match": 5.75
+  },
+  {
+   "team": "Saudi Arabia",
+   "matches": 3,
+   "shots_faced_nonpen": 49,
+   "on_target_faced": 18,
+   "ont_share": 0.367,
+   "ont_per_match": 6.0
+  },
+  {
+   "team": "Poland",
+   "matches": 4,
+   "shots_faced_nonpen": 66,
+   "on_target_faced": 28,
+   "ont_share": 0.424,
+   "ont_per_match": 7.0
+  },
+  {
+   "team": "Costa Rica",
+   "matches": 3,
+   "shots_faced_nonpen": 60,
+   "on_target_faced": 21,
+   "ont_share": 0.35,
+   "ont_per_match": 7.0
+  },
+  {
+   "team": "Serbia",
+   "matches": 3,
+   "shots_faced_nonpen": 50,
+   "on_target_faced": 24,
+   "ont_share": 0.48,
+   "ont_per_match": 8.0
+  }
+ ],
+ "shots": [
+  {
+   "gk": "Aymen Dahmen",
+   "team": "Tunisia",
+   "goal": 0,
+   "xg": 0.028,
+   "psxg": 0.092,
+   "abs_y_center": 3.28,
+   "end_z": 2.07
+  },
+  {
+   "gk": "Aymen Dahmen",
+   "team": "Tunisia",
+   "goal": 0,
+   "xg": 0.009,
+   "psxg": 0.008,
+   "abs_y_center": 0.85,
+   "end_z": 1.1
+  },
+  {
+   "gk": "Kasper Schmeichel",
+   "team": "Denmark",
+   "goal": 0,
+   "xg": 0.466,
+   "psxg": 0.307,
+   "abs_y_center": 0.28,
+   "end_z": 2.77
+  },
+  {
+   "gk": "Aymen Dahmen",
+   "team": "Tunisia",
+   "goal": 0,
+   "xg": 0.085,
+   "psxg": 0.178,
+   "abs_y_center": 2.25,
+   "end_z": 1.98
+  },
+  {
+   "gk": "Aymen Dahmen",
+   "team": "Tunisia",
+   "goal": 0,
+   "xg": 0.145,
+   "psxg": 0.14,
+   "abs_y_center": 0.17,
+   "end_z": 2.45
+  },
+  {
+   "gk": "Aymen Dahmen",
+   "team": "Tunisia",
+   "goal": 0,
+   "xg": 0.022,
+   "psxg": 0.18,
+   "abs_y_center": 3.49,
+   "end_z": 2.69
+  },
+  {
+   "gk": "Shūichi Gonda",
+   "team": "Japan",
+   "goal": 0,
+   "xg": 0.064,
+   "psxg": 0.121,
+   "abs_y_center": 0.23,
+   "end_z": 0.55
+  },
+  {
+   "gk": "Shūichi Gonda",
+   "team": "Japan",
+   "goal": 1,
+   "xg": 0.331,
+   "psxg": 0.489,
+   "abs_y_center": 0.3,
+   "end_z": 0.5
+  },
+  {
+   "gk": "Shūichi Gonda",
+   "team": "Japan",
+   "goal": 0,
+   "xg": 0.101,
+   "psxg": 0.161,
+   "abs_y_center": 0.48,
+   "end_z": 0.26
+  },
+  {
+   "gk": "Unai Simón Mendibil",
+   "team": "Spain",
+   "goal": 1,
+   "xg": 0.028,
+   "psxg": 0.037,
+   "abs_y_center": 2.2,
+   "end_z": 1.9
+  },
+  {
+   "gk": "Unai Simón Mendibil",
+   "team": "Spain",
+   "goal": 1,
+   "xg": 0.873,
+   "psxg": 0.876,
+   "abs_y_center": 0.6,
+   "end_z": 1.8
+  },
+  {
+   "gk": "Unai Simón Mendibil",
+   "team": "Spain",
+   "goal": 0,
+   "xg": 0.05,
+   "psxg": 0.177,
+   "abs_y_center": 1.54,
+   "end_z": 0.44
+  },
+  {
+   "gk": "Shūichi Gonda",
+   "team": "Japan",
+   "goal": 0,
+   "xg": 0.008,
+   "psxg": 0.032,
+   "abs_y_center": 2.33,
+   "end_z": 0.54
+  },
+  {
+   "gk": "Shūichi Gonda",
+   "team": "Japan",
+   "goal": 0,
+   "xg": 0.124,
+   "psxg": 0.286,
+   "abs_y_center": 0.85,
+   "end_z": 0.54
+  },
+  {
+   "gk": "Vanja Milinković Savić",
+   "team": "Serbia",
+   "goal": 0,
+   "xg": 0.353,
+   "psxg": 0.035,
+   "abs_y_center": 0.29,
+   "end_z": 6.49
+  },
+  {
+   "gk": "Vanja Milinković Savić",
+   "team": "Serbia",
+   "goal": 0,
+   "xg": 0.07,
+   "psxg": 0.202,
+   "abs_y_center": 1.98,
+   "end_z": 1.38
+  },
+  {
+   "gk": "Gregor Kobel",
+   "team": "Switzerland",
+   "goal": 0,
+   "xg": 0.517,
+   "psxg": 0.493,
+   "abs_y_center": 0.55,
+   "end_z": 1.7
+  },
+  {
+   "gk": "Vanja Milinković Savić",
+   "team": "Serbia",
+   "goal": 1,
+   "xg": 0.07,
+   "psxg": 0.461,
+   "abs_y_center": 3.1,
+   "end_z": 0.2
+  },
+  {
+   "gk": "Vanja Milinković Savić",
+   "team": "Serbia",
+   "goal": 0,
+   "xg": 0.045,
+   "psxg": 0.053,
+   "abs_y_center": 0.51,
+   "end_z": 0.23
+  },
+  {
+   "gk": "Gregor Kobel",
+   "team": "Switzerland",
+   "goal": 0,
+   "xg": 0.086,
+   "psxg": 0.109,
+   "abs_y_center": 0.7,
+   "end_z": 1.65
+  },
+  {
+   "gk": "Gregor Kobel",
+   "team": "Switzerland",
+   "goal": 1,
+   "xg": 0.064,
+   "psxg": 0.609,
+   "abs_y_center": 3.3,
+   "end_z": 0.9
+  },
+  {
+   "gk": "Gregor Kobel",
+   "team": "Switzerland",
+   "goal": 1,
+   "xg": 0.159,
+   "psxg": 0.843,
+   "abs_y_center": 3.7,
+   "end_z": 0.0
+  },
+  {
+   "gk": "Vanja Milinković Savić",
+   "team": "Serbia",
+   "goal": 1,
+   "xg": 0.727,
+   "psxg": 0.934,
+   "abs_y_center": 2.2,
+   "end_z": 0.6
+  },
+  {
+   "gk": "Vanja Milinković Savić",
+   "team": "Serbia",
+   "goal": 1,
+   "xg": 0.154,
+   "psxg": 0.585,
+   "abs_y_center": 2.7,
+   "end_z": 0.6
+  },
+  {
+   "gk": "Vanja Milinković Savić",
+   "team": "Serbia",
+   "goal": 0,
+   "xg": 0.317,
+   "psxg": 0.708,
+   "abs_y_center": 0.72,
+   "end_z": 0.0
+  },
+  {
+   "gk": "Mathew Ryan",
+   "team": "Australia",
+   "goal": 0,
+   "xg": 0.02,
+   "psxg": 0.016,
+   "abs_y_center": 0.39,
+   "end_z": 3.5
+  },
+  {
+   "gk": "Kasper Schmeichel",
+   "team": "Denmark",
+   "goal": 0,
+   "xg": 0.011,
+   "psxg": 0.005,
+   "abs_y_center": 0.42,
+   "end_z": 2.65
+  },
+  {
+   "gk": "Mathew Ryan",
+   "team": "Australia",
+   "goal": 0,
+   "xg": 0.094,
+   "psxg": 0.24,
+   "abs_y_center": 1.17,
+   "end_z": 0.61
+  },
+  {
+   "gk": "Kasper Schmeichel",
+   "team": "Denmark",
+   "goal": 0,
+   "xg": 0.037,
+   "psxg": 0.104,
+   "abs_y_center": 2.2,
+   "end_z": 1.98
+  },
+  {
+   "gk": "Kasper Schmeichel",
+   "team": "Denmark",
+   "goal": 0,
+   "xg": 0.01,
+   "psxg": 0.025,
+   "abs_y_center": 1.91,
+   "end_z": 0.52
+  },
+  {
+   "gk": "Kasper Schmeichel",
+   "team": "Denmark",
+   "goal": 1,
+   "xg": 0.114,
+   "psxg": 0.798,
+   "abs_y_center": 3.5,
+   "end_z": 0.2
+  },
+  {
+   "gk": "Mathew Ryan",
+   "team": "Australia",
+   "goal": 0,
+   "xg": 0.049,
+   "psxg": 0.178,
+   "abs_y_center": 1.93,
+   "end_z": 1.53
+  },
+  {
+   "gk": "Mathew Ryan",
+   "team": "Australia",
+   "goal": 0,
+   "xg": 0.082,
+   "psxg": 0.132,
+   "abs_y_center": 1.4,
+   "end_z": 3.6
+  },
+  {
+   "gk": "Vanja Milinković Savić",
+   "team": "Serbia",
+   "goal": 0,
+   "xg": 0.0,
+   "psxg": 1.0,
+   "abs_y_center": 21.5,
+   "end_z": 3.84
+  },
+  {
+   "gk": "Vanja Milinković Savić",
+   "team": "Serbia",
+   "goal": 0,
+   "xg": 0.008,
+   "psxg": 0.002,
+   "abs_y_center": 0.27,
+   "end_z": 1.81
+  },
+  {
+   "gk": "Vanja Milinković Savić",
+   "team": "Serbia",
+   "goal": 0,
+   "xg": 0.119,
+   "psxg": 0.151,
+   "abs_y_center": 0.55,
+   "end_z": 0.59
+  },
+  {
+   "gk": "Vanja Milinković Savić",
+   "team": "Serbia",
+   "goal": 0,
+   "xg": 0.422,
+   "psxg": 0.344,
+   "abs_y_center": 0.48,
+   "end_z": 2.43
+  },
+  {
+   "gk": "Vanja Milinković Savić",
+   "team": "Serbia",
+   "goal": 0,
+   "xg": 0.08,
+   "psxg": 0.238,
+   "abs_y_center": 0.99,
+   "end_z": 0.23
+  },
+  {
+   "gk": "Vanja Milinković Savić",
+   "team": "Serbia",
+   "goal": 1,
+   "xg": 0.568,
+   "psxg": 0.895,
+   "abs_y_center": 1.7,
+   "end_z": 0.2
+  },
+  {
+   "gk": "Vanja Milinković Savić",
+   "team": "Serbia",
+   "goal": 1,
+   "xg": 0.076,
+   "psxg": 0.485,
+   "abs_y_center": 3.0,
+   "end_z": 0.9
+  },
+  {
+   "gk": "Vanja Milinković Savić",
+   "team": "Serbia",
+   "goal": 0,
+   "xg": 0.037,
+   "psxg": 0.129,
+   "abs_y_center": 1.89,
+   "end_z": 0.57
+  },
+  {
+   "gk": "Vanja Milinković Savić",
+   "team": "Serbia",
+   "goal": 0,
+   "xg": 0.089,
+   "psxg": 0.164,
+   "abs_y_center": 2.15,
+   "end_z": 1.24
+  },
+  {
+   "gk": "Vanja Milinković Savić",
+   "team": "Serbia",
+   "goal": 0,
+   "xg": 0.01,
+   "psxg": 0.019,
+   "abs_y_center": 1.84,
+   "end_z": 2.47
+  },
+  {
+   "gk": "Vanja Milinković Savić",
+   "team": "Serbia",
+   "goal": 1,
+   "xg": 0.895,
+   "psxg": 0.988,
+   "abs_y_center": 2.9,
+   "end_z": 0.5
+  },
+  {
+   "gk": "Vanja Milinković Savić",
+   "team": "Serbia",
+   "goal": 0,
+   "xg": 0.085,
+   "psxg": 0.159,
+   "abs_y_center": 0.39,
+   "end_z": 0.29
+  },
+  {
+   "gk": "Devis Rogers Epassy Mboka",
+   "team": "Cameroon",
+   "goal": 1,
+   "xg": 0.079,
+   "psxg": 0.731,
+   "abs_y_center": 3.7,
+   "end_z": 1.1
+  },
+  {
+   "gk": "Devis Rogers Epassy Mboka",
+   "team": "Cameroon",
+   "goal": 1,
+   "xg": 0.059,
+   "psxg": 0.241,
+   "abs_y_center": 3.1,
+   "end_z": 1.1
+  },
+  {
+   "gk": "Devis Rogers Epassy Mboka",
+   "team": "Cameroon",
+   "goal": 1,
+   "xg": 0.897,
+   "psxg": 0.958,
+   "abs_y_center": 0.4,
+   "end_z": 0.2
+  },
+  {
+   "gk": "Vanja Milinković Savić",
+   "team": "Serbia",
+   "goal": 0,
+   "xg": 0.021,
+   "psxg": 0.052,
+   "abs_y_center": 0.26,
+   "end_z": 0.25
+  },
+  {
+   "gk": "Vanja Milinković Savić",
+   "team": "Serbia",
+   "goal": 1,
+   "xg": 0.283,
+   "psxg": 0.484,
+   "abs_y_center": 1.2,
+   "end_z": 2.1
+  },
+  {
+   "gk": "Vanja Milinković Savić",
+   "team": "Serbia",
+   "goal": 1,
+   "xg": 0.469,
+   "psxg": 0.773,
+   "abs_y_center": 2.6,
+   "end_z": 1.5
+  },
+  {
+   "gk": "Devis Rogers Epassy Mboka",
+   "team": "Cameroon",
+   "goal": 0,
+   "xg": 0.109,
+   "psxg": 0.6,
+   "abs_y_center": 1.19,
+   "end_z": 0.58
+  },
+  {
+   "gk": "Vanja Milinković Savić",
+   "team": "Serbia",
+   "goal": 0,
+   "xg": 0.026,
+   "psxg": 0.009,
+   "abs_y_center": 0.11,
+   "end_z": 2.16
+  },
+  {
+   "gk": "Vanja Milinković Savić",
+   "team": "Serbia",
+   "goal": 0,
+   "xg": 0.007,
+   "psxg": 0.006,
+   "abs_y_center": 0.76,
+   "end_z": 1.31
+  },
+  {
+   "gk": "Devis Rogers Epassy Mboka",
+   "team": "Cameroon",
+   "goal": 0,
+   "xg": 0.027,
+   "psxg": 0.009,
+   "abs_y_center": 0.47,
+   "end_z": 2.33
+  },
+  {
+   "gk": "Francisco Guillermo Ochoa Magaña",
+   "team": "Mexico",
+   "goal": 0,
+   "xg": 0.022,
+   "psxg": 0.018,
+   "abs_y_center": 1.48,
+   "end_z": 2.02
+  },
+  {
+   "gk": "Mohammed Khalil Al Owais",
+   "team": "Saudi Arabia",
+   "goal": 0,
+   "xg": 0.367,
+   "psxg": 0.287,
+   "abs_y_center": 2.15,
+   "end_z": 3.25
+  },
+  {
+   "gk": "Mohammed Khalil Al Owais",
+   "team": "Saudi Arabia",
+   "goal": 0,
+   "xg": 0.02,
+   "psxg": 0.017,
+   "abs_y_center": 0.87,
+   "end_z": 0.95
+  },
+  {
+   "gk": "Mohammed Khalil Al Owais",
+   "team": "Saudi Arabia",
+   "goal": 0,
+   "xg": 0.049,
+   "psxg": 0.233,
+   "abs_y_center": 1.76,
+   "end_z": 0.77
+  },
+  {
+   "gk": "Mohammed Khalil Al Owais",
+   "team": "Saudi Arabia",
+   "goal": 0,
+   "xg": 0.018,
+   "psxg": 0.043,
+   "abs_y_center": 2.74,
+   "end_z": 0.85
+  },
+  {
+   "gk": "Mohammed Khalil Al Owais",
+   "team": "Saudi Arabia",
+   "goal": 1,
+   "xg": 0.288,
+   "psxg": 0.614,
+   "abs_y_center": 1.0,
+   "end_z": 0.8
+  },
+  {
+   "gk": "Mohammed Khalil Al Owais",
+   "team": "Saudi Arabia",
+   "goal": 1,
+   "xg": 0.024,
+   "psxg": 0.047,
+   "abs_y_center": 3.2,
+   "end_z": 2.0
+  },
+  {
+   "gk": "Mohammed Khalil Al Owais",
+   "team": "Saudi Arabia",
+   "goal": 0,
+   "xg": 0.053,
+   "psxg": 0.263,
+   "abs_y_center": 3.18,
+   "end_z": 0.32
+  },
+  {
+   "gk": "Mohammed Khalil Al Owais",
+   "team": "Saudi Arabia",
+   "goal": 0,
+   "xg": 0.027,
+   "psxg": 0.045,
+   "abs_y_center": 2.67,
+   "end_z": 2.22
+  },
+  {
+   "gk": "Mohammed Khalil Al Owais",
+   "team": "Saudi Arabia",
+   "goal": 0,
+   "xg": 0.014,
+   "psxg": 0.014,
+   "abs_y_center": 2.38,
+   "end_z": 2.08
+  },
+  {
+   "gk": "Mohammed Khalil Al Owais",
+   "team": "Saudi Arabia",
+   "goal": 0,
+   "xg": 0.054,
+   "psxg": 0.066,
+   "abs_y_center": 2.12,
+   "end_z": 1.46
+  },
+  {
+   "gk": "Francisco Guillermo Ochoa Magaña",
+   "team": "Mexico",
+   "goal": 1,
+   "xg": 0.516,
+   "psxg": 0.758,
+   "abs_y_center": 2.6,
+   "end_z": 1.0
+  },
+  {
+   "gk": "Daniel Ward",
+   "team": "Wales",
+   "goal": 0,
+   "xg": 0.284,
+   "psxg": 0.066,
+   "abs_y_center": 0.64,
+   "end_z": 4.0
+  },
+  {
+   "gk": "Daniel Ward",
+   "team": "Wales",
+   "goal": 0,
+   "xg": 0.006,
+   "psxg": 0.025,
+   "abs_y_center": 1.51,
+   "end_z": 2.62
+  },
+  {
+   "gk": "Daniel Ward",
+   "team": "Wales",
+   "goal": 1,
+   "xg": 0.058,
+   "psxg": 0.242,
+   "abs_y_center": 3.8,
+   "end_z": 2.2
+  },
+  {
+   "gk": "Daniel Ward",
+   "team": "Wales",
+   "goal": 1,
+   "xg": 0.44,
+   "psxg": 0.687,
+   "abs_y_center": 1.3,
+   "end_z": 0.2
+  },
+  {
+   "gk": "Jordan Pickford",
+   "team": "England",
+   "goal": 0,
+   "xg": 0.008,
+   "psxg": 0.002,
+   "abs_y_center": 0.07,
+   "end_z": 1.52
+  },
+  {
+   "gk": "Daniel Ward",
+   "team": "Wales",
+   "goal": 1,
+   "xg": 0.097,
+   "psxg": 0.33,
+   "abs_y_center": 1.4,
+   "end_z": 0.2
+  },
+  {
+   "gk": "Daniel Ward",
+   "team": "Wales",
+   "goal": 0,
+   "xg": 0.132,
+   "psxg": 0.516,
+   "abs_y_center": 2.56,
+   "end_z": 0.29
+  },
+  {
+   "gk": "Daniel Ward",
+   "team": "Wales",
+   "goal": 0,
+   "xg": 0.25,
+   "psxg": 0.708,
+   "abs_y_center": 2.63,
+   "end_z": 0.29
+  },
+  {
+   "gk": "Seung-Gyu Kim",
+   "team": "South Korea",
+   "goal": 1,
+   "xg": 0.292,
+   "psxg": 0.406,
+   "abs_y_center": 0.6,
+   "end_z": 1.7
+  },
+  {
+   "gk": "Seung-Gyu Kim",
+   "team": "South Korea",
+   "goal": 0,
+   "xg": 0.011,
+   "psxg": 0.063,
+   "abs_y_center": 0.86,
+   "end_z": 0.53
+  },
+  {
+   "gk": "Diogo Meireles Costa",
+   "team": "Portugal",
+   "goal": 0,
+   "xg": 0.041,
+   "psxg": 0.088,
+   "abs_y_center": 0.27,
+   "end_z": 1.05
+  },
+  {
+   "gk": "Diogo Meireles Costa",
+   "team": "Portugal",
+   "goal": 1,
+   "xg": 0.624,
+   "psxg": 0.922,
+   "abs_y_center": 2.0,
+   "end_z": 0.6
+  },
+  {
+   "gk": "Seung-Gyu Kim",
+   "team": "South Korea",
+   "goal": 0,
+   "xg": 0.036,
+   "psxg": 0.138,
+   "abs_y_center": 2.38,
+   "end_z": 0.24
+  },
+  {
+   "gk": "Seung-Gyu Kim",
+   "team": "South Korea",
+   "goal": 0,
+   "xg": 0.017,
+   "psxg": 0.02,
+   "abs_y_center": 1.4,
+   "end_z": 0.94
+  },
+  {
+   "gk": "Diogo Meireles Costa",
+   "team": "Portugal",
+   "goal": 0,
+   "xg": 0.025,
+   "psxg": 0.032,
+   "abs_y_center": 0.86,
+   "end_z": 0.53
+  },
+  {
+   "gk": "Seung-Gyu Kim",
+   "team": "South Korea",
+   "goal": 0,
+   "xg": 0.037,
+   "psxg": 0.031,
+   "abs_y_center": 0.32,
+   "end_z": 1.17
+  },
+  {
+   "gk": "Seung-Gyu Kim",
+   "team": "South Korea",
+   "goal": 0,
+   "xg": 0.115,
+   "psxg": 0.296,
+   "abs_y_center": 2.23,
+   "end_z": 0.85
+  },
+  {
+   "gk": "Diogo Meireles Costa",
+   "team": "Portugal",
+   "goal": 0,
+   "xg": 0.04,
+   "psxg": 0.065,
+   "abs_y_center": 2.13,
+   "end_z": 1.59
+  },
+  {
+   "gk": "Diogo Meireles Costa",
+   "team": "Portugal",
+   "goal": 0,
+   "xg": 0.101,
+   "psxg": 0.035,
+   "abs_y_center": 0.44,
+   "end_z": 2.37
+  },
+  {
+   "gk": "Diogo Meireles Costa",
+   "team": "Portugal",
+   "goal": 1,
+   "xg": 0.422,
+   "psxg": 0.708,
+   "abs_y_center": 1.4,
+   "end_z": 0.3
+  },
+  {
+   "gk": "Manuel Neuer",
+   "team": "Germany",
+   "goal": 0,
+   "xg": 0.032,
+   "psxg": 0.017,
+   "abs_y_center": 0.61,
+   "end_z": 2.72
+  },
+  {
+   "gk": "Unai Simón Mendibil",
+   "team": "Spain",
+   "goal": 0,
+   "xg": 0.009,
+   "psxg": 0.011,
+   "abs_y_center": 0.67,
+   "end_z": 3.15
+  },
+  {
+   "gk": "Unai Simón Mendibil",
+   "team": "Spain",
+   "goal": 0,
+   "xg": 0.096,
+   "psxg": 0.445,
+   "abs_y_center": 3.19,
+   "end_z": 1.62
+  },
+  {
+   "gk": "Manuel Neuer",
+   "team": "Germany",
+   "goal": 0,
+   "xg": 0.012,
+   "psxg": 0.013,
+   "abs_y_center": 1.28,
+   "end_z": 0.21
+  },
+  {
+   "gk": "Manuel Neuer",
+   "team": "Germany",
+   "goal": 1,
+   "xg": 0.319,
+   "psxg": 0.58,
+   "abs_y_center": 2.7,
+   "end_z": 1.8
+  },
+  {
+   "gk": "Unai Simón Mendibil",
+   "team": "Spain",
+   "goal": 0,
+   "xg": 0.29,
+   "psxg": 0.246,
+   "abs_y_center": 0.86,
+   "end_z": 3.01
+  },
+  {
+   "gk": "Unai Simón Mendibil",
+   "team": "Spain",
+   "goal": 1,
+   "xg": 0.164,
+   "psxg": 0.64,
+   "abs_y_center": 3.2,
+   "end_z": 2.4
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 0,
+   "xg": 0.051,
+   "psxg": 0.171,
+   "abs_y_center": 2.06,
+   "end_z": 0.24
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 0,
+   "xg": 0.053,
+   "psxg": 0.224,
+   "abs_y_center": 2.56,
+   "end_z": 1.15
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 0,
+   "xg": 0.0,
+   "psxg": 0.0,
+   "abs_y_center": 0.7,
+   "end_z": 2.3
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 0,
+   "xg": 0.191,
+   "psxg": 0.323,
+   "abs_y_center": 1.28,
+   "end_z": 2.53
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 0,
+   "xg": 0.037,
+   "psxg": 0.022,
+   "abs_y_center": 0.24,
+   "end_z": 1.76
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 0,
+   "xg": 0.315,
+   "psxg": 0.308,
+   "abs_y_center": 0.81,
+   "end_z": 1.81
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 0,
+   "xg": 0.01,
+   "psxg": 0.063,
+   "abs_y_center": 2.13,
+   "end_z": 0.22
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 1,
+   "xg": 0.108,
+   "psxg": 0.87,
+   "abs_y_center": 4.28,
+   "end_z": 0.2
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 0,
+   "xg": 0.13,
+   "psxg": 0.29,
+   "abs_y_center": 1.33,
+   "end_z": 0.35
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 1,
+   "xg": 0.101,
+   "psxg": 0.483,
+   "abs_y_center": 3.3,
+   "end_z": 2.2
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 0,
+   "xg": 0.132,
+   "psxg": 0.229,
+   "abs_y_center": 0.44,
+   "end_z": 0.37
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 0,
+   "xg": 0.224,
+   "psxg": 0.128,
+   "abs_y_center": 0.86,
+   "end_z": 4.95
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 0,
+   "xg": 0.007,
+   "psxg": 0.014,
+   "abs_y_center": 1.91,
+   "end_z": 2.59
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 0,
+   "xg": 0.024,
+   "psxg": 0.023,
+   "abs_y_center": 1.1,
+   "end_z": 1.43
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 0,
+   "xg": 0.064,
+   "psxg": 0.159,
+   "abs_y_center": 1.31,
+   "end_z": 1.52
+  },
+  {
+   "gk": "Francisco Guillermo Ochoa Magaña",
+   "team": "Mexico",
+   "goal": 0,
+   "xg": 0.05,
+   "psxg": 0.067,
+   "abs_y_center": 1.43,
+   "end_z": 2.75
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 0,
+   "xg": 0.04,
+   "psxg": 0.077,
+   "abs_y_center": 1.09,
+   "end_z": 0.24
+  },
+  {
+   "gk": "Kasper Schmeichel",
+   "team": "Denmark",
+   "goal": 0,
+   "xg": 0.042,
+   "psxg": 0.044,
+   "abs_y_center": 0.16,
+   "end_z": 2.06
+  },
+  {
+   "gk": "Kasper Schmeichel",
+   "team": "Denmark",
+   "goal": 0,
+   "xg": 0.011,
+   "psxg": 0.147,
+   "abs_y_center": 1.55,
+   "end_z": 0.3
+  },
+  {
+   "gk": "Kasper Schmeichel",
+   "team": "Denmark",
+   "goal": 0,
+   "xg": 0.036,
+   "psxg": 0.065,
+   "abs_y_center": 2.24,
+   "end_z": 2.44
+  },
+  {
+   "gk": "Kasper Schmeichel",
+   "team": "Denmark",
+   "goal": 1,
+   "xg": 0.085,
+   "psxg": 0.175,
+   "abs_y_center": 0.1,
+   "end_z": 0.8
+  },
+  {
+   "gk": "Hugo Lloris",
+   "team": "France",
+   "goal": 1,
+   "xg": 0.254,
+   "psxg": 0.463,
+   "abs_y_center": 1.4,
+   "end_z": 1.7
+  },
+  {
+   "gk": "Hugo Lloris",
+   "team": "France",
+   "goal": 0,
+   "xg": 0.189,
+   "psxg": 0.172,
+   "abs_y_center": 0.64,
+   "end_z": 1.56
+  },
+  {
+   "gk": "Kasper Schmeichel",
+   "team": "Denmark",
+   "goal": 1,
+   "xg": 0.384,
+   "psxg": 0.786,
+   "abs_y_center": 2.7,
+   "end_z": 1.3
+  },
+  {
+   "gk": "Kasper Schmeichel",
+   "team": "Denmark",
+   "goal": 0,
+   "xg": 0.034,
+   "psxg": 0.058,
+   "abs_y_center": 1.44,
+   "end_z": 0.68
+  },
+  {
+   "gk": "Edouard Mendy",
+   "team": "Senegal",
+   "goal": 0,
+   "xg": 0.025,
+   "psxg": 0.043,
+   "abs_y_center": 1.65,
+   "end_z": 0.22
+  },
+  {
+   "gk": "Edouard Mendy",
+   "team": "Senegal",
+   "goal": 1,
+   "xg": 0.589,
+   "psxg": 0.957,
+   "abs_y_center": 3.1,
+   "end_z": 0.1
+  },
+  {
+   "gk": "Hernán Ismael Galíndez",
+   "team": "Ecuador",
+   "goal": 1,
+   "xg": 0.234,
+   "psxg": 0.599,
+   "abs_y_center": 1.8,
+   "end_z": 1.3
+  },
+  {
+   "gk": "Edouard Mendy",
+   "team": "Senegal",
+   "goal": 0,
+   "xg": 0.059,
+   "psxg": 0.085,
+   "abs_y_center": 0.18,
+   "end_z": 0.6
+  },
+  {
+   "gk": "Hernán Ismael Galíndez",
+   "team": "Ecuador",
+   "goal": 0,
+   "xg": 0.032,
+   "psxg": 0.049,
+   "abs_y_center": 0.88,
+   "end_z": 1.16
+  },
+  {
+   "gk": "Edouard Mendy",
+   "team": "Senegal",
+   "goal": 0,
+   "xg": 0.029,
+   "psxg": 0.127,
+   "abs_y_center": 2.39,
+   "end_z": 2.33
+  },
+  {
+   "gk": "Milan Borjan",
+   "team": "Canada",
+   "goal": 0,
+   "xg": 0.018,
+   "psxg": 0.02,
+   "abs_y_center": 0.73,
+   "end_z": 0.93
+  },
+  {
+   "gk": "Thibaut Courtois",
+   "team": "Belgium",
+   "goal": 0,
+   "xg": 0.034,
+   "psxg": 0.058,
+   "abs_y_center": 1.62,
+   "end_z": 1.89
+  },
+  {
+   "gk": "Milan Borjan",
+   "team": "Canada",
+   "goal": 1,
+   "xg": 0.25,
+   "psxg": 0.48,
+   "abs_y_center": 1.6,
+   "end_z": 1.4
+  },
+  {
+   "gk": "Thibaut Courtois",
+   "team": "Belgium",
+   "goal": 0,
+   "xg": 0.072,
+   "psxg": 0.295,
+   "abs_y_center": 2.43,
+   "end_z": 2.06
+  },
+  {
+   "gk": "Milan Borjan",
+   "team": "Canada",
+   "goal": 0,
+   "xg": 0.009,
+   "psxg": 0.044,
+   "abs_y_center": 0.77,
+   "end_z": 0.24
+  },
+  {
+   "gk": "Yann Sommer",
+   "team": "Switzerland",
+   "goal": 0,
+   "xg": 0.216,
+   "psxg": 0.572,
+   "abs_y_center": 3.0,
+   "end_z": 1.45
+  },
+  {
+   "gk": "Yann Sommer",
+   "team": "Switzerland",
+   "goal": 0,
+   "xg": 0.022,
+   "psxg": 0.011,
+   "abs_y_center": 0.66,
+   "end_z": 1.25
+  },
+  {
+   "gk": "Yann Sommer",
+   "team": "Switzerland",
+   "goal": 0,
+   "xg": 0.021,
+   "psxg": 0.036,
+   "abs_y_center": 0.32,
+   "end_z": 0.33
+  },
+  {
+   "gk": "Yann Sommer",
+   "team": "Switzerland",
+   "goal": 1,
+   "xg": 0.069,
+   "psxg": 0.446,
+   "abs_y_center": 3.1,
+   "end_z": 1.4
+  },
+  {
+   "gk": "Yann Sommer",
+   "team": "Switzerland",
+   "goal": 0,
+   "xg": 0.048,
+   "psxg": 0.047,
+   "abs_y_center": 1.27,
+   "end_z": 2.79
+  },
+  {
+   "gk": "Diogo Meireles Costa",
+   "team": "Portugal",
+   "goal": 0,
+   "xg": 0.494,
+   "psxg": 0.781,
+   "abs_y_center": 2.81,
+   "end_z": 0.75
+  },
+  {
+   "gk": "Sergio Rochet Álvarez",
+   "team": "Uruguay",
+   "goal": 1,
+   "xg": 0.008,
+   "psxg": 0.025,
+   "abs_y_center": 2.3,
+   "end_z": 1.3
+  },
+  {
+   "gk": "Diogo Meireles Costa",
+   "team": "Portugal",
+   "goal": 0,
+   "xg": 0.031,
+   "psxg": 0.025,
+   "abs_y_center": 0.46,
+   "end_z": 0.36
+  },
+  {
+   "gk": "Diogo Meireles Costa",
+   "team": "Portugal",
+   "goal": 0,
+   "xg": 0.256,
+   "psxg": 0.428,
+   "abs_y_center": 0.01,
+   "end_z": 0.48
+  },
+  {
+   "gk": "Sergio Rochet Álvarez",
+   "team": "Uruguay",
+   "goal": 0,
+   "xg": 0.033,
+   "psxg": 0.187,
+   "abs_y_center": 1.95,
+   "end_z": 1.29
+  },
+  {
+   "gk": "Seyed Hossein Hosseini",
+   "team": "Iran",
+   "goal": 0,
+   "xg": 0.028,
+   "psxg": 0.037,
+   "abs_y_center": 0.14,
+   "end_z": 0.23
+  },
+  {
+   "gk": "Seyed Hossein Hosseini",
+   "team": "Iran",
+   "goal": 1,
+   "xg": 0.083,
+   "psxg": 0.554,
+   "abs_y_center": 3.0,
+   "end_z": 1.9
+  },
+  {
+   "gk": "Seyed Hossein Hosseini",
+   "team": "Iran",
+   "goal": 1,
+   "xg": 0.061,
+   "psxg": 0.051,
+   "abs_y_center": 0.9,
+   "end_z": 2.5
+  },
+  {
+   "gk": "Seyed Hossein Hosseini",
+   "team": "Iran",
+   "goal": 1,
+   "xg": 0.189,
+   "psxg": 0.724,
+   "abs_y_center": 3.2,
+   "end_z": 0.7
+  },
+  {
+   "gk": "Seyed Hossein Hosseini",
+   "team": "Iran",
+   "goal": 1,
+   "xg": 0.08,
+   "psxg": 0.591,
+   "abs_y_center": 2.7,
+   "end_z": 0.2
+  },
+  {
+   "gk": "Jordan Pickford",
+   "team": "England",
+   "goal": 1,
+   "xg": 0.066,
+   "psxg": 0.126,
+   "abs_y_center": 1.3,
+   "end_z": 2.2
+  },
+  {
+   "gk": "Seyed Hossein Hosseini",
+   "team": "Iran",
+   "goal": 1,
+   "xg": 0.408,
+   "psxg": 0.763,
+   "abs_y_center": 1.2,
+   "end_z": 0.2
+  },
+  {
+   "gk": "Seyed Hossein Hosseini",
+   "team": "Iran",
+   "goal": 1,
+   "xg": 0.626,
+   "psxg": 0.963,
+   "abs_y_center": 2.7,
+   "end_z": 0.2
+  },
+  {
+   "gk": "Jordan Pickford",
+   "team": "England",
+   "goal": 0,
+   "xg": 0.351,
+   "psxg": 0.176,
+   "abs_y_center": 0.19,
+   "end_z": 3.39
+  },
+  {
+   "gk": "Jordan Pickford",
+   "team": "England",
+   "goal": 0,
+   "xg": 0.017,
+   "psxg": 0.009,
+   "abs_y_center": 1.23,
+   "end_z": 2.22
+  },
+  {
+   "gk": "Matthew Charles Turner",
+   "team": "United States",
+   "goal": 0,
+   "xg": 0.071,
+   "psxg": 0.202,
+   "abs_y_center": 2.34,
+   "end_z": 0.42
+  },
+  {
+   "gk": "Matthew Charles Turner",
+   "team": "United States",
+   "goal": 0,
+   "xg": 0.009,
+   "psxg": 0.037,
+   "abs_y_center": 1.75,
+   "end_z": 1.65
+  },
+  {
+   "gk": "Matthew Charles Turner",
+   "team": "United States",
+   "goal": 0,
+   "xg": 0.056,
+   "psxg": 0.063,
+   "abs_y_center": 0.73,
+   "end_z": 2.5
+  },
+  {
+   "gk": "Wayne Hennessey",
+   "team": "Wales",
+   "goal": 0,
+   "xg": 0.035,
+   "psxg": 0.04,
+   "abs_y_center": 0.47,
+   "end_z": 0.22
+  },
+  {
+   "gk": "Seyed Hossein Hosseini",
+   "team": "Iran",
+   "goal": 0,
+   "xg": 0.129,
+   "psxg": 0.103,
+   "abs_y_center": 0.51,
+   "end_z": 2.71
+  },
+  {
+   "gk": "Seyed Hossein Hosseini",
+   "team": "Iran",
+   "goal": 0,
+   "xg": 0.022,
+   "psxg": 0.032,
+   "abs_y_center": 1.37,
+   "end_z": 0.21
+  },
+  {
+   "gk": "Wayne Hennessey",
+   "team": "Wales",
+   "goal": 0,
+   "xg": 0.012,
+   "psxg": 0.011,
+   "abs_y_center": 1.73,
+   "end_z": 0.92
+  },
+  {
+   "gk": "Wayne Hennessey",
+   "team": "Wales",
+   "goal": 0,
+   "xg": 0.214,
+   "psxg": 0.358,
+   "abs_y_center": 1.6,
+   "end_z": 1.76
+  },
+  {
+   "gk": "Wayne Hennessey",
+   "team": "Wales",
+   "goal": 0,
+   "xg": 0.048,
+   "psxg": 0.265,
+   "abs_y_center": 2.57,
+   "end_z": 0.22
+  },
+  {
+   "gk": "Seyed Hossein Hosseini",
+   "team": "Iran",
+   "goal": 0,
+   "xg": 0.054,
+   "psxg": 0.058,
+   "abs_y_center": 1.4,
+   "end_z": 2.27
+  },
+  {
+   "gk": "Daniel Ward",
+   "team": "Wales",
+   "goal": 1,
+   "xg": 0.033,
+   "psxg": 0.278,
+   "abs_y_center": 3.3,
+   "end_z": 0.2
+  },
+  {
+   "gk": "Daniel Ward",
+   "team": "Wales",
+   "goal": 1,
+   "xg": 0.199,
+   "psxg": 0.3,
+   "abs_y_center": 0.6,
+   "end_z": 0.6
+  },
+  {
+   "gk": "Hernán Ismael Galíndez",
+   "team": "Ecuador",
+   "goal": 1,
+   "xg": 0.059,
+   "psxg": 0.237,
+   "abs_y_center": 3.6,
+   "end_z": 1.6
+  },
+  {
+   "gk": "Andries Noppert",
+   "team": "Netherlands",
+   "goal": 0,
+   "xg": 0.03,
+   "psxg": 0.075,
+   "abs_y_center": 2.49,
+   "end_z": 0.97
+  },
+  {
+   "gk": "Andries Noppert",
+   "team": "Netherlands",
+   "goal": 0,
+   "xg": 0.081,
+   "psxg": 0.179,
+   "abs_y_center": 0.69,
+   "end_z": 0.52
+  },
+  {
+   "gk": "Andries Noppert",
+   "team": "Netherlands",
+   "goal": 1,
+   "xg": 0.791,
+   "psxg": 0.929,
+   "abs_y_center": 1.7,
+   "end_z": 1.3
+  },
+  {
+   "gk": "Andries Noppert",
+   "team": "Netherlands",
+   "goal": 0,
+   "xg": 0.034,
+   "psxg": 0.118,
+   "abs_y_center": 2.76,
+   "end_z": 1.56
+  },
+  {
+   "gk": "Steve Mandanda",
+   "team": "France",
+   "goal": 0,
+   "xg": 0.101,
+   "psxg": 0.569,
+   "abs_y_center": 3.19,
+   "end_z": 1.15
+  },
+  {
+   "gk": "Steve Mandanda",
+   "team": "France",
+   "goal": 0,
+   "xg": 0.017,
+   "psxg": 0.009,
+   "abs_y_center": 0.14,
+   "end_z": 1.27
+  },
+  {
+   "gk": "Steve Mandanda",
+   "team": "France",
+   "goal": 1,
+   "xg": 0.156,
+   "psxg": 0.742,
+   "abs_y_center": 3.3,
+   "end_z": 0.3
+  },
+  {
+   "gk": "Aymen Dahmen",
+   "team": "Tunisia",
+   "goal": 0,
+   "xg": 0.02,
+   "psxg": 0.124,
+   "abs_y_center": 3.08,
+   "end_z": 0.99
+  },
+  {
+   "gk": "Aymen Dahmen",
+   "team": "Tunisia",
+   "goal": 0,
+   "xg": 0.012,
+   "psxg": 0.026,
+   "abs_y_center": 0.55,
+   "end_z": 2.23
+  },
+  {
+   "gk": "Aymen Dahmen",
+   "team": "Tunisia",
+   "goal": 0,
+   "xg": 0.005,
+   "psxg": 0.001,
+   "abs_y_center": 0.61,
+   "end_z": 1.85
+  },
+  {
+   "gk": "Milan Borjan",
+   "team": "Canada",
+   "goal": 1,
+   "xg": 0.024,
+   "psxg": 0.071,
+   "abs_y_center": 3.3,
+   "end_z": 1.4
+  },
+  {
+   "gk": "Milan Borjan",
+   "team": "Canada",
+   "goal": 1,
+   "xg": 0.104,
+   "psxg": 0.396,
+   "abs_y_center": 2.6,
+   "end_z": 0.2
+  },
+  {
+   "gk": "Yassine Bounou",
+   "team": "Morocco",
+   "goal": 0,
+   "xg": 0.448,
+   "psxg": 0.828,
+   "abs_y_center": 2.53,
+   "end_z": 0.32
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 0,
+   "xg": 0.08,
+   "psxg": 0.259,
+   "abs_y_center": 1.4,
+   "end_z": 1.57
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 0,
+   "xg": 0.019,
+   "psxg": 0.029,
+   "abs_y_center": 2.45,
+   "end_z": 1.67
+  },
+  {
+   "gk": "Alireza Safar Beiranvand",
+   "team": "Iran",
+   "goal": 0,
+   "xg": 0.08,
+   "psxg": 0.218,
+   "abs_y_center": 1.1,
+   "end_z": 1.1
+  },
+  {
+   "gk": "Alireza Safar Beiranvand",
+   "team": "Iran",
+   "goal": 0,
+   "xg": 0.122,
+   "psxg": 0.151,
+   "abs_y_center": 1.41,
+   "end_z": 2.35
+  },
+  {
+   "gk": "Alireza Safar Beiranvand",
+   "team": "Iran",
+   "goal": 1,
+   "xg": 0.53,
+   "psxg": 0.938,
+   "abs_y_center": 3.6,
+   "end_z": 1.9
+  },
+  {
+   "gk": "Alireza Safar Beiranvand",
+   "team": "Iran",
+   "goal": 0,
+   "xg": 0.057,
+   "psxg": 0.224,
+   "abs_y_center": 1.67,
+   "end_z": 0.24
+  },
+  {
+   "gk": "Matthew Charles Turner",
+   "team": "United States",
+   "goal": 0,
+   "xg": 0.305,
+   "psxg": 0.45,
+   "abs_y_center": 1.73,
+   "end_z": 2.22
+  },
+  {
+   "gk": "Alireza Safar Beiranvand",
+   "team": "Iran",
+   "goal": 0,
+   "xg": 0.058,
+   "psxg": 0.122,
+   "abs_y_center": 0.04,
+   "end_z": 0.31
+  },
+  {
+   "gk": "Hugo Lloris",
+   "team": "France",
+   "goal": 1,
+   "xg": 0.191,
+   "psxg": 0.278,
+   "abs_y_center": 1.3,
+   "end_z": 2.4
+  },
+  {
+   "gk": "Mathew Ryan",
+   "team": "Australia",
+   "goal": 1,
+   "xg": 0.169,
+   "psxg": 0.202,
+   "abs_y_center": 0.1,
+   "end_z": 1.2
+  },
+  {
+   "gk": "Mathew Ryan",
+   "team": "Australia",
+   "goal": 1,
+   "xg": 0.779,
+   "psxg": 0.842,
+   "abs_y_center": 0.6,
+   "end_z": 0.5
+  },
+  {
+   "gk": "Mathew Ryan",
+   "team": "Australia",
+   "goal": 1,
+   "xg": 0.141,
+   "psxg": 0.572,
+   "abs_y_center": 2.2,
+   "end_z": 1.4
+  },
+  {
+   "gk": "Mathew Ryan",
+   "team": "Australia",
+   "goal": 1,
+   "xg": 0.169,
+   "psxg": 0.788,
+   "abs_y_center": 2.6,
+   "end_z": 0.5
+  },
+  {
+   "gk": "Mathew Ryan",
+   "team": "Australia",
+   "goal": 0,
+   "xg": 0.08,
+   "psxg": 0.206,
+   "abs_y_center": 1.4,
+   "end_z": 1.79
+  },
+  {
+   "gk": "Mathew Ryan",
+   "team": "Australia",
+   "goal": 0,
+   "xg": 0.041,
+   "psxg": 0.112,
+   "abs_y_center": 0.95,
+   "end_z": 1.39
+  },
+  {
+   "gk": "Devis Rogers Epassy Mboka",
+   "team": "Cameroon",
+   "goal": 0,
+   "xg": 0.124,
+   "psxg": 0.108,
+   "abs_y_center": 1.0,
+   "end_z": 3.04
+  },
+  {
+   "gk": "Devis Rogers Epassy Mboka",
+   "team": "Cameroon",
+   "goal": 0,
+   "xg": 0.033,
+   "psxg": 0.062,
+   "abs_y_center": 0.25,
+   "end_z": 0.92
+  },
+  {
+   "gk": "Devis Rogers Epassy Mboka",
+   "team": "Cameroon",
+   "goal": 0,
+   "xg": 0.048,
+   "psxg": 0.036,
+   "abs_y_center": 1.3,
+   "end_z": 2.56
+  },
+  {
+   "gk": "Ederson Santana de Moraes",
+   "team": "Brazil",
+   "goal": 0,
+   "xg": 0.118,
+   "psxg": 0.55,
+   "abs_y_center": 2.97,
+   "end_z": 1.62
+  },
+  {
+   "gk": "Devis Rogers Epassy Mboka",
+   "team": "Cameroon",
+   "goal": 0,
+   "xg": 0.279,
+   "psxg": 0.794,
+   "abs_y_center": 2.09,
+   "end_z": 0.58
+  },
+  {
+   "gk": "Devis Rogers Epassy Mboka",
+   "team": "Cameroon",
+   "goal": 0,
+   "xg": 0.039,
+   "psxg": 0.049,
+   "abs_y_center": 1.07,
+   "end_z": 2.68
+  },
+  {
+   "gk": "Devis Rogers Epassy Mboka",
+   "team": "Cameroon",
+   "goal": 0,
+   "xg": 0.076,
+   "psxg": 0.074,
+   "abs_y_center": 0.06,
+   "end_z": 0.89
+  },
+  {
+   "gk": "Devis Rogers Epassy Mboka",
+   "team": "Cameroon",
+   "goal": 0,
+   "xg": 0.038,
+   "psxg": 0.412,
+   "abs_y_center": 3.93,
+   "end_z": 1.09
+  },
+  {
+   "gk": "Ederson Santana de Moraes",
+   "team": "Brazil",
+   "goal": 0,
+   "xg": 0.033,
+   "psxg": 0.106,
+   "abs_y_center": 1.98,
+   "end_z": 0.0
+  },
+  {
+   "gk": "Ederson Santana de Moraes",
+   "team": "Brazil",
+   "goal": 1,
+   "xg": 0.055,
+   "psxg": 0.577,
+   "abs_y_center": 3.6,
+   "end_z": 0.5
+  },
+  {
+   "gk": "Devis Rogers Epassy Mboka",
+   "team": "Cameroon",
+   "goal": 0,
+   "xg": 0.171,
+   "psxg": 0.688,
+   "abs_y_center": 3.64,
+   "end_z": 2.44
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 1,
+   "xg": 0.081,
+   "psxg": 0.161,
+   "abs_y_center": 0.4,
+   "end_z": 0.8
+  },
+  {
+   "gk": "Milan Borjan",
+   "team": "Canada",
+   "goal": 0,
+   "xg": 0.434,
+   "psxg": 0.521,
+   "abs_y_center": 0.25,
+   "end_z": 0.0
+  },
+  {
+   "gk": "Milan Borjan",
+   "team": "Canada",
+   "goal": 0,
+   "xg": 0.245,
+   "psxg": 0.432,
+   "abs_y_center": 1.28,
+   "end_z": 0.69
+  },
+  {
+   "gk": "Milan Borjan",
+   "team": "Canada",
+   "goal": 1,
+   "xg": 0.146,
+   "psxg": 0.888,
+   "abs_y_center": 3.4,
+   "end_z": 0.2
+  },
+  {
+   "gk": "Milan Borjan",
+   "team": "Canada",
+   "goal": 1,
+   "xg": 0.139,
+   "psxg": 0.591,
+   "abs_y_center": 3.1,
+   "end_z": 0.2
+  },
+  {
+   "gk": "Milan Borjan",
+   "team": "Canada",
+   "goal": 0,
+   "xg": 0.249,
+   "psxg": 0.36,
+   "abs_y_center": 0.82,
+   "end_z": 0.9
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 0,
+   "xg": 0.053,
+   "psxg": 0.029,
+   "abs_y_center": 0.83,
+   "end_z": 2.41
+  },
+  {
+   "gk": "Milan Borjan",
+   "team": "Canada",
+   "goal": 1,
+   "xg": 0.109,
+   "psxg": 0.752,
+   "abs_y_center": 3.4,
+   "end_z": 0.2
+  },
+  {
+   "gk": "Milan Borjan",
+   "team": "Canada",
+   "goal": 0,
+   "xg": 0.032,
+   "psxg": 0.282,
+   "abs_y_center": 2.37,
+   "end_z": 0.0
+  },
+  {
+   "gk": "Milan Borjan",
+   "team": "Canada",
+   "goal": 0,
+   "xg": 0.304,
+   "psxg": 0.596,
+   "abs_y_center": 2.1,
+   "end_z": 1.47
+  },
+  {
+   "gk": "Milan Borjan",
+   "team": "Canada",
+   "goal": 0,
+   "xg": 0.046,
+   "psxg": 0.048,
+   "abs_y_center": 0.14,
+   "end_z": 0.0
+  },
+  {
+   "gk": "Milan Borjan",
+   "team": "Canada",
+   "goal": 1,
+   "xg": 0.687,
+   "psxg": 0.65,
+   "abs_y_center": 1.6,
+   "end_z": 1.9
+  },
+  {
+   "gk": "Wayne Hennessey",
+   "team": "Wales",
+   "goal": 1,
+   "xg": 0.201,
+   "psxg": 0.903,
+   "abs_y_center": 3.8,
+   "end_z": 0.0
+  },
+  {
+   "gk": "Matthew Charles Turner",
+   "team": "United States",
+   "goal": 0,
+   "xg": 0.187,
+   "psxg": 0.134,
+   "abs_y_center": 0.62,
+   "end_z": 2.44
+  },
+  {
+   "gk": "Matthew Charles Turner",
+   "team": "United States",
+   "goal": 0,
+   "xg": 0.043,
+   "psxg": 0.111,
+   "abs_y_center": 1.6,
+   "end_z": 1.22
+  },
+  {
+   "gk": "Munir Mohand Mohamedi",
+   "team": "Morocco",
+   "goal": 0,
+   "xg": 0.136,
+   "psxg": 0.31,
+   "abs_y_center": 1.35,
+   "end_z": 2.38
+  },
+  {
+   "gk": "Munir Mohand Mohamedi",
+   "team": "Morocco",
+   "goal": 0,
+   "xg": 0.05,
+   "psxg": 0.066,
+   "abs_y_center": 0.68,
+   "end_z": 0.96
+  },
+  {
+   "gk": "Thibaut Courtois",
+   "team": "Belgium",
+   "goal": 0,
+   "xg": 0.03,
+   "psxg": 0.021,
+   "abs_y_center": 0.17,
+   "end_z": 0.54
+  },
+  {
+   "gk": "Munir Mohand Mohamedi",
+   "team": "Morocco",
+   "goal": 0,
+   "xg": 0.009,
+   "psxg": 0.054,
+   "abs_y_center": 3.03,
+   "end_z": 1.25
+  },
+  {
+   "gk": "Munir Mohand Mohamedi",
+   "team": "Morocco",
+   "goal": 0,
+   "xg": 0.066,
+   "psxg": 0.031,
+   "abs_y_center": 0.04,
+   "end_z": 1.26
+  },
+  {
+   "gk": "Thibaut Courtois",
+   "team": "Belgium",
+   "goal": 1,
+   "xg": 0.565,
+   "psxg": 0.811,
+   "abs_y_center": 1.7,
+   "end_z": 0.6
+  },
+  {
+   "gk": "Thibaut Courtois",
+   "team": "Belgium",
+   "goal": 0,
+   "xg": 0.037,
+   "psxg": 0.364,
+   "abs_y_center": 3.57,
+   "end_z": 2.43
+  },
+  {
+   "gk": "Thibaut Courtois",
+   "team": "Belgium",
+   "goal": 1,
+   "xg": 0.181,
+   "psxg": 0.338,
+   "abs_y_center": 2.8,
+   "end_z": 2.4
+  },
+  {
+   "gk": "Shūichi Gonda",
+   "team": "Japan",
+   "goal": 0,
+   "xg": 0.052,
+   "psxg": 0.085,
+   "abs_y_center": 2.45,
+   "end_z": 2.29
+  },
+  {
+   "gk": "Shūichi Gonda",
+   "team": "Japan",
+   "goal": 0,
+   "xg": 0.042,
+   "psxg": 0.04,
+   "abs_y_center": 0.79,
+   "end_z": 0.53
+  },
+  {
+   "gk": "Shūichi Gonda",
+   "team": "Japan",
+   "goal": 0,
+   "xg": 0.032,
+   "psxg": 0.193,
+   "abs_y_center": 3.24,
+   "end_z": 0.53
+  },
+  {
+   "gk": "Shūichi Gonda",
+   "team": "Japan",
+   "goal": 0,
+   "xg": 0.048,
+   "psxg": 0.231,
+   "abs_y_center": 2.27,
+   "end_z": 0.21
+  },
+  {
+   "gk": "Shūichi Gonda",
+   "team": "Japan",
+   "goal": 0,
+   "xg": 0.327,
+   "psxg": 0.438,
+   "abs_y_center": 0.14,
+   "end_z": 0.81
+  },
+  {
+   "gk": "Shūichi Gonda",
+   "team": "Japan",
+   "goal": 0,
+   "xg": 0.025,
+   "psxg": 0.026,
+   "abs_y_center": 0.14,
+   "end_z": 1.0
+  },
+  {
+   "gk": "Shūichi Gonda",
+   "team": "Japan",
+   "goal": 0,
+   "xg": 0.112,
+   "psxg": 0.614,
+   "abs_y_center": 2.97,
+   "end_z": 0.95
+  },
+  {
+   "gk": "Shūichi Gonda",
+   "team": "Japan",
+   "goal": 0,
+   "xg": 0.055,
+   "psxg": 0.485,
+   "abs_y_center": 2.42,
+   "end_z": 0.35
+  },
+  {
+   "gk": "Manuel Neuer",
+   "team": "Germany",
+   "goal": 0,
+   "xg": 0.068,
+   "psxg": 0.09,
+   "abs_y_center": 0.03,
+   "end_z": 1.34
+  },
+  {
+   "gk": "Manuel Neuer",
+   "team": "Germany",
+   "goal": 0,
+   "xg": 0.014,
+   "psxg": 0.086,
+   "abs_y_center": 0.7,
+   "end_z": 0.27
+  },
+  {
+   "gk": "Manuel Neuer",
+   "team": "Germany",
+   "goal": 1,
+   "xg": 0.478,
+   "psxg": 0.558,
+   "abs_y_center": 1.2,
+   "end_z": 1.3
+  },
+  {
+   "gk": "Manuel Neuer",
+   "team": "Germany",
+   "goal": 1,
+   "xg": 0.027,
+   "psxg": 0.134,
+   "abs_y_center": 2.2,
+   "end_z": 2.3
+  },
+  {
+   "gk": "Andries Noppert",
+   "team": "Netherlands",
+   "goal": 0,
+   "xg": 0.007,
+   "psxg": 0.028,
+   "abs_y_center": 2.54,
+   "end_z": 0.35
+  },
+  {
+   "gk": "Andries Noppert",
+   "team": "Netherlands",
+   "goal": 0,
+   "xg": 0.042,
+   "psxg": 0.264,
+   "abs_y_center": 3.35,
+   "end_z": 0.32
+  },
+  {
+   "gk": "Andries Noppert",
+   "team": "Netherlands",
+   "goal": 0,
+   "xg": 0.065,
+   "psxg": 0.038,
+   "abs_y_center": 0.25,
+   "end_z": 1.94
+  },
+  {
+   "gk": "Edouard Mendy",
+   "team": "Senegal",
+   "goal": 1,
+   "xg": 0.286,
+   "psxg": 0.818,
+   "abs_y_center": 3.6,
+   "end_z": 1.9
+  },
+  {
+   "gk": "Andries Noppert",
+   "team": "Netherlands",
+   "goal": 0,
+   "xg": 0.009,
+   "psxg": 0.05,
+   "abs_y_center": 3.02,
+   "end_z": 0.32
+  },
+  {
+   "gk": "Edouard Mendy",
+   "team": "Senegal",
+   "goal": 0,
+   "xg": 0.103,
+   "psxg": 0.534,
+   "abs_y_center": 2.81,
+   "end_z": 0.28
+  },
+  {
+   "gk": "Edouard Mendy",
+   "team": "Senegal",
+   "goal": 1,
+   "xg": 0.348,
+   "psxg": 0.411,
+   "abs_y_center": 2.0,
+   "end_z": 2.0
+  },
+  {
+   "gk": "Saad Abdullah Al Sheeb",
+   "team": "Qatar",
+   "goal": 1,
+   "xg": 0.089,
+   "psxg": 0.721,
+   "abs_y_center": 3.5,
+   "end_z": 0.6
+  },
+  {
+   "gk": "Saad Abdullah Al Sheeb",
+   "team": "Qatar",
+   "goal": 0,
+   "xg": 0.079,
+   "psxg": 0.243,
+   "abs_y_center": 2.79,
+   "end_z": 2.28
+  },
+  {
+   "gk": "Seung-Gyu Kim",
+   "team": "South Korea",
+   "goal": 0,
+   "xg": 0.052,
+   "psxg": 0.123,
+   "abs_y_center": 0.5,
+   "end_z": 0.67
+  },
+  {
+   "gk": "Aymen Dahmen",
+   "team": "Tunisia",
+   "goal": 1,
+   "xg": 0.045,
+   "psxg": 0.702,
+   "abs_y_center": 3.6,
+   "end_z": 0.4
+  },
+  {
+   "gk": "Aymen Dahmen",
+   "team": "Tunisia",
+   "goal": 0,
+   "xg": 0.041,
+   "psxg": 0.066,
+   "abs_y_center": 0.87,
+   "end_z": 1.23
+  },
+  {
+   "gk": "Mathew Ryan",
+   "team": "Australia",
+   "goal": 0,
+   "xg": 0.027,
+   "psxg": 0.047,
+   "abs_y_center": 0.82,
+   "end_z": 1.52
+  },
+  {
+   "gk": "Mathew Ryan",
+   "team": "Australia",
+   "goal": 0,
+   "xg": 0.048,
+   "psxg": 0.049,
+   "abs_y_center": 1.16,
+   "end_z": 1.27
+  },
+  {
+   "gk": "Mathew Ryan",
+   "team": "Australia",
+   "goal": 0,
+   "xg": 0.012,
+   "psxg": 0.006,
+   "abs_y_center": 0.32,
+   "end_z": 1.38
+  },
+  {
+   "gk": "Mathew Ryan",
+   "team": "Australia",
+   "goal": 0,
+   "xg": 0.093,
+   "psxg": 0.2,
+   "abs_y_center": 0.93,
+   "end_z": 1.19
+  },
+  {
+   "gk": "Damián Emiliano Martínez",
+   "team": "Argentina",
+   "goal": 0,
+   "xg": 0.059,
+   "psxg": 0.122,
+   "abs_y_center": 2.71,
+   "end_z": 1.71
+  },
+  {
+   "gk": "Francisco Guillermo Ochoa Magaña",
+   "team": "Mexico",
+   "goal": 1,
+   "xg": 0.034,
+   "psxg": 0.378,
+   "abs_y_center": 3.7,
+   "end_z": 0.2
+  },
+  {
+   "gk": "Francisco Guillermo Ochoa Magaña",
+   "team": "Mexico",
+   "goal": 1,
+   "xg": 0.035,
+   "psxg": 0.248,
+   "abs_y_center": 3.1,
+   "end_z": 2.0
+  },
+  {
+   "gk": "Yann Sommer",
+   "team": "Switzerland",
+   "goal": 0,
+   "xg": 0.016,
+   "psxg": 0.06,
+   "abs_y_center": 2.25,
+   "end_z": 1.71
+  },
+  {
+   "gk": "Yann Sommer",
+   "team": "Switzerland",
+   "goal": 0,
+   "xg": 0.082,
+   "psxg": 0.221,
+   "abs_y_center": 0.93,
+   "end_z": 0.7
+  },
+  {
+   "gk": "André Onana",
+   "team": "Cameroon",
+   "goal": 1,
+   "xg": 0.552,
+   "psxg": 0.672,
+   "abs_y_center": 1.5,
+   "end_z": 1.0
+  },
+  {
+   "gk": "Yann Sommer",
+   "team": "Switzerland",
+   "goal": 0,
+   "xg": 0.246,
+   "psxg": 0.0,
+   "abs_y_center": 1.92,
+   "end_z": 18.52
+  },
+  {
+   "gk": "Yann Sommer",
+   "team": "Switzerland",
+   "goal": 0,
+   "xg": 0.012,
+   "psxg": 0.085,
+   "abs_y_center": 0.7,
+   "end_z": 1.6
+  },
+  {
+   "gk": "Yann Sommer",
+   "team": "Switzerland",
+   "goal": 0,
+   "xg": 0.046,
+   "psxg": 0.24,
+   "abs_y_center": 2.79,
+   "end_z": 1.72
+  },
+  {
+   "gk": "André Onana",
+   "team": "Cameroon",
+   "goal": 0,
+   "xg": 0.198,
+   "psxg": 0.603,
+   "abs_y_center": 3.36,
+   "end_z": 1.35
+  },
+  {
+   "gk": "André Onana",
+   "team": "Cameroon",
+   "goal": 0,
+   "xg": 0.049,
+   "psxg": 0.268,
+   "abs_y_center": 3.15,
+   "end_z": 0.21
+  },
+  {
+   "gk": "Keylor Navas Gamboa",
+   "team": "Costa Rica",
+   "goal": 1,
+   "xg": 0.489,
+   "psxg": 0.804,
+   "abs_y_center": 2.3,
+   "end_z": 0.9
+  },
+  {
+   "gk": "Keylor Navas Gamboa",
+   "team": "Costa Rica",
+   "goal": 1,
+   "xg": 0.092,
+   "psxg": 0.302,
+   "abs_y_center": 1.4,
+   "end_z": 0.3
+  },
+  {
+   "gk": "Keylor Navas Gamboa",
+   "team": "Costa Rica",
+   "goal": 1,
+   "xg": 0.105,
+   "psxg": 0.652,
+   "abs_y_center": 1.2,
+   "end_z": 0.1
+  },
+  {
+   "gk": "Keylor Navas Gamboa",
+   "team": "Costa Rica",
+   "goal": 0,
+   "xg": 0.034,
+   "psxg": 0.355,
+   "abs_y_center": 2.69,
+   "end_z": 1.23
+  },
+  {
+   "gk": "Keylor Navas Gamboa",
+   "team": "Costa Rica",
+   "goal": 1,
+   "xg": 0.056,
+   "psxg": 0.484,
+   "abs_y_center": 3.2,
+   "end_z": 0.3
+  },
+  {
+   "gk": "Keylor Navas Gamboa",
+   "team": "Costa Rica",
+   "goal": 1,
+   "xg": 0.333,
+   "psxg": 0.778,
+   "abs_y_center": 2.8,
+   "end_z": 0.9
+  },
+  {
+   "gk": "Keylor Navas Gamboa",
+   "team": "Costa Rica",
+   "goal": 1,
+   "xg": 0.164,
+   "psxg": 0.671,
+   "abs_y_center": 3.4,
+   "end_z": 0.2
+  },
+  {
+   "gk": "Keylor Navas Gamboa",
+   "team": "Costa Rica",
+   "goal": 0,
+   "xg": 0.063,
+   "psxg": 0.142,
+   "abs_y_center": 1.26,
+   "end_z": 0.24
+  },
+  {
+   "gk": "Keylor Navas Gamboa",
+   "team": "Costa Rica",
+   "goal": 1,
+   "xg": 0.09,
+   "psxg": 0.832,
+   "abs_y_center": 3.7,
+   "end_z": 0.6
+  },
+  {
+   "gk": "Keylor Navas Gamboa",
+   "team": "Costa Rica",
+   "goal": 0,
+   "xg": 0.182,
+   "psxg": 0.669,
+   "abs_y_center": 2.84,
+   "end_z": 0.68
+  },
+  {
+   "gk": "Keylor Navas Gamboa",
+   "team": "Costa Rica",
+   "goal": 0,
+   "xg": 0.011,
+   "psxg": 0.008,
+   "abs_y_center": 0.04,
+   "end_z": 0.68
+  },
+  {
+   "gk": "Manuel Neuer",
+   "team": "Germany",
+   "goal": 0,
+   "xg": 0.141,
+   "psxg": 0.072,
+   "abs_y_center": 0.08,
+   "end_z": 3.22
+  },
+  {
+   "gk": "Manuel Neuer",
+   "team": "Germany",
+   "goal": 0,
+   "xg": 0.042,
+   "psxg": 0.045,
+   "abs_y_center": 0.62,
+   "end_z": 0.54
+  },
+  {
+   "gk": "Manuel Neuer",
+   "team": "Germany",
+   "goal": 0,
+   "xg": 0.099,
+   "psxg": 0.289,
+   "abs_y_center": 1.42,
+   "end_z": 0.48
+  },
+  {
+   "gk": "Manuel Neuer",
+   "team": "Germany",
+   "goal": 1,
+   "xg": 0.48,
+   "psxg": 0.927,
+   "abs_y_center": 3.0,
+   "end_z": 0.2
+  },
+  {
+   "gk": "Manuel Neuer",
+   "team": "Germany",
+   "goal": 0,
+   "xg": 0.184,
+   "psxg": 0.095,
+   "abs_y_center": 2.45,
+   "end_z": 6.17
+  },
+  {
+   "gk": "Keylor Navas Gamboa",
+   "team": "Costa Rica",
+   "goal": 1,
+   "xg": 0.475,
+   "psxg": 0.758,
+   "abs_y_center": 2.0,
+   "end_z": 1.0
+  },
+  {
+   "gk": "Keylor Navas Gamboa",
+   "team": "Costa Rica",
+   "goal": 0,
+   "xg": 0.363,
+   "psxg": 0.791,
+   "abs_y_center": 3.21,
+   "end_z": 1.39
+  },
+  {
+   "gk": "Keylor Navas Gamboa",
+   "team": "Costa Rica",
+   "goal": 1,
+   "xg": 0.31,
+   "psxg": 0.8,
+   "abs_y_center": 2.7,
+   "end_z": 0.9
+  },
+  {
+   "gk": "Keylor Navas Gamboa",
+   "team": "Costa Rica",
+   "goal": 0,
+   "xg": 0.119,
+   "psxg": 0.264,
+   "abs_y_center": 1.99,
+   "end_z": 2.69
+  },
+  {
+   "gk": "Keylor Navas Gamboa",
+   "team": "Costa Rica",
+   "goal": 0,
+   "xg": 0.067,
+   "psxg": 0.067,
+   "abs_y_center": 1.35,
+   "end_z": 2.72
+  },
+  {
+   "gk": "Keylor Navas Gamboa",
+   "team": "Costa Rica",
+   "goal": 1,
+   "xg": 0.51,
+   "psxg": 0.918,
+   "abs_y_center": 2.8,
+   "end_z": 0.4
+  },
+  {
+   "gk": "Keylor Navas Gamboa",
+   "team": "Costa Rica",
+   "goal": 0,
+   "xg": 0.085,
+   "psxg": 0.127,
+   "abs_y_center": 1.13,
+   "end_z": 2.08
+  },
+  {
+   "gk": "Sergio Rochet Álvarez",
+   "team": "Uruguay",
+   "goal": 0,
+   "xg": 0.071,
+   "psxg": 0.224,
+   "abs_y_center": 1.64,
+   "end_z": 0.23
+  },
+  {
+   "gk": "Lawrence Ati-Zigi",
+   "team": "Ghana",
+   "goal": 0,
+   "xg": 0.273,
+   "psxg": 0.366,
+   "abs_y_center": 0.28,
+   "end_z": 0.31
+  },
+  {
+   "gk": "Lawrence Ati-Zigi",
+   "team": "Ghana",
+   "goal": 1,
+   "xg": 0.711,
+   "psxg": 0.915,
+   "abs_y_center": 2.4,
+   "end_z": 1.0
+  },
+  {
+   "gk": "Lawrence Ati-Zigi",
+   "team": "Ghana",
+   "goal": 1,
+   "xg": 0.167,
+   "psxg": 0.337,
+   "abs_y_center": 0.5,
+   "end_z": 0.3
+  },
+  {
+   "gk": "Lawrence Ati-Zigi",
+   "team": "Ghana",
+   "goal": 0,
+   "xg": 0.007,
+   "psxg": 0.017,
+   "abs_y_center": 2.34,
+   "end_z": 0.63
+  },
+  {
+   "gk": "Sergio Rochet Álvarez",
+   "team": "Uruguay",
+   "goal": 0,
+   "xg": 0.056,
+   "psxg": 0.16,
+   "abs_y_center": 2.23,
+   "end_z": 0.98
+  },
+  {
+   "gk": "Lawrence Ati-Zigi",
+   "team": "Ghana",
+   "goal": 0,
+   "xg": 0.03,
+   "psxg": 0.117,
+   "abs_y_center": 2.2,
+   "end_z": 0.23
+  },
+  {
+   "gk": "Sergio Rochet Álvarez",
+   "team": "Uruguay",
+   "goal": 0,
+   "xg": 0.081,
+   "psxg": 0.079,
+   "abs_y_center": 0.67,
+   "end_z": 1.49
+  },
+  {
+   "gk": "Lawrence Ati-Zigi",
+   "team": "Ghana",
+   "goal": 0,
+   "xg": 0.043,
+   "psxg": 0.057,
+   "abs_y_center": 1.66,
+   "end_z": 1.03
+  },
+  {
+   "gk": "Andries Noppert",
+   "team": "Netherlands",
+   "goal": 0,
+   "xg": 0.016,
+   "psxg": 0.006,
+   "abs_y_center": 0.09,
+   "end_z": 1.56
+  },
+  {
+   "gk": "Meshaal Aissa Barsham",
+   "team": "Qatar",
+   "goal": 0,
+   "xg": 0.107,
+   "psxg": 0.308,
+   "abs_y_center": 1.1,
+   "end_z": 2.36
+  },
+  {
+   "gk": "Meshaal Aissa Barsham",
+   "team": "Qatar",
+   "goal": 1,
+   "xg": 0.14,
+   "psxg": 0.699,
+   "abs_y_center": 3.5,
+   "end_z": 0.2
+  },
+  {
+   "gk": "Andries Noppert",
+   "team": "Netherlands",
+   "goal": 0,
+   "xg": 0.03,
+   "psxg": 0.059,
+   "abs_y_center": 1.51,
+   "end_z": 0.58
+  },
+  {
+   "gk": "Meshaal Aissa Barsham",
+   "team": "Qatar",
+   "goal": 0,
+   "xg": 0.296,
+   "psxg": 0.472,
+   "abs_y_center": 1.63,
+   "end_z": 2.08
+  },
+  {
+   "gk": "Meshaal Aissa Barsham",
+   "team": "Qatar",
+   "goal": 1,
+   "xg": 0.688,
+   "psxg": 0.867,
+   "abs_y_center": 1.8,
+   "end_z": 1.9
+  },
+  {
+   "gk": "Andries Noppert",
+   "team": "Netherlands",
+   "goal": 0,
+   "xg": 0.024,
+   "psxg": 0.096,
+   "abs_y_center": 1.75,
+   "end_z": 0.0
+  },
+  {
+   "gk": "Keylor Navas Gamboa",
+   "team": "Costa Rica",
+   "goal": 0,
+   "xg": 0.097,
+   "psxg": 0.076,
+   "abs_y_center": 1.24,
+   "end_z": 1.99
+  },
+  {
+   "gk": "Keylor Navas Gamboa",
+   "team": "Costa Rica",
+   "goal": 0,
+   "xg": 0.087,
+   "psxg": 0.451,
+   "abs_y_center": 2.83,
+   "end_z": 1.09
+  },
+  {
+   "gk": "Shūichi Gonda",
+   "team": "Japan",
+   "goal": 1,
+   "xg": 0.12,
+   "psxg": 0.456,
+   "abs_y_center": 3.1,
+   "end_z": 2.0
+  },
+  {
+   "gk": "Keylor Navas Gamboa",
+   "team": "Costa Rica",
+   "goal": 0,
+   "xg": 0.094,
+   "psxg": 0.429,
+   "abs_y_center": 2.28,
+   "end_z": 0.12
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 0,
+   "xg": 0.119,
+   "psxg": 0.494,
+   "abs_y_center": 2.51,
+   "end_z": 1.18
+  },
+  {
+   "gk": "Thibaut Courtois",
+   "team": "Belgium",
+   "goal": 0,
+   "xg": 0.08,
+   "psxg": 0.051,
+   "abs_y_center": 1.12,
+   "end_z": 2.48
+  },
+  {
+   "gk": "Thibaut Courtois",
+   "team": "Belgium",
+   "goal": 0,
+   "xg": 0.102,
+   "psxg": 0.202,
+   "abs_y_center": 1.35,
+   "end_z": 0.21
+  },
+  {
+   "gk": "Thibaut Courtois",
+   "team": "Belgium",
+   "goal": 0,
+   "xg": 0.072,
+   "psxg": 0.123,
+   "abs_y_center": 0.77,
+   "end_z": 0.43
+  },
+  {
+   "gk": "Thibaut Courtois",
+   "team": "Belgium",
+   "goal": 0,
+   "xg": 0.072,
+   "psxg": 0.284,
+   "abs_y_center": 2.35,
+   "end_z": 1.45
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 0,
+   "xg": 0.006,
+   "psxg": 0.03,
+   "abs_y_center": 3.13,
+   "end_z": 2.24
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 0,
+   "xg": 0.572,
+   "psxg": 0.962,
+   "abs_y_center": 4.17,
+   "end_z": 0.56
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 0,
+   "xg": 0.038,
+   "psxg": 0.091,
+   "abs_y_center": 2.88,
+   "end_z": 2.37
+  },
+  {
+   "gk": "Mohammed Khalil Al Owais",
+   "team": "Saudi Arabia",
+   "goal": 1,
+   "xg": 0.235,
+   "psxg": 0.28,
+   "abs_y_center": 1.0,
+   "end_z": 2.3
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 0,
+   "xg": 0.357,
+   "psxg": 0.303,
+   "abs_y_center": 1.02,
+   "end_z": 2.59
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 0,
+   "xg": 0.164,
+   "psxg": 0.444,
+   "abs_y_center": 1.52,
+   "end_z": 1.08
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 0,
+   "xg": 0.037,
+   "psxg": 0.178,
+   "abs_y_center": 2.79,
+   "end_z": 0.66
+  },
+  {
+   "gk": "Mohammed Khalil Al Owais",
+   "team": "Saudi Arabia",
+   "goal": 1,
+   "xg": 0.478,
+   "psxg": 0.622,
+   "abs_y_center": 0.4,
+   "end_z": 0.2
+  },
+  {
+   "gk": "Mohammed Khalil Al Owais",
+   "team": "Saudi Arabia",
+   "goal": 0,
+   "xg": 0.418,
+   "psxg": 0.101,
+   "abs_y_center": 0.94,
+   "end_z": 6.91
+  },
+  {
+   "gk": "Lawrence Ati-Zigi",
+   "team": "Ghana",
+   "goal": 0,
+   "xg": 0.458,
+   "psxg": 0.012,
+   "abs_y_center": 0.43,
+   "end_z": 8.61
+  },
+  {
+   "gk": "Lawrence Ati-Zigi",
+   "team": "Ghana",
+   "goal": 0,
+   "xg": 0.046,
+   "psxg": 0.067,
+   "abs_y_center": 0.88,
+   "end_z": 0.35
+  },
+  {
+   "gk": "Diogo Meireles Costa",
+   "team": "Portugal",
+   "goal": 0,
+   "xg": 0.022,
+   "psxg": 0.007,
+   "abs_y_center": 0.72,
+   "end_z": 2.38
+  },
+  {
+   "gk": "Diogo Meireles Costa",
+   "team": "Portugal",
+   "goal": 1,
+   "xg": 0.485,
+   "psxg": 0.641,
+   "abs_y_center": 0.7,
+   "end_z": 1.3
+  },
+  {
+   "gk": "Lawrence Ati-Zigi",
+   "team": "Ghana",
+   "goal": 1,
+   "xg": 0.215,
+   "psxg": 0.9,
+   "abs_y_center": 3.0,
+   "end_z": 0.9
+  },
+  {
+   "gk": "Lawrence Ati-Zigi",
+   "team": "Ghana",
+   "goal": 1,
+   "xg": 0.155,
+   "psxg": 0.897,
+   "abs_y_center": 3.8,
+   "end_z": 0.2
+  },
+  {
+   "gk": "Diogo Meireles Costa",
+   "team": "Portugal",
+   "goal": 1,
+   "xg": 0.155,
+   "psxg": 0.676,
+   "abs_y_center": 2.7,
+   "end_z": 1.1
+  },
+  {
+   "gk": "Seung-Gyu Kim",
+   "team": "South Korea",
+   "goal": 1,
+   "xg": 0.404,
+   "psxg": 0.8,
+   "abs_y_center": 1.6,
+   "end_z": 0.6
+  },
+  {
+   "gk": "Seung-Gyu Kim",
+   "team": "South Korea",
+   "goal": 1,
+   "xg": 0.201,
+   "psxg": 0.712,
+   "abs_y_center": 3.0,
+   "end_z": 1.3
+  },
+  {
+   "gk": "Lawrence Ati-Zigi",
+   "team": "Ghana",
+   "goal": 0,
+   "xg": 0.077,
+   "psxg": 0.348,
+   "abs_y_center": 3.19,
+   "end_z": 2.27
+  },
+  {
+   "gk": "Lawrence Ati-Zigi",
+   "team": "Ghana",
+   "goal": 1,
+   "xg": 0.235,
+   "psxg": 0.37,
+   "abs_y_center": 0.2,
+   "end_z": 0.4
+  },
+  {
+   "gk": "Lawrence Ati-Zigi",
+   "team": "Ghana",
+   "goal": 1,
+   "xg": 0.162,
+   "psxg": 0.27,
+   "abs_y_center": 1.6,
+   "end_z": 2.3
+  },
+  {
+   "gk": "Seung-Gyu Kim",
+   "team": "South Korea",
+   "goal": 1,
+   "xg": 0.154,
+   "psxg": 0.214,
+   "abs_y_center": 0.2,
+   "end_z": 0.4
+  },
+  {
+   "gk": "Lawrence Ati-Zigi",
+   "team": "Ghana",
+   "goal": 0,
+   "xg": 0.035,
+   "psxg": 0.226,
+   "abs_y_center": 3.33,
+   "end_z": 0.21
+  },
+  {
+   "gk": "Lawrence Ati-Zigi",
+   "team": "Ghana",
+   "goal": 0,
+   "xg": 0.06,
+   "psxg": 0.234,
+   "abs_y_center": 2.3,
+   "end_z": 1.43
+  },
+  {
+   "gk": "Lawrence Ati-Zigi",
+   "team": "Ghana",
+   "goal": 0,
+   "xg": 0.014,
+   "psxg": 0.059,
+   "abs_y_center": 2.4,
+   "end_z": 1.96
+  },
+  {
+   "gk": "Mohammed Khalil Al Owais",
+   "team": "Saudi Arabia",
+   "goal": 0,
+   "xg": 0.153,
+   "psxg": 0.232,
+   "abs_y_center": 0.47,
+   "end_z": 0.24
+  },
+  {
+   "gk": "Damián Emiliano Martínez",
+   "team": "Argentina",
+   "goal": 1,
+   "xg": 0.081,
+   "psxg": 0.72,
+   "abs_y_center": 3.2,
+   "end_z": 0.1
+  },
+  {
+   "gk": "Damián Emiliano Martínez",
+   "team": "Argentina",
+   "goal": 1,
+   "xg": 0.033,
+   "psxg": 0.234,
+   "abs_y_center": 3.4,
+   "end_z": 2.0
+  },
+  {
+   "gk": "Mohammed Khalil Al Owais",
+   "team": "Saudi Arabia",
+   "goal": 0,
+   "xg": 0.636,
+   "psxg": 0.891,
+   "abs_y_center": 2.46,
+   "end_z": 1.15
+  },
+  {
+   "gk": "Mohammed Khalil Al Owais",
+   "team": "Saudi Arabia",
+   "goal": 0,
+   "xg": 0.064,
+   "psxg": 0.134,
+   "abs_y_center": 0.15,
+   "end_z": 0.26
+  },
+  {
+   "gk": "Mohammed Khalil Al Owais",
+   "team": "Saudi Arabia",
+   "goal": 0,
+   "xg": 0.078,
+   "psxg": 0.171,
+   "abs_y_center": 0.5,
+   "end_z": 1.19
+  },
+  {
+   "gk": "Mohammed Khalil Al Owais",
+   "team": "Saudi Arabia",
+   "goal": 0,
+   "xg": 0.061,
+   "psxg": 0.192,
+   "abs_y_center": 1.73,
+   "end_z": 2.72
+  },
+  {
+   "gk": "Meshaal Aissa Barsham",
+   "team": "Qatar",
+   "goal": 0,
+   "xg": 0.039,
+   "psxg": 0.229,
+   "abs_y_center": 2.99,
+   "end_z": 1.16
+  },
+  {
+   "gk": "Meshaal Aissa Barsham",
+   "team": "Qatar",
+   "goal": 1,
+   "xg": 0.231,
+   "psxg": 0.641,
+   "abs_y_center": 3.0,
+   "end_z": 0.2
+  },
+  {
+   "gk": "Meshaal Aissa Barsham",
+   "team": "Qatar",
+   "goal": 1,
+   "xg": 0.038,
+   "psxg": 0.414,
+   "abs_y_center": 3.0,
+   "end_z": 1.6
+  },
+  {
+   "gk": "Edouard Mendy",
+   "team": "Senegal",
+   "goal": 0,
+   "xg": 0.214,
+   "psxg": 0.39,
+   "abs_y_center": 1.95,
+   "end_z": 0.28
+  },
+  {
+   "gk": "Edouard Mendy",
+   "team": "Senegal",
+   "goal": 0,
+   "xg": 0.328,
+   "psxg": 0.703,
+   "abs_y_center": 2.01,
+   "end_z": 0.89
+  },
+  {
+   "gk": "Edouard Mendy",
+   "team": "Senegal",
+   "goal": 1,
+   "xg": 0.072,
+   "psxg": 0.589,
+   "abs_y_center": 3.1,
+   "end_z": 0.8
+  },
+  {
+   "gk": "Meshaal Aissa Barsham",
+   "team": "Qatar",
+   "goal": 1,
+   "xg": 0.116,
+   "psxg": 0.291,
+   "abs_y_center": 2.3,
+   "end_z": 1.3
+  },
+  {
+   "gk": "Andries Noppert",
+   "team": "Netherlands",
+   "goal": 0,
+   "xg": 0.32,
+   "psxg": 0.344,
+   "abs_y_center": 0.61,
+   "end_z": 1.29
+  },
+  {
+   "gk": "Matthew Charles Turner",
+   "team": "United States",
+   "goal": 1,
+   "xg": 0.162,
+   "psxg": 0.833,
+   "abs_y_center": 3.6,
+   "end_z": 0.2
+  },
+  {
+   "gk": "Andries Noppert",
+   "team": "Netherlands",
+   "goal": 0,
+   "xg": 0.028,
+   "psxg": 0.078,
+   "abs_y_center": 2.7,
+   "end_z": 0.97
+  },
+  {
+   "gk": "Matthew Charles Turner",
+   "team": "United States",
+   "goal": 1,
+   "xg": 0.25,
+   "psxg": 0.749,
+   "abs_y_center": 2.3,
+   "end_z": 0.2
+  },
+  {
+   "gk": "Andries Noppert",
+   "team": "Netherlands",
+   "goal": 0,
+   "xg": 0.258,
+   "psxg": 0.324,
+   "abs_y_center": 1.03,
+   "end_z": 2.57
+  },
+  {
+   "gk": "Andries Noppert",
+   "team": "Netherlands",
+   "goal": 0,
+   "xg": 0.041,
+   "psxg": 0.047,
+   "abs_y_center": 0.26,
+   "end_z": 0.36
+  },
+  {
+   "gk": "Matthew Charles Turner",
+   "team": "United States",
+   "goal": 0,
+   "xg": 0.046,
+   "psxg": 0.025,
+   "abs_y_center": 0.94,
+   "end_z": 2.65
+  },
+  {
+   "gk": "Matthew Charles Turner",
+   "team": "United States",
+   "goal": 0,
+   "xg": 0.045,
+   "psxg": 0.146,
+   "abs_y_center": 2.31,
+   "end_z": 0.22
+  },
+  {
+   "gk": "Matthew Charles Turner",
+   "team": "United States",
+   "goal": 0,
+   "xg": 0.277,
+   "psxg": 0.33,
+   "abs_y_center": 0.72,
+   "end_z": 1.85
+  },
+  {
+   "gk": "Andries Noppert",
+   "team": "Netherlands",
+   "goal": 1,
+   "xg": 0.364,
+   "psxg": 0.885,
+   "abs_y_center": 3.0,
+   "end_z": 1.9
+  },
+  {
+   "gk": "Andries Noppert",
+   "team": "Netherlands",
+   "goal": 0,
+   "xg": 0.031,
+   "psxg": 0.045,
+   "abs_y_center": 0.53,
+   "end_z": 0.23
+  },
+  {
+   "gk": "Matthew Charles Turner",
+   "team": "United States",
+   "goal": 1,
+   "xg": 0.236,
+   "psxg": 0.886,
+   "abs_y_center": 3.3,
+   "end_z": 0.6
+  },
+  {
+   "gk": "Jordan Pickford",
+   "team": "England",
+   "goal": 0,
+   "xg": 0.036,
+   "psxg": 0.074,
+   "abs_y_center": 0.31,
+   "end_z": 1.77
+  },
+  {
+   "gk": "Edouard Mendy",
+   "team": "Senegal",
+   "goal": 1,
+   "xg": 0.132,
+   "psxg": 0.721,
+   "abs_y_center": 2.3,
+   "end_z": 0.0
+  },
+  {
+   "gk": "Edouard Mendy",
+   "team": "Senegal",
+   "goal": 1,
+   "xg": 0.207,
+   "psxg": 0.469,
+   "abs_y_center": 0.8,
+   "end_z": 0.4
+  },
+  {
+   "gk": "Edouard Mendy",
+   "team": "Senegal",
+   "goal": 0,
+   "xg": 0.015,
+   "psxg": 0.018,
+   "abs_y_center": 1.1,
+   "end_z": 0.22
+  },
+  {
+   "gk": "Edouard Mendy",
+   "team": "Senegal",
+   "goal": 1,
+   "xg": 0.217,
+   "psxg": 0.558,
+   "abs_y_center": 1.0,
+   "end_z": 0.4
+  },
+  {
+   "gk": "Mathew Ryan",
+   "team": "Australia",
+   "goal": 1,
+   "xg": 0.067,
+   "psxg": 0.51,
+   "abs_y_center": 2.9,
+   "end_z": 0.3
+  },
+  {
+   "gk": "Mathew Ryan",
+   "team": "Australia",
+   "goal": 0,
+   "xg": 0.045,
+   "psxg": 0.045,
+   "abs_y_center": 0.27,
+   "end_z": 0.71
+  },
+  {
+   "gk": "Mathew Ryan",
+   "team": "Australia",
+   "goal": 1,
+   "xg": 0.281,
+   "psxg": 0.958,
+   "abs_y_center": 3.5,
+   "end_z": 0.3
+  },
+  {
+   "gk": "Mathew Ryan",
+   "team": "Australia",
+   "goal": 0,
+   "xg": 0.372,
+   "psxg": 0.511,
+   "abs_y_center": 0.74,
+   "end_z": 1.09
+  },
+  {
+   "gk": "Mathew Ryan",
+   "team": "Australia",
+   "goal": 0,
+   "xg": 0.076,
+   "psxg": 0.407,
+   "abs_y_center": 2.92,
+   "end_z": 0.22
+  },
+  {
+   "gk": "Damián Emiliano Martínez",
+   "team": "Argentina",
+   "goal": 0,
+   "xg": 0.234,
+   "psxg": 0.304,
+   "abs_y_center": 1.44,
+   "end_z": 3.18
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 0,
+   "xg": 0.017,
+   "psxg": 0.042,
+   "abs_y_center": 2.53,
+   "end_z": 0.22
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 0,
+   "xg": 0.077,
+   "psxg": 0.097,
+   "abs_y_center": 0.32,
+   "end_z": 0.27
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 0,
+   "xg": 0.016,
+   "psxg": 0.012,
+   "abs_y_center": 0.75,
+   "end_z": 1.46
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 0,
+   "xg": 0.048,
+   "psxg": 0.179,
+   "abs_y_center": 2.76,
+   "end_z": 1.51
+  },
+  {
+   "gk": "Hugo Lloris",
+   "team": "France",
+   "goal": 0,
+   "xg": 0.139,
+   "psxg": 0.256,
+   "abs_y_center": 1.35,
+   "end_z": 1.01
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 1,
+   "xg": 0.286,
+   "psxg": 0.866,
+   "abs_y_center": 3.2,
+   "end_z": 0.4
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 0,
+   "xg": 0.009,
+   "psxg": 0.008,
+   "abs_y_center": 0.6,
+   "end_z": 1.42
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 1,
+   "xg": 0.087,
+   "psxg": 0.174,
+   "abs_y_center": 2.7,
+   "end_z": 2.2
+  },
+  {
+   "gk": "Wojciech Szczęsny",
+   "team": "Poland",
+   "goal": 1,
+   "xg": 0.043,
+   "psxg": 0.19,
+   "abs_y_center": 2.6,
+   "end_z": 2.2
+  },
+  {
+   "gk": "Shūichi Gonda",
+   "team": "Japan",
+   "goal": 0,
+   "xg": 0.059,
+   "psxg": 0.145,
+   "abs_y_center": 0.63,
+   "end_z": 1.57
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 1,
+   "xg": 0.459,
+   "psxg": 0.713,
+   "abs_y_center": 1.3,
+   "end_z": 0.8
+  },
+  {
+   "gk": "Shūichi Gonda",
+   "team": "Japan",
+   "goal": 1,
+   "xg": 0.027,
+   "psxg": 0.444,
+   "abs_y_center": 3.7,
+   "end_z": 0.9
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 0,
+   "xg": 0.02,
+   "psxg": 0.01,
+   "abs_y_center": 1.34,
+   "end_z": 2.48
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 0,
+   "xg": 0.056,
+   "psxg": 0.17,
+   "abs_y_center": 1.86,
+   "end_z": 0.22
+  },
+  {
+   "gk": "Shūichi Gonda",
+   "team": "Japan",
+   "goal": 0,
+   "xg": 0.031,
+   "psxg": 0.085,
+   "abs_y_center": 2.9,
+   "end_z": 2.4
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 0,
+   "xg": 0.054,
+   "psxg": 0.021,
+   "abs_y_center": 0.6,
+   "end_z": 2.68
+  },
+  {
+   "gk": "Shūichi Gonda",
+   "team": "Japan",
+   "goal": 0,
+   "xg": 0.047,
+   "psxg": 0.103,
+   "abs_y_center": 1.03,
+   "end_z": 2.36
+  },
+  {
+   "gk": "Unai Simón Mendibil",
+   "team": "Spain",
+   "goal": 0,
+   "xg": 0.023,
+   "psxg": 0.027,
+   "abs_y_center": 1.64,
+   "end_z": 1.21
+  },
+  {
+   "gk": "Yassine Bounou",
+   "team": "Morocco",
+   "goal": 0,
+   "xg": 0.007,
+   "psxg": 0.005,
+   "abs_y_center": 1.12,
+   "end_z": 2.64
+  },
+  {
+   "gk": "Unai Simón Mendibil",
+   "team": "Spain",
+   "goal": 0,
+   "xg": 0.13,
+   "psxg": 0.286,
+   "abs_y_center": 0.39,
+   "end_z": 0.31
+  },
+  {
+   "gk": "Seung-Gyu Kim",
+   "team": "South Korea",
+   "goal": 1,
+   "xg": 0.131,
+   "psxg": 0.457,
+   "abs_y_center": 1.7,
+   "end_z": 1.7
+  },
+  {
+   "gk": "Alisson Ramsés Becker",
+   "team": "Brazil",
+   "goal": 0,
+   "xg": 0.017,
+   "psxg": 0.036,
+   "abs_y_center": 3.18,
+   "end_z": 2.48
+  },
+  {
+   "gk": "Alisson Ramsés Becker",
+   "team": "Brazil",
+   "goal": 0,
+   "xg": 0.006,
+   "psxg": 0.013,
+   "abs_y_center": 2.7,
+   "end_z": 1.4
+  },
+  {
+   "gk": "Seung-Gyu Kim",
+   "team": "South Korea",
+   "goal": 1,
+   "xg": 0.538,
+   "psxg": 0.923,
+   "abs_y_center": 2.6,
+   "end_z": 0.0
+  },
+  {
+   "gk": "Alisson Ramsés Becker",
+   "team": "Brazil",
+   "goal": 0,
+   "xg": 0.018,
+   "psxg": 0.403,
+   "abs_y_center": 2.35,
+   "end_z": 1.4
+  },
+  {
+   "gk": "Seung-Gyu Kim",
+   "team": "South Korea",
+   "goal": 1,
+   "xg": 0.086,
+   "psxg": 0.594,
+   "abs_y_center": 2.7,
+   "end_z": 0.3
+  },
+  {
+   "gk": "Seung-Gyu Kim",
+   "team": "South Korea",
+   "goal": 0,
+   "xg": 0.258,
+   "psxg": 0.49,
+   "abs_y_center": 1.36,
+   "end_z": 0.78
+  },
+  {
+   "gk": "Seung-Gyu Kim",
+   "team": "South Korea",
+   "goal": 0,
+   "xg": 0.268,
+   "psxg": 0.775,
+   "abs_y_center": 1.58,
+   "end_z": 0.5
+  },
+  {
+   "gk": "Seung-Gyu Kim",
+   "team": "South Korea",
+   "goal": 0,
+   "xg": 0.046,
+   "psxg": 0.233,
+   "abs_y_center": 1.55,
+   "end_z": 0.13
+  },
+  {
+   "gk": "Alisson Ramsés Becker",
+   "team": "Brazil",
+   "goal": 0,
+   "xg": 0.149,
+   "psxg": 0.237,
+   "abs_y_center": 1.44,
+   "end_z": 2.71
+  },
+  {
+   "gk": "Seung-Gyu Kim",
+   "team": "South Korea",
+   "goal": 0,
+   "xg": 0.081,
+   "psxg": 0.301,
+   "abs_y_center": 1.02,
+   "end_z": 0.25
+  },
+  {
+   "gk": "Seung-Gyu Kim",
+   "team": "South Korea",
+   "goal": 0,
+   "xg": 0.163,
+   "psxg": 0.279,
+   "abs_y_center": 0.35,
+   "end_z": 1.31
+  },
+  {
+   "gk": "Alisson Ramsés Becker",
+   "team": "Brazil",
+   "goal": 0,
+   "xg": 0.047,
+   "psxg": 0.168,
+   "abs_y_center": 1.5,
+   "end_z": 1.24
+  },
+  {
+   "gk": "Alisson Ramsés Becker",
+   "team": "Brazil",
+   "goal": 1,
+   "xg": 0.023,
+   "psxg": 0.121,
+   "abs_y_center": 3.4,
+   "end_z": 1.6
+  },
+  {
+   "gk": "Seung-Gyu Kim",
+   "team": "South Korea",
+   "goal": 0,
+   "xg": 0.344,
+   "psxg": 0.081,
+   "abs_y_center": 3.55,
+   "end_z": 10.4
+  },
+  {
+   "gk": "Yann Sommer",
+   "team": "Switzerland",
+   "goal": 1,
+   "xg": 0.101,
+   "psxg": 0.298,
+   "abs_y_center": 3.6,
+   "end_z": 2.4
+  },
+  {
+   "gk": "Yann Sommer",
+   "team": "Switzerland",
+   "goal": 0,
+   "xg": 0.033,
+   "psxg": 0.061,
+   "abs_y_center": 1.18,
+   "end_z": 0.9
+  },
+  {
+   "gk": "Yann Sommer",
+   "team": "Switzerland",
+   "goal": 0,
+   "xg": 0.072,
+   "psxg": 0.113,
+   "abs_y_center": 0.85,
+   "end_z": 0.0
+  },
+  {
+   "gk": "Diogo Meireles Costa",
+   "team": "Portugal",
+   "goal": 0,
+   "xg": 0.024,
+   "psxg": 0.182,
+   "abs_y_center": 3.82,
+   "end_z": 0.31
+  },
+  {
+   "gk": "Yann Sommer",
+   "team": "Switzerland",
+   "goal": 1,
+   "xg": 0.128,
+   "psxg": 0.31,
+   "abs_y_center": 1.1,
+   "end_z": 1.3
+  },
+  {
+   "gk": "Diogo Meireles Costa",
+   "team": "Portugal",
+   "goal": 0,
+   "xg": 0.295,
+   "psxg": 0.022,
+   "abs_y_center": 0.31,
+   "end_z": 8.2
+  },
+  {
+   "gk": "Yann Sommer",
+   "team": "Switzerland",
+   "goal": 0,
+   "xg": 0.317,
+   "psxg": 0.857,
+   "abs_y_center": 2.78,
+   "end_z": 0.0
+  },
+  {
+   "gk": "Yann Sommer",
+   "team": "Switzerland",
+   "goal": 1,
+   "xg": 0.509,
+   "psxg": 0.887,
+   "abs_y_center": 2.9,
+   "end_z": 0.3
+  },
+  {
+   "gk": "Yann Sommer",
+   "team": "Switzerland",
+   "goal": 1,
+   "xg": 0.358,
+   "psxg": 0.497,
+   "abs_y_center": 1.6,
+   "end_z": 2.2
+  },
+  {
+   "gk": "Diogo Meireles Costa",
+   "team": "Portugal",
+   "goal": 1,
+   "xg": 0.669,
+   "psxg": 0.893,
+   "abs_y_center": 1.4,
+   "end_z": 0.4
+  },
+  {
+   "gk": "Yann Sommer",
+   "team": "Switzerland",
+   "goal": 1,
+   "xg": 0.467,
+   "psxg": 0.953,
+   "abs_y_center": 3.0,
+   "end_z": 0.4
+  },
+  {
+   "gk": "Yann Sommer",
+   "team": "Switzerland",
+   "goal": 1,
+   "xg": 0.01,
+   "psxg": 0.09,
+   "abs_y_center": 2.5,
+   "end_z": 1.3
+  },
+  {
+   "gk": "Andries Noppert",
+   "team": "Netherlands",
+   "goal": 0,
+   "xg": 0.05,
+   "psxg": 0.087,
+   "abs_y_center": 1.53,
+   "end_z": 0.66
+  },
+  {
+   "gk": "Andries Noppert",
+   "team": "Netherlands",
+   "goal": 1,
+   "xg": 0.434,
+   "psxg": 0.938,
+   "abs_y_center": 3.5,
+   "end_z": 0.2
+  },
+  {
+   "gk": "Andries Noppert",
+   "team": "Netherlands",
+   "goal": 0,
+   "xg": 0.034,
+   "psxg": 0.059,
+   "abs_y_center": 0.03,
+   "end_z": 0.23
+  },
+  {
+   "gk": "Damián Emiliano Martínez",
+   "team": "Argentina",
+   "goal": 1,
+   "xg": 0.047,
+   "psxg": 0.353,
+   "abs_y_center": 2.8,
+   "end_z": 1.9
+  },
+  {
+   "gk": "Damián Emiliano Martínez",
+   "team": "Argentina",
+   "goal": 1,
+   "xg": 0.22,
+   "psxg": 0.728,
+   "abs_y_center": 2.2,
+   "end_z": 0.2
+  },
+  {
+   "gk": "Andries Noppert",
+   "team": "Netherlands",
+   "goal": 0,
+   "xg": 0.082,
+   "psxg": 0.122,
+   "abs_y_center": 1.52,
+   "end_z": 1.27
+  },
+  {
+   "gk": "Jordan Pickford",
+   "team": "England",
+   "goal": 0,
+   "xg": 0.215,
+   "psxg": 0.255,
+   "abs_y_center": 0.53,
+   "end_z": 0.98
+  },
+  {
+   "gk": "Jordan Pickford",
+   "team": "England",
+   "goal": 1,
+   "xg": 0.028,
+   "psxg": 0.211,
+   "abs_y_center": 3.5,
+   "end_z": 0.8
+  },
+  {
+   "gk": "Hugo Lloris",
+   "team": "France",
+   "goal": 0,
+   "xg": 0.056,
+   "psxg": 0.038,
+   "abs_y_center": 0.43,
+   "end_z": 0.75
+  },
+  {
+   "gk": "Hugo Lloris",
+   "team": "France",
+   "goal": 0,
+   "xg": 0.075,
+   "psxg": 0.671,
+   "abs_y_center": 3.0,
+   "end_z": 3.2
+  },
+  {
+   "gk": "Hugo Lloris",
+   "team": "France",
+   "goal": 0,
+   "xg": 0.019,
+   "psxg": 0.046,
+   "abs_y_center": 2.96,
+   "end_z": 2.03
+  },
+  {
+   "gk": "Hugo Lloris",
+   "team": "France",
+   "goal": 0,
+   "xg": 0.046,
+   "psxg": 0.036,
+   "abs_y_center": 1.48,
+   "end_z": 2.5
+  },
+  {
+   "gk": "Jordan Pickford",
+   "team": "England",
+   "goal": 0,
+   "xg": 0.067,
+   "psxg": 0.158,
+   "abs_y_center": 2.29,
+   "end_z": 0.52
+  },
+  {
+   "gk": "Hugo Lloris",
+   "team": "France",
+   "goal": 0,
+   "xg": 0.071,
+   "psxg": 0.304,
+   "abs_y_center": 1.8,
+   "end_z": 0.25
+  },
+  {
+   "gk": "Hugo Lloris",
+   "team": "France",
+   "goal": 0,
+   "xg": 0.03,
+   "psxg": 0.124,
+   "abs_y_center": 2.79,
+   "end_z": 0.22
+  },
+  {
+   "gk": "Jordan Pickford",
+   "team": "England",
+   "goal": 0,
+   "xg": 0.208,
+   "psxg": 0.306,
+   "abs_y_center": 0.86,
+   "end_z": 1.47
+  },
+  {
+   "gk": "Jordan Pickford",
+   "team": "England",
+   "goal": 1,
+   "xg": 0.147,
+   "psxg": 0.53,
+   "abs_y_center": 2.6,
+   "end_z": 1.8
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 0,
+   "xg": 0.008,
+   "psxg": 0.033,
+   "abs_y_center": 2.11,
+   "end_z": 1.49
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 0,
+   "xg": 0.025,
+   "psxg": 0.053,
+   "abs_y_center": 0.12,
+   "end_z": 0.68
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 0,
+   "xg": 0.008,
+   "psxg": 0.015,
+   "abs_y_center": 1.66,
+   "end_z": 1.07
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 0,
+   "xg": 0.167,
+   "psxg": 0.447,
+   "abs_y_center": 1.07,
+   "end_z": 0.36
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 0,
+   "xg": 0.268,
+   "psxg": 0.185,
+   "abs_y_center": 1.64,
+   "end_z": 4.09
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 0,
+   "xg": 0.13,
+   "psxg": 0.383,
+   "abs_y_center": 0.0,
+   "end_z": 0.79
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 0,
+   "xg": 0.092,
+   "psxg": 0.257,
+   "abs_y_center": 1.86,
+   "end_z": 0.36
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 0,
+   "xg": 0.014,
+   "psxg": 0.041,
+   "abs_y_center": 2.53,
+   "end_z": 0.54
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 0,
+   "xg": 0.114,
+   "psxg": 0.163,
+   "abs_y_center": 0.83,
+   "end_z": 1.12
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 1,
+   "xg": 0.467,
+   "psxg": 0.583,
+   "abs_y_center": 1.4,
+   "end_z": 2.3
+  },
+  {
+   "gk": "Alisson Ramsés Becker",
+   "team": "Brazil",
+   "goal": 1,
+   "xg": 0.1,
+   "psxg": 0.468,
+   "abs_y_center": 2.8,
+   "end_z": 0.5
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 0,
+   "xg": 0.101,
+   "psxg": 0.231,
+   "abs_y_center": 0.75,
+   "end_z": 1.35
+  },
+  {
+   "gk": "Yassine Bounou",
+   "team": "Morocco",
+   "goal": 0,
+   "xg": 0.099,
+   "psxg": 0.372,
+   "abs_y_center": 2.68,
+   "end_z": 1.28
+  },
+  {
+   "gk": "Diogo Meireles Costa",
+   "team": "Portugal",
+   "goal": 0,
+   "xg": 0.035,
+   "psxg": 0.028,
+   "abs_y_center": 0.04,
+   "end_z": 0.57
+  },
+  {
+   "gk": "Diogo Meireles Costa",
+   "team": "Portugal",
+   "goal": 1,
+   "xg": 0.2,
+   "psxg": 0.551,
+   "abs_y_center": 2.7,
+   "end_z": 2.3
+  },
+  {
+   "gk": "Yassine Bounou",
+   "team": "Morocco",
+   "goal": 0,
+   "xg": 0.026,
+   "psxg": 0.046,
+   "abs_y_center": 1.95,
+   "end_z": 2.69
+  },
+  {
+   "gk": "Yassine Bounou",
+   "team": "Morocco",
+   "goal": 0,
+   "xg": 0.057,
+   "psxg": 0.188,
+   "abs_y_center": 2.25,
+   "end_z": 0.78
+  },
+  {
+   "gk": "Diogo Meireles Costa",
+   "team": "Portugal",
+   "goal": 0,
+   "xg": 0.391,
+   "psxg": 0.05,
+   "abs_y_center": 0.27,
+   "end_z": 5.4
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 0,
+   "xg": 0.028,
+   "psxg": 0.169,
+   "abs_y_center": 3.25,
+   "end_z": 0.85
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 1,
+   "xg": 0.362,
+   "psxg": 0.837,
+   "abs_y_center": 3.2,
+   "end_z": 0.9
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 0,
+   "xg": 0.068,
+   "psxg": 0.14,
+   "abs_y_center": 0.11,
+   "end_z": 1.22
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 0,
+   "xg": 0.014,
+   "psxg": 0.006,
+   "abs_y_center": 0.61,
+   "end_z": 1.07
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 0,
+   "xg": 0.106,
+   "psxg": 0.518,
+   "abs_y_center": 3.21,
+   "end_z": 1.06
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 1,
+   "xg": 0.334,
+   "psxg": 0.544,
+   "abs_y_center": 0.3,
+   "end_z": 0.1
+  },
+  {
+   "gk": "Damián Emiliano Martínez",
+   "team": "Argentina",
+   "goal": 0,
+   "xg": 0.008,
+   "psxg": 0.033,
+   "abs_y_center": 2.95,
+   "end_z": 0.21
+  },
+  {
+   "gk": "Damián Emiliano Martínez",
+   "team": "Argentina",
+   "goal": 0,
+   "xg": 0.045,
+   "psxg": 0.2,
+   "abs_y_center": 2.59,
+   "end_z": 0.44
+  },
+  {
+   "gk": "Yassine Bounou",
+   "team": "Morocco",
+   "goal": 1,
+   "xg": 0.098,
+   "psxg": 0.426,
+   "abs_y_center": 1.1,
+   "end_z": 0.8
+  },
+  {
+   "gk": "Hugo Lloris",
+   "team": "France",
+   "goal": 0,
+   "xg": 0.019,
+   "psxg": 0.184,
+   "abs_y_center": 3.47,
+   "end_z": 0.9
+  },
+  {
+   "gk": "Hugo Lloris",
+   "team": "France",
+   "goal": 0,
+   "xg": 0.064,
+   "psxg": 0.631,
+   "abs_y_center": 3.67,
+   "end_z": 0.53
+  },
+  {
+   "gk": "Yassine Bounou",
+   "team": "Morocco",
+   "goal": 1,
+   "xg": 0.852,
+   "psxg": 0.968,
+   "abs_y_center": 2.5,
+   "end_z": 0.4
+  },
+  {
+   "gk": "Yassine Bounou",
+   "team": "Morocco",
+   "goal": 1,
+   "xg": 0.124,
+   "psxg": 0.617,
+   "abs_y_center": 3.6,
+   "end_z": 1.7
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 1,
+   "xg": 0.418,
+   "psxg": 0.701,
+   "abs_y_center": 1.6,
+   "end_z": 1.3
+  },
+  {
+   "gk": "Yassine Bounou",
+   "team": "Morocco",
+   "goal": 0,
+   "xg": 0.134,
+   "psxg": 0.189,
+   "abs_y_center": 1.36,
+   "end_z": 2.05
+  },
+  {
+   "gk": "Yassine Bounou",
+   "team": "Morocco",
+   "goal": 0,
+   "xg": 0.07,
+   "psxg": 0.085,
+   "abs_y_center": 0.28,
+   "end_z": 0.24
+  },
+  {
+   "gk": "Yassine Bounou",
+   "team": "Morocco",
+   "goal": 1,
+   "xg": 0.013,
+   "psxg": 0.174,
+   "abs_y_center": 3.5,
+   "end_z": 1.9
+  },
+  {
+   "gk": "Dominik Livaković",
+   "team": "Croatia",
+   "goal": 0,
+   "xg": 0.16,
+   "psxg": 0.173,
+   "abs_y_center": 0.38,
+   "end_z": 3.54
+  },
+  {
+   "gk": "Hugo Lloris",
+   "team": "France",
+   "goal": 0,
+   "xg": 0.025,
+   "psxg": 0.019,
+   "abs_y_center": 0.8,
+   "end_z": 0.89
+  },
+  {
+   "gk": "Hugo Lloris",
+   "team": "France",
+   "goal": 1,
+   "xg": 0.303,
+   "psxg": 0.792,
+   "abs_y_center": 1.7,
+   "end_z": 0.5
+  },
+  {
+   "gk": "Hugo Lloris",
+   "team": "France",
+   "goal": 0,
+   "xg": 0.04,
+   "psxg": 0.032,
+   "abs_y_center": 0.2,
+   "end_z": 1.52
+  },
+  {
+   "gk": "Hugo Lloris",
+   "team": "France",
+   "goal": 0,
+   "xg": 0.06,
+   "psxg": 0.396,
+   "abs_y_center": 3.47,
+   "end_z": 0.21
+  },
+  {
+   "gk": "Hugo Lloris",
+   "team": "France",
+   "goal": 0,
+   "xg": 0.042,
+   "psxg": 0.048,
+   "abs_y_center": 1.35,
+   "end_z": 1.9
+  },
+  {
+   "gk": "Damián Emiliano Martínez",
+   "team": "Argentina",
+   "goal": 1,
+   "xg": 0.102,
+   "psxg": 0.328,
+   "abs_y_center": 1.5,
+   "end_z": 0.3
+  },
+  {
+   "gk": "Damián Emiliano Martínez",
+   "team": "Argentina",
+   "goal": 0,
+   "xg": 0.093,
+   "psxg": 0.309,
+   "abs_y_center": 1.62,
+   "end_z": 0.24
+  },
+  {
+   "gk": "Hugo Lloris",
+   "team": "France",
+   "goal": 0,
+   "xg": 0.043,
+   "psxg": 0.02,
+   "abs_y_center": 0.88,
+   "end_z": 2.56
+  },
+  {
+   "gk": "Hugo Lloris",
+   "team": "France",
+   "goal": 0,
+   "xg": 0.025,
+   "psxg": 0.173,
+   "abs_y_center": 3.13,
+   "end_z": 0.21
+  },
+  {
+   "gk": "Hugo Lloris",
+   "team": "France",
+   "goal": 0,
+   "xg": 0.104,
+   "psxg": 0.184,
+   "abs_y_center": 1.71,
+   "end_z": 2.34
+  },
+  {
+   "gk": "Hugo Lloris",
+   "team": "France",
+   "goal": 1,
+   "xg": 0.488,
+   "psxg": 0.786,
+   "abs_y_center": 0.9,
+   "end_z": 0.3
+  },
+  {
+   "gk": "Damián Emiliano Martínez",
+   "team": "Argentina",
+   "goal": 0,
+   "xg": 0.278,
+   "psxg": 0.432,
+   "abs_y_center": 2.38,
+   "end_z": 1.36
+  }
+ ]
+}
