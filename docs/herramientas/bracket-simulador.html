@@ -1,0 +1,92 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulador de bracket: prob. de ser campeón | Sports Analytics</title><meta name="description" content="Probabilidad de avanzar ronda a ronda en un bracket de eliminación directa y de salir campeón, con probabilidades editables. Educación, no apuestas.">
+<link rel="canonical" href="https://eeramos.github.io/sports-analytics/herramientas/bracket-simulador.html"><meta property="og:type" content="website"><meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Simulador de bracket: prob. de ser campeón"><meta property="og:description" content="Probabilidad de avanzar ronda a ronda en un bracket de eliminación directa y de salir campeón, con probabilidades editables. Educación, no apuestas."><meta property="og:url" content="https://eeramos.github.io/sports-analytics/herramientas/bracket-simulador.html">
+<meta name="theme-color" content="#f4efe3">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="herramientas.css"><style>.calc-grid{display:grid;grid-template-columns:330px 1fr;gap:36px;align-items:start;margin:26px 0}
+.calc-controls{border-top:3px solid var(--ink);padding-top:14px}
+.calc-controls label{display:block;font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:700;margin:16px 0 4px}
+.calc-controls input,.calc-controls select{width:100%;font-family:"IBM Plex Mono",monospace;font-size:15px;padding:8px;border:1.5px solid var(--ink);background:transparent;color:var(--ink)}
+.share-btn{font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:700;margin-top:22px;padding:10px 14px;border:1.5px solid var(--ink);background:var(--terra);color:#f4efe3;cursor:pointer}
+.readout-line{font-family:"IBM Plex Mono",monospace;font-size:13.5px;color:var(--ink-soft)}
+.help{font-size:15px;color:var(--ink-soft);margin:4px 0 0}
+.big-numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin:26px 0}
+.big-numbers dd{font-family:Fraunces,serif;font-weight:900;font-size:clamp(28px,4vw,42px);margin:0;color:var(--terra)}
+.big-numbers dt{font-family:"IBM Plex Mono",monospace;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-soft)}
+.chart-wrap{height:190px}.chart-wrap canvas{width:100%;height:100%}
+@media(max-width:900px){.calc-grid{grid-template-columns:1fr}}</style></head><body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="masthead"><div class="mast-row"><p class="mast-name">Sports&nbsp;Analytics</p><p class="mast-meta">Eduardo Ramos, CFA</p><p class="mast-meta">Herramientas</p></div>
+<nav class="mast-nav" aria-label="Secciones"><a href="../index.html">Inicio</a><a href="index.html">Herramientas</a></nav></header>
+<main id="contenido"><h1 class="tool-h1">Ganar tres seguidos <em>es otra cosa.</em></h1><p class="def"><strong>En simple:</strong> en eliminación directa no basta ser favorito en cada partido: hay que ganarlos todos. Las probabilidades se multiplican, y por eso hasta el mejor equipo rara vez pasa de 15–20% de ser campeón.</p><p class="note">Ejemplo: si ganas cuartos con 55%, semifinal con 50% y final con 45%, tu probabilidad de campeón es 55% × 50% × 45% ≈ 12.4%: cerca de 1 de cada 8 torneos.</p><dl class="big-numbers" aria-live="polite"><div><dd id="bn0">—</dd><dt>llegar a semifinal</dt></div><div><dd id="bn1">—</dd><dt>llegar a la final</dt></div><div><dd id="bn2">—</dd><dt>ser campeón</dt></div><div><dd id="bn3">—</dd><dt>1 de cada…</dt></div></dl>
+<section class="section" id="calculadora"><h2>La calculadora</h2>
+<p>Pon tu probabilidad de ganar cada ronda (contra quien toque). La herramienta multiplica el camino completo y te dice qué tan seguido saldrías campeón si el torneo se jugara muchas veces.</p><div class="calc-grid">
+<form class="calc-controls" id="controles" aria-label="Supuestos de la calculadora"><label for="pCuartos">Prob. de ganar cuartos (%)</label><input type="number" id="pCuartos" step="1" value="55"><label for="pSemi">Prob. de ganar la semifinal (%)</label><input type="number" id="pSemi" step="1" value="50"><label for="pFinal">Prob. de ganar la final (%)</label><input type="number" id="pFinal" step="1" value="45">
+<button type="button" class="share-btn" id="compartir">Copiar enlace con estos números</button>
+<p class="help" id="compartir-msg" aria-live="polite"></p></form>
+<div><figure class="chart-block"><figcaption>Probabilidad de llegar a cada ronda <span class="fig-note">(supuestos editables; el enlace guarda tus números)</span></figcaption>
+<div class="chart-wrap short"><canvas id="grafica" role="img" aria-label="Probabilidad de llegar a cada ronda"></canvas></div></figure>
+<p class="readout-line" id="lectura" aria-live="polite"></p>
+<div class="table-scroll"><table id="tabla"></table></div></div></div></section>
+<section class="section" id="formula"><h2>La fórmula, en simple</h2>
+<p class="mono" style="font-size:16px;border-top:3px solid var(--ink);border-bottom:1px solid var(--hair);padding:16px 0">P(campeón) = P(ganar cuartos) × P(ganar semifinal) × P(ganar final). Cada ronda multiplica, nunca suma.</p>
+<div class="cols two"><div><h3>Lo que este modelo no sabe</h3><p>Supone rondas independientes y probabilidades fijas: en la práctica el rival de la final suele ser el más fuerte y las lesiones o el cansancio conectan un partido con el siguiente.</p></div>
+<div><h3>Supuestos y fuentes</h3><p>Probabilidades supuestas y editables tuyas; sin datos de ningún torneo ni casa de apuestas.</p></div></div>
+<p class="disclaimer"><strong>Aviso:</strong> educación y simulación, no consejo de apuestas ni plan médico o de entrenamiento. Las probabilidades son de un modelo con supuestos editables, no predicciones seguras.</p></section></main>
+<footer><p class="foot-name">Sports Analytics</p><nav><a href="../index.html">Inicio</a><a href="index.html">Herramientas</a></nav>
+<p class="foot-note">Análisis y educación, no asesoramiento. Eduardo Ramos, CFA.</p></footer>
+<script>
+/*CALC-BEGIN*/
+function calcBracket(pCuartos,pSemi,pFinal){
+  var a=pCuartos/100,b=pSemi/100,c=pFinal/100;
+  var semi=a, fin=a*b, campeon=a*b*c;
+  return {semi:semi*100,fin:fin*100,campeon:campeon*100,
+    unoDe:campeon>0?1/campeon:Infinity,
+    escenarios:[40,50,60,70].map(function(p){var q=p/100;
+      return [p,q*q*q*100];}),
+    barras:[["Semifinal",semi*100,"#3d7ea6"],["Final",fin*100,"#b5502a"],
+      ["Campeón",campeon*100,"#8c2f1b"]]};
+}
+/*CALC-END*/
+(function(){"use strict";
+var $=function(id){return document.getElementById(id)};
+var fmt=function(n){return (n<0?"−$":"$")+Math.round(Math.abs(n)).toLocaleString("es-MX")};
+var fmt2=function(n){return (n<0?"−$":"$")+Math.abs(n).toLocaleString("es-MX",{minimumFractionDigits:2,maximumFractionDigits:2})};
+var pct=function(n,d){return n.toFixed(d===undefined?1:d)+"%"};
+var num=function(n,d){return n.toLocaleString("es-MX",{minimumFractionDigits:d||0,maximumFractionDigits:d||0})};
+var tiempo=function(seg){seg=Math.round(seg);var h=Math.floor(seg/3600),m=Math.floor(seg%3600/60),s=seg%60;return (h>0?h+":"+String(m).padStart(2,"0"):m)+":"+String(s).padStart(2,"0")};
+var ids=['pCuartos', 'pSemi', 'pFinal'];
+var q=new URLSearchParams(location.search);
+ids.forEach(function(id){if(q.has(id))$(id).value=q.get(id);});
+function dibujar(barras){
+  var cv=$("grafica"),dpr=window.devicePixelRatio||1,W=cv.clientWidth||600,H=cv.clientHeight||190;
+  cv.width=W*dpr;cv.height=H*dpr;var x=cv.getContext("2d");x.scale(dpr,dpr);
+  var max=Math.max.apply(null,barras.map(function(b){return Math.abs(b[1])}).concat([1]));
+  var bh=Math.min(38,(H-30)/barras.length-14),y=14;x.font="12.5px IBM Plex Mono";
+  barras.forEach(function(b){var w=Math.max(2,Math.abs(b[1])/max*(W-250));
+    x.fillStyle=b[2];x.fillRect(0,y,w,bh);x.fillStyle="#191d17";
+    x.fillText(b[0]+" · "+b[3],w+10,y+bh/2+4);y+=bh+16;});
+}
+function pintar(){
+  var r=calcBracket(+$("pCuartos").value||0,+$("pSemi").value||0,+$("pFinal").value||0);
+  $("bn0").textContent=pct(r.semi);$("bn1").textContent=pct(r.fin);
+  $("bn2").textContent=pct(r.campeon);$("bn3").textContent=isFinite(r.unoDe)?num(r.unoDe,1):"—";
+  r.barras=r.barras.map(function(b){return [b[0],b[1],b[2],pct(b[1])]});
+  $("lectura").textContent="Si este bracket se jugara 100 veces con estas probabilidades, saldrías campeón unas "+num(r.campeon)+" veces. Ser favorito en cada ronda no es ser favorito al título.";
+  $("tabla").innerHTML="<caption>Si fueras igual de favorito en las tres rondas</caption><thead><tr><th>Prob. por ronda</th><th>Prob. de campeón</th></tr></thead><tbody>"+
+    r.escenarios.map(function(e){return "<tr><td>"+pct(e[0],0)+"</td><td>"+pct(e[1])+"</td></tr>"}).join("")+"</tbody>";
+  dibujar(r.barras);
+  var p=new URLSearchParams();ids.forEach(function(id){p.set(id,$(id).value)});
+  history.replaceState(null,"","?"+p.toString());
+}
+ids.forEach(function(id){$(""+id).addEventListener("input",pintar);$(id).addEventListener("change",pintar);});
+window.addEventListener("resize",pintar);
+$("compartir").addEventListener("click",function(){
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(location.href).then(function(){$("compartir-msg").textContent="Enlace copiado: quien lo abra verá estos mismos números.";},
+      function(){$("compartir-msg").textContent=location.href;});
+  }else{$("compartir-msg").textContent=location.href;}
+});
+pintar();
+})();
+</script></body></html>

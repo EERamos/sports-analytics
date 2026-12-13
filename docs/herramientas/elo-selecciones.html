@@ -1,0 +1,92 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elo de selecciones: probabilidad y puntos en juego | Sports Analytics</title><meta name="description" content="Calculadora Elo para selecciones: probabilidad esperada con localía, empate supuesto y cómo se mueven los ratings según el resultado. Educación, no apuestas.">
+<link rel="canonical" href="https://eeramos.github.io/sports-analytics/herramientas/elo-selecciones.html"><meta property="og:type" content="website"><meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Elo de selecciones: probabilidad y puntos en juego"><meta property="og:description" content="Calculadora Elo para selecciones: probabilidad esperada con localía, empate supuesto y cómo se mueven los ratings según el resultado. Educación, no apuestas."><meta property="og:url" content="https://eeramos.github.io/sports-analytics/herramientas/elo-selecciones.html">
+<meta name="theme-color" content="#f4efe3">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="herramientas.css"><style>.calc-grid{display:grid;grid-template-columns:330px 1fr;gap:36px;align-items:start;margin:26px 0}
+.calc-controls{border-top:3px solid var(--ink);padding-top:14px}
+.calc-controls label{display:block;font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:700;margin:16px 0 4px}
+.calc-controls input,.calc-controls select{width:100%;font-family:"IBM Plex Mono",monospace;font-size:15px;padding:8px;border:1.5px solid var(--ink);background:transparent;color:var(--ink)}
+.share-btn{font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:700;margin-top:22px;padding:10px 14px;border:1.5px solid var(--ink);background:var(--terra);color:#f4efe3;cursor:pointer}
+.readout-line{font-family:"IBM Plex Mono",monospace;font-size:13.5px;color:var(--ink-soft)}
+.help{font-size:15px;color:var(--ink-soft);margin:4px 0 0}
+.big-numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin:26px 0}
+.big-numbers dd{font-family:Fraunces,serif;font-weight:900;font-size:clamp(28px,4vw,42px);margin:0;color:var(--terra)}
+.big-numbers dt{font-family:"IBM Plex Mono",monospace;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-soft)}
+.chart-wrap{height:190px}.chart-wrap canvas{width:100%;height:100%}
+@media(max-width:900px){.calc-grid{grid-template-columns:1fr}}</style></head><body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="masthead"><div class="mast-row"><p class="mast-name">Sports&nbsp;Analytics</p><p class="mast-meta">Eduardo Ramos, CFA</p><p class="mast-meta">Herramientas</p></div>
+<nav class="mast-nav" aria-label="Secciones"><a href="../index.html">Inicio</a><a href="index.html">Herramientas</a></nav></header>
+<main id="contenido"><h1 class="tool-h1">Dos selecciones, <em>un número cada una.</em></h1><p class="def"><strong>En simple:</strong> el Elo resume la fuerza de una selección en un número. La diferencia entre dos números se convierte en probabilidad: 100 puntos de ventaja valen cerca de 64% de resultado esperado. Al jugar, el ganador roba puntos al perdedor.</p><p class="note">Ejemplo: 1850 contra 1700 en cancha neutral: el favorito espera sacar cerca de 70% del resultado, y si gana suma unos 12 puntos con K=40; si pierde, cede unos 28.</p><dl class="big-numbers" aria-live="polite"><div><dd id="bn0">—</dd><dt>resultado esperado A</dt></div><div><dd id="bn1">—</dd><dt>prob. gana A</dt></div><div><dd id="bn2">—</dd><dt>prob. empate</dt></div><div><dd id="bn3">—</dd><dt>prob. gana B</dt></div></dl>
+<section class="section" id="calculadora"><h2>La calculadora</h2>
+<p>Ajusta ratings, localía y K (cuánto pesa el partido: un amistoso mueve menos que un Mundial). La tabla muestra cómo quedarían los ratings con cada resultado.</p><div class="calc-grid">
+<form class="calc-controls" id="controles" aria-label="Supuestos de la calculadora"><label for="eloA">Elo selección A</label><input type="number" id="eloA" step="10" value="1850"><p class="help">Supuesto editable: escribe el rating que quieras comparar.</p><label for="eloB">Elo selección B</label><input type="number" id="eloB" step="10" value="1700"><label for="localia">Ventaja de localía para A (puntos Elo)</label><input type="number" id="localia" step="10" value="0"><p class="help">0 en cancha neutral; un valor típico de modelo ronda 60–100.</p><label for="k">K: peso del partido</label><input type="number" id="k" step="5" value="40"><p class="help">Amistoso bajo, torneo oficial alto. Editable.</p><label for="empateBase">Empate base supuesto (%)</label><input type="number" id="empateBase" step="1" value="25"><p class="help">Probabilidad de empate entre iguales; baja cuando hay favorito claro.</p>
+<button type="button" class="share-btn" id="compartir">Copiar enlace con estos números</button>
+<p class="help" id="compartir-msg" aria-live="polite"></p></form>
+<div><figure class="chart-block"><figcaption>Probabilidades del partido <span class="fig-note">(supuestos editables; el enlace guarda tus números)</span></figcaption>
+<div class="chart-wrap short"><canvas id="grafica" role="img" aria-label="Probabilidades del partido"></canvas></div></figure>
+<p class="readout-line" id="lectura" aria-live="polite"></p>
+<div class="table-scroll"><table id="tabla"></table></div></div></div></section>
+<section class="section" id="formula"><h2>La fórmula, en simple</h2>
+<p class="mono" style="font-size:16px;border-top:3px solid var(--ink);border-bottom:1px solid var(--hair);padding:16px 0">Esperado A = 1 ÷ (1 + 10^(−diferencia/400)). Cambio de rating = K × (resultado − esperado).</p>
+<div class="cols two"><div><h3>Lo que este modelo no sabe</h3><p>Es un modelo tipo Elo con supuestos editables, no el ranking oficial de la FIFA (que usa una variante propia) ni el de eloratings.net. No incluye diferencia de goles, bajas ni estilo de juego.</p></div>
+<div><h3>Supuestos y fuentes</h3><p>Método Elo clásico aplicado a selecciones; ratings, localía, K y empate base son supuestos editables, sin afirmar ratings vigentes de ninguna selección.</p></div></div>
+<p class="disclaimer"><strong>Aviso:</strong> educación y simulación, no consejo de apuestas ni plan médico o de entrenamiento. Las probabilidades son de un modelo con supuestos editables, no predicciones seguras.</p></section></main>
+<footer><p class="foot-name">Sports Analytics</p><nav><a href="../index.html">Inicio</a><a href="index.html">Herramientas</a></nav>
+<p class="foot-note">Análisis y educación, no asesoramiento. Eduardo Ramos, CFA.</p></footer>
+<script>
+/*CALC-BEGIN*/
+function calcEloSel(eloA,eloB,localia,k,empateBase){
+  var esperado=1/(1+Math.pow(10,-(eloA+localia-eloB)/400));
+  var pEmpate=Math.min(0.9,empateBase/100*(1-Math.abs(2*esperado-1)));
+  var pA=Math.max(0,esperado-pEmpate/2), pB=Math.max(0,1-pA-pEmpate);
+  function nuevo(resultado){var d=k*(resultado-esperado);
+    return [eloA+d,eloB-d,d];}
+  return {esperado:esperado*100,pA:pA*100,pEmpate:pEmpate*100,pB:pB*100,
+    escenarios:[["Gana A",nuevo(1)],["Empate",nuevo(0.5)],["Gana B",nuevo(0)]],
+    barras:[["Gana A",pA*100,"#b5502a"],["Empate",pEmpate*100,"#3d7ea6"],["Gana B",pB*100,"#8c2f1b"]]};
+}
+/*CALC-END*/
+(function(){"use strict";
+var $=function(id){return document.getElementById(id)};
+var fmt=function(n){return (n<0?"−$":"$")+Math.round(Math.abs(n)).toLocaleString("es-MX")};
+var fmt2=function(n){return (n<0?"−$":"$")+Math.abs(n).toLocaleString("es-MX",{minimumFractionDigits:2,maximumFractionDigits:2})};
+var pct=function(n,d){return n.toFixed(d===undefined?1:d)+"%"};
+var num=function(n,d){return n.toLocaleString("es-MX",{minimumFractionDigits:d||0,maximumFractionDigits:d||0})};
+var tiempo=function(seg){seg=Math.round(seg);var h=Math.floor(seg/3600),m=Math.floor(seg%3600/60),s=seg%60;return (h>0?h+":"+String(m).padStart(2,"0"):m)+":"+String(s).padStart(2,"0")};
+var ids=['eloA', 'eloB', 'localia', 'k', 'empateBase'];
+var q=new URLSearchParams(location.search);
+ids.forEach(function(id){if(q.has(id))$(id).value=q.get(id);});
+function dibujar(barras){
+  var cv=$("grafica"),dpr=window.devicePixelRatio||1,W=cv.clientWidth||600,H=cv.clientHeight||190;
+  cv.width=W*dpr;cv.height=H*dpr;var x=cv.getContext("2d");x.scale(dpr,dpr);
+  var max=Math.max.apply(null,barras.map(function(b){return Math.abs(b[1])}).concat([1]));
+  var bh=Math.min(38,(H-30)/barras.length-14),y=14;x.font="12.5px IBM Plex Mono";
+  barras.forEach(function(b){var w=Math.max(2,Math.abs(b[1])/max*(W-250));
+    x.fillStyle=b[2];x.fillRect(0,y,w,bh);x.fillStyle="#191d17";
+    x.fillText(b[0]+" · "+b[3],w+10,y+bh/2+4);y+=bh+16;});
+}
+function pintar(){
+  var r=calcEloSel(+$("eloA").value||0,+$("eloB").value||0,+$("localia").value||0,+$("k").value||0,+$("empateBase").value||0);
+  $("bn0").textContent=pct(r.esperado);$("bn1").textContent=pct(r.pA);
+  $("bn2").textContent=pct(r.pEmpate);$("bn3").textContent=pct(r.pB);
+  r.barras=r.barras.map(function(b){return [b[0],b[1],b[2],pct(b[1])]});
+  $("lectura").textContent="El favorito tiene más que perder: ganar suma poco y perder cuesta mucho. Así se autorregula el Elo y por eso los ratings se estabilizan.";
+  $("tabla").innerHTML="<caption>Ratings después del partido (K según tu supuesto)</caption><thead><tr><th>Resultado</th><th>Elo A</th><th>Elo B</th><th>Puntos que se mueven</th></tr></thead><tbody>"+
+    r.escenarios.map(function(e){return "<tr><td>"+e[0]+"</td><td>"+num(e[1][0])+"</td><td>"+num(e[1][1])+"</td><td>"+num(Math.abs(e[1][2]),1)+"</td></tr>"}).join("")+"</tbody>";
+  dibujar(r.barras);
+  var p=new URLSearchParams();ids.forEach(function(id){p.set(id,$(id).value)});
+  history.replaceState(null,"","?"+p.toString());
+}
+ids.forEach(function(id){$(""+id).addEventListener("input",pintar);$(id).addEventListener("change",pintar);});
+window.addEventListener("resize",pintar);
+$("compartir").addEventListener("click",function(){
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(location.href).then(function(){$("compartir-msg").textContent="Enlace copiado: quien lo abra verá estos mismos números.";},
+      function(){$("compartir-msg").textContent=location.href;});
+  }else{$("compartir-msg").textContent=location.href;}
+});
+pintar();
+})();
+</script></body></html>

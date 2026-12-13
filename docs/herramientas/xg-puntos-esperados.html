@@ -1,0 +1,97 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>xG a puntos esperados: la tabla que merecías | Sports Analytics</title><meta name="description" content="Convierte xG a favor y en contra en probabilidades y puntos esperados por partido con Poisson, y proyecta la tabla. Educación, no apuestas.">
+<link rel="canonical" href="https://eeramos.github.io/sports-analytics/herramientas/xg-puntos-esperados.html"><meta property="og:type" content="website"><meta property="og:locale" content="es_MX">
+<meta property="og:title" content="xG a puntos esperados: la tabla que merecías"><meta property="og:description" content="Convierte xG a favor y en contra en probabilidades y puntos esperados por partido con Poisson, y proyecta la tabla. Educación, no apuestas."><meta property="og:url" content="https://eeramos.github.io/sports-analytics/herramientas/xg-puntos-esperados.html">
+<meta name="theme-color" content="#f4efe3">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="herramientas.css"><style>.calc-grid{display:grid;grid-template-columns:330px 1fr;gap:36px;align-items:start;margin:26px 0}
+.calc-controls{border-top:3px solid var(--ink);padding-top:14px}
+.calc-controls label{display:block;font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:700;margin:16px 0 4px}
+.calc-controls input,.calc-controls select{width:100%;font-family:"IBM Plex Mono",monospace;font-size:15px;padding:8px;border:1.5px solid var(--ink);background:transparent;color:var(--ink)}
+.share-btn{font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:700;margin-top:22px;padding:10px 14px;border:1.5px solid var(--ink);background:var(--terra);color:#f4efe3;cursor:pointer}
+.readout-line{font-family:"IBM Plex Mono",monospace;font-size:13.5px;color:var(--ink-soft)}
+.help{font-size:15px;color:var(--ink-soft);margin:4px 0 0}
+.big-numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin:26px 0}
+.big-numbers dd{font-family:Fraunces,serif;font-weight:900;font-size:clamp(28px,4vw,42px);margin:0;color:var(--terra)}
+.big-numbers dt{font-family:"IBM Plex Mono",monospace;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-soft)}
+.chart-wrap{height:190px}.chart-wrap canvas{width:100%;height:100%}
+@media(max-width:900px){.calc-grid{grid-template-columns:1fr}}</style></head><body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="masthead"><div class="mast-row"><p class="mast-name">Sports&nbsp;Analytics</p><p class="mast-meta">Eduardo Ramos, CFA</p><p class="mast-meta">Herramientas</p></div>
+<nav class="mast-nav" aria-label="Secciones"><a href="../index.html">Inicio</a><a href="index.html">Herramientas</a></nav></header>
+<main id="contenido"><h1 class="tool-h1">Puntos esperados, <em>no puntos soñados.</em></h1><p class="def"><strong>En simple:</strong> el xG (goles esperados) dice qué tan buenas fueron las ocasiones. Si un equipo genera 1.8 xG y concede 1.1 cada partido, no gana siempre, pero a la larga suma puntos a un ritmo predecible: eso son los puntos esperados.</p><p class="note">Ejemplo: con 1.8 xG a favor y 1.1 en contra, el modelo da cerca de 54% de victoria, 23% de empate y unos 1.84 puntos esperados por partido.</p><dl class="big-numbers" aria-live="polite"><div><dd id="bn0">—</dd><dt>puntos esperados / partido</dt></div><div><dd id="bn1">—</dd><dt>prob. de ganar</dt></div><div><dd id="bn2">—</dd><dt>prob. de empatar</dt></div><div><dd id="bn3">—</dd><dt>proyección de puntos</dt></div></dl>
+<section class="section" id="calculadora"><h2>La calculadora</h2>
+<p>Pon el xG promedio por partido de tu equipo (o de un duelo concreto) y mira probabilidades, puntos esperados y proyección si el ritmo se mantiene.</p><div class="calc-grid">
+<form class="calc-controls" id="controles" aria-label="Supuestos de la calculadora"><label for="xgFavor">xG a favor por partido</label><input type="number" id="xgFavor" step="0.1" value="1.8"><p class="help">Promedio de ocasiones creadas, en goles esperados.</p><label for="xgContra">xG en contra por partido</label><input type="number" id="xgContra" step="0.1" value="1.1"><label for="partidos">Partidos restantes</label><input type="number" id="partidos" step="1" value="10"><label for="puntos">Puntos actuales</label><input type="number" id="puntos" step="1" value="20">
+<button type="button" class="share-btn" id="compartir">Copiar enlace con estos números</button>
+<p class="help" id="compartir-msg" aria-live="polite"></p></form>
+<div><figure class="chart-block"><figcaption>Probabilidades del partido <span class="fig-note">(supuestos editables; el enlace guarda tus números)</span></figcaption>
+<div class="chart-wrap short"><canvas id="grafica" role="img" aria-label="Probabilidades del partido"></canvas></div></figure>
+<p class="readout-line" id="lectura" aria-live="polite"></p>
+<div class="table-scroll"><table id="tabla"></table></div></div></div></section>
+<section class="section" id="formula"><h2>La fórmula, en simple</h2>
+<p class="mono" style="font-size:16px;border-top:3px solid var(--ink);border-bottom:1px solid var(--hair);padding:16px 0">Goles de cada equipo ~ Poisson(xG), independientes. Puntos esperados = 3×P(ganar) + 1×P(empatar).</p>
+<div class="cols two"><div><h3>Lo que este modelo no sabe</h3><p>El modelo supone goles independientes y un xG constante: no sabe de lesiones, calendario, ni de que un equipo que va ganando defiende distinto. Sirve para comparar ritmos, no para adivinar el domingo.</p></div>
+<div><h3>Supuestos y fuentes</h3><p>Modelo Poisson estándar sobre xG; los xG son supuestos editables tuyos, sin datos de ningún proveedor. En este sitio hay un simulador xG de un partido y análisis con datos abiertos de StatsBomb.</p></div></div>
+<p class="disclaimer"><strong>Aviso:</strong> educación y simulación, no consejo de apuestas ni plan médico o de entrenamiento. Las probabilidades son de un modelo con supuestos editables, no predicciones seguras.</p></section></main>
+<footer><p class="foot-name">Sports Analytics</p><nav><a href="../index.html">Inicio</a><a href="index.html">Herramientas</a></nav>
+<p class="foot-note">Análisis y educación, no asesoramiento. Eduardo Ramos, CFA.</p></footer>
+<script>
+/*CALC-BEGIN*/
+function poissonPmf(lam,max){var p=[Math.exp(-lam)];
+  for(var k=1;k<=max;k++)p.push(p[k-1]*lam/k);
+  var s=p.reduce(function(a,b){return a+b},0);return p.map(function(x){return x/s});}
+function calcXpts(xgFavor,xgContra,partidos,puntos){
+  var pa=poissonPmf(Math.max(0.01,xgFavor),12),pb=poissonPmf(Math.max(0.01,xgContra),12);
+  var gana=0,empata=0,pierde=0,marcadores=[];
+  pa.forEach(function(x,i){pb.forEach(function(y,j){var p=x*y;
+    if(i>j)gana+=p;else if(i===j)empata+=p;else pierde+=p;
+    marcadores.push([i+"-"+j,p]);});});
+  marcadores.sort(function(a,b){return b[1]-a[1]});
+  var xpts=3*gana+empata;
+  return {gana:gana*100,empata:empata*100,pierde:pierde*100,xpts:xpts,
+    proyeccion:puntos+xpts*partidos,top:marcadores.slice(0,5),
+    barras:[["Gana",gana*100,"#b5502a"],["Empata",empata*100,"#3d7ea6"],["Pierde",pierde*100,"#8c2f1b"]]};
+}
+/*CALC-END*/
+(function(){"use strict";
+var $=function(id){return document.getElementById(id)};
+var fmt=function(n){return (n<0?"−$":"$")+Math.round(Math.abs(n)).toLocaleString("es-MX")};
+var fmt2=function(n){return (n<0?"−$":"$")+Math.abs(n).toLocaleString("es-MX",{minimumFractionDigits:2,maximumFractionDigits:2})};
+var pct=function(n,d){return n.toFixed(d===undefined?1:d)+"%"};
+var num=function(n,d){return n.toLocaleString("es-MX",{minimumFractionDigits:d||0,maximumFractionDigits:d||0})};
+var tiempo=function(seg){seg=Math.round(seg);var h=Math.floor(seg/3600),m=Math.floor(seg%3600/60),s=seg%60;return (h>0?h+":"+String(m).padStart(2,"0"):m)+":"+String(s).padStart(2,"0")};
+var ids=['xgFavor', 'xgContra', 'partidos', 'puntos'];
+var q=new URLSearchParams(location.search);
+ids.forEach(function(id){if(q.has(id))$(id).value=q.get(id);});
+function dibujar(barras){
+  var cv=$("grafica"),dpr=window.devicePixelRatio||1,W=cv.clientWidth||600,H=cv.clientHeight||190;
+  cv.width=W*dpr;cv.height=H*dpr;var x=cv.getContext("2d");x.scale(dpr,dpr);
+  var max=Math.max.apply(null,barras.map(function(b){return Math.abs(b[1])}).concat([1]));
+  var bh=Math.min(38,(H-30)/barras.length-14),y=14;x.font="12.5px IBM Plex Mono";
+  barras.forEach(function(b){var w=Math.max(2,Math.abs(b[1])/max*(W-250));
+    x.fillStyle=b[2];x.fillRect(0,y,w,bh);x.fillStyle="#191d17";
+    x.fillText(b[0]+" · "+b[3],w+10,y+bh/2+4);y+=bh+16;});
+}
+function pintar(){
+  var r=calcXpts(+$("xgFavor").value||0,+$("xgContra").value||0,+$("partidos").value||0,+$("puntos").value||0);
+  $("bn0").textContent=num(r.xpts,2);$("bn1").textContent=pct(r.gana);
+  $("bn2").textContent=pct(r.empata);$("bn3").textContent=num(r.proyeccion,1);
+  r.barras=r.barras.map(function(b){return [b[0],b[1],b[2],pct(b[1])]});
+  $("lectura").textContent="A ese ritmo sumaría unos "+num(r.xpts,2)+" puntos por partido; en los partidos restantes, la proyección llega a "+num(r.proyeccion,1)+" puntos. Probabilidad de perder: "+pct(r.pierde)+".";
+  $("tabla").innerHTML="<caption>Marcadores más probables</caption><thead><tr><th>Marcador</th><th>Probabilidad</th></tr></thead><tbody>"+
+    r.top.map(function(m){return "<tr><td>"+m[0]+"</td><td>"+pct(m[1]*100)+"</td></tr>"}).join("")+"</tbody>";
+  dibujar(r.barras);
+  var p=new URLSearchParams();ids.forEach(function(id){p.set(id,$(id).value)});
+  history.replaceState(null,"","?"+p.toString());
+}
+ids.forEach(function(id){$(""+id).addEventListener("input",pintar);$(id).addEventListener("change",pintar);});
+window.addEventListener("resize",pintar);
+$("compartir").addEventListener("click",function(){
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(location.href).then(function(){$("compartir-msg").textContent="Enlace copiado: quien lo abra verá estos mismos números.";},
+      function(){$("compartir-msg").textContent=location.href;});
+  }else{$("compartir-msg").textContent=location.href;}
+});
+pintar();
+})();
+</script></body></html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IMC y gasto diario: con la advertencia del atleta | Sports Analytics</title><meta name="description" content="Calcula IMC, rango de peso saludable y gasto calórico diario estimado (Mifflin-St Jeor), con la advertencia para atletas. Educación, no consejo médico.">
+<link rel="canonical" href="https://eeramos.github.io/sports-analytics/herramientas/imc-atleta.html"><meta property="og:type" content="website"><meta property="og:locale" content="es_MX">
+<meta property="og:title" content="IMC y gasto diario: con la advertencia del atleta"><meta property="og:description" content="Calcula IMC, rango de peso saludable y gasto calórico diario estimado (Mifflin-St Jeor), con la advertencia para atletas. Educación, no consejo médico."><meta property="og:url" content="https://eeramos.github.io/sports-analytics/herramientas/imc-atleta.html">
+<meta name="theme-color" content="#f4efe3">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="herramientas.css"><style>.calc-grid{display:grid;grid-template-columns:330px 1fr;gap:36px;align-items:start;margin:26px 0}
+.calc-controls{border-top:3px solid var(--ink);padding-top:14px}
+.calc-controls label{display:block;font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:700;margin:16px 0 4px}
+.calc-controls input,.calc-controls select{width:100%;font-family:"IBM Plex Mono",monospace;font-size:15px;padding:8px;border:1.5px solid var(--ink);background:transparent;color:var(--ink)}
+.share-btn{font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:700;margin-top:22px;padding:10px 14px;border:1.5px solid var(--ink);background:var(--terra);color:#f4efe3;cursor:pointer}
+.readout-line{font-family:"IBM Plex Mono",monospace;font-size:13.5px;color:var(--ink-soft)}
+.help{font-size:15px;color:var(--ink-soft);margin:4px 0 0}
+.big-numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin:26px 0}
+.big-numbers dd{font-family:Fraunces,serif;font-weight:900;font-size:clamp(28px,4vw,42px);margin:0;color:var(--terra)}
+.big-numbers dt{font-family:"IBM Plex Mono",monospace;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-soft)}
+.chart-wrap{height:190px}.chart-wrap canvas{width:100%;height:100%}
+@media(max-width:900px){.calc-grid{grid-template-columns:1fr}}</style></head><body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="masthead"><div class="mast-row"><p class="mast-name">Sports&nbsp;Analytics</p><p class="mast-meta">Eduardo Ramos, CFA</p><p class="mast-meta">Herramientas</p></div>
+<nav class="mast-nav" aria-label="Secciones"><a href="../index.html">Inicio</a><a href="index.html">Herramientas</a></nav></header>
+<main id="contenido"><h1 class="tool-h1">El IMC no sabe <em>de músculo.</em></h1><p class="def"><strong>En simple:</strong> el índice de masa corporal (IMC) divide tu peso entre tu estatura al cuadrado. Sirve como semáforo rápido para población general, pero castiga a quien tiene mucho músculo: un atleta puede salir «con sobrepeso» estando en forma.</p><p class="note">Ejemplo: 75 kg y 1.75 m dan IMC de 24.5, dentro del rango saludable (18.5–24.9), que para esa estatura va de unos 57 a 76 kg.</p><dl class="big-numbers" aria-live="polite"><div><dd id="bn0">—</dd><dt>tu IMC</dt></div><div><dd id="bn1">—</dd><dt>categoría</dt></div><div><dd id="bn2">—</dd><dt>rango saludable (kg)</dt></div><div><dd id="bn3">—</dd><dt>gasto diario estimado</dt></div></dl>
+<section class="section" id="calculadora"><h2>La calculadora</h2>
+<p>Además del IMC estima tu gasto calórico diario con la fórmula de Mifflin-St Jeor y tu nivel de actividad. Todo editable; nada de esto sustituye a un profesional de salud.</p><div class="calc-grid">
+<form class="calc-controls" id="controles" aria-label="Supuestos de la calculadora"><label for="peso">Peso (kg)</label><input type="number" id="peso" step="1" value="75"><label for="altura">Estatura (cm)</label><input type="number" id="altura" step="1" value="175"><label for="edad">Edad (años)</label><input type="number" id="edad" step="1" value="31"><label for="sexo">Sexo (para la fórmula de gasto)</label><select id="sexo"><option value="h" selected>Hombre</option><option value="m">Mujer</option></select><p class="help">La fórmula de Mifflin-St Jeor usa constantes distintas.</p><label for="actividad">Nivel de actividad</label><select id="actividad"><option value="1.2">Sedentario (1.2)</option><option value="1.375">Ligero (1.375)</option><option value="1.55" selected>Moderado (1.55)</option><option value="1.725">Intenso (1.725)</option><option value="1.9">Atleta (1.9)</option></select><p class="help">Multiplica tu gasto en reposo.</p>
+<button type="button" class="share-btn" id="compartir">Copiar enlace con estos números</button>
+<p class="help" id="compartir-msg" aria-live="polite"></p></form>
+<div><figure class="chart-block"><figcaption>Tu peso contra el rango saludable <span class="fig-note">(supuestos editables; el enlace guarda tus números)</span></figcaption>
+<div class="chart-wrap short"><canvas id="grafica" role="img" aria-label="Tu peso contra el rango saludable"></canvas></div></figure>
+<p class="readout-line" id="lectura" aria-live="polite"></p>
+<div class="table-scroll"><table id="tabla"></table></div></div></div></section>
+<section class="section" id="formula"><h2>La fórmula, en simple</h2>
+<p class="mono" style="font-size:16px;border-top:3px solid var(--ink);border-bottom:1px solid var(--hair);padding:16px 0">IMC = peso ÷ estatura². Gasto en reposo (Mifflin-St Jeor) = 10×peso + 6.25×estatura(cm) − 5×edad + 5 (hombres) o −161 (mujeres); gasto diario = reposo × actividad.</p>
+<div class="cols two"><div><h3>Lo que este modelo no sabe</h3><p>El IMC no distingue músculo de grasa ni dice dónde está la grasa; en atletas y personas muy musculosas engaña. El gasto estimado tiene error de ±10% o más entre personas. No es diagnóstico ni dieta.</p></div>
+<div><h3>Supuestos y fuentes</h3><p>Categorías de IMC de la OMS (18.5 / 25 / 30) y ecuación de Mifflin-St Jeor (1990). Datos tuyos, editables; consulta a un profesional de salud para tu caso.</p></div></div>
+<p class="disclaimer"><strong>Aviso:</strong> educación general, no consejo médico ni nutricional. El IMC es un semáforo poblacional con límites conocidos en atletas; cualquier decisión de salud va con un profesional.</p></section></main>
+<footer><p class="foot-name">Sports Analytics</p><nav><a href="../index.html">Inicio</a><a href="index.html">Herramientas</a></nav>
+<p class="foot-note">Análisis y educación, no asesoramiento. Eduardo Ramos, CFA.</p></footer>
+<script>
+/*CALC-BEGIN*/
+function calcImc(peso,alturaCm,edad,sexo,actividad){
+  var m=alturaCm/100, imc=m>0?peso/(m*m):0;
+  var categoria=imc<18.5?"Bajo peso":imc<25?"Saludable":imc<30?"Sobrepeso":"Obesidad";
+  var min=18.5*m*m, max=24.9*m*m;
+  var tmb=10*peso+6.25*alturaCm-5*edad+(sexo==="m"?-161:5);
+  return {imc:imc,categoria:categoria,min:min,max:max,tmb:tmb,
+    tdee:tmb*actividad,
+    escenarios:[["Sedentario",1.2],["Ligero",1.375],["Moderado",1.55],
+      ["Intenso",1.725],["Atleta",1.9]].map(function(a){return [a[0],tmb*a[1]];}),
+    barras:[["Tu peso",peso,"#b5502a"],["Máx. saludable",max,"#3d7ea6"],["Mín. saludable",min,"#8c2f1b"]]};
+}
+/*CALC-END*/
+(function(){"use strict";
+var $=function(id){return document.getElementById(id)};
+var fmt=function(n){return (n<0?"−$":"$")+Math.round(Math.abs(n)).toLocaleString("es-MX")};
+var fmt2=function(n){return (n<0?"−$":"$")+Math.abs(n).toLocaleString("es-MX",{minimumFractionDigits:2,maximumFractionDigits:2})};
+var pct=function(n,d){return n.toFixed(d===undefined?1:d)+"%"};
+var num=function(n,d){return n.toLocaleString("es-MX",{minimumFractionDigits:d||0,maximumFractionDigits:d||0})};
+var tiempo=function(seg){seg=Math.round(seg);var h=Math.floor(seg/3600),m=Math.floor(seg%3600/60),s=seg%60;return (h>0?h+":"+String(m).padStart(2,"0"):m)+":"+String(s).padStart(2,"0")};
+var ids=['peso', 'altura', 'edad', 'sexo', 'actividad'];
+var q=new URLSearchParams(location.search);
+ids.forEach(function(id){if(q.has(id))$(id).value=q.get(id);});
+function dibujar(barras){
+  var cv=$("grafica"),dpr=window.devicePixelRatio||1,W=cv.clientWidth||600,H=cv.clientHeight||190;
+  cv.width=W*dpr;cv.height=H*dpr;var x=cv.getContext("2d");x.scale(dpr,dpr);
+  var max=Math.max.apply(null,barras.map(function(b){return Math.abs(b[1])}).concat([1]));
+  var bh=Math.min(38,(H-30)/barras.length-14),y=14;x.font="12.5px IBM Plex Mono";
+  barras.forEach(function(b){var w=Math.max(2,Math.abs(b[1])/max*(W-250));
+    x.fillStyle=b[2];x.fillRect(0,y,w,bh);x.fillStyle="#191d17";
+    x.fillText(b[0]+" · "+b[3],w+10,y+bh/2+4);y+=bh+16;});
+}
+function pintar(){
+  var r=calcImc(+$("peso").value||0,+$("altura").value||0,+$("edad").value||0,$("sexo").value,+$("actividad").value||0);
+  $("bn0").textContent=num(r.imc,1);$("bn1").textContent=r.categoria;
+  $("bn2").textContent=num(r.min)+"–"+num(r.max);$("bn3").textContent=num(r.tdee)+" kcal";
+  r.barras=r.barras.map(function(b){return [b[0],b[1],b[2],num(b[1])+" kg"]});
+  $("lectura").textContent="Tu gasto en reposo estimado es "+num(r.tmb)+" kcal/día. Si entrenas fuerza y tu IMC sale alto, el número que importa es tu composición corporal, no este semáforo.";
+  $("tabla").innerHTML="<caption>Gasto diario según actividad</caption><thead><tr><th>Nivel</th><th>kcal / día</th></tr></thead><tbody>"+
+    r.escenarios.map(function(e){return "<tr><td>"+e[0]+"</td><td>"+num(e[1])+"</td></tr>"}).join("")+"</tbody>";
+  dibujar(r.barras);
+  var p=new URLSearchParams();ids.forEach(function(id){p.set(id,$(id).value)});
+  history.replaceState(null,"","?"+p.toString());
+}
+ids.forEach(function(id){$(""+id).addEventListener("input",pintar);$(id).addEventListener("change",pintar);});
+window.addEventListener("resize",pintar);
+$("compartir").addEventListener("click",function(){
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(location.href).then(function(){$("compartir-msg").textContent="Enlace copiado: quien lo abra verá estos mismos números.";},
+      function(){$("compartir-msg").textContent=location.href;});
+  }else{$("compartir-msg").textContent=location.href;}
+});
+pintar();
+})();
+</script></body></html>
