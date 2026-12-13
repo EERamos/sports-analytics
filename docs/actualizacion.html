@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Actualización · NFL semana 14, NBA y cierre F1 2026 | Sports Analytics</title>
+<meta name="description" content="Refresco de datos del 13 de diciembre de 2026: EPA de la semana 14 de la NFL (parcial, 10 partidos), tabla NBA 2026-27 por net rating y resumen de la temporada F1 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4vw,48px) 48px}
+h1{font-family:"Fraunces",serif;font-weight:900;font-size:clamp(38px,6vw,68px);line-height:1.02;margin:28px 0 14px;max-width:16ch}
+h2{font-family:"Fraunces",serif;font-weight:900;font-size:clamp(28px,4vw,40px);margin:44px 0 8px}
+.lede-p{font-size:21px;max-width:62ch}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:0;border-top:2px solid var(--ink);margin:26px 0}
+.kpis div{padding:14px 16px 14px 0;border-right:1px solid #c9c0a6}
+.kpis b{font-family:"Fraunces",serif;font-size:34px;display:block;line-height:1}
+.kpis span{font-family:"IBM Plex Mono",monospace;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-soft)}
+.note{font-size:16px;color:var(--ink-soft);max-width:70ch}
+.pos{color:#14532d}.neg{color:#8c2f1b}
+button{font-family:"IBM Plex Mono",monospace;font-size:13px;padding:6px 12px;background:transparent;border:1px solid var(--ink);cursor:pointer}
+button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+</style></head>
+<body>
+<header class="masthead"><div class="mast-row"><p class="mast-name">Sports&nbsp;Analytics</p>
+<p class="mast-meta">Eduardo Ramos, CFA · Datos reproducibles</p></div>
+<div class="rule-double" aria-hidden="true"></div>
+<p class="dateline">Actualización · refrescado el 13 de diciembre de 2026 · <a href="index.html">Inicio</a></p>
+</header>
+<main class="wrap">
+<h1>Lo que cambió este fin de semana</h1>
+<p class="lede-p">Tres fuentes gratuitas, tres cortes distintos. La NFL ya trae
+diez partidos de la semana 14, la NBA sigue con San Antonio arriba y la F1 ya
+cerró su temporada. Cada número dice de dónde salió y hasta qué día llega.</p>
+<div class="kpis" id="kpis"></div>
+
+<section aria-labelledby="nfl-h">
+<h2 id="nfl-h">NFL: semana 14, todavía incompleta</h2>
+<p>El EPA mide cuánto vale una jugada en puntos esperados. Si una jugada sube
+la probabilidad de anotar, suma; si la baja, resta. Es el modelo de nflfastR,
+no uno propio. La tabla ordena a los equipos por la diferencia entre su EPA
+ofensivo y el que permite su defensa, solo en los partidos que ya entraron.</p>
+<p class="note" id="nfl-note"></p>
+<p><button id="btn-week" aria-pressed="true">Semana 14</button>
+<button id="btn-season" aria-pressed="false">Temporada (top 8)</button></p>
+<div class="table-scroll" tabindex="0"><table id="nfl-table">
+<caption id="nfl-caption">EPA por jugada, semana 14</caption>
+<thead><tr><th scope="col">Equipo</th><th scope="col" class="num">Jugadas</th>
+<th scope="col" class="num">EPA ataque</th><th scope="col" class="num">EPA defensa*</th>
+<th scope="col" class="num">Diferencia</th></tr></thead><tbody></tbody></table></div>
+<p class="note">*En defensa, menor es mejor: es el EPA que consigue el rival.
+Quarterbacks de la semana (mínimo 15 dropbacks): <span id="nfl-qbs"></span></p>
+</section>
+
+<section aria-labelledby="nba-h">
+<h2 id="nba-h">NBA: el récord y el net rating cuentan lo mismo, casi</h2>
+<p>El net rating es la diferencia de puntos por cada 100 posesiones. Dice cómo
+juega un equipo, no solo si ganó. Cuando el puesto por récord y el puesto por
+net rating no coinciden, suele haber partidos cerrados de por medio.</p>
+<p class="note" id="nba-note"></p>
+<div class="table-scroll" tabindex="0"><table id="nba-table">
+<caption>NBA 2026-27 por net rating</caption>
+<thead><tr><th scope="col">Equipo</th><th scope="col" class="num">Récord</th>
+<th scope="col" class="num">Net</th><th scope="col" class="num">Ataque</th>
+<th scope="col" class="num">Defensa</th><th scope="col" class="num">Puesto récord</th>
+<th scope="col" class="num">Puesto net</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section aria-labelledby="f1-h">
+<h2 id="f1-h">F1 2026: una temporada de un solo nombre</h2>
+<p class="lede-p" id="f1-lede"></p>
+<div class="table-scroll" tabindex="0"><table id="f1-table">
+<caption>Constructores, top 5</caption>
+<thead><tr><th scope="col">Equipo</th><th scope="col" class="num">Puntos</th>
+<th scope="col" class="num">Victorias</th></tr></thead><tbody></tbody></table></div>
+<p class="note" id="f1-note"></p>
+</section>
+
+<footer>
+<p class="note" id="sources"></p>
+<p class="note">Educación, no consejo de apuesta. Reproducir:
+<span class="mono">.venv/bin/python scripts/refresh_nfl_epa.py</span> y luego
+<span class="mono">python3 scripts/build_refresh_front4.py</span>.</p>
+</footer>
+</main>
+<script src="actualizacion-data.js"></script>
+<script>
+const D=window.ACTUALIZACION, $=id=>document.getElementById(id);
+const fmt=(v,d=3)=>(v==null?"—":(v>0?"+":"")+v.toFixed(d));
+$("kpis").innerHTML=[
+ [D.nfl.games_in+" partidos","NFL semana "+D.nfl.week+" dentro"],
+ [D.nba.best_record.wins+"-"+D.nba.best_record.losses,D.nba.best_record.name],
+ [D.f1.champion.points+" pts",D.f1.champion.name+" campeón F1"],
+ ["+"+D.f1.margin_pts+" pts","margen sobre el segundo"]
+].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join("");
+$("nfl-note").textContent=`Corte real: ${D.nfl.games_in} partidos de la semana ${D.nfl.week} `+
+ `(último el ${D.nfl.last_game_date}); la temporada suma ${D.nfl.season_games}. `+
+ `Faltan los partidos de domingo por la tarde, domingo por la noche y lunes, `+
+ `así que los equipos que aún no juegan no aparecen en la tabla semanal.`;
+function nflRows(rows){document.querySelector("#nfl-table tbody").innerHTML=rows.map(t=>
+ `<tr><td class="team-cell">${t.team}</td><td class="num">${t.plays}</td>`+
+ `<td class="num">${fmt(t.off_epa)}</td><td class="num">${fmt(t.def_epa)}</td>`+
+ `<td class="num ${t.diff>=0?"pos":"neg"}">${fmt(t.diff)}</td></tr>`).join("");}
+nflRows(D.nfl.week_teams);
+$("btn-week").onclick=()=>{nflRows(D.nfl.week_teams);
+ $("nfl-caption").textContent="EPA por jugada, semana "+D.nfl.week;
+ $("btn-week").setAttribute("aria-pressed","true");$("btn-season").setAttribute("aria-pressed","false");};
+$("btn-season").onclick=()=>{nflRows(D.nfl.season_teams);
+ $("nfl-caption").textContent="EPA por jugada, temporada (top 8)";
+ $("btn-season").setAttribute("aria-pressed","true");$("btn-week").setAttribute("aria-pressed","false");};
+$("nfl-qbs").textContent=D.nfl.week_qbs.slice(0,5).map(q=>
+ `${q.name} (${q.team}) ${fmt(q.epa_per_dropback)}`).join(" · ")+".";
+$("nba-note").textContent=`Cada equipo lleva entre ${D.nba.games_range[0]} y `+
+ `${D.nba.games_range[1]} partidos. San Antonio manda en las dos listas.`;
+document.querySelector("#nba-table tbody").innerHTML=D.nba.teams_by_net.map(t=>
+ `<tr><td>${t.name}</td><td class="num">${t.wins}-${t.losses}</td>`+
+ `<td class="num ${t.net>=0?"pos":"neg"}">${fmt(t.net,1)}</td>`+
+ `<td class="num">${t.off.toFixed(1)}</td><td class="num">${t.def.toFixed(1)}</td>`+
+ `<td class="num">${t.rank_record}</td><td class="num">${t.rank_net}</td></tr>`).join("");
+$("f1-lede").textContent=`${D.f1.champion.name} cerró con ${D.f1.champion.points} puntos y `+
+ `${D.f1.champion.wins} victorias en ${D.f1.rounds} rondas: ganó el `+
+ `${D.f1.champ_win_share_pct}% de las carreras y sumó el `+
+ `${D.f1.champ_points_share_pct}% de todos los puntos repartidos. `+
+ `${D.f1.runner_up.name} quedó segundo, a ${D.f1.margin_pts} puntos.`;
+document.querySelector("#f1-table tbody").innerHTML=D.f1.constructors.map(c=>
+ `<tr><td>${c.name}</td><td class="num">${c.points}</td><td class="num">${c.wins}</td></tr>`).join("");
+$("f1-note").textContent=`Podios: ${D.f1.podiums.map(p=>p[0]+" "+p[1]).join(" · ")}. `+
+ `Poles: ${D.f1.poles.map(p=>p[0]+" "+p[1]).join(" · ")}. `+
+ `Pit stop mediano más rápido por equipo: ${D.f1.pit_by_team[0].team} `+
+ `${D.f1.pit_by_team[0].median}s (n=${D.f1.n_stops} paradas válidas).`;
+$("sources").textContent=`Fuentes. NFL: ${D.nfl.source} NBA: ${D.nba.source} `+
+ `F1: ${D.f1.source} Refrescado ${D.meta.refreshed_utc}.`;
+</script>
+</body></html>
