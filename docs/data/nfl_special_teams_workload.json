@@ -1,0 +1,479 @@
+{
+ "meta": {
+  "source": "nflverse play_by_play (CC-BY 4.0), REG 2021-2026",
+  "license": "CC-BY 4.0 (nflverse).",
+  "pbp_columns": 372,
+  "kicker_pairs": 3211,
+  "punter_pairs": 2829,
+  "counts": {
+   "ko": 15773,
+   "punts": 11998,
+   "fg": 6170,
+   "xp": 7007
+  },
+  "limit_label": "Carga de equipos especiales: FG+XP+kickoff del kicker y despejes del punter por partido -> siguiente partido del jugador misma temporada. Distinto de 42 (modelo FG) y 50 (decisiones de despeje). FG% crudo sin ajuste de distancia (media al lado); sin lesiones; 2026 en curso.",
+  "method": "Bandas de carga previa y acumulado 3; siguiente FG%/XP%/touchback KO y distancia/inside-20/touchback de despeje; descanso x carga kicker."
+ },
+ "by_prev_kicks": [
+  {
+   "group": "Kicker <6 patadas",
+   "n": 812,
+   "next_fg_pct": 0.8606,
+   "next_fg_dist": 39.2,
+   "next_fg_att": 1.42,
+   "next_xp_pct": 0.9387,
+   "next_ko_tb_pct": 0.5027,
+   "next_kicks": 6.43,
+   "rest_days": 9.2
+  },
+  {
+   "group": "6–8",
+   "n": 851,
+   "next_fg_pct": 0.8351,
+   "next_fg_dist": 39.8,
+   "next_fg_att": 1.72,
+   "next_xp_pct": 0.9461,
+   "next_ko_tb_pct": 0.5031,
+   "next_kicks": 8.0,
+   "rest_days": 8.0
+  },
+  {
+   "group": "9–11",
+   "n": 924,
+   "next_fg_pct": 0.8381,
+   "next_fg_dist": 39.7,
+   "next_fg_att": 1.92,
+   "next_xp_pct": 0.9396,
+   "next_ko_tb_pct": 0.4805,
+   "next_kicks": 9.09,
+   "rest_days": 7.9
+  },
+  {
+   "group": "12+ patadas",
+   "n": 624,
+   "next_fg_pct": 0.8496,
+   "next_fg_dist": 39.7,
+   "next_fg_att": 2.06,
+   "next_xp_pct": 0.9616,
+   "next_ko_tb_pct": 0.4785,
+   "next_kicks": 9.7,
+   "rest_days": 7.8
+  }
+ ],
+ "by_prev_fg": [
+  {
+   "group": "0 FG previos",
+   "n": 674,
+   "next_fg_pct": 0.8492,
+   "next_fg_dist": 39.0,
+   "next_fg_att": 0.9,
+   "next_xp_pct": 0.9321,
+   "next_ko_tb_pct": 0.5239,
+   "next_kicks": 6.58,
+   "rest_days": 9.4
+  },
+  {
+   "group": "1–2 FG",
+   "n": 1630,
+   "next_fg_pct": 0.8486,
+   "next_fg_dist": 39.8,
+   "next_fg_att": 1.96,
+   "next_xp_pct": 0.9449,
+   "next_ko_tb_pct": 0.4833,
+   "next_kicks": 8.67,
+   "rest_days": 7.9
+  },
+  {
+   "group": "3+ FG previos",
+   "n": 907,
+   "next_fg_pct": 0.8354,
+   "next_fg_dist": 39.6,
+   "next_fg_att": 2.07,
+   "next_xp_pct": 0.9531,
+   "next_ko_tb_pct": 0.4784,
+   "next_kicks": 8.73,
+   "rest_days": 8.1
+  }
+ ],
+ "by_kicker_cum3": [
+  {
+   "group": "Acum. 3 partidos <24",
+   "n": 1604,
+   "next_fg_pct": 0.8389,
+   "next_fg_dist": 39.7,
+   "next_fg_att": 1.55,
+   "next_xp_pct": 0.9479,
+   "next_ko_tb_pct": 0.5082,
+   "next_kicks": 7.07,
+   "rest_days": 8.7
+  },
+  {
+   "group": "24–29",
+   "n": 798,
+   "next_fg_pct": 0.8346,
+   "next_fg_dist": 39.7,
+   "next_fg_att": 1.98,
+   "next_xp_pct": 0.9462,
+   "next_ko_tb_pct": 0.4634,
+   "next_kicks": 9.09,
+   "rest_days": 7.7
+  },
+  {
+   "group": "30+ en 3 partidos",
+   "n": 809,
+   "next_fg_pct": 0.8623,
+   "next_fg_dist": 39.5,
+   "next_fg_att": 1.98,
+   "next_xp_pct": 0.9431,
+   "next_ko_tb_pct": 0.4885,
+   "next_kicks": 9.76,
+   "rest_days": 7.9
+  }
+ ],
+ "by_prev_punts": [
+  {
+   "group": "Punter <4 despejes",
+   "n": 1232,
+   "next_punt_dist": 47.0,
+   "next_inside20_pct": 0.3811,
+   "next_tb_pct": 0.0703,
+   "next_punts": 3.78,
+   "rest_days": 7.9
+  },
+  {
+   "group": "4–5",
+   "n": 1095,
+   "next_punt_dist": 47.0,
+   "next_inside20_pct": 0.4065,
+   "next_tb_pct": 0.0668,
+   "next_punts": 3.99,
+   "rest_days": 7.6
+  },
+  {
+   "group": "6–7",
+   "n": 415,
+   "next_punt_dist": 47.3,
+   "next_inside20_pct": 0.3733,
+   "next_tb_pct": 0.0811,
+   "next_punts": 4.12,
+   "rest_days": 7.9
+  },
+  {
+   "group": "8+ despejes",
+   "n": 87,
+   "next_punt_dist": 47.8,
+   "next_inside20_pct": 0.352,
+   "next_tb_pct": 0.0963,
+   "next_punts": 4.2,
+   "rest_days": 7.7
+  }
+ ],
+ "by_punter_cum3": [
+  {
+   "group": "Acum. 3 partidos <15",
+   "n": 2319,
+   "next_punt_dist": 46.9,
+   "next_inside20_pct": 0.391,
+   "next_tb_pct": 0.0711,
+   "next_punts": 3.82,
+   "rest_days": 7.8
+  },
+  {
+   "group": "15–19",
+   "n": 473,
+   "next_punt_dist": 47.8,
+   "next_inside20_pct": 0.3815,
+   "next_tb_pct": 0.0743,
+   "next_punts": 4.36,
+   "rest_days": 7.5
+  },
+  {
+   "group": "20+ en 3 partidos",
+   "n": 37,
+   "next_punt_dist": 46.5,
+   "next_inside20_pct": 0.3517,
+   "next_tb_pct": 0.0451,
+   "next_punts": 4.81,
+   "rest_days": 7.5
+  }
+ ],
+ "rest_x_load": [
+  {
+   "group": "Kicker descanso corto (≤5 d) tras 9+",
+   "n": 126,
+   "next_fg_pct": 0.8049,
+   "next_fg_dist": 41.0,
+   "next_fg_att": 1.87,
+   "next_xp_pct": 0.9607,
+   "next_ko_tb_pct": 0.4726,
+   "next_kicks": 9.16,
+   "rest_days": 4.1
+  },
+  {
+   "group": "Kicker descanso normal (6–9 d) tras 9+",
+   "n": 1182,
+   "next_fg_pct": 0.8457,
+   "next_fg_dist": 39.8,
+   "next_fg_att": 2.0,
+   "next_xp_pct": 0.9485,
+   "next_ko_tb_pct": 0.4884,
+   "next_kicks": 9.35,
+   "rest_days": 7.0
+  },
+  {
+   "group": "Kicker descanso largo (10+ d) tras 9+",
+   "n": 240,
+   "next_fg_pct": 0.8483,
+   "next_fg_dist": 38.6,
+   "next_fg_att": 1.93,
+   "next_xp_pct": 0.9436,
+   "next_ko_tb_pct": 0.4409,
+   "next_kicks": 9.37,
+   "rest_days": 14.3
+  }
+ ],
+ "kicker_leaders": [
+  {
+   "name": "J.Bates",
+   "games": 46,
+   "total": 529,
+   "per_game": 11.5,
+   "rate": 0.8506,
+   "dist_mean": 40.8
+  },
+  {
+   "name": "B.Aubrey",
+   "games": 64,
+   "total": 703,
+   "per_game": 10.98,
+   "rate": 0.8645,
+   "dist_mean": 42.4
+  },
+  {
+   "name": "T.Bass",
+   "games": 79,
+   "total": 837,
+   "per_game": 10.59,
+   "rate": 0.8725,
+   "dist_mean": 38.6
+  },
+  {
+   "name": "J.Tucker",
+   "games": 69,
+   "total": 705,
+   "per_game": 10.22,
+   "rate": 0.8543,
+   "dist_mean": 39.9
+  },
+  {
+   "name": "E.McPherson",
+   "games": 90,
+   "total": 904,
+   "per_game": 10.04,
+   "rate": 0.8457,
+   "dist_mean": 41.5
+  },
+  {
+   "name": "A.Borregales",
+   "games": 30,
+   "total": 299,
+   "per_game": 9.97,
+   "rate": 0.8491,
+   "dist_mean": 37.7
+  },
+  {
+   "name": "J.Myers",
+   "games": 97,
+   "total": 953,
+   "per_game": 9.82,
+   "rate": 0.8522,
+   "dist_mean": 40.1
+  },
+  {
+   "name": "H.Butker",
+   "games": 87,
+   "total": 852,
+   "per_game": 9.79,
+   "rate": 0.8382,
+   "dist_mean": 39.3
+  },
+  {
+   "name": "C.Little",
+   "games": 46,
+   "total": 449,
+   "per_game": 9.76,
+   "rate": 0.9121,
+   "dist_mean": 41.1
+  },
+  {
+   "name": "M.Gay",
+   "games": 91,
+   "total": 869,
+   "per_game": 9.55,
+   "rate": 0.8646,
+   "dist_mean": 39.9
+  },
+  {
+   "name": "M.Crosby",
+   "games": 37,
+   "total": 351,
+   "per_game": 9.49,
+   "rate": 0.7857,
+   "dist_mean": 37.2
+  },
+  {
+   "name": "W.Reichard",
+   "games": 43,
+   "total": 408,
+   "per_game": 9.49,
+   "rate": 0.8673,
+   "dist_mean": 43.0
+  },
+  {
+   "name": "J.Moody",
+   "games": 44,
+   "total": 415,
+   "per_game": 9.43,
+   "rate": 0.7907,
+   "dist_mean": 38.0
+  },
+  {
+   "name": "G.Joseph",
+   "games": 59,
+   "total": 556,
+   "per_game": 9.42,
+   "rate": 0.8182,
+   "dist_mean": 38.8
+  },
+  {
+   "name": "C.Dicker",
+   "games": 74,
+   "total": 681,
+   "per_game": 9.2,
+   "rate": 0.9329,
+   "dist_mean": 38.7
+  }
+ ],
+ "punter_leaders": [
+  {
+   "name": "C.Johnston",
+   "games": 64,
+   "total": 306,
+   "per_game": 4.78,
+   "rate": 0.4248,
+   "dist_mean": 47.5
+  },
+  {
+   "name": "R.Stonehouse",
+   "games": 46,
+   "total": 219,
+   "per_game": 4.76,
+   "rate": 0.3653,
+   "dist_mean": 52.2
+  },
+  {
+   "name": "P.Harvin",
+   "games": 47,
+   "total": 217,
+   "per_game": 4.62,
+   "rate": 0.3456,
+   "dist_mean": 43.7
+  },
+  {
+   "name": "C.Bojorquez",
+   "games": 96,
+   "total": 442,
+   "per_game": 4.6,
+   "rate": 0.3416,
+   "dist_mean": 48.1
+  },
+  {
+   "name": "J.Camarda",
+   "games": 38,
+   "total": 169,
+   "per_game": 4.45,
+   "rate": 0.3136,
+   "dist_mean": 49.1
+  },
+  {
+   "name": "R.Dixon",
+   "games": 94,
+   "total": 416,
+   "per_game": 4.43,
+   "rate": 0.3534,
+   "dist_mean": 46.0
+  },
+  {
+   "name": "J.Hekker",
+   "games": 87,
+   "total": 378,
+   "per_game": 4.34,
+   "rate": 0.3571,
+   "dist_mean": 46.5
+  },
+  {
+   "name": "J.Gillan",
+   "games": 75,
+   "total": 323,
+   "per_game": 4.31,
+   "rate": 0.3715,
+   "dist_mean": 45.2
+  },
+  {
+   "name": "B.Baringer",
+   "games": 51,
+   "total": 219,
+   "per_game": 4.29,
+   "rate": 0.411,
+   "dist_mean": 47.9
+  },
+  {
+   "name": "B.Gillikin",
+   "games": 77,
+   "total": 328,
+   "per_game": 4.26,
+   "rate": 0.3689,
+   "dist_mean": 47.8
+  },
+  {
+   "name": "C.Waitman",
+   "games": 63,
+   "total": 266,
+   "per_game": 4.22,
+   "rate": 0.3722,
+   "dist_mean": 46.6
+  },
+  {
+   "name": "M.Dickson",
+   "games": 94,
+   "total": 390,
+   "per_game": 4.15,
+   "rate": 0.4051,
+   "dist_mean": 48.4
+  },
+  {
+   "name": "J.Scott",
+   "games": 80,
+   "total": 332,
+   "per_game": 4.15,
+   "rate": 0.3795,
+   "dist_mean": 46.1
+  },
+  {
+   "name": "T.Way",
+   "games": 93,
+   "total": 379,
+   "per_game": 4.08,
+   "rate": 0.4222,
+   "dist_mean": 47.1
+  },
+  {
+   "name": "B.Mann",
+   "games": 88,
+   "total": 355,
+   "per_game": 4.03,
+   "rate": 0.3437,
+   "dist_mean": 48.4
+  }
+ ]
+}

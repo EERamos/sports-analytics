@@ -1,0 +1,532 @@
+{
+ "meta": {
+  "source": "StatsBomb open data (no comercial, con atribución); periodo 5 excluido",
+  "matches": 64,
+  "total_passes": 68515,
+  "entries": 4233,
+  "overall": {
+   "n": 4233,
+   "completed_pct": 0.344,
+   "shot_pct": 0.2776,
+   "xg_per_entry": 0.0324,
+   "xg_per_shot": 0.1166,
+   "goal_pct": 0.0366,
+   "direct_shot_pct": 0.1337
+  },
+  "limit_label": "Denominador completo de pases al área (pieza 76 condicionó a tiro); cutback = geometría editorial; tiro de la misma posesión, no solo directo; un torneo."
+ },
+ "by_type": [
+  {
+   "group": "Cutback",
+   "n": 846,
+   "completed_pct": 0.3109,
+   "shot_pct": 0.3865,
+   "xg_per_entry": 0.0408,
+   "xg_per_shot": 0.1054,
+   "goal_pct": 0.0414,
+   "direct_shot_pct": 0.2423
+  },
+  {
+   "group": "Filtrado",
+   "n": 136,
+   "completed_pct": 0.375,
+   "shot_pct": 0.2721,
+   "xg_per_entry": 0.0552,
+   "xg_per_shot": 0.203,
+   "goal_pct": 0.0809,
+   "direct_shot_pct": 0.1691
+  },
+  {
+   "group": "Centro",
+   "n": 999,
+   "completed_pct": 0.2553,
+   "shot_pct": 0.2913,
+   "xg_per_entry": 0.0362,
+   "xg_per_shot": 0.1242,
+   "goal_pct": 0.046,
+   "direct_shot_pct": 0.1572
+  },
+  {
+   "group": "Otro pase",
+   "n": 2252,
+   "completed_pct": 0.3939,
+   "shot_pct": 0.2309,
+   "xg_per_entry": 0.0261,
+   "xg_per_shot": 0.1132,
+   "goal_pct": 0.028,
+   "direct_shot_pct": 0.0804
+  }
+ ],
+ "by_dest": [
+  {
+   "group": "Área chica",
+   "n": 1101,
+   "completed_pct": 0.218,
+   "shot_pct": 0.1771,
+   "xg_per_entry": 0.0247,
+   "xg_per_shot": 0.1394,
+   "goal_pct": 0.0245,
+   "direct_shot_pct": 0.0963
+  },
+  {
+   "group": "Punto penal",
+   "n": 1887,
+   "completed_pct": 0.3058,
+   "shot_pct": 0.3461,
+   "xg_per_entry": 0.041,
+   "xg_per_shot": 0.1185,
+   "goal_pct": 0.0498,
+   "direct_shot_pct": 0.2008
+  },
+  {
+   "group": "Resto del área",
+   "n": 1245,
+   "completed_pct": 0.5133,
+   "shot_pct": 0.2627,
+   "xg_per_entry": 0.0261,
+   "xg_per_shot": 0.0992,
+   "goal_pct": 0.0273,
+   "direct_shot_pct": 0.0651
+  }
+ ],
+ "by_origin": [
+  {
+   "group": "Desde fuera",
+   "n": 3424,
+   "completed_pct": 0.3438,
+   "shot_pct": 0.262,
+   "xg_per_entry": 0.0284,
+   "xg_per_shot": 0.1086,
+   "goal_pct": 0.0324,
+   "direct_shot_pct": 0.1221
+  },
+  {
+   "group": "Desde dentro",
+   "n": 809,
+   "completed_pct": 0.3449,
+   "shot_pct": 0.3436,
+   "xg_per_entry": 0.049,
+   "xg_per_shot": 0.1425,
+   "goal_pct": 0.0544,
+   "direct_shot_pct": 0.1829
+  }
+ ],
+ "by_height": [
+  {
+   "group": "Ground Pass",
+   "n": 1281,
+   "completed_pct": 0.5176,
+   "shot_pct": 0.3279,
+   "xg_per_entry": 0.0446,
+   "xg_per_shot": 0.136,
+   "goal_pct": 0.0539,
+   "direct_shot_pct": 0.1257
+  },
+  {
+   "group": "Low Pass",
+   "n": 506,
+   "completed_pct": 0.2826,
+   "shot_pct": 0.2352,
+   "xg_per_entry": 0.0332,
+   "xg_per_shot": 0.1412,
+   "goal_pct": 0.0474,
+   "direct_shot_pct": 0.1047
+  },
+  {
+   "group": "High Pass",
+   "n": 2446,
+   "completed_pct": 0.2657,
+   "shot_pct": 0.26,
+   "xg_per_entry": 0.0258,
+   "xg_per_shot": 0.0992,
+   "goal_pct": 0.0253,
+   "direct_shot_pct": 0.1439
+  }
+ ],
+ "teams": [
+  {
+   "name": "Germany",
+   "matches": 3,
+   "per_match": 56.0,
+   "n": 168,
+   "completed_pct": 0.4583,
+   "shot_pct": 0.4226,
+   "xg_per_entry": 0.0666,
+   "xg_per_shot": 0.1577,
+   "goal_pct": 0.0595,
+   "direct_shot_pct": 0.125
+  },
+  {
+   "name": "Serbia",
+   "matches": 3,
+   "per_match": 34.67,
+   "n": 104,
+   "completed_pct": 0.3269,
+   "shot_pct": 0.2885,
+   "xg_per_entry": 0.0514,
+   "xg_per_shot": 0.1781,
+   "goal_pct": 0.0769,
+   "direct_shot_pct": 0.1731
+  },
+  {
+   "name": "Switzerland",
+   "matches": 4,
+   "per_match": 27.5,
+   "n": 110,
+   "completed_pct": 0.3182,
+   "shot_pct": 0.2636,
+   "xg_per_entry": 0.0484,
+   "xg_per_shot": 0.1836,
+   "goal_pct": 0.0727,
+   "direct_shot_pct": 0.1545
+  },
+  {
+   "name": "Brazil",
+   "matches": 5,
+   "per_match": 45.6,
+   "n": 228,
+   "completed_pct": 0.4079,
+   "shot_pct": 0.3553,
+   "xg_per_entry": 0.0473,
+   "xg_per_shot": 0.1332,
+   "goal_pct": 0.0439,
+   "direct_shot_pct": 0.1667
+  },
+  {
+   "name": "Belgium",
+   "matches": 3,
+   "per_match": 32.0,
+   "n": 96,
+   "completed_pct": 0.3333,
+   "shot_pct": 0.3125,
+   "xg_per_entry": 0.0429,
+   "xg_per_shot": 0.1373,
+   "goal_pct": 0.0104,
+   "direct_shot_pct": 0.1771
+  },
+  {
+   "name": "Japan",
+   "matches": 4,
+   "per_match": 27.75,
+   "n": 111,
+   "completed_pct": 0.3423,
+   "shot_pct": 0.3063,
+   "xg_per_entry": 0.0425,
+   "xg_per_shot": 0.1389,
+   "goal_pct": 0.036,
+   "direct_shot_pct": 0.1261
+  },
+  {
+   "name": "France",
+   "matches": 7,
+   "per_match": 35.14,
+   "n": 246,
+   "completed_pct": 0.435,
+   "shot_pct": 0.3862,
+   "xg_per_entry": 0.041,
+   "xg_per_shot": 0.1062,
+   "goal_pct": 0.0528,
+   "direct_shot_pct": 0.1992
+  },
+  {
+   "name": "Spain",
+   "matches": 4,
+   "per_match": 40.75,
+   "n": 163,
+   "completed_pct": 0.3436,
+   "shot_pct": 0.2822,
+   "xg_per_entry": 0.0351,
+   "xg_per_shot": 0.1243,
+   "goal_pct": 0.0982,
+   "direct_shot_pct": 0.1227
+  },
+  {
+   "name": "Ghana",
+   "matches": 3,
+   "per_match": 27.67,
+   "n": 83,
+   "completed_pct": 0.1807,
+   "shot_pct": 0.2169,
+   "xg_per_entry": 0.0337,
+   "xg_per_shot": 0.1554,
+   "goal_pct": 0.0602,
+   "direct_shot_pct": 0.1084
+  },
+  {
+   "name": "England",
+   "matches": 5,
+   "per_match": 38.6,
+   "n": 193,
+   "completed_pct": 0.4352,
+   "shot_pct": 0.2798,
+   "xg_per_entry": 0.0327,
+   "xg_per_shot": 0.117,
+   "goal_pct": 0.0415,
+   "direct_shot_pct": 0.1658
+  },
+  {
+   "name": "Argentina",
+   "matches": 7,
+   "per_match": 33.86,
+   "n": 237,
+   "completed_pct": 0.384,
+   "shot_pct": 0.2616,
+   "xg_per_entry": 0.0325,
+   "xg_per_shot": 0.1243,
+   "goal_pct": 0.0338,
+   "direct_shot_pct": 0.1139
+  },
+  {
+   "name": "United States",
+   "matches": 4,
+   "per_match": 38.25,
+   "n": 153,
+   "completed_pct": 0.2941,
+   "shot_pct": 0.268,
+   "xg_per_entry": 0.0319,
+   "xg_per_shot": 0.1191,
+   "goal_pct": 0.0327,
+   "direct_shot_pct": 0.1242
+  },
+  {
+   "name": "Croatia",
+   "matches": 7,
+   "per_match": 41.43,
+   "n": 290,
+   "completed_pct": 0.3207,
+   "shot_pct": 0.2069,
+   "xg_per_entry": 0.03,
+   "xg_per_shot": 0.1448,
+   "goal_pct": 0.0379,
+   "direct_shot_pct": 0.0966
+  },
+  {
+   "name": "Poland",
+   "matches": 4,
+   "per_match": 21.5,
+   "n": 86,
+   "completed_pct": 0.3605,
+   "shot_pct": 0.2907,
+   "xg_per_entry": 0.0292,
+   "xg_per_shot": 0.1005,
+   "goal_pct": 0.0349,
+   "direct_shot_pct": 0.1744
+  },
+  {
+   "name": "Canada",
+   "matches": 3,
+   "per_match": 34.67,
+   "n": 104,
+   "completed_pct": 0.3462,
+   "shot_pct": 0.3269,
+   "xg_per_entry": 0.0288,
+   "xg_per_shot": 0.088,
+   "goal_pct": 0.0096,
+   "direct_shot_pct": 0.125
+  },
+  {
+   "name": "Morocco",
+   "matches": 7,
+   "per_match": 21.29,
+   "n": 149,
+   "completed_pct": 0.3221,
+   "shot_pct": 0.255,
+   "xg_per_entry": 0.0277,
+   "xg_per_shot": 0.1085,
+   "goal_pct": 0.0201,
+   "direct_shot_pct": 0.1275
+  },
+  {
+   "name": "Mexico",
+   "matches": 3,
+   "per_match": 40.0,
+   "n": 120,
+   "completed_pct": 0.275,
+   "shot_pct": 0.275,
+   "xg_per_entry": 0.0275,
+   "xg_per_shot": 0.0998,
+   "goal_pct": 0.0167,
+   "direct_shot_pct": 0.1167
+  },
+  {
+   "name": "South Korea",
+   "matches": 4,
+   "per_match": 34.75,
+   "n": 139,
+   "completed_pct": 0.3237,
+   "shot_pct": 0.2806,
+   "xg_per_entry": 0.0274,
+   "xg_per_shot": 0.0975,
+   "goal_pct": 0.036,
+   "direct_shot_pct": 0.1223
+  },
+  {
+   "name": "Portugal",
+   "matches": 5,
+   "per_match": 38.0,
+   "n": 190,
+   "completed_pct": 0.3421,
+   "shot_pct": 0.2632,
+   "xg_per_entry": 0.0272,
+   "xg_per_shot": 0.1034,
+   "goal_pct": 0.0421,
+   "direct_shot_pct": 0.1263
+  },
+  {
+   "name": "Australia",
+   "matches": 4,
+   "per_match": 25.5,
+   "n": 102,
+   "completed_pct": 0.3039,
+   "shot_pct": 0.2451,
+   "xg_per_entry": 0.0267,
+   "xg_per_shot": 0.1088,
+   "goal_pct": 0.0098,
+   "direct_shot_pct": 0.1176
+  },
+  {
+   "name": "Tunisia",
+   "matches": 3,
+   "per_match": 36.0,
+   "n": 108,
+   "completed_pct": 0.3241,
+   "shot_pct": 0.2593,
+   "xg_per_entry": 0.0255,
+   "xg_per_shot": 0.0983,
+   "goal_pct": 0.0,
+   "direct_shot_pct": 0.1204
+  },
+  {
+   "name": "Senegal",
+   "matches": 4,
+   "per_match": 28.0,
+   "n": 112,
+   "completed_pct": 0.3929,
+   "shot_pct": 0.3571,
+   "xg_per_entry": 0.0246,
+   "xg_per_shot": 0.069,
+   "goal_pct": 0.0446,
+   "direct_shot_pct": 0.1786
+  },
+  {
+   "name": "Qatar",
+   "matches": 3,
+   "per_match": 21.67,
+   "n": 65,
+   "completed_pct": 0.3385,
+   "shot_pct": 0.2154,
+   "xg_per_entry": 0.024,
+   "xg_per_shot": 0.1113,
+   "goal_pct": 0.0154,
+   "direct_shot_pct": 0.1077
+  },
+  {
+   "name": "Netherlands",
+   "matches": 5,
+   "per_match": 31.2,
+   "n": 156,
+   "completed_pct": 0.3013,
+   "shot_pct": 0.2179,
+   "xg_per_entry": 0.0233,
+   "xg_per_shot": 0.1067,
+   "goal_pct": 0.0705,
+   "direct_shot_pct": 0.109
+  },
+  {
+   "name": "Denmark",
+   "matches": 3,
+   "per_match": 43.33,
+   "n": 130,
+   "completed_pct": 0.3308,
+   "shot_pct": 0.2615,
+   "xg_per_entry": 0.0229,
+   "xg_per_shot": 0.0875,
+   "goal_pct": 0.0,
+   "direct_shot_pct": 0.1154
+  },
+  {
+   "name": "Uruguay",
+   "matches": 3,
+   "per_match": 32.0,
+   "n": 96,
+   "completed_pct": 0.3438,
+   "shot_pct": 0.25,
+   "xg_per_entry": 0.0214,
+   "xg_per_shot": 0.0858,
+   "goal_pct": 0.0104,
+   "direct_shot_pct": 0.1562
+  },
+  {
+   "name": "Cameroon",
+   "matches": 3,
+   "per_match": 29.0,
+   "n": 87,
+   "completed_pct": 0.2299,
+   "shot_pct": 0.2184,
+   "xg_per_entry": 0.0202,
+   "xg_per_shot": 0.0925,
+   "goal_pct": 0.023,
+   "direct_shot_pct": 0.1034
+  },
+  {
+   "name": "Saudi Arabia",
+   "matches": 3,
+   "per_match": 30.33,
+   "n": 91,
+   "completed_pct": 0.3736,
+   "shot_pct": 0.1978,
+   "xg_per_entry": 0.0202,
+   "xg_per_shot": 0.1021,
+   "goal_pct": 0.011,
+   "direct_shot_pct": 0.0879
+  },
+  {
+   "name": "Iran",
+   "matches": 3,
+   "per_match": 31.33,
+   "n": 94,
+   "completed_pct": 0.234,
+   "shot_pct": 0.234,
+   "xg_per_entry": 0.0198,
+   "xg_per_shot": 0.0846,
+   "goal_pct": 0.0213,
+   "direct_shot_pct": 0.1064
+  },
+  {
+   "name": "Wales",
+   "matches": 3,
+   "per_match": 25.67,
+   "n": 77,
+   "completed_pct": 0.3117,
+   "shot_pct": 0.2078,
+   "xg_per_entry": 0.0191,
+   "xg_per_shot": 0.0917,
+   "goal_pct": 0.0,
+   "direct_shot_pct": 0.1299
+  },
+  {
+   "name": "Costa Rica",
+   "matches": 3,
+   "per_match": 14.33,
+   "n": 43,
+   "completed_pct": 0.2791,
+   "shot_pct": 0.2093,
+   "xg_per_entry": 0.0181,
+   "xg_per_shot": 0.0866,
+   "goal_pct": 0.0233,
+   "direct_shot_pct": 0.1163
+  },
+  {
+   "name": "Ecuador",
+   "matches": 3,
+   "per_match": 34.0,
+   "n": 102,
+   "completed_pct": 0.3039,
+   "shot_pct": 0.2157,
+   "xg_per_entry": 0.0124,
+   "xg_per_shot": 0.0574,
+   "goal_pct": 0.0098,
+   "direct_shot_pct": 0.1373
+  }
+ ]
+}

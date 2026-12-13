@@ -1,0 +1,601 @@
+{
+ "meta": {
+  "source": "nflverse pbp CC-BY 4.0, REG 2021-2026 (2026 semanas 1-14 en caché); EPA nflfastR",
+  "plays": 191301,
+  "excluded": {
+   "play_type_": 7882,
+   "play_type_kickoff": 15801,
+   "play_type_punt": 11998,
+   "play_type_no_play": 25967,
+   "play_type_field_goal": 6170,
+   "play_type_extra_point": 7031,
+   "play_type_qb_spike": 413,
+   "play_type_qb_kneel": 2396,
+   "sin_epa_down_dist": 747
+  },
+  "no_huddle_plays": 19203,
+  "play_clock_nonzero": 0,
+  "play_clock_total": 269706,
+  "tempo_proxy_plays": 112847,
+  "gap_median_no_huddle_s": 27.0,
+  "gap_median_huddle_s": 40.0,
+  "limit_label": "no_huddle es etiqueta de la fuente; play_clock viene en 0 (contado, no usado). Segundos = reloj de juego entre snaps del mismo drive/cuarto tras jugada con reloj corriendo (proxy: no es tiempo real). Selección situacional enorme: el corte neutral es el honesto. Residuo ajusta down x banda de distancia x tipo. 2026 incompleto.",
+  "method": "No-huddle vs huddle por situación/down con residuo por celda; tempo proxy en bandas; equipos en neutral."
+ },
+ "by_huddle": [
+  {
+   "group": "No-huddle",
+   "n": 19203,
+   "epa": 0.043,
+   "resid_epa": 0.015,
+   "pass_share": 0.666,
+   "success_pct": 0.4974,
+   "td_pct": 0.0323
+  },
+  {
+   "group": "Huddle",
+   "n": 172098,
+   "epa": 0.004,
+   "resid_epa": -0.002,
+   "pass_share": 0.5652,
+   "success_pct": 0.4397,
+   "td_pct": 0.0411
+  }
+ ],
+ "by_situation": [
+  {
+   "group": "Neutral (|dif| ≤8) · no-huddle",
+   "situation": "Neutral (|dif| ≤8)",
+   "share_of_situation": 0.0753,
+   "n": 8544,
+   "epa": 0.059,
+   "resid_epa": 0.036,
+   "pass_share": 0.5537,
+   "success_pct": 0.4941,
+   "td_pct": 0.0356
+  },
+  {
+   "group": "Neutral (|dif| ≤8) · huddle",
+   "situation": "Neutral (|dif| ≤8)",
+   "share_of_situation": 0.9247,
+   "n": 104941,
+   "epa": 0.006,
+   "resid_epa": 0.0,
+   "pass_share": 0.5426,
+   "success_pct": 0.4438,
+   "td_pct": 0.0389
+  },
+  {
+   "group": "Two-minute (≤2:00 de mitad) · no-huddle",
+   "situation": "Two-minute (≤2:00 de mitad)",
+   "share_of_situation": 0.1607,
+   "n": 3617,
+   "epa": 0.049,
+   "resid_epa": 0.016,
+   "pass_share": 0.8609,
+   "success_pct": 0.4965,
+   "td_pct": 0.0238
+  },
+  {
+   "group": "Two-minute (≤2:00 de mitad) · huddle",
+   "situation": "Two-minute (≤2:00 de mitad)",
+   "share_of_situation": 0.8393,
+   "n": 18885,
+   "epa": 0.022,
+   "resid_epa": 0.015,
+   "pass_share": 0.7125,
+   "success_pct": 0.4288,
+   "td_pct": 0.0531
+  },
+  {
+   "group": "Perdiendo 9+ en el 4º · no-huddle",
+   "situation": "Perdiendo 9+ en el 4º",
+   "share_of_situation": 0.2768,
+   "n": 3894,
+   "epa": 0.019,
+   "resid_epa": -0.017,
+   "pass_share": 0.8071,
+   "success_pct": 0.5116,
+   "td_pct": 0.0339
+  },
+  {
+   "group": "Perdiendo 9+ en el 4º · huddle",
+   "situation": "Perdiendo 9+ en el 4º",
+   "share_of_situation": 0.7232,
+   "n": 10175,
+   "epa": -0.052,
+   "resid_epa": -0.047,
+   "pass_share": 0.7499,
+   "success_pct": 0.4346,
+   "td_pct": 0.051
+  },
+  {
+   "group": "Ganando 9+ en el 4º · no-huddle",
+   "situation": "Ganando 9+ en el 4º",
+   "share_of_situation": 0.0201,
+   "n": 182,
+   "epa": 0.095,
+   "resid_epa": 0.077,
+   "pass_share": 0.4396,
+   "success_pct": 0.489,
+   "td_pct": 0.0385
+  },
+  {
+   "group": "Ganando 9+ en el 4º · huddle",
+   "situation": "Ganando 9+ en el 4º",
+   "share_of_situation": 0.9799,
+   "n": 8860,
+   "epa": -0.034,
+   "resid_epa": -0.035,
+   "pass_share": 0.3367,
+   "success_pct": 0.3907,
+   "td_pct": 0.0415
+  },
+  {
+   "group": "Otra situación · no-huddle",
+   "situation": "Otra situación",
+   "share_of_situation": 0.0921,
+   "n": 2966,
+   "epa": 0.017,
+   "resid_epa": -0.009,
+   "pass_share": 0.5802,
+   "success_pct": 0.4895,
+   "td_pct": 0.031
+  },
+  {
+   "group": "Otra situación · huddle",
+   "situation": "Otra situación",
+   "share_of_situation": 0.9079,
+   "n": 29237,
+   "epa": 0.013,
+   "resid_epa": 0.007,
+   "pass_share": 0.5559,
+   "success_pct": 0.4488,
+   "td_pct": 0.0376
+  }
+ ],
+ "by_down": [
+  {
+   "group": "1º down · no-huddle",
+   "down": 1,
+   "n": 8317,
+   "epa": 0.029,
+   "resid_epa": -0.006,
+   "pass_share": 0.646,
+   "success_pct": 0.4726,
+   "td_pct": 0.0366
+  },
+  {
+   "group": "1º down · huddle",
+   "down": 1,
+   "n": 75327,
+   "epa": 0.017,
+   "resid_epa": 0.001,
+   "pass_share": 0.4614,
+   "success_pct": 0.4412,
+   "td_pct": 0.0331
+  },
+  {
+   "group": "2º down · no-huddle",
+   "down": 2,
+   "n": 7256,
+   "epa": 0.048,
+   "resid_epa": 0.011,
+   "pass_share": 0.6927,
+   "success_pct": 0.5121,
+   "td_pct": 0.028
+  },
+  {
+   "group": "2º down · huddle",
+   "down": 2,
+   "n": 56341,
+   "epa": 0.013,
+   "resid_epa": -0.001,
+   "pass_share": 0.5744,
+   "success_pct": 0.4454,
+   "td_pct": 0.0407
+  },
+  {
+   "group": "3º down · no-huddle",
+   "down": 3,
+   "n": 3231,
+   "epa": 0.043,
+   "resid_epa": 0.064,
+   "pass_share": 0.6729,
+   "success_pct": 0.5144,
+   "td_pct": 0.03
+  },
+  {
+   "group": "3º down · huddle",
+   "down": 3,
+   "n": 36321,
+   "epa": -0.043,
+   "resid_epa": -0.006,
+   "pass_share": 0.7587,
+   "success_pct": 0.4177,
+   "td_pct": 0.0521
+  },
+  {
+   "group": "4º down · no-huddle",
+   "down": 4,
+   "n": 399,
+   "epa": 0.245,
+   "resid_epa": 0.135,
+   "pass_share": 0.5414,
+   "success_pct": 0.6065,
+   "td_pct": 0.0426
+  },
+  {
+   "group": "4º down · huddle",
+   "down": 4,
+   "n": 4109,
+   "epa": 0.044,
+   "resid_epa": -0.013,
+   "pass_share": 0.6301,
+   "success_pct": 0.5266,
+   "td_pct": 0.0961
+  }
+ ],
+ "by_tempo": [
+  {
+   "group": "≤15 s de reloj",
+   "share": 0.0644,
+   "no_huddle_share": 0.0149,
+   "n": 7270,
+   "epa": 0.015,
+   "resid_epa": 0.0,
+   "pass_share": 0.581,
+   "success_pct": 0.4058,
+   "td_pct": 0.0724
+  },
+  {
+   "group": "16–25 s",
+   "share": 0.0886,
+   "no_huddle_share": 0.68,
+   "n": 9993,
+   "epa": 0.047,
+   "resid_epa": 0.014,
+   "pass_share": 0.6906,
+   "success_pct": 0.4974,
+   "td_pct": 0.0391
+  },
+  {
+   "group": "26–35 s",
+   "share": 0.1771,
+   "no_huddle_share": 0.3297,
+   "n": 19987,
+   "epa": 0.031,
+   "resid_epa": 0.007,
+   "pass_share": 0.5546,
+   "success_pct": 0.4824,
+   "td_pct": 0.0354
+  },
+  {
+   "group": "36+ s",
+   "share": 0.6699,
+   "no_huddle_share": 0.0333,
+   "n": 75597,
+   "epa": 0.003,
+   "resid_epa": -0.008,
+   "pass_share": 0.5638,
+   "success_pct": 0.4486,
+   "td_pct": 0.0484
+  }
+ ],
+ "by_tempo_neutral": [
+  {
+   "group": "Neutral · ≤15 s",
+   "share": 0.0156,
+   "n": 1062,
+   "epa": -0.079,
+   "resid_epa": -0.085,
+   "pass_share": 0.4068,
+   "success_pct": 0.3437,
+   "td_pct": 0.0659
+  },
+  {
+   "group": "Neutral · 16–25 s",
+   "share": 0.0492,
+   "n": 3359,
+   "epa": 0.044,
+   "resid_epa": 0.014,
+   "pass_share": 0.5409,
+   "success_pct": 0.4948,
+   "td_pct": 0.0464
+  },
+  {
+   "group": "Neutral · 26–35 s",
+   "share": 0.1772,
+   "n": 12101,
+   "epa": 0.031,
+   "resid_epa": 0.007,
+   "pass_share": 0.5119,
+   "success_pct": 0.487,
+   "td_pct": 0.0339
+  },
+  {
+   "group": "Neutral · 36+ s",
+   "share": 0.7581,
+   "n": 51773,
+   "epa": 0.009,
+   "resid_epa": -0.002,
+   "pass_share": 0.5705,
+   "success_pct": 0.4518,
+   "td_pct": 0.0477
+  }
+ ],
+ "by_year": [
+  {
+   "group": "2021",
+   "n": 33985,
+   "no_huddle_share": 0.1073,
+   "epa_no_huddle": 0.065,
+   "epa_huddle": 0.009
+  },
+  {
+   "group": "2022",
+   "n": 33649,
+   "no_huddle_share": 0.1043,
+   "epa_no_huddle": 0.043,
+   "epa_huddle": -0.003
+  },
+  {
+   "group": "2023",
+   "n": 33836,
+   "no_huddle_share": 0.0917,
+   "epa_no_huddle": 0.011,
+   "epa_huddle": -0.019
+  },
+  {
+   "group": "2024",
+   "n": 33335,
+   "no_huddle_share": 0.1218,
+   "epa_no_huddle": 0.064,
+   "epa_huddle": 0.014
+  },
+  {
+   "group": "2025",
+   "n": 32813,
+   "no_huddle_share": 0.0986,
+   "epa_no_huddle": 0.026,
+   "epa_huddle": 0.017
+  },
+  {
+   "group": "2026",
+   "n": 23683,
+   "no_huddle_share": 0.0696,
+   "epa_no_huddle": 0.036,
+   "epa_huddle": 0.008
+  }
+ ],
+ "teams": [
+  {
+   "team": "WAS",
+   "neutral_plays": 3560,
+   "no_huddle_share_neutral": 0.2385,
+   "resid_no_huddle": 0.044,
+   "epa_neutral": -0.019
+  },
+  {
+   "team": "PHI",
+   "neutral_plays": 3742,
+   "no_huddle_share_neutral": 0.1935,
+   "resid_no_huddle": 0.058,
+   "epa_neutral": 0.063
+  },
+  {
+   "team": "ARI",
+   "neutral_plays": 3210,
+   "no_huddle_share_neutral": 0.1645,
+   "resid_no_huddle": 0.033,
+   "epa_neutral": -0.031
+  },
+  {
+   "team": "NYG",
+   "neutral_plays": 3585,
+   "no_huddle_share_neutral": 0.1601,
+   "resid_no_huddle": 0.036,
+   "epa_neutral": -0.041
+  },
+  {
+   "team": "SEA",
+   "neutral_plays": 3491,
+   "no_huddle_share_neutral": 0.1278,
+   "resid_no_huddle": 0.088,
+   "epa_neutral": 0.012
+  },
+  {
+   "team": "ATL",
+   "neutral_plays": 3693,
+   "no_huddle_share_neutral": 0.0983,
+   "resid_no_huddle": 0.029,
+   "epa_neutral": -0.012
+  },
+  {
+   "team": "PIT",
+   "neutral_plays": 3810,
+   "no_huddle_share_neutral": 0.0963,
+   "resid_no_huddle": -0.047,
+   "epa_neutral": -0.027
+  },
+  {
+   "team": "MIN",
+   "neutral_plays": 3719,
+   "no_huddle_share_neutral": 0.0828,
+   "resid_no_huddle": 0.084,
+   "epa_neutral": -0.012
+  },
+  {
+   "team": "LA",
+   "neutral_plays": 3623,
+   "no_huddle_share_neutral": 0.0825,
+   "resid_no_huddle": 0.177,
+   "epa_neutral": 0.05
+  },
+  {
+   "team": "IND",
+   "neutral_plays": 3692,
+   "no_huddle_share_neutral": 0.0804,
+   "resid_no_huddle": 0.041,
+   "epa_neutral": -0.012
+  },
+  {
+   "team": "BUF",
+   "neutral_plays": 3616,
+   "no_huddle_share_neutral": 0.078,
+   "resid_no_huddle": 0.116,
+   "epa_neutral": 0.095
+  },
+  {
+   "team": "CHI",
+   "neutral_plays": 3441,
+   "no_huddle_share_neutral": 0.0756,
+   "resid_no_huddle": 0.03,
+   "epa_neutral": -0.003
+  },
+  {
+   "team": "DEN",
+   "neutral_plays": 3597,
+   "no_huddle_share_neutral": 0.0756,
+   "resid_no_huddle": -0.038,
+   "epa_neutral": -0.02
+  },
+  {
+   "team": "DAL",
+   "neutral_plays": 3538,
+   "no_huddle_share_neutral": 0.0729,
+   "resid_no_huddle": 0.048,
+   "epa_neutral": 0.066
+  },
+  {
+   "team": "NO",
+   "neutral_plays": 3416,
+   "no_huddle_share_neutral": 0.0717,
+   "resid_no_huddle": -0.079,
+   "epa_neutral": -0.022
+  },
+  {
+   "team": "TEN",
+   "neutral_plays": 3351,
+   "no_huddle_share_neutral": 0.0707,
+   "resid_no_huddle": 0.112,
+   "epa_neutral": -0.034
+  },
+  {
+   "team": "TB",
+   "neutral_plays": 3703,
+   "no_huddle_share_neutral": 0.0662,
+   "resid_no_huddle": 0.137,
+   "epa_neutral": 0.027
+  },
+  {
+   "team": "JAX",
+   "neutral_plays": 3265,
+   "no_huddle_share_neutral": 0.0585,
+   "resid_no_huddle": 0.003,
+   "epa_neutral": 0.017
+  },
+  {
+   "team": "LAC",
+   "neutral_plays": 3775,
+   "no_huddle_share_neutral": 0.054,
+   "resid_no_huddle": 0.02,
+   "epa_neutral": -0.003
+  },
+  {
+   "team": "CLE",
+   "neutral_plays": 3591,
+   "no_huddle_share_neutral": 0.0524,
+   "resid_no_huddle": -0.104,
+   "epa_neutral": -0.059
+  },
+  {
+   "team": "CAR",
+   "neutral_plays": 3395,
+   "no_huddle_share_neutral": 0.0518,
+   "resid_no_huddle": -0.025,
+   "epa_neutral": -0.048
+  },
+  {
+   "team": "GB",
+   "neutral_plays": 3481,
+   "no_huddle_share_neutral": 0.0483,
+   "resid_no_huddle": 0.293,
+   "epa_neutral": 0.094
+  },
+  {
+   "team": "MIA",
+   "neutral_plays": 3313,
+   "no_huddle_share_neutral": 0.0441,
+   "resid_no_huddle": -0.019,
+   "epa_neutral": 0.019
+  },
+  {
+   "team": "NYJ",
+   "neutral_plays": 3184,
+   "no_huddle_share_neutral": 0.043,
+   "resid_no_huddle": -0.069,
+   "epa_neutral": -0.067
+  },
+  {
+   "team": "HOU",
+   "neutral_plays": 3568,
+   "no_huddle_share_neutral": 0.0404,
+   "resid_no_huddle": -0.141,
+   "epa_neutral": -0.044
+  },
+  {
+   "team": "LV",
+   "neutral_plays": 3446,
+   "no_huddle_share_neutral": 0.0392,
+   "resid_no_huddle": 0.02,
+   "epa_neutral": -0.053
+  },
+  {
+   "team": "BAL",
+   "neutral_plays": 3747,
+   "no_huddle_share_neutral": 0.0355,
+   "resid_no_huddle": -0.053,
+   "epa_neutral": 0.05
+  },
+  {
+   "team": "NE",
+   "neutral_plays": 3410,
+   "no_huddle_share_neutral": 0.0305,
+   "resid_no_huddle": -0.077,
+   "epa_neutral": -0.007
+  },
+  {
+   "team": "DET",
+   "neutral_plays": 3491,
+   "no_huddle_share_neutral": 0.0301,
+   "resid_no_huddle": -0.096,
+   "epa_neutral": 0.065
+  },
+  {
+   "team": "CIN",
+   "neutral_plays": 3603,
+   "no_huddle_share_neutral": 0.0216,
+   "resid_no_huddle": -0.006,
+   "epa_neutral": 0.055
+  },
+  {
+   "team": "SF",
+   "neutral_plays": 3438,
+   "no_huddle_share_neutral": 0.0189,
+   "resid_no_huddle": 0.06,
+   "epa_neutral": 0.114
+  },
+  {
+   "team": "KC",
+   "neutral_plays": 3991,
+   "no_huddle_share_neutral": 0.004,
+   "resid_no_huddle": 0.138,
+   "epa_neutral": 0.095
+  }
+ ],
+ "persistence": {
+  "pairs": 160,
+  "no_huddle_share_year_corr": 0.479
+ }
+}

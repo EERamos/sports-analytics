@@ -1,0 +1,600 @@
+{
+ "meta": {
+  "source": "nflverse play_by_play + players (CC-BY 4.0), REG 2021-2026",
+  "license": "CC-BY 4.0 (nflverse).",
+  "pairs": 7611,
+  "date_check": {
+   "2021": {
+    "reg_plays": 47651,
+    "missing_game_date": 0,
+    "distinct_dates": 55,
+    "min": "2021-09-09",
+    "max": "2022-01-09"
+   },
+   "2022": {
+    "reg_plays": 47157,
+    "missing_game_date": 0,
+    "distinct_dates": 54,
+    "min": "2022-09-08",
+    "max": "2023-01-08"
+   },
+   "2023": {
+    "reg_plays": 47399,
+    "missing_game_date": 0,
+    "distinct_dates": 56,
+    "min": "2023-09-07",
+    "max": "2024-01-07"
+   },
+   "2024": {
+    "reg_plays": 47274,
+    "missing_game_date": 0,
+    "distinct_dates": 58,
+    "min": "2024-09-05",
+    "max": "2025-01-05"
+   },
+   "2025": {
+    "reg_plays": 46452,
+    "missing_game_date": 0,
+    "distinct_dates": 57,
+    "min": "2025-09-04",
+    "max": "2026-01-04"
+   },
+   "2026": {
+    "reg_plays": 33773,
+    "missing_game_date": 0,
+    "distinct_dates": 43,
+    "min": "2026-09-09",
+    "max": "2026-12-10"
+   }
+  },
+  "limit_label": "WR por position_group; siguiente partido misma temporada con 3+ targets (supervivencia declarada). Sin lesiones, snap counts ni cobertura en la caché: EPA/target es proxy. Selección: 14+ targets suele ser WR1 en guion favorable. 2026 en curso.",
+  "method": "Bandas de targets previos, acumulado 3 partidos, descanso x carga, diferencia de EPA/target contra media de temporada."
+ },
+ "by_prev_targets": [
+  {
+   "group": "0–4 targets",
+   "n": 3104,
+   "next_targets": 5.3,
+   "next_epa_per_target": 0.168,
+   "diff_vs_season": 0.015,
+   "next_catch_pct": 0.6124,
+   "next_yards_per_target": 7.84,
+   "share_next_8plus": 0.1582,
+   "rest_days": 9.6
+  },
+  {
+   "group": "5–7",
+   "n": 2324,
+   "next_targets": 6.5,
+   "next_epa_per_target": 0.174,
+   "diff_vs_season": -0.017,
+   "next_catch_pct": 0.6242,
+   "next_yards_per_target": 7.97,
+   "share_next_8plus": 0.3077,
+   "rest_days": 8.2
+  },
+  {
+   "group": "8–10",
+   "n": 1381,
+   "next_targets": 7.7,
+   "next_epa_per_target": 0.216,
+   "diff_vs_season": -0.006,
+   "next_catch_pct": 0.6296,
+   "next_yards_per_target": 8.15,
+   "share_next_8plus": 0.4794,
+   "rest_days": 8.0
+  },
+  {
+   "group": "11–13",
+   "n": 598,
+   "next_targets": 8.5,
+   "next_epa_per_target": 0.214,
+   "diff_vs_season": -0.022,
+   "next_catch_pct": 0.6423,
+   "next_yards_per_target": 8.23,
+   "share_next_8plus": 0.5753,
+   "rest_days": 8.0
+  },
+  {
+   "group": "14+ targets",
+   "n": 204,
+   "next_targets": 9.1,
+   "next_epa_per_target": 0.226,
+   "diff_vs_season": -0.028,
+   "next_catch_pct": 0.664,
+   "next_yards_per_target": 8.42,
+   "share_next_8plus": 0.6373,
+   "rest_days": 7.7
+  }
+ ],
+ "by_cum3": [
+  {
+   "group": "Acumulado 3 partidos <15",
+   "n": 3629,
+   "next_targets": 5.3,
+   "next_epa_per_target": 0.159,
+   "diff_vs_season": 0.013,
+   "next_catch_pct": 0.6102,
+   "next_yards_per_target": 7.79,
+   "share_next_8plus": 0.1667,
+   "rest_days": 9.4
+  },
+  {
+   "group": "15–23",
+   "n": 2457,
+   "next_targets": 6.8,
+   "next_epa_per_target": 0.191,
+   "diff_vs_season": -0.021,
+   "next_catch_pct": 0.6298,
+   "next_yards_per_target": 8.04,
+   "share_next_8plus": 0.3529,
+   "rest_days": 8.1
+  },
+  {
+   "group": "24–32",
+   "n": 1213,
+   "next_targets": 8.1,
+   "next_epa_per_target": 0.23,
+   "diff_vs_season": -0.004,
+   "next_catch_pct": 0.6356,
+   "next_yards_per_target": 8.37,
+   "share_next_8plus": 0.5177,
+   "rest_days": 8.2
+  },
+  {
+   "group": "33+ en 3 partidos",
+   "n": 312,
+   "next_targets": 9.9,
+   "next_epa_per_target": 0.23,
+   "diff_vs_season": -0.031,
+   "next_catch_pct": 0.6656,
+   "next_yards_per_target": 8.27,
+   "share_next_8plus": 0.7756,
+   "rest_days": 7.8
+  }
+ ],
+ "rest_x_load": [
+  {
+   "group": "Descanso corto (≤5 d) tras 11+",
+   "n": 62,
+   "next_targets": 9.9,
+   "next_epa_per_target": 0.272,
+   "diff_vs_season": 0.018,
+   "next_catch_pct": 0.6627,
+   "next_yards_per_target": 8.48,
+   "share_next_8plus": 0.6935,
+   "rest_days": 4.1
+  },
+  {
+   "group": "Descanso corto (≤5 d) tras <11",
+   "n": 481,
+   "next_targets": 6.2,
+   "next_epa_per_target": 0.181,
+   "diff_vs_season": -0.014,
+   "next_catch_pct": 0.6192,
+   "next_yards_per_target": 7.85,
+   "share_next_8plus": 0.2807,
+   "rest_days": 4.1
+  },
+  {
+   "group": "Descanso normal (6–9 d) tras 11+",
+   "n": 602,
+   "next_targets": 8.5,
+   "next_epa_per_target": 0.226,
+   "diff_vs_season": -0.01,
+   "next_catch_pct": 0.65,
+   "next_yards_per_target": 8.41,
+   "share_next_8plus": 0.5764,
+   "rest_days": 7.0
+  },
+  {
+   "group": "Descanso largo (10+ d) tras 11+",
+   "n": 138,
+   "next_targets": 8.5,
+   "next_epa_per_target": 0.152,
+   "diff_vs_season": -0.101,
+   "next_catch_pct": 0.6316,
+   "next_yards_per_target": 7.59,
+   "share_next_8plus": 0.6087,
+   "rest_days": 13.8
+  }
+ ],
+ "players": [
+  {
+   "name": "DK Metcalf",
+   "games_after_11plus": 11,
+   "n": 11,
+   "next_targets": 6.7,
+   "next_epa_per_target": 0.558,
+   "diff_vs_season": 0.346,
+   "next_catch_pct": 0.6105,
+   "next_yards_per_target": 12.8,
+   "share_next_8plus": 0.3636,
+   "rest_days": 7.1
+  },
+  {
+   "name": "Zay Flowers",
+   "games_after_11plus": 10,
+   "n": 10,
+   "next_targets": 6.2,
+   "next_epa_per_target": 0.554,
+   "diff_vs_season": 0.288,
+   "next_catch_pct": 0.6875,
+   "next_yards_per_target": 12.74,
+   "share_next_8plus": 0.3,
+   "rest_days": 7
+  },
+  {
+   "name": "Tee Higgins",
+   "games_after_11plus": 12,
+   "n": 12,
+   "next_targets": 6.8,
+   "next_epa_per_target": 0.612,
+   "diff_vs_season": 0.158,
+   "next_catch_pct": 0.7132,
+   "next_yards_per_target": 10.67,
+   "share_next_8plus": 0.3333,
+   "rest_days": 8.2
+  },
+  {
+   "name": "Courtland Sutton",
+   "games_after_11plus": 13,
+   "n": 13,
+   "next_targets": 7.2,
+   "next_epa_per_target": 0.308,
+   "diff_vs_season": 0.135,
+   "next_catch_pct": 0.654,
+   "next_yards_per_target": 8.66,
+   "share_next_8plus": 0.3846,
+   "rest_days": 6.8
+  },
+  {
+   "name": "A.J. Brown",
+   "games_after_11plus": 16,
+   "n": 16,
+   "next_targets": 8.9,
+   "next_epa_per_target": 0.353,
+   "diff_vs_season": 0.115,
+   "next_catch_pct": 0.6265,
+   "next_yards_per_target": 9.29,
+   "share_next_8plus": 0.6875,
+   "rest_days": 7.4
+  },
+  {
+   "name": "Amon-Ra St. Brown",
+   "games_after_11plus": 29,
+   "n": 29,
+   "next_targets": 9.9,
+   "next_epa_per_target": 0.415,
+   "diff_vs_season": 0.09,
+   "next_catch_pct": 0.7117,
+   "next_yards_per_target": 8.78,
+   "share_next_8plus": 0.8621,
+   "rest_days": 7.3
+  },
+  {
+   "name": "Michael Pittman",
+   "games_after_11plus": 19,
+   "n": 19,
+   "next_targets": 8.6,
+   "next_epa_per_target": 0.304,
+   "diff_vs_season": 0.085,
+   "next_catch_pct": 0.6782,
+   "next_yards_per_target": 7.63,
+   "share_next_8plus": 0.5789,
+   "rest_days": 7.6
+  },
+  {
+   "name": "Wan'Dale Robinson",
+   "games_after_11plus": 10,
+   "n": 10,
+   "next_targets": 7.4,
+   "next_epa_per_target": 0.081,
+   "diff_vs_season": 0.079,
+   "next_catch_pct": 0.6326,
+   "next_yards_per_target": 5.68,
+   "share_next_8plus": 0.6,
+   "rest_days": 7.4
+  },
+  {
+   "name": "Malik Nabers",
+   "games_after_11plus": 14,
+   "n": 14,
+   "next_targets": 11,
+   "next_epa_per_target": 0.228,
+   "diff_vs_season": 0.076,
+   "next_catch_pct": 0.6501,
+   "next_yards_per_target": 8.51,
+   "share_next_8plus": 0.8571,
+   "rest_days": 8.1
+  },
+  {
+   "name": "Drake London",
+   "games_after_11plus": 16,
+   "n": 16,
+   "next_targets": 9.2,
+   "next_epa_per_target": 0.247,
+   "diff_vs_season": 0.068,
+   "next_catch_pct": 0.6203,
+   "next_yards_per_target": 8.72,
+   "share_next_8plus": 0.6875,
+   "rest_days": 7.8
+  },
+  {
+   "name": "George Pickens",
+   "games_after_11plus": 11,
+   "n": 11,
+   "next_targets": 7.5,
+   "next_epa_per_target": 0.416,
+   "diff_vs_season": 0.057,
+   "next_catch_pct": 0.6175,
+   "next_yards_per_target": 10.55,
+   "share_next_8plus": 0.4545,
+   "rest_days": 6.7
+  },
+  {
+   "name": "Stefon Diggs",
+   "games_after_11plus": 23,
+   "n": 23,
+   "next_targets": 8.1,
+   "next_epa_per_target": 0.359,
+   "diff_vs_season": 0.054,
+   "next_catch_pct": 0.6816,
+   "next_yards_per_target": 8.39,
+   "share_next_8plus": 0.5217,
+   "rest_days": 7.9
+  },
+  {
+   "name": "Cooper Kupp",
+   "games_after_11plus": 21,
+   "n": 21,
+   "next_targets": 9.8,
+   "next_epa_per_target": 0.378,
+   "diff_vs_season": 0.045,
+   "next_catch_pct": 0.7445,
+   "next_yards_per_target": 9.87,
+   "share_next_8plus": 0.7143,
+   "rest_days": 7.4
+  },
+  {
+   "name": "Keenan Allen",
+   "games_after_11plus": 23,
+   "n": 23,
+   "next_targets": 9.3,
+   "next_epa_per_target": 0.3,
+   "diff_vs_season": 0.039,
+   "next_catch_pct": 0.7193,
+   "next_yards_per_target": 7.66,
+   "share_next_8plus": 0.7391,
+   "rest_days": 7.1
+  },
+  {
+   "name": "Davante Adams",
+   "games_after_11plus": 33,
+   "n": 33,
+   "next_targets": 9.6,
+   "next_epa_per_target": 0.204,
+   "diff_vs_season": 0.031,
+   "next_catch_pct": 0.5966,
+   "next_yards_per_target": 8.19,
+   "share_next_8plus": 0.6667,
+   "rest_days": 7.3
+  },
+  {
+   "name": "CeeDee Lamb",
+   "games_after_11plus": 33,
+   "n": 33,
+   "next_targets": 10.3,
+   "next_epa_per_target": 0.298,
+   "diff_vs_season": -0.004,
+   "next_catch_pct": 0.7002,
+   "next_yards_per_target": 8.5,
+   "share_next_8plus": 0.7879,
+   "rest_days": 8.6
+  },
+  {
+   "name": "Puka Nacua",
+   "games_after_11plus": 19,
+   "n": 19,
+   "next_targets": 11,
+   "next_epa_per_target": 0.402,
+   "diff_vs_season": -0.011,
+   "next_catch_pct": 0.7189,
+   "next_yards_per_target": 9.54,
+   "share_next_8plus": 0.7368,
+   "rest_days": 7.1
+  },
+  {
+   "name": "Jaxon Smith-Njigba",
+   "games_after_11plus": 19,
+   "n": 19,
+   "next_targets": 9.5,
+   "next_epa_per_target": 0.452,
+   "diff_vs_season": -0.022,
+   "next_catch_pct": 0.7367,
+   "next_yards_per_target": 9.79,
+   "share_next_8plus": 0.6842,
+   "rest_days": 8.2
+  },
+  {
+   "name": "Ja'Marr Chase",
+   "games_after_11plus": 32,
+   "n": 32,
+   "next_targets": 10.3,
+   "next_epa_per_target": 0.249,
+   "diff_vs_season": -0.036,
+   "next_catch_pct": 0.6952,
+   "next_yards_per_target": 8.4,
+   "share_next_8plus": 0.8125,
+   "rest_days": 9
+  },
+  {
+   "name": "DJ Moore",
+   "games_after_11plus": 12,
+   "n": 12,
+   "next_targets": 9,
+   "next_epa_per_target": 0.057,
+   "diff_vs_season": -0.043,
+   "next_catch_pct": 0.5612,
+   "next_yards_per_target": 6.86,
+   "share_next_8plus": 0.75,
+   "rest_days": 7.8
+  },
+  {
+   "name": "Diontae Johnson",
+   "games_after_11plus": 17,
+   "n": 17,
+   "next_targets": 9.9,
+   "next_epa_per_target": 0.035,
+   "diff_vs_season": -0.048,
+   "next_catch_pct": 0.6473,
+   "next_yards_per_target": 6.78,
+   "share_next_8plus": 0.7059,
+   "rest_days": 7.6
+  },
+  {
+   "name": "Garrett Wilson",
+   "games_after_11plus": 18,
+   "n": 18,
+   "next_targets": 9.1,
+   "next_epa_per_target": 0.0,
+   "diff_vs_season": -0.051,
+   "next_catch_pct": 0.5915,
+   "next_yards_per_target": 7.17,
+   "share_next_8plus": 0.5556,
+   "rest_days": 7.7
+  },
+  {
+   "name": "Chris Olave",
+   "games_after_11plus": 19,
+   "n": 19,
+   "next_targets": 8.3,
+   "next_epa_per_target": 0.177,
+   "diff_vs_season": -0.066,
+   "next_catch_pct": 0.594,
+   "next_yards_per_target": 7.56,
+   "share_next_8plus": 0.4737,
+   "rest_days": 7.4
+  },
+  {
+   "name": "Chris Godwin Jr.",
+   "games_after_11plus": 17,
+   "n": 17,
+   "next_targets": 9.4,
+   "next_epa_per_target": 0.198,
+   "diff_vs_season": -0.077,
+   "next_catch_pct": 0.7329,
+   "next_yards_per_target": 7.82,
+   "share_next_8plus": 0.6471,
+   "rest_days": 7.7
+  },
+  {
+   "name": "Justin Jefferson",
+   "games_after_11plus": 33,
+   "n": 33,
+   "next_targets": 10.8,
+   "next_epa_per_target": 0.201,
+   "diff_vs_season": -0.077,
+   "next_catch_pct": 0.635,
+   "next_yards_per_target": 8.64,
+   "share_next_8plus": 0.8182,
+   "rest_days": 7.7
+  },
+  {
+   "name": "Marquise Brown",
+   "games_after_11plus": 11,
+   "n": 11,
+   "next_targets": 9.5,
+   "next_epa_per_target": -0.062,
+   "diff_vs_season": -0.085,
+   "next_catch_pct": 0.5994,
+   "next_yards_per_target": 6.1,
+   "share_next_8plus": 0.6364,
+   "rest_days": 8.5
+  },
+  {
+   "name": "DeAndre Hopkins",
+   "games_after_11plus": 11,
+   "n": 11,
+   "next_targets": 9,
+   "next_epa_per_target": 0.024,
+   "diff_vs_season": -0.091,
+   "next_catch_pct": 0.536,
+   "next_yards_per_target": 6.7,
+   "share_next_8plus": 0.6364,
+   "rest_days": 7.5
+  },
+  {
+   "name": "Mike Evans",
+   "games_after_11plus": 13,
+   "n": 13,
+   "next_targets": 7.7,
+   "next_epa_per_target": 0.213,
+   "diff_vs_season": -0.115,
+   "next_catch_pct": 0.5889,
+   "next_yards_per_target": 8.22,
+   "share_next_8plus": 0.5385,
+   "rest_days": 6.9
+  },
+  {
+   "name": "Jakobi Meyers",
+   "games_after_11plus": 10,
+   "n": 10,
+   "next_targets": 7.4,
+   "next_epa_per_target": 0.095,
+   "diff_vs_season": -0.127,
+   "next_catch_pct": 0.7087,
+   "next_yards_per_target": 8.95,
+   "share_next_8plus": 0.5,
+   "rest_days": 9.1
+  },
+  {
+   "name": "Amari Cooper",
+   "games_after_11plus": 11,
+   "n": 11,
+   "next_targets": 7.2,
+   "next_epa_per_target": 0.201,
+   "diff_vs_season": -0.17,
+   "next_catch_pct": 0.5263,
+   "next_yards_per_target": 8.84,
+   "share_next_8plus": 0.4545,
+   "rest_days": 7.5
+  },
+  {
+   "name": "DeVonta Smith",
+   "games_after_11plus": 13,
+   "n": 13,
+   "next_targets": 8.7,
+   "next_epa_per_target": 0.105,
+   "diff_vs_season": -0.178,
+   "next_catch_pct": 0.6893,
+   "next_yards_per_target": 7.81,
+   "share_next_8plus": 0.7692,
+   "rest_days": 9.2
+  },
+  {
+   "name": "Tyreek Hill",
+   "games_after_11plus": 25,
+   "n": 25,
+   "next_targets": 9.4,
+   "next_epa_per_target": 0.14,
+   "diff_vs_season": -0.21,
+   "next_catch_pct": 0.6245,
+   "next_yards_per_target": 8.38,
+   "share_next_8plus": 0.64,
+   "rest_days": 7.3
+  },
+  {
+   "name": "Terry McLaurin",
+   "games_after_11plus": 11,
+   "n": 11,
+   "next_targets": 7,
+   "next_epa_per_target": -0.104,
+   "diff_vs_season": -0.266,
+   "next_catch_pct": 0.5297,
+   "next_yards_per_target": 6.85,
+   "share_next_8plus": 0.3636,
+   "rest_days": 8.1
+  }
+ ]
+}

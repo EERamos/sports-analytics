@@ -1,0 +1,478 @@
+{
+ "meta": {
+  "source": "StatsBomb open data (uso no comercial, con atribución). Data: StatsBomb open data.",
+  "matches": 64,
+  "ft_actions": 27576,
+  "all_actions": 122279,
+  "corr_tilt_xg_share_team_match": 0.48,
+  "team_matches_n": 128,
+  "limit_label": "Field tilt propio con eventos (Pass+Carry que nacen en x>=80), no toques de tracking. tilt(-1)=1-tilt(+1) en el agregado pareado por construcción: lo informativo es nivel, tasa/min y contraste con cuota xG. Quien lidera suele ser mejor equipo (selección). Exposición con fin de periodo=último evento (proxy). Periodo 5 excluido; xG de StatsBomb.",
+  "method": "64 partidos, periodos 1-4; estado=diferencial antes de la acción (goles tiro+Own Goal For); tilt por estado/fase/equipo; exposición por segmentos entre goles; correlación tilt-cuota xG por equipo-partido."
+ },
+ "states": [
+  {
+   "group": "≤−2",
+   "ft_actions": 2210,
+   "tilt": 0.4713,
+   "ft_per_min": 2.052,
+   "exposure_min": 1077.1,
+   "all_actions": 9765,
+   "ft_share_of_own": 0.2263,
+   "shots": 115,
+   "xg": 11.09,
+   "xg_share": 0.3954,
+   "shot_share": 0.4675,
+   "goals": 15
+  },
+  {
+   "group": "−1",
+   "ft_actions": 5084,
+   "tilt": 0.5886,
+   "ft_per_min": 2.599,
+   "exposure_min": 1956.1,
+   "all_actions": 20165,
+   "ft_share_of_own": 0.2521,
+   "shots": 252,
+   "xg": 29.12,
+   "xg_share": 0.5449,
+   "shot_share": 0.5638,
+   "goals": 26
+  },
+  {
+   "group": "0 empatado",
+   "ft_actions": 14249,
+   "tilt": 0.5,
+   "ft_per_min": 2.142,
+   "exposure_min": 6653.5,
+   "all_actions": 65214,
+   "ft_share_of_own": 0.2185,
+   "shots": 760,
+   "xg": 74.42,
+   "xg_share": 0.5,
+   "shot_share": 0.5,
+   "goals": 75
+  },
+  {
+   "group": "+1",
+   "ft_actions": 3554,
+   "tilt": 0.4114,
+   "ft_per_min": 1.817,
+   "exposure_min": 1956.1,
+   "all_actions": 15844,
+   "ft_share_of_own": 0.2243,
+   "shots": 195,
+   "xg": 24.32,
+   "xg_share": 0.4551,
+   "shot_share": 0.4362,
+   "goals": 35
+  },
+  {
+   "group": "≥+2",
+   "ft_actions": 2479,
+   "tilt": 0.5287,
+   "ft_per_min": 2.302,
+   "exposure_min": 1077.1,
+   "all_actions": 11291,
+   "ft_share_of_own": 0.2196,
+   "shots": 131,
+   "xg": 16.95,
+   "xg_share": 0.6046,
+   "shot_share": 0.5325,
+   "goals": 21
+  }
+ ],
+ "phases": [
+  {
+   "group": "≤−2 · 0–60",
+   "state": "≤−2",
+   "phase": "0–60",
+   "ft_actions": 835,
+   "tilt": 0.4649
+  },
+  {
+   "group": "≤−2 · 60+",
+   "state": "≤−2",
+   "phase": "60+",
+   "ft_actions": 1375,
+   "tilt": 0.4753
+  },
+  {
+   "group": "−1 · 0–60",
+   "state": "−1",
+   "phase": "0–60",
+   "ft_actions": 2126,
+   "tilt": 0.4974
+  },
+  {
+   "group": "−1 · 60+",
+   "state": "−1",
+   "phase": "60+",
+   "ft_actions": 2958,
+   "tilt": 0.6778
+  },
+  {
+   "group": "0 empatado · 0–60",
+   "state": "0 empatado",
+   "phase": "0–60",
+   "ft_actions": 10667,
+   "tilt": 0.5
+  },
+  {
+   "group": "0 empatado · 60+",
+   "state": "0 empatado",
+   "phase": "60+",
+   "ft_actions": 3582,
+   "tilt": 0.5
+  },
+  {
+   "group": "+1 · 0–60",
+   "state": "+1",
+   "phase": "0–60",
+   "ft_actions": 2148,
+   "tilt": 0.5026
+  },
+  {
+   "group": "+1 · 60+",
+   "state": "+1",
+   "phase": "60+",
+   "ft_actions": 1406,
+   "tilt": 0.3222
+  },
+  {
+   "group": "≥+2 · 0–60",
+   "state": "≥+2",
+   "phase": "0–60",
+   "ft_actions": 961,
+   "tilt": 0.5351
+  },
+  {
+   "group": "≥+2 · 60+",
+   "state": "≥+2",
+   "phase": "60+",
+   "ft_actions": 1518,
+   "tilt": 0.5247
+  }
+ ],
+ "teams": [
+  {
+   "team": "Spain",
+   "matches": 4,
+   "ft_actions": 1622,
+   "tilt": 0.8188,
+   "tilt_leading": 0.7599,
+   "tilt_trailing": 0.9564,
+   "n_leading": 654,
+   "n_trailing": 390
+  },
+  {
+   "team": "Germany",
+   "matches": 3,
+   "ft_actions": 1069,
+   "tilt": 0.7518,
+   "tilt_leading": 0.7994,
+   "tilt_trailing": 0.8805,
+   "n_leading": 678,
+   "n_trailing": 159
+  },
+  {
+   "team": "Portugal",
+   "matches": 5,
+   "ft_actions": 1337,
+   "tilt": 0.6662,
+   "tilt_leading": 0.3914,
+   "tilt_trailing": 0.9549,
+   "n_leading": 700,
+   "n_trailing": 288
+  },
+  {
+   "team": "England",
+   "matches": 5,
+   "ft_actions": 1234,
+   "tilt": 0.6508,
+   "tilt_leading": 0.6514,
+   "tilt_trailing": 0.6742,
+   "n_leading": 568,
+   "n_trailing": 221
+  },
+  {
+   "team": "Denmark",
+   "matches": 3,
+   "ft_actions": 864,
+   "tilt": 0.6462,
+   "tilt_leading": null,
+   "tilt_trailing": 0.7259,
+   "n_leading": 0,
+   "n_trailing": 270
+  },
+  {
+   "team": "Brazil",
+   "matches": 5,
+   "ft_actions": 1626,
+   "tilt": 0.6332,
+   "tilt_leading": 0.5432,
+   "tilt_trailing": null,
+   "n_leading": 891,
+   "n_trailing": 37
+  },
+  {
+   "team": "Argentina",
+   "matches": 7,
+   "ft_actions": 1955,
+   "tilt": 0.6321,
+   "tilt_leading": 0.5425,
+   "tilt_trailing": 0.7692,
+   "n_leading": 1565,
+   "n_trailing": 208
+  },
+  {
+   "team": "United States",
+   "matches": 4,
+   "ft_actions": 1022,
+   "tilt": 0.6083,
+   "tilt_leading": 0.4478,
+   "tilt_trailing": 0.6851,
+   "n_leading": 393,
+   "n_trailing": 416
+  },
+  {
+   "team": "Canada",
+   "matches": 3,
+   "ft_actions": 674,
+   "tilt": 0.5912,
+   "tilt_leading": 0.373,
+   "tilt_trailing": 0.6117,
+   "n_leading": 185,
+   "n_trailing": 788
+  },
+  {
+   "team": "Mexico",
+   "matches": 3,
+   "ft_actions": 598,
+   "tilt": 0.5517,
+   "tilt_leading": 0.5316,
+   "tilt_trailing": 0.6268,
+   "n_leading": 158,
+   "n_trailing": 142
+  },
+  {
+   "team": "Senegal",
+   "matches": 4,
+   "ft_actions": 852,
+   "tilt": 0.5472,
+   "tilt_leading": 0.5013,
+   "tilt_trailing": 0.437,
+   "n_leading": 393,
+   "n_trailing": 254
+  },
+  {
+   "team": "South Korea",
+   "matches": 4,
+   "ft_actions": 1097,
+   "tilt": 0.5452,
+   "tilt_leading": null,
+   "tilt_trailing": 0.645,
+   "n_leading": 14,
+   "n_trailing": 1017
+  },
+  {
+   "team": "Croatia",
+   "matches": 7,
+   "ft_actions": 1805,
+   "tilt": 0.5411,
+   "tilt_leading": 0.4193,
+   "tilt_trailing": 0.6715,
+   "n_leading": 477,
+   "n_trailing": 627
+  },
+  {
+   "team": "France",
+   "matches": 7,
+   "ft_actions": 1681,
+   "tilt": 0.5402,
+   "tilt_leading": 0.4963,
+   "tilt_trailing": 0.6926,
+   "n_leading": 1215,
+   "n_trailing": 501
+  },
+  {
+   "team": "Ecuador",
+   "matches": 3,
+   "ft_actions": 441,
+   "tilt": 0.5182,
+   "tilt_leading": 0.534,
+   "tilt_trailing": 0.632,
+   "n_leading": 206,
+   "n_trailing": 337
+  },
+  {
+   "team": "Saudi Arabia",
+   "matches": 3,
+   "ft_actions": 630,
+   "tilt": 0.5168,
+   "tilt_leading": 0.2308,
+   "tilt_trailing": 0.6522,
+   "n_leading": 208,
+   "n_trailing": 667
+  },
+  {
+   "team": "Netherlands",
+   "matches": 5,
+   "ft_actions": 1082,
+   "tilt": 0.4785,
+   "tilt_leading": 0.4555,
+   "tilt_trailing": 0.6862,
+   "n_leading": 1067,
+   "n_trailing": 188
+  },
+  {
+   "team": "Serbia",
+   "matches": 3,
+   "ft_actions": 580,
+   "tilt": 0.4578,
+   "tilt_leading": 0.5,
+   "tilt_trailing": 0.4431,
+   "n_leading": 120,
+   "n_trailing": 501
+  },
+  {
+   "team": "Switzerland",
+   "matches": 4,
+   "ft_actions": 717,
+   "tilt": 0.444,
+   "tilt_leading": 0.4217,
+   "tilt_trailing": 0.4884,
+   "n_leading": 396,
+   "n_trailing": 389
+  },
+  {
+   "team": "Belgium",
+   "matches": 3,
+   "ft_actions": 517,
+   "tilt": 0.4381,
+   "tilt_leading": 0.3496,
+   "tilt_trailing": null,
+   "n_leading": 226,
+   "n_trailing": 78
+  },
+  {
+   "team": "Uruguay",
+   "matches": 3,
+   "ft_actions": 584,
+   "tilt": 0.4139,
+   "tilt_leading": 0.402,
+   "tilt_trailing": 0.6154,
+   "n_leading": 393,
+   "n_trailing": 221
+  },
+  {
+   "team": "Cameroon",
+   "matches": 3,
+   "ft_actions": 506,
+   "tilt": 0.401,
+   "tilt_leading": 0.2923,
+   "tilt_trailing": 0.5417,
+   "n_leading": 130,
+   "n_trailing": 288
+  },
+  {
+   "team": "Wales",
+   "matches": 3,
+   "ft_actions": 435,
+   "tilt": 0.385,
+   "tilt_leading": null,
+   "tilt_trailing": 0.5603,
+   "n_leading": 0,
+   "n_trailing": 282
+  },
+  {
+   "team": "Tunisia",
+   "matches": 3,
+   "ft_actions": 463,
+   "tilt": 0.3758,
+   "tilt_leading": 0.0455,
+   "tilt_trailing": 0.6288,
+   "n_leading": 198,
+   "n_trailing": 299
+  },
+  {
+   "team": "Ghana",
+   "matches": 3,
+   "ft_actions": 495,
+   "tilt": 0.3605,
+   "tilt_leading": 0.2629,
+   "tilt_trailing": 0.5665,
+   "n_leading": 388,
+   "n_trailing": 489
+  },
+  {
+   "team": "Iran",
+   "matches": 3,
+   "ft_actions": 418,
+   "tilt": 0.3495,
+   "tilt_leading": null,
+   "tilt_trailing": 0.3788,
+   "n_leading": 5,
+   "n_trailing": 491
+  },
+  {
+   "team": "Morocco",
+   "matches": 7,
+   "ft_actions": 877,
+   "tilt": 0.3477,
+   "tilt_leading": 0.1848,
+   "tilt_trailing": 0.6859,
+   "n_leading": 633,
+   "n_trailing": 503
+  },
+  {
+   "team": "Japan",
+   "matches": 4,
+   "ft_actions": 697,
+   "tilt": 0.3471,
+   "tilt_leading": 0.0805,
+   "tilt_trailing": 0.3356,
+   "n_leading": 534,
+   "n_trailing": 435
+  },
+  {
+   "team": "Australia",
+   "matches": 4,
+   "ft_actions": 564,
+   "tilt": 0.331,
+   "tilt_leading": 0.3429,
+   "tilt_trailing": 0.2421,
+   "n_leading": 525,
+   "n_trailing": 570
+  },
+  {
+   "team": "Qatar",
+   "matches": 3,
+   "ft_actions": 401,
+   "tilt": 0.3268,
+   "tilt_leading": null,
+   "tilt_trailing": 0.3967,
+   "n_leading": 0,
+   "n_trailing": 852
+  },
+  {
+   "team": "Poland",
+   "matches": 4,
+   "ft_actions": 516,
+   "tilt": 0.2597,
+   "tilt_leading": 0.229,
+   "tilt_trailing": 0.2228,
+   "n_leading": 345,
+   "n_trailing": 543
+  },
+  {
+   "team": "Costa Rica",
+   "matches": 3,
+   "ft_actions": 217,
+   "tilt": 0.1464,
+   "tilt_leading": null,
+   "tilt_trailing": 0.1507,
+   "n_leading": 62,
+   "n_trailing": 876
+  }
+ ]
+}

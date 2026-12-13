@@ -1,0 +1,599 @@
+{
+ "meta": {
+  "matches": 64,
+  "shots_with_frame": 1424,
+  "goals": 150,
+  "xg_per_shot": 0.0958,
+  "mean_defenders_in_frame": 9.08,
+  "full_11_share": 0.237,
+  "source": "StatsBomb open data (no comercial, con atribución)",
+  "proxy_label": "Freeze frame solo en tiros: compactez condicionada a conceder el tiro, no forma media sin balón; frame recortado por cámara."
+ },
+ "by_metric": {
+  "block_x": [
+   {
+    "group": "Bloque alto (x baja)",
+    "n": 474,
+    "metric_mean": 98.47,
+    "xg_per_shot": 0.0603,
+    "goals": 28,
+    "goal_rate": 0.0591
+   },
+   {
+    "group": "Bloque medio",
+    "n": 475,
+    "metric_mean": 104.99,
+    "xg_per_shot": 0.0903,
+    "goals": 58,
+    "goal_rate": 0.1221
+   },
+   {
+    "group": "Bloque hundido (x alta)",
+    "n": 475,
+    "metric_mean": 110.48,
+    "xg_per_shot": 0.1367,
+    "goals": 64,
+    "goal_rate": 0.1347
+   }
+  ],
+  "spread_y": [
+   {
+    "group": "Estrecho (sd y baja)",
+    "n": 474,
+    "metric_mean": 5.44,
+    "xg_per_shot": 0.1171,
+    "goals": 51,
+    "goal_rate": 0.1076
+   },
+   {
+    "group": "Ancho medio",
+    "n": 475,
+    "metric_mean": 7.88,
+    "xg_per_shot": 0.0925,
+    "goals": 44,
+    "goal_rate": 0.0926
+   },
+   {
+    "group": "Muy ancho",
+    "n": 475,
+    "metric_mean": 10.52,
+    "xg_per_shot": 0.0777,
+    "goals": 55,
+    "goal_rate": 0.1158
+   }
+  ],
+  "spread_x": [
+   {
+    "group": "Corto (sd x baja)",
+    "n": 474,
+    "metric_mean": 3.03,
+    "xg_per_shot": 0.0969,
+    "goals": 48,
+    "goal_rate": 0.1013
+   },
+   {
+    "group": "Largo medio",
+    "n": 475,
+    "metric_mean": 4.81,
+    "xg_per_shot": 0.091,
+    "goals": 45,
+    "goal_rate": 0.0947
+   },
+   {
+    "group": "Muy largo",
+    "n": 475,
+    "metric_mean": 7.16,
+    "xg_per_shot": 0.0994,
+    "goals": 57,
+    "goal_rate": 0.12
+   }
+  ],
+  "nearest": [
+   {
+    "group": "Defensor pegado",
+    "n": 474,
+    "metric_mean": 1.1,
+    "xg_per_shot": 0.1098,
+    "goals": 57,
+    "goal_rate": 0.1203
+   },
+   {
+    "group": "Distancia media",
+    "n": 475,
+    "metric_mean": 2.17,
+    "xg_per_shot": 0.0916,
+    "goals": 53,
+    "goal_rate": 0.1116
+   },
+   {
+    "group": "Tirador libre",
+    "n": 475,
+    "metric_mean": 5.32,
+    "xg_per_shot": 0.0859,
+    "goals": 40,
+    "goal_rate": 0.0842
+   }
+  ],
+  "between": [
+   {
+    "group": "Pocos entre tiro y portería",
+    "n": 474,
+    "metric_mean": 1.17,
+    "xg_per_shot": 0.174,
+    "goals": 93,
+    "goal_rate": 0.1962
+   },
+   {
+    "group": "Intermedio",
+    "n": 475,
+    "metric_mean": 4.58,
+    "xg_per_shot": 0.0767,
+    "goals": 41,
+    "goal_rate": 0.0863
+   },
+   {
+    "group": "Muro entre tiro y portería",
+    "n": 475,
+    "metric_mean": 8.02,
+    "xg_per_shot": 0.0368,
+    "goals": 16,
+    "goal_rate": 0.0337
+   }
+  ],
+  "n_def": [
+   {
+    "group": "Pocos rivales en frame",
+    "n": 474,
+    "metric_mean": 7.13,
+    "xg_per_shot": 0.1367,
+    "goals": 79,
+    "goal_rate": 0.1667
+   },
+   {
+    "group": "Intermedio",
+    "n": 475,
+    "metric_mean": 9.41,
+    "xg_per_shot": 0.0838,
+    "goals": 39,
+    "goal_rate": 0.0821
+   },
+   {
+    "group": "Frame lleno",
+    "n": 475,
+    "metric_mean": 10.71,
+    "xg_per_shot": 0.0669,
+    "goals": 32,
+    "goal_rate": 0.0674
+   }
+  ],
+  "gk_off_line": [
+   {
+    "group": "Portero en la línea",
+    "n": 474,
+    "metric_mean": 1.1,
+    "xg_per_shot": 0.0925,
+    "goals": 41,
+    "goal_rate": 0.0865
+   },
+   {
+    "group": "Portero medio",
+    "n": 475,
+    "metric_mean": 2.01,
+    "xg_per_shot": 0.0785,
+    "goals": 45,
+    "goal_rate": 0.0947
+   },
+   {
+    "group": "Portero adelantado",
+    "n": 475,
+    "metric_mean": 4.04,
+    "xg_per_shot": 0.1163,
+    "goals": 64,
+    "goal_rate": 0.1347
+   }
+  ]
+ },
+ "teams": [
+  {
+   "team": "Brazil",
+   "shots_faced": 35,
+   "xg_per_shot": 0.0518,
+   "goals": 3,
+   "block_x": 104.6,
+   "spread_y": 8.2,
+   "spread_x": 5.2,
+   "nearest": 2.81,
+   "between": 5.34,
+   "n_def": 9.11
+  },
+  {
+   "team": "Uruguay",
+   "shots_faced": 29,
+   "xg_per_shot": 0.0528,
+   "goals": 1,
+   "block_x": 100.7,
+   "spread_y": 8.7,
+   "spread_x": 5.2,
+   "nearest": 3.22,
+   "between": 5.1,
+   "n_def": 8.83
+  },
+  {
+   "team": "Argentina",
+   "shots_faced": 43,
+   "xg_per_shot": 0.0621,
+   "goals": 5,
+   "block_x": 104.4,
+   "spread_y": 7.8,
+   "spread_x": 4.4,
+   "nearest": 3.38,
+   "between": 5.12,
+   "n_def": 9.56
+  },
+  {
+   "team": "Japan",
+   "shots_faced": 58,
+   "xg_per_shot": 0.0672,
+   "goals": 3,
+   "block_x": 104.2,
+   "spread_y": 8.5,
+   "spread_x": 5.0,
+   "nearest": 2.71,
+   "between": 5.28,
+   "n_def": 9.59
+  },
+  {
+   "team": "Ecuador",
+   "shots_faced": 19,
+   "xg_per_shot": 0.0701,
+   "goals": 2,
+   "block_x": 103.0,
+   "spread_y": 9.1,
+   "spread_x": 4.8,
+   "nearest": 2.87,
+   "between": 4.42,
+   "n_def": 8.74
+  },
+  {
+   "team": "England",
+   "shots_faced": 41,
+   "xg_per_shot": 0.0767,
+   "goals": 3,
+   "block_x": 103.7,
+   "spread_y": 8.0,
+   "spread_x": 4.5,
+   "nearest": 3.25,
+   "between": 5.15,
+   "n_def": 9.05
+  },
+  {
+   "team": "Poland",
+   "shots_faced": 66,
+   "xg_per_shot": 0.0778,
+   "goals": 5,
+   "block_x": 105.2,
+   "spread_y": 7.9,
+   "spread_x": 4.8,
+   "nearest": 3.18,
+   "between": 4.68,
+   "n_def": 9.35
+  },
+  {
+   "team": "Tunisia",
+   "shots_faced": 30,
+   "xg_per_shot": 0.0801,
+   "goals": 1,
+   "block_x": 106.3,
+   "spread_y": 7.9,
+   "spread_x": 4.9,
+   "nearest": 2.58,
+   "between": 5.2,
+   "n_def": 9.93
+  },
+  {
+   "team": "Netherlands",
+   "shots_faced": 66,
+   "xg_per_shot": 0.0802,
+   "goals": 3,
+   "block_x": 104.5,
+   "spread_y": 7.6,
+   "spread_x": 5.1,
+   "nearest": 2.56,
+   "between": 5.11,
+   "n_def": 9.06
+  },
+  {
+   "team": "Belgium",
+   "shots_faced": 42,
+   "xg_per_shot": 0.0821,
+   "goals": 2,
+   "block_x": 104.2,
+   "spread_y": 8.6,
+   "spread_x": 6.0,
+   "nearest": 2.26,
+   "between": 4.71,
+   "n_def": 9.07
+  },
+  {
+   "team": "France",
+   "shots_faced": 76,
+   "xg_per_shot": 0.083,
+   "goals": 5,
+   "block_x": 104.2,
+   "spread_y": 8.1,
+   "spread_x": 5.3,
+   "nearest": 3.01,
+   "between": 4.97,
+   "n_def": 9.03
+  },
+  {
+   "team": "Denmark",
+   "shots_faced": 41,
+   "xg_per_shot": 0.0836,
+   "goals": 3,
+   "block_x": 105.8,
+   "spread_y": 7.4,
+   "spread_x": 5.1,
+   "nearest": 2.24,
+   "between": 4.46,
+   "n_def": 9.29
+  },
+  {
+   "team": "Mexico",
+   "shots_faced": 20,
+   "xg_per_shot": 0.0878,
+   "goals": 3,
+   "block_x": 104.3,
+   "spread_y": 8.1,
+   "spread_x": 4.9,
+   "nearest": 2.96,
+   "between": 4.35,
+   "n_def": 9.35
+  },
+  {
+   "team": "Morocco",
+   "shots_faced": 70,
+   "xg_per_shot": 0.0954,
+   "goals": 4,
+   "block_x": 104.6,
+   "spread_y": 8.4,
+   "spread_x": 5.7,
+   "nearest": 2.66,
+   "between": 4.13,
+   "n_def": 9.1
+  },
+  {
+   "team": "Croatia",
+   "shots_faced": 82,
+   "xg_per_shot": 0.0974,
+   "goals": 6,
+   "block_x": 105.4,
+   "spread_y": 7.3,
+   "spread_x": 4.6,
+   "nearest": 2.76,
+   "between": 4.72,
+   "n_def": 9.4
+  },
+  {
+   "team": "Australia",
+   "shots_faced": 65,
+   "xg_per_shot": 0.0991,
+   "goals": 6,
+   "block_x": 105.4,
+   "spread_y": 8.0,
+   "spread_x": 4.9,
+   "nearest": 2.42,
+   "between": 4.23,
+   "n_def": 8.97
+  },
+  {
+   "team": "Qatar",
+   "shots_faced": 30,
+   "xg_per_shot": 0.0996,
+   "goals": 6,
+   "block_x": 104.4,
+   "spread_y": 8.4,
+   "spread_x": 5.2,
+   "nearest": 1.8,
+   "between": 3.2,
+   "n_def": 8.73
+  },
+  {
+   "team": "Ghana",
+   "shots_faced": 43,
+   "xg_per_shot": 0.1004,
+   "goals": 6,
+   "block_x": 105.7,
+   "spread_y": 7.7,
+   "spread_x": 4.7,
+   "nearest": 3.21,
+   "between": 4.93,
+   "n_def": 8.98
+  },
+  {
+   "team": "Switzerland",
+   "shots_faced": 48,
+   "xg_per_shot": 0.1044,
+   "goals": 9,
+   "block_x": 104.8,
+   "spread_y": 7.6,
+   "spread_x": 5.4,
+   "nearest": 2.31,
+   "between": 3.9,
+   "n_def": 8.96
+  },
+  {
+   "team": "Portugal",
+   "shots_faced": 50,
+   "xg_per_shot": 0.105,
+   "goals": 6,
+   "block_x": 103.4,
+   "spread_y": 7.8,
+   "spread_x": 4.9,
+   "nearest": 2.75,
+   "between": 4.72,
+   "n_def": 9.34
+  },
+  {
+   "team": "South Korea",
+   "shots_faced": 47,
+   "xg_per_shot": 0.1074,
+   "goals": 7,
+   "block_x": 105.1,
+   "spread_y": 8.0,
+   "spread_x": 5.5,
+   "nearest": 3.43,
+   "between": 4.49,
+   "n_def": 9.04
+  },
+  {
+   "team": "Canada",
+   "shots_faced": 28,
+   "xg_per_shot": 0.1078,
+   "goals": 6,
+   "block_x": 104.1,
+   "spread_y": 8.1,
+   "spread_x": 5.0,
+   "nearest": 3.06,
+   "between": 3.32,
+   "n_def": 7.89
+  },
+  {
+   "team": "Iran",
+   "shots_faced": 35,
+   "xg_per_shot": 0.1078,
+   "goals": 7,
+   "block_x": 105.1,
+   "spread_y": 8.0,
+   "spread_x": 5.0,
+   "nearest": 2.99,
+   "between": 4.4,
+   "n_def": 9.06
+  },
+  {
+   "team": "Wales",
+   "shots_faced": 44,
+   "xg_per_shot": 0.1085,
+   "goals": 5,
+   "block_x": 104.5,
+   "spread_y": 7.3,
+   "spread_x": 4.8,
+   "nearest": 2.58,
+   "between": 4.73,
+   "n_def": 8.66
+  },
+  {
+   "team": "Senegal",
+   "shots_faced": 37,
+   "xg_per_shot": 0.111,
+   "goals": 7,
+   "block_x": 104.2,
+   "spread_y": 8.8,
+   "spread_x": 4.8,
+   "nearest": 2.15,
+   "between": 4.46,
+   "n_def": 9.3
+  },
+  {
+   "team": "Germany",
+   "shots_faced": 25,
+   "xg_per_shot": 0.1113,
+   "goals": 4,
+   "block_x": 105.3,
+   "spread_y": 7.6,
+   "spread_x": 4.7,
+   "nearest": 2.44,
+   "between": 3.12,
+   "n_def": 7.92
+  },
+  {
+   "team": "Saudi Arabia",
+   "shots_faced": 49,
+   "xg_per_shot": 0.1176,
+   "goals": 4,
+   "block_x": 105.1,
+   "spread_y": 7.8,
+   "spread_x": 4.6,
+   "nearest": 3.65,
+   "between": 5.27,
+   "n_def": 9.16
+  },
+  {
+   "team": "Costa Rica",
+   "shots_faced": 60,
+   "xg_per_shot": 0.1178,
+   "goals": 10,
+   "block_x": 104.5,
+   "spread_y": 8.0,
+   "spread_x": 5.2,
+   "nearest": 3.07,
+   "between": 4.35,
+   "n_def": 9.17
+  },
+  {
+   "team": "United States",
+   "shots_faced": 29,
+   "xg_per_shot": 0.1198,
+   "goals": 3,
+   "block_x": 105.5,
+   "spread_y": 7.2,
+   "spread_x": 4.4,
+   "nearest": 2.61,
+   "between": 4.1,
+   "n_def": 9
+  },
+  {
+   "team": "Spain",
+   "shots_faced": 23,
+   "xg_per_shot": 0.125,
+   "goals": 3,
+   "block_x": 103.1,
+   "spread_y": 8.8,
+   "spread_x": 4.8,
+   "nearest": 3.62,
+   "between": 4.48,
+   "n_def": 9.43
+  },
+  {
+   "team": "Cameroon",
+   "shots_faced": 43,
+   "xg_per_shot": 0.1289,
+   "goals": 4,
+   "block_x": 105.7,
+   "spread_y": 7.8,
+   "spread_x": 5.0,
+   "nearest": 2.71,
+   "between": 4.44,
+   "n_def": 8.65
+  },
+  {
+   "team": "Serbia",
+   "shots_faced": 50,
+   "xg_per_shot": 0.146,
+   "goals": 8,
+   "block_x": 105.0,
+   "spread_y": 7.7,
+   "spread_x": 5.0,
+   "nearest": 4.22,
+   "between": 4.26,
+   "n_def": 8.74
+  }
+ ],
+ "team_correlations": {
+  "block_x": 0.356,
+  "spread_y": -0.303,
+  "spread_x": -0.103,
+  "nearest": 0.184,
+  "between": -0.498,
+  "n_def": -0.309
+ },
+ "shot_correlations": {
+  "block_x": 0.273,
+  "spread_y": -0.143,
+  "spread_x": 0.007,
+  "nearest": -0.124,
+  "between": -0.492,
+  "n_def": -0.272,
+  "shot_x": 0.477
+ }
+}

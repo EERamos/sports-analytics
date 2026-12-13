@@ -1,0 +1,281 @@
+{
+ "meta": {
+  "source": "nflverse play_by_play (CC-BY 4.0), REG 2021-2026",
+  "license": "CC-BY 4.0 (nflverse).",
+  "pbp_columns": 372,
+  "snap_holder_columns": [],
+  "kicker_punter_columns": [
+   "punter_player_id",
+   "punter_player_name",
+   "kicker_player_name",
+   "kicker_player_id"
+  ],
+  "counts": {
+   "punts": 11998,
+   "fg_attempts": 6170,
+   "xp_attempts": 7007,
+   "punt_blocked": 54,
+   "sin_punter_partido": 329
+  },
+  "fg_with_punter": 6034,
+  "xp_with_punter": 6814,
+  "pairs": 231,
+  "limit_label": "Sin columnas de long snapper ni holder en las 372 pbp: proxy declarado = continuidad kicker-punter del equipo (punter modal del partido; suele ser holder, no verificado) + snaps proxy FG+XP+punt sin atribuir. Distinto de 190/194/198. No mide al snapper/holder.",
+  "method": "FG% por intentos previos de la pareja y cambio de punter, control por distancia; XP con punter conocido; carga snaps proxy por equipo-partido."
+ },
+ "by_pair_prior": [
+  {
+   "group": "Pareja nueva (0 previos)",
+   "n": 231,
+   "fg_pct": 0.8961,
+   "dist_mean": 38.5,
+   "blocked_pct": 0.0087
+  },
+  {
+   "group": "1–9 FG juntos",
+   "n": 1524,
+   "fg_pct": 0.8491,
+   "dist_mean": 39.8,
+   "blocked_pct": 0.019
+  },
+  {
+   "group": "10–29 FG juntos",
+   "n": 2061,
+   "fg_pct": 0.8443,
+   "dist_mean": 39.5,
+   "blocked_pct": 0.0175
+  },
+  {
+   "group": "30+ FG juntos",
+   "n": 2218,
+   "fg_pct": 0.8539,
+   "dist_mean": 40.1,
+   "blocked_pct": 0.0203
+  }
+ ],
+ "by_punter_change": [
+  {
+   "group": "Mismo punter que el FG anterior",
+   "n": 5781,
+   "fg_pct": 0.849,
+   "dist_mean": 39.8,
+   "blocked_pct": 0.019
+  },
+  {
+   "group": "Punter distinto al FG anterior",
+   "n": 92,
+   "fg_pct": 0.9239,
+   "dist_mean": 38.0,
+   "blocked_pct": 0
+  }
+ ],
+ "by_distance": [
+  {
+   "group": "<40 yd · mismo punter",
+   "dist_band": "<40 yd",
+   "n": 2828,
+   "fg_pct": 0.9554,
+   "dist_mean": 30.5,
+   "blocked_pct": 0.0117
+  },
+  {
+   "group": "<40 yd · punter distinto",
+   "dist_band": "<40 yd",
+   "n": 49,
+   "fg_pct": 0.9388,
+   "dist_mean": 29.6,
+   "blocked_pct": 0
+  },
+  {
+   "group": "<40 yd · pareja 0–9",
+   "dist_band": "<40 yd",
+   "n": 857,
+   "fg_pct": 0.9627,
+   "dist_mean": 30.3,
+   "blocked_pct": 0.0047
+  },
+  {
+   "group": "<40 yd · pareja 10+",
+   "dist_band": "<40 yd",
+   "n": 2099,
+   "fg_pct": 0.9533,
+   "dist_mean": 30.5,
+   "blocked_pct": 0.0138
+  },
+  {
+   "group": "40–49 yd · mismo punter",
+   "dist_band": "40–49 yd",
+   "n": 1627,
+   "fg_pct": 0.7966,
+   "dist_mean": 44.5,
+   "blocked_pct": 0.0227
+  },
+  {
+   "group": "40–49 yd · punter distinto",
+   "dist_band": "40–49 yd",
+   "n": 28,
+   "fg_pct": 0.9643,
+   "dist_mean": 44.2,
+   "blocked_pct": 0
+  },
+  {
+   "group": "40–49 yd · pareja 0–9",
+   "dist_band": "40–49 yd",
+   "n": 516,
+   "fg_pct": 0.7907,
+   "dist_mean": 44.5,
+   "blocked_pct": 0.0349
+  },
+  {
+   "group": "40–49 yd · pareja 10+",
+   "dist_band": "40–49 yd",
+   "n": 1192,
+   "fg_pct": 0.8045,
+   "dist_mean": 44.5,
+   "blocked_pct": 0.0168
+  },
+  {
+   "group": "50+ yd · mismo punter",
+   "dist_band": "50+ yd",
+   "n": 1326,
+   "fg_pct": 0.6863,
+   "dist_mean": 54.0,
+   "blocked_pct": 0.0302
+  },
+  {
+   "group": "50+ yd · punter distinto",
+   "dist_band": "50+ yd",
+   "n": 15,
+   "fg_pct": 0.8,
+   "dist_mean": 54.1,
+   "blocked_pct": 0
+  },
+  {
+   "group": "50+ yd · pareja 0–9",
+   "dist_band": "50+ yd",
+   "n": 382,
+   "fg_pct": 0.7016,
+   "dist_mean": 53.9,
+   "blocked_pct": 0.0236
+  },
+  {
+   "group": "50+ yd · pareja 10+",
+   "dist_band": "50+ yd",
+   "n": 988,
+   "fg_pct": 0.6822,
+   "dist_mean": 54.0,
+   "blocked_pct": 0.0324
+  }
+ ],
+ "by_snaps_proxy": [
+  {
+   "group": "≤5 snaps proxy",
+   "team_games": 284,
+   "snaps_mean": 4.53,
+   "fg_n": 303,
+   "fg_pct": 0.8383
+  },
+  {
+   "group": "6–8",
+   "team_games": 1508,
+   "snaps_mean": 7.2,
+   "fg_n": 2789,
+   "fg_pct": 0.8501
+  },
+  {
+   "group": "9–11",
+   "team_games": 1195,
+   "snaps_mean": 9.67,
+   "fg_n": 2773,
+   "fg_pct": 0.8554
+  },
+  {
+   "group": "12+",
+   "team_games": 119,
+   "snaps_mean": 12.42,
+   "fg_n": 305,
+   "fg_pct": 0.8361
+  }
+ ],
+ "xp": {
+  "n": 6814,
+  "xp_pct": 0.9517
+ },
+ "leaders": [
+  {
+   "kicker": "J.Myers",
+   "pair_fg_attempts": 196,
+   "fg_pct": 0.8571
+  },
+  {
+   "kicker": "D.Carlson",
+   "pair_fg_attempts": 177,
+   "fg_pct": 0.8814
+  },
+  {
+   "kicker": "C.Dicker",
+   "pair_fg_attempts": 158,
+   "fg_pct": 0.9367
+  },
+  {
+   "kicker": "B.Aubrey",
+   "pair_fg_attempts": 147,
+   "fg_pct": 0.8707
+  },
+  {
+   "kicker": "Y.Koo",
+   "pair_fg_attempts": 111,
+   "fg_pct": 0.8198
+  },
+  {
+   "kicker": "J.Tucker",
+   "pair_fg_attempts": 110,
+   "fg_pct": 0.8273
+  },
+  {
+   "kicker": "J.Elliott",
+   "pair_fg_attempts": 103,
+   "fg_pct": 0.835
+  },
+  {
+   "kicker": "C.Little",
+   "pair_fg_attempts": 91,
+   "fg_pct": 0.9121
+  },
+  {
+   "kicker": "E.Pineiro",
+   "pair_fg_attempts": 90,
+   "fg_pct": 0.8889
+  },
+  {
+   "kicker": "K.Fairbairn",
+   "pair_fg_attempts": 90,
+   "fg_pct": 0.8889
+  },
+  {
+   "kicker": "C.Boswell",
+   "pair_fg_attempts": 88,
+   "fg_pct": 0.8523
+  },
+  {
+   "kicker": "T.Bass",
+   "pair_fg_attempts": 88,
+   "fg_pct": 0.8409
+  },
+  {
+   "kicker": "H.Butker",
+   "pair_fg_attempts": 87,
+   "fg_pct": 0.8736
+  },
+  {
+   "kicker": "H.Butker",
+   "pair_fg_attempts": 86,
+   "fg_pct": 0.8023
+  },
+  {
+   "kicker": "N.Folk",
+   "pair_fg_attempts": 78,
+   "fg_pct": 0.8718
+  }
+ ]
+}

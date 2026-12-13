@@ -1,0 +1,461 @@
+{
+ "meta": {
+  "source": "nflverse play-by-play 2021-2026 REG (CC-BY 4.0); WP de nflfastR",
+  "games": 1553,
+  "ties": 5,
+  "snapshots": 10871,
+  "q4_snapshots": 1553,
+  "q4_calib": {
+   "n": 1553,
+   "pred_mean": 0.5518,
+   "actual_home": 0.5386,
+   "brier": 0.1304,
+   "logloss": 0.4059,
+   "vegas_pred_mean": 0.543,
+   "vegas_brier": 0.1243,
+   "vegas_logloss": 0.3879
+  },
+  "all_calib": {
+   "n": 10871,
+   "pred_mean": 0.5505,
+   "actual_home": 0.5386,
+   "brier": 0.12,
+   "logloss": 0.3655,
+   "vegas_pred_mean": 0.5412,
+   "vegas_brier": 0.1128,
+   "vegas_logloss": 0.3465
+  },
+  "ece_q4_deciles": 0.0183,
+  "limit_label": "WP de nflfastR, no modelo propio; auditoría de calibración en snapshots (uno por partido y ventana). Ventanas del mismo partido correlacionadas entre sí. Empate cuenta 0.5. 2026 en curso. No se afirma calibración fuera de muestra del modelo original.",
+  "method": "REG 2021-2026; snapshot = primera jugada con game_seconds_remaining<=umbral (2700/1800/900/600/300/120/60); calibración home_wp y vegas_home_wp (media vs frecuencia, Brier, log-loss, ECE por deciles en Q4); remontada = equipo que pierde al snapshot, por déficit y tiempo."
+ },
+ "by_window": [
+  {
+   "group": "Inicio Q2 (~2700 s)",
+   "n": 1553,
+   "pred_mean": 0.5539,
+   "actual_home": 0.5386,
+   "brier": 0.2158,
+   "logloss": 0.6219,
+   "vegas_pred_mean": 0.5368,
+   "vegas_brier": 0.1918,
+   "vegas_logloss": 0.5655
+  },
+  {
+   "group": "Inicio Q3 (~1800 s)",
+   "n": 1553,
+   "pred_mean": 0.5607,
+   "actual_home": 0.5386,
+   "brier": 0.169,
+   "logloss": 0.5088,
+   "vegas_pred_mean": 0.5481,
+   "vegas_brier": 0.1559,
+   "vegas_logloss": 0.4768
+  },
+  {
+   "group": "Inicio Q4 (~900 s)",
+   "n": 1553,
+   "pred_mean": 0.5518,
+   "actual_home": 0.5386,
+   "brier": 0.1304,
+   "logloss": 0.4059,
+   "vegas_pred_mean": 0.543,
+   "vegas_brier": 0.1243,
+   "vegas_logloss": 0.3879
+  },
+  {
+   "group": "10 min (~600 s)",
+   "n": 1553,
+   "pred_mean": 0.5479,
+   "actual_home": 0.5386,
+   "brier": 0.1042,
+   "logloss": 0.3286,
+   "vegas_pred_mean": 0.542,
+   "vegas_brier": 0.102,
+   "vegas_logloss": 0.3235
+  },
+  {
+   "group": "5 min (~300 s)",
+   "n": 1553,
+   "pred_mean": 0.5467,
+   "actual_home": 0.5386,
+   "brier": 0.0919,
+   "logloss": 0.288,
+   "vegas_pred_mean": 0.5386,
+   "vegas_brier": 0.0893,
+   "vegas_logloss": 0.2815
+  },
+  {
+   "group": "2 min (~120 s)",
+   "n": 1553,
+   "pred_mean": 0.5477,
+   "actual_home": 0.5386,
+   "brier": 0.0737,
+   "logloss": 0.2301,
+   "vegas_pred_mean": 0.5414,
+   "vegas_brier": 0.0726,
+   "vegas_logloss": 0.2249
+  },
+  {
+   "group": "1 min (~60 s)",
+   "n": 1553,
+   "pred_mean": 0.5447,
+   "actual_home": 0.5386,
+   "brier": 0.0552,
+   "logloss": 0.1755,
+   "vegas_pred_mean": 0.5385,
+   "vegas_brier": 0.0535,
+   "vegas_logloss": 0.1654
+  }
+ ],
+ "q4_bins": [
+  {
+   "group": "WP local 0–10%",
+   "n": 231,
+   "pred_mean": 0.0385,
+   "actual_home": 0.039,
+   "brier": 0.0372,
+   "logloss": 0.1604,
+   "vegas_pred_mean": 0.0371,
+   "vegas_brier": 0.0366,
+   "vegas_logloss": 0.1474
+  },
+  {
+   "group": "WP local 10–20%",
+   "n": 144,
+   "pred_mean": 0.1491,
+   "actual_home": 0.1597,
+   "brier": 0.1347,
+   "logloss": 0.4406,
+   "vegas_pred_mean": 0.1388,
+   "vegas_brier": 0.1288,
+   "vegas_logloss": 0.4197
+  },
+  {
+   "group": "WP local 20–30%",
+   "n": 111,
+   "pred_mean": 0.2528,
+   "actual_home": 0.2523,
+   "brier": 0.1882,
+   "logloss": 0.5636,
+   "vegas_pred_mean": 0.2284,
+   "vegas_brier": 0.1751,
+   "vegas_logloss": 0.5306
+  },
+  {
+   "group": "WP local 30–40%",
+   "n": 113,
+   "pred_mean": 0.3462,
+   "actual_home": 0.3274,
+   "brier": 0.2222,
+   "logloss": 0.6368,
+   "vegas_pred_mean": 0.341,
+   "vegas_brier": 0.2032,
+   "vegas_logloss": 0.5954
+  },
+  {
+   "group": "WP local 40–50%",
+   "n": 67,
+   "pred_mean": 0.4515,
+   "actual_home": 0.3806,
+   "brier": 0.2377,
+   "logloss": 0.6759,
+   "vegas_pred_mean": 0.4478,
+   "vegas_brier": 0.232,
+   "vegas_logloss": 0.6647
+  },
+  {
+   "group": "WP local 50–60%",
+   "n": 113,
+   "pred_mean": 0.5507,
+   "actual_home": 0.4779,
+   "brier": 0.2545,
+   "logloss": 0.7023,
+   "vegas_pred_mean": 0.5214,
+   "vegas_brier": 0.2339,
+   "vegas_logloss": 0.6592
+  },
+  {
+   "group": "WP local 60–70%",
+   "n": 93,
+   "pred_mean": 0.6526,
+   "actual_home": 0.629,
+   "brier": 0.2259,
+   "logloss": 0.6492,
+   "vegas_pred_mean": 0.6184,
+   "vegas_brier": 0.2046,
+   "vegas_logloss": 0.6002
+  },
+  {
+   "group": "WP local 70–80%",
+   "n": 152,
+   "pred_mean": 0.7516,
+   "actual_home": 0.7138,
+   "brier": 0.2053,
+   "logloss": 0.6058,
+   "vegas_pred_mean": 0.7369,
+   "vegas_brier": 0.2084,
+   "vegas_logloss": 0.6126
+  },
+  {
+   "group": "WP local 80–90%",
+   "n": 172,
+   "pred_mean": 0.8498,
+   "actual_home": 0.8634,
+   "brier": 0.1155,
+   "logloss": 0.3947,
+   "vegas_pred_mean": 0.8448,
+   "vegas_brier": 0.1132,
+   "vegas_logloss": 0.3862
+  },
+  {
+   "group": "WP local 90–100%",
+   "n": 357,
+   "pred_mean": 0.9689,
+   "actual_home": 0.965,
+   "brier": 0.0327,
+   "logloss": 0.141,
+   "vegas_pred_mean": 0.9721,
+   "vegas_brier": 0.0321,
+   "vegas_logloss": 0.1328
+  }
+ ],
+ "comeback": [
+  {
+   "group": "Inicio Q4 · pierde por 1–3",
+   "n": 280,
+   "wp_mean": 0.3824,
+   "comeback_pct": 0.3786,
+   "brier": 0.2298
+  },
+  {
+   "group": "Inicio Q4 · 4–7",
+   "n": 381,
+   "wp_mean": 0.2528,
+   "comeback_pct": 0.2703,
+   "brier": 0.1889
+  },
+  {
+   "group": "Inicio Q4 · 8–10",
+   "n": 198,
+   "wp_mean": 0.1576,
+   "comeback_pct": 0.1263,
+   "brier": 0.1143
+  },
+  {
+   "group": "Inicio Q4 · 11–14",
+   "n": 231,
+   "wp_mean": 0.083,
+   "comeback_pct": 0.0693,
+   "brier": 0.0649
+  },
+  {
+   "group": "Inicio Q4 · 15–21",
+   "n": 237,
+   "wp_mean": 0.0295,
+   "comeback_pct": 0.0359,
+   "brier": 0.033
+  },
+  {
+   "group": "Inicio Q4 · 22+",
+   "n": 146,
+   "wp_mean": 0.0016,
+   "comeback_pct": 0.0068,
+   "brier": 0.0068
+  },
+  {
+   "group": "10 min · pierde por 1–3",
+   "n": 230,
+   "wp_mean": 0.3436,
+   "comeback_pct": 0.3217,
+   "brier": 0.1945
+  },
+  {
+   "group": "10 min · 4–7",
+   "n": 321,
+   "wp_mean": 0.2224,
+   "comeback_pct": 0.1963,
+   "brier": 0.1484
+  },
+  {
+   "group": "10 min · 8–10",
+   "n": 204,
+   "wp_mean": 0.1162,
+   "comeback_pct": 0.098,
+   "brier": 0.085
+  },
+  {
+   "group": "10 min · 11–14",
+   "n": 236,
+   "wp_mean": 0.055,
+   "comeback_pct": 0.0551,
+   "brier": 0.0503
+  },
+  {
+   "group": "10 min · 15–21",
+   "n": 211,
+   "wp_mean": 0.0144,
+   "comeback_pct": 0.0095,
+   "brier": 0.0095
+  },
+  {
+   "group": "10 min · 22+",
+   "n": 188,
+   "wp_mean": 0.0004,
+   "comeback_pct": 0.0,
+   "brier": 0.0
+  },
+  {
+   "group": "5 min · pierde por 1–3",
+   "n": 248,
+   "wp_mean": 0.358,
+   "comeback_pct": 0.3548,
+   "brier": 0.2258
+  },
+  {
+   "group": "5 min · 4–7",
+   "n": 312,
+   "wp_mean": 0.2045,
+   "comeback_pct": 0.1827,
+   "brier": 0.1401
+  },
+  {
+   "group": "5 min · 8–10",
+   "n": 231,
+   "wp_mean": 0.0697,
+   "comeback_pct": 0.0736,
+   "brier": 0.0647
+  },
+  {
+   "group": "5 min · 11–14",
+   "n": 200,
+   "wp_mean": 0.0341,
+   "comeback_pct": 0.015,
+   "brier": 0.0149
+  },
+  {
+   "group": "5 min · 15–21",
+   "n": 234,
+   "wp_mean": 0.0049,
+   "comeback_pct": 0.0043,
+   "brier": 0.004
+  },
+  {
+   "group": "5 min · 22+",
+   "n": 214,
+   "wp_mean": 0.0003,
+   "comeback_pct": 0.0,
+   "brier": 0.0
+  },
+  {
+   "group": "2 min · pierde por 1–3",
+   "n": 269,
+   "wp_mean": 0.3186,
+   "comeback_pct": 0.3364,
+   "brier": 0.1763
+  },
+  {
+   "group": "2 min · 4–7",
+   "n": 351,
+   "wp_mean": 0.1694,
+   "comeback_pct": 0.1781,
+   "brier": 0.1272
+  },
+  {
+   "group": "2 min · 8–10",
+   "n": 184,
+   "wp_mean": 0.0322,
+   "comeback_pct": 0.0217,
+   "brier": 0.0178
+  },
+  {
+   "group": "2 min · 11–14",
+   "n": 174,
+   "wp_mean": 0.008,
+   "comeback_pct": 0.0057,
+   "brier": 0.0059
+  },
+  {
+   "group": "2 min · 15–21",
+   "n": 241,
+   "wp_mean": 0.001,
+   "comeback_pct": 0.0,
+   "brier": 0.0
+  },
+  {
+   "group": "2 min · 22+",
+   "n": 238,
+   "wp_mean": 0.0002,
+   "comeback_pct": 0.0,
+   "brier": 0.0
+  }
+ ],
+ "by_year_q4": [
+  {
+   "group": "2021",
+   "n": 272,
+   "pred_mean": 0.5436,
+   "actual_home": 0.5165,
+   "brier": 0.1052,
+   "logloss": 0.3302,
+   "vegas_pred_mean": 0.5352,
+   "vegas_brier": 0.1004,
+   "vegas_logloss": 0.3155
+  },
+  {
+   "group": "2022",
+   "n": 271,
+   "pred_mean": 0.5635,
+   "actual_home": 0.5609,
+   "brier": 0.1693,
+   "logloss": 0.5255,
+   "vegas_pred_mean": 0.5564,
+   "vegas_brier": 0.158,
+   "vegas_logloss": 0.4934
+  },
+  {
+   "group": "2023",
+   "n": 272,
+   "pred_mean": 0.5652,
+   "actual_home": 0.5551,
+   "brier": 0.1246,
+   "logloss": 0.3891,
+   "vegas_pred_mean": 0.555,
+   "vegas_brier": 0.1231,
+   "vegas_logloss": 0.3772
+  },
+  {
+   "group": "2024",
+   "n": 272,
+   "pred_mean": 0.5396,
+   "actual_home": 0.5331,
+   "brier": 0.1185,
+   "logloss": 0.3616,
+   "vegas_pred_mean": 0.53,
+   "vegas_brier": 0.1083,
+   "vegas_logloss": 0.3365
+  },
+  {
+   "group": "2025",
+   "n": 272,
+   "pred_mean": 0.5462,
+   "actual_home": 0.5386,
+   "brier": 0.1314,
+   "logloss": 0.4144,
+   "vegas_pred_mean": 0.5381,
+   "vegas_brier": 0.1263,
+   "vegas_logloss": 0.4008
+  },
+  {
+   "group": "2026",
+   "n": 194,
+   "pred_mean": 0.5535,
+   "actual_home": 0.5232,
+   "brier": 0.1345,
+   "logloss": 0.4186,
+   "vegas_pred_mean": 0.5432,
+   "vegas_brier": 0.1319,
+   "vegas_logloss": 0.4112
+  }
+ ]
+}

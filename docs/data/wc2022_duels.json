@@ -1,0 +1,496 @@
+{
+ "meta": {
+  "source": "StatsBomb open data, FIFA World Cup 2022 (43/106)",
+  "license": "Uso no comercial con atribución. Data: StatsBomb open data.",
+  "matches": 64,
+  "aerial_won": 2204,
+  "aerial_lost": 2204,
+  "fifty_fifty": 236,
+  "limit_label": "Aéreo ganado/perdido emparejados por construcción (2,204 y 2,204): el global es 50%; segunda jugada = tiros sin penal a 10 s, sin contrafactual; periodo 5 excluido.",
+  "method": "Aerial Lost vs aerial_won; 50/50 por outcome; xG a favor/en contra en 10 s (5 s sensibilidad); zona por x del actor."
+ },
+ "categories": [
+  {
+   "group": "Aéreo ganado",
+   "key": "aereo_ganado",
+   "n": 2204,
+   "shot_for_10s_pct": 0.0268,
+   "xg_for_10s": 0.003,
+   "xg_against_10s": 0.0021,
+   "xg_net_10s": 0.0008,
+   "xg_net_5s": 0.0008
+  },
+  {
+   "group": "Aéreo perdido",
+   "key": "aereo_perdido",
+   "n": 2204,
+   "shot_for_10s_pct": 0.0259,
+   "xg_for_10s": 0.0021,
+   "xg_against_10s": 0.003,
+   "xg_net_10s": -0.0008,
+   "xg_net_5s": -0.0008
+  },
+  {
+   "group": "50/50 ganado",
+   "key": "5050_ganado",
+   "n": 86,
+   "shot_for_10s_pct": 0.0581,
+   "xg_for_10s": 0.0039,
+   "xg_against_10s": 0.0027,
+   "xg_net_10s": 0.0012,
+   "xg_net_5s": 0.0002
+  },
+  {
+   "group": "50/50 perdido",
+   "key": "5050_perdido",
+   "n": 150,
+   "shot_for_10s_pct": 0.0067,
+   "xg_for_10s": 0.0016,
+   "xg_against_10s": 0.0023,
+   "xg_net_10s": -0.0007,
+   "xg_net_5s": -0.0001
+  },
+  {
+   "group": "Tackle ganado",
+   "key": "tackle_ganado",
+   "n": 1218,
+   "shot_for_10s_pct": 0.0328,
+   "xg_for_10s": 0.0046,
+   "xg_against_10s": 0.0007,
+   "xg_net_10s": 0.0039,
+   "xg_net_5s": 0.0021
+  },
+  {
+   "group": "Tackle no ganado",
+   "key": "tackle_perdido",
+   "n": 967,
+   "shot_for_10s_pct": 0.001,
+   "xg_for_10s": 0.0001,
+   "xg_against_10s": 0.0039,
+   "xg_net_10s": -0.0038,
+   "xg_net_5s": -0.0021
+  }
+ ],
+ "aerial_zones": [
+  {
+   "group": "Tercio propio",
+   "zone": "propio",
+   "won": 655,
+   "lost": 509,
+   "won_pct": 0.5627,
+   "xg_net_10s_won": -0.0061,
+   "xg_net_10s_lost": -0.0096
+  },
+  {
+   "group": "Tercio medio",
+   "zone": "medio",
+   "won": 1037,
+   "lost": 1036,
+   "won_pct": 0.5002,
+   "xg_net_10s_won": 0.0009,
+   "xg_net_10s_lost": -0.0009
+  },
+  {
+   "group": "Tercio rival",
+   "zone": "rival",
+   "won": 512,
+   "lost": 659,
+   "won_pct": 0.4372,
+   "xg_net_10s_won": 0.0096,
+   "xg_net_10s_lost": 0.006
+  }
+ ],
+ "players": [
+  {
+   "player": "Dejan Lovren",
+   "team": "Croatia",
+   "aerials": 32,
+   "won_pct": 0.7812,
+   "xg_net_10s_per": -0.0032
+  },
+  {
+   "player": "Harry Maguire",
+   "team": "England",
+   "aerials": 29,
+   "won_pct": 0.7586,
+   "xg_net_10s_per": 0.0021
+  },
+  {
+   "player": "Adrien Rabiot",
+   "team": "France",
+   "aerials": 25,
+   "won_pct": 0.68,
+   "xg_net_10s_per": 0.0002
+  },
+  {
+   "player": "Harry Souttar",
+   "team": "Australia",
+   "aerials": 25,
+   "won_pct": 0.68,
+   "xg_net_10s_per": 0.002
+  },
+  {
+   "player": "Joachim Andersen",
+   "team": "Denmark",
+   "aerials": 27,
+   "won_pct": 0.6667,
+   "xg_net_10s_per": 0.0094
+  },
+  {
+   "player": "Virgil van Dijk",
+   "team": "Netherlands",
+   "aerials": 28,
+   "won_pct": 0.6429,
+   "xg_net_10s_per": 0.0
+  },
+  {
+   "player": "Cristian Gabriel Romero",
+   "team": "Argentina",
+   "aerials": 25,
+   "won_pct": 0.64,
+   "xg_net_10s_per": -0.0009
+  },
+  {
+   "player": "Nicolás Hernán Otamendi",
+   "team": "Argentina",
+   "aerials": 44,
+   "won_pct": 0.6136,
+   "xg_net_10s_per": -0.0065
+  },
+  {
+   "player": "Olivier Giroud",
+   "team": "France",
+   "aerials": 44,
+   "won_pct": 0.5682,
+   "xg_net_10s_per": 0.0014
+  },
+  {
+   "player": "Gue-Sung Cho",
+   "team": "South Korea",
+   "aerials": 37,
+   "won_pct": 0.5676,
+   "xg_net_10s_per": 0.0029
+  },
+  {
+   "player": "Mathew Leckie",
+   "team": "Australia",
+   "aerials": 30,
+   "won_pct": 0.5667,
+   "xg_net_10s_per": 0.0017
+  },
+  {
+   "player": "Ivan Perišić",
+   "team": "Croatia",
+   "aerials": 33,
+   "won_pct": 0.5455,
+   "xg_net_10s_per": 0.0
+  },
+  {
+   "player": "Youssef En-Nesyri",
+   "team": "Morocco",
+   "aerials": 41,
+   "won_pct": 0.5366,
+   "xg_net_10s_per": 0.0
+  },
+  {
+   "player": "Bruno Petković",
+   "team": "Croatia",
+   "aerials": 28,
+   "won_pct": 0.5,
+   "xg_net_10s_per": -0.0004
+  },
+  {
+   "player": "Mitchell Thomas Duke",
+   "team": "Australia",
+   "aerials": 32,
+   "won_pct": 0.5,
+   "xg_net_10s_per": 0.0012
+  },
+  {
+   "player": "Harry Kane",
+   "team": "England",
+   "aerials": 29,
+   "won_pct": 0.4828,
+   "xg_net_10s_per": 0.0
+  },
+  {
+   "player": "Robert Lewandowski",
+   "team": "Poland",
+   "aerials": 39,
+   "won_pct": 0.4615,
+   "xg_net_10s_per": 0.0
+  },
+  {
+   "player": "Michael Steveen Estrada Martínez",
+   "team": "Ecuador",
+   "aerials": 29,
+   "won_pct": 0.3448,
+   "xg_net_10s_per": 0.0028
+  },
+  {
+   "player": "Aleksandar Mitrović",
+   "team": "Serbia",
+   "aerials": 27,
+   "won_pct": 0.2222,
+   "xg_net_10s_per": 0.0035
+  }
+ ],
+ "teams": [
+  {
+   "team": "Canada",
+   "matches": 3,
+   "aerials_per_match": 25.0,
+   "won_pct": 0.6,
+   "won_rival_pct": 0.6364,
+   "xg_net_10s_per_match": 0.174
+  },
+  {
+   "team": "France",
+   "matches": 7,
+   "aerials_per_match": 35.0,
+   "won_pct": 0.5755,
+   "won_rival_pct": 0.5405,
+   "xg_net_10s_per_match": 0.075
+  },
+  {
+   "team": "Uruguay",
+   "matches": 3,
+   "aerials_per_match": 43.3,
+   "won_pct": 0.5615,
+   "won_rival_pct": 0.4242,
+   "xg_net_10s_per_match": 0.073
+  },
+  {
+   "team": "Serbia",
+   "matches": 3,
+   "aerials_per_match": 39.0,
+   "won_pct": 0.547,
+   "won_rival_pct": 0.5294,
+   "xg_net_10s_per_match": 0.084
+  },
+  {
+   "team": "South Korea",
+   "matches": 4,
+   "aerials_per_match": 39.5,
+   "won_pct": 0.538,
+   "won_rival_pct": 0.4262,
+   "xg_net_10s_per_match": -0.17
+  },
+  {
+   "team": "Netherlands",
+   "matches": 5,
+   "aerials_per_match": 36.8,
+   "won_pct": 0.5272,
+   "won_rival_pct": 0.381,
+   "xg_net_10s_per_match": -0.042
+  },
+  {
+   "team": "Portugal",
+   "matches": 5,
+   "aerials_per_match": 32.4,
+   "won_pct": 0.5247,
+   "won_rival_pct": 0.6667,
+   "xg_net_10s_per_match": 0.07
+  },
+  {
+   "team": "Switzerland",
+   "matches": 4,
+   "aerials_per_match": 32.0,
+   "won_pct": 0.5234,
+   "won_rival_pct": 0.44,
+   "xg_net_10s_per_match": -0.077
+  },
+  {
+   "team": "Senegal",
+   "matches": 4,
+   "aerials_per_match": 34.0,
+   "won_pct": 0.5221,
+   "won_rival_pct": 0.4242,
+   "xg_net_10s_per_match": -0.057
+  },
+  {
+   "team": "Australia",
+   "matches": 4,
+   "aerials_per_match": 46.5,
+   "won_pct": 0.5215,
+   "won_rival_pct": 0.5,
+   "xg_net_10s_per_match": 0.043
+  },
+  {
+   "team": "England",
+   "matches": 5,
+   "aerials_per_match": 34.2,
+   "won_pct": 0.5205,
+   "won_rival_pct": 0.4737,
+   "xg_net_10s_per_match": -0.029
+  },
+  {
+   "team": "Croatia",
+   "matches": 7,
+   "aerials_per_match": 32.4,
+   "won_pct": 0.5154,
+   "won_rival_pct": 0.4348,
+   "xg_net_10s_per_match": -0.007
+  },
+  {
+   "team": "Wales",
+   "matches": 3,
+   "aerials_per_match": 36.0,
+   "won_pct": 0.5093,
+   "won_rival_pct": 0.4545,
+   "xg_net_10s_per_match": 0.001
+  },
+  {
+   "team": "Qatar",
+   "matches": 3,
+   "aerials_per_match": 26.3,
+   "won_pct": 0.5063,
+   "won_rival_pct": 0.6429,
+   "xg_net_10s_per_match": -0.029
+  },
+  {
+   "team": "Spain",
+   "matches": 4,
+   "aerials_per_match": 25.2,
+   "won_pct": 0.505,
+   "won_rival_pct": 0.3214,
+   "xg_net_10s_per_match": -0.101
+  },
+  {
+   "team": "Belgium",
+   "matches": 3,
+   "aerials_per_match": 25.3,
+   "won_pct": 0.5,
+   "won_rival_pct": 0.4762,
+   "xg_net_10s_per_match": -0.078
+  },
+  {
+   "team": "Poland",
+   "matches": 4,
+   "aerials_per_match": 33.0,
+   "won_pct": 0.5,
+   "won_rival_pct": 0.4762,
+   "xg_net_10s_per_match": 0.044
+  },
+  {
+   "team": "Germany",
+   "matches": 3,
+   "aerials_per_match": 28.0,
+   "won_pct": 0.5,
+   "won_rival_pct": 0.4857,
+   "xg_net_10s_per_match": -0.02
+  },
+  {
+   "team": "Iran",
+   "matches": 3,
+   "aerials_per_match": 39.0,
+   "won_pct": 0.4957,
+   "won_rival_pct": 0.5,
+   "xg_net_10s_per_match": 0.083
+  },
+  {
+   "team": "Mexico",
+   "matches": 3,
+   "aerials_per_match": 39.3,
+   "won_pct": 0.4915,
+   "won_rival_pct": 0.4091,
+   "xg_net_10s_per_match": 0.069
+  },
+  {
+   "team": "Argentina",
+   "matches": 7,
+   "aerials_per_match": 32.0,
+   "won_pct": 0.4911,
+   "won_rival_pct": 0.3191,
+   "xg_net_10s_per_match": -0.063
+  },
+  {
+   "team": "Cameroon",
+   "matches": 3,
+   "aerials_per_match": 36.3,
+   "won_pct": 0.4862,
+   "won_rival_pct": 0.3103,
+   "xg_net_10s_per_match": -0.16
+  },
+  {
+   "team": "Denmark",
+   "matches": 3,
+   "aerials_per_match": 45.3,
+   "won_pct": 0.4853,
+   "won_rival_pct": 0.5854,
+   "xg_net_10s_per_match": 0.22
+  },
+  {
+   "team": "Costa Rica",
+   "matches": 3,
+   "aerials_per_match": 27.0,
+   "won_pct": 0.4815,
+   "won_rival_pct": 0.2667,
+   "xg_net_10s_per_match": 0.105
+  },
+  {
+   "team": "Ecuador",
+   "matches": 3,
+   "aerials_per_match": 40.3,
+   "won_pct": 0.4711,
+   "won_rival_pct": 0.2889,
+   "xg_net_10s_per_match": 0.058
+  },
+  {
+   "team": "Japan",
+   "matches": 4,
+   "aerials_per_match": 39.8,
+   "won_pct": 0.4591,
+   "won_rival_pct": 0.4688,
+   "xg_net_10s_per_match": -0.062
+  },
+  {
+   "team": "Tunisia",
+   "matches": 3,
+   "aerials_per_match": 43.3,
+   "won_pct": 0.4538,
+   "won_rival_pct": 0.28,
+   "xg_net_10s_per_match": -0.225
+  },
+  {
+   "team": "Morocco",
+   "matches": 7,
+   "aerials_per_match": 28.1,
+   "won_pct": 0.4518,
+   "won_rival_pct": 0.4872,
+   "xg_net_10s_per_match": -0.021
+  },
+  {
+   "team": "Saudi Arabia",
+   "matches": 3,
+   "aerials_per_match": 36.3,
+   "won_pct": 0.4404,
+   "won_rival_pct": 0.3125,
+   "xg_net_10s_per_match": -0.132
+  },
+  {
+   "team": "Brazil",
+   "matches": 5,
+   "aerials_per_match": 27.0,
+   "won_pct": 0.437,
+   "won_rival_pct": 0.3947,
+   "xg_net_10s_per_match": 0.159
+  },
+  {
+   "team": "United States",
+   "matches": 4,
+   "aerials_per_match": 37.5,
+   "won_pct": 0.4333,
+   "won_rival_pct": 0.3889,
+   "xg_net_10s_per_match": 0.02
+  },
+  {
+   "team": "Ghana",
+   "matches": 3,
+   "aerials_per_match": 41.0,
+   "won_pct": 0.3821,
+   "won_rival_pct": 0.2105,
+   "xg_net_10s_per_match": 0.033
+  }
+ ]
+}
