@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulador xG → marcadores (Poisson) · Herramientas · Sports Analytics</title>
+<meta name="description" content="De los goles esperados (xG) de cada equipo a probabilidades de victoria, empate, derrota y marcadores más probables, con el modelo de Poisson.">
+<meta name="theme-color" content="#f4efe3">
+<meta property="og:title" content="Simulador xG → marcadores">
+<meta property="og:description" content="Argentina 2,76 xG vs Francia 2,27 xG: ¿qué tan seguido gana cada uno?">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../style.css">
+<style>
+:root{--terra:#b5502a;--terra-soft:#e8c9b8;--olive:#6b6a3f}
+.tool-h1{font-family:Fraunces,serif;font-weight:900;letter-spacing:-.025em;font-size:clamp(40px,7vw,76px);line-height:.98;margin:30px 0 18px;max-width:15ch}
+.tool-h1 em{font-style:italic;font-weight:400;color:var(--terra)}
+.def{font-size:clamp(20px,2.4vw,25px);line-height:1.45;max-width:62ch;margin:0 0 8px}
+.def::first-letter{font-family:Fraunces,serif;font-weight:900;font-size:3em;float:left;line-height:.82;padding:6px 10px 0 0;color:var(--terra)}
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,56px);align-items:start;margin:34px 0}
+@media(max-width:820px){.grid{grid-template-columns:1fr}}
+.card{background:var(--paper-2);border:1px solid var(--ink);border-top:4px solid var(--terra);padding:22px}
+.card h2,.sec h2{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);margin:0 0 16px}
+label{display:block;font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin:16px 0 6px}
+label:first-of-type{margin-top:0}
+input[type=number],input[type=text]{width:100%;font-family:"IBM Plex Mono",monospace;font-size:20px;padding:10px 12px;background:var(--paper);border:1px solid var(--ink);color:var(--ink)}
+input[type=range]{width:100%;accent-color:var(--terra);height:32px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.presets{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+button{font-family:"IBM Plex Mono",monospace;font-size:13px;padding:9px 13px;background:transparent;border:1px solid var(--ink);color:var(--ink);cursor:pointer}
+button:hover{background:var(--terra);border-color:var(--terra);color:var(--paper)}
+.tres{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;text-align:center}
+.tres .num{font-family:Fraunces,serif;font-weight:900;font-size:clamp(38px,6vw,62px);line-height:1;margin:4px 0;font-variant-numeric:tabular-nums}
+.tres .lab{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+.cA{color:var(--terra)} .cX{color:var(--olive)} .cB{color:var(--fra)}
+.bar{height:22px;border:1px solid var(--ink);display:flex;overflow:hidden;margin:16px 0 8px;background:var(--paper)}
+.bar i{display:block;height:100%;transition:width .25s}
+#barA{background:var(--terra)}#barX{background:var(--olive);opacity:.55}#barB{background:var(--fra)}
+.formula{font-family:"IBM Plex Mono",monospace;font-size:15px;background:var(--paper);border-left:4px solid var(--terra);padding:12px 16px;overflow-x:auto;white-space:nowrap}
+table{width:100%;border-collapse:collapse;font-family:"IBM Plex Mono",monospace;font-size:15px}
+th,td{padding:8px 10px;border-bottom:1px solid #c9bfa5;text-align:right;font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:left}th{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+.mini-bar{height:10px;background:var(--terra);display:inline-block;vertical-align:middle}
+.sec{margin:44px 0}.note{color:var(--ink-soft);font-size:17px;max-width:68ch}
+.disclaimer{border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);padding:14px 0;margin:48px 0 30px;font-size:16px;color:var(--ink-soft)}
+.tools-nav{display:flex;gap:18px;flex-wrap:wrap;font-family:"IBM Plex Mono",monospace;font-size:13.5px;margin:18px 0 0}
+.kpis{display:flex;gap:28px;flex-wrap:wrap;margin-top:18px}
+.kpis b{font-family:Fraunces,serif;font-size:30px;display:block}
+.kpis span{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+</style></head><body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="masthead">
+<div class="mast-row"><p class="mast-name">Sports&nbsp;Analytics</p><p class="mast-meta">Eduardo Ramos, CFA · Datos reproducibles</p></div>
+<div class="rule-double" aria-hidden="true"></div>
+<p class="dateline">Herramientas · xG · simulador de marcadores</p>
+<nav class="tools-nav" aria-label="Herramientas"><a href="../index.html">★ Inicio</a><a href="elo-probabilidad.html">Elo → probabilidad</a><a href="xg-simulador.html" aria-current="page">Simulador xG</a><a href="kelly-deportivo.html">Kelly deportivo</a></nav>
+</header>
+<main id="contenido">
+<h1 class="tool-h1">Del xG al <em>marcador</em></h1>
+<p class="def"><strong>En simple:</strong> el xG (goles esperados) suma la calidad de cada tiro: un penal vale ~0,76 y un tiro lejano ~0,03. Si un equipo termina con 2,00 xG, creó ocasiones para meter unos dos goles… pero el fútbol no paga en promedio: a veces mete 0 y a veces 4. Esta herramienta reparte ese promedio entre todos los marcadores posibles.</p>
+<p class="note">Ejemplo de la casa: la final del Mundial 2022, <strong>Argentina 2,76 xG vs Francia 2,27 xG</strong> (StatsBomb, sin la tanda de penales). Ojo: esos totales <strong>incluyen penales</strong> —cada penal suma ~0,76 xG— así que inflan el ritmo de gol frente a un partido “normal”. Aun así sirven para ver la idea: ni con más xG había un ganador seguro.</p>
+
+<div class="grid">
+<section class="card" aria-label="Datos de entrada">
+<h2>1 · Goles esperados de cada equipo</h2>
+<div class="row2">
+<div><label for="nameA">Equipo A</label><input type="text" id="nameA" value="Argentina"></div>
+<div><label for="xgA">xG de A</label><input type="number" id="xgA" value="2.76" min="0" max="6" step="0.01"></div>
+<div><label for="nameB">Equipo B</label><input type="text" id="nameB" value="Francia"></div>
+<div><label for="xgB">xG de B</label><input type="number" id="xgB" value="2.27" min="0" max="6" step="0.01"></div>
+</div>
+<label for="sliderA">xG de A (deslizador)</label><input type="range" id="sliderA" min="0" max="4" step="0.01" value="2.76">
+<label for="sliderB">xG de B (deslizador)</label><input type="range" id="sliderB" min="0" max="4" step="0.01" value="2.27">
+<div class="presets">
+<button type="button" data-preset="final">Final 2022 · ARG 2,76 – FRA 2,27</button>
+<button type="button" data-preset="parejo">Parejo · 1,30 – 1,10</button>
+<button type="button" data-preset="cerrado">Cerrado · 0,80 – 0,70</button>
+<button type="button" id="copy">Copiar enlace con estos números</button>
+</div>
+<p class="note" id="copied" role="status"></p>
+</section>
+
+<section aria-label="Resultado">
+<h2 style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);margin:0 0 8px">2 · Si se jugara 100 veces…</h2>
+<div class="tres">
+<div><p class="lab" id="labA">Gana A</p><p class="num cA" id="pWin">—</p></div>
+<div><p class="lab">Empate</p><p class="num cX" id="pDraw">—</p></div>
+<div><p class="lab" id="labB">Gana B</p><p class="num cB" id="pLoss">—</p></div>
+</div>
+<div class="bar" aria-hidden="true"><i id="barA"></i><i id="barX"></i><i id="barB"></i></div>
+<p class="note" id="lectura"></p>
+<div class="kpis">
+<div><b id="over25">—</b><span>Más de 2,5 goles</span></div>
+<div><b id="btts">—</b><span>Ambos marcan</span></div>
+<div><b id="cleanA">—</b><span id="cleanALab">Portería a cero A</span></div>
+</div>
+</section>
+</div>
+
+<section class="sec"><h2>Marcadores más probables</h2>
+<table><thead><tr><th>Marcador</th><th></th><th>Probabilidad</th><th>1 de cada…</th></tr></thead><tbody id="scores"></tbody></table>
+<p class="note">Ni el marcador más probable suele pasar del ~15%: por eso acertar marcadores exactos es tan difícil. La probabilidad se reparte entre decenas de resultados.</p>
+</section>
+
+<section class="sec"><h2>Cómo se calcula (Poisson)</h2>
+<p class="formula">P(meter k goles) = e<sup>−xG</sup> · xG<sup>k</sup> / k!</p>
+<p class="note">Se calcula para cada equipo por separado (0, 1, 2… goles) y se multiplican las parejas: P(2–1) = P(A mete 2) × P(B mete 1). Sumando todas las parejas salen victoria, empate y derrota. Es el modelo de Poisson: supone que los goles llegan “al azar” a un ritmo fijo igual al xG, y que un equipo no afecta el ritmo del otro. En la realidad hay estado del marcador, expulsiones y rachas, así que tómalo como una buena aproximación, no como la verdad.</p>
+</section>
+
+<div class="disclaimer"><strong>Aviso:</strong> herramienta educativa y de simulación, con datos de ejemplo de StatsBomb open data. No predice partidos ni es consejo de apuestas.</div>
+</main>
+<footer><p class="mast-meta">Sports Analytics · Herramientas · <a href="../futbol/xg-final.html">El xG de la final 2022</a></p></footer>
+<script>
+const $=id=>document.getElementById(id);
+const pct=p=>(p*100).toFixed(1).replace('.',',')+'%';
+function poisson(lam,max=12){const p=[Math.exp(-lam)];for(let k=1;k<=max;k++)p.push(p[k-1]*lam/k);
+  const s=p.reduce((a,b)=>a+b,0);return p.map(x=>x/s);}
+function simular(la,lb){const pa=poisson(la),pb=poisson(lb);
+  let win=0,draw=0,loss=0,over=0,btts=0;const scores=[];
+  pa.forEach((x,i)=>pb.forEach((y,j)=>{const p=x*y;
+    if(i>j)win+=p;else if(i===j)draw+=p;else loss+=p;
+    if(i+j>=3)over+=p; if(i>0&&j>0)btts+=p;
+    scores.push({i,j,p});}));
+  scores.sort((a,b)=>b.p-a.p);
+  return{win,draw,loss,over,btts,cleanA:pb[0],scores};}
+function leerURL(){const q=new URLSearchParams(location.search);
+  for(const k of['nameA','xgA','nameB','xgB']) if(q.has(k)) $(k).value=q.get(k);}
+function actualizar(){
+  const la=Math.max(0,parseFloat($('xgA').value)||0),lb=Math.max(0,parseFloat($('xgB').value)||0);
+  $('sliderA').value=Math.min(4,la);$('sliderB').value=Math.min(4,lb);
+  const r=simular(la,lb),na=$('nameA').value||'A',nb=$('nameB').value||'B';
+  $('labA').textContent='Gana '+na;$('labB').textContent='Gana '+nb;
+  $('pWin').textContent=pct(r.win);$('pDraw').textContent=pct(r.draw);$('pLoss').textContent=pct(r.loss);
+  $('barA').style.width=r.win*100+'%';$('barX').style.width=r.draw*100+'%';$('barB').style.width=r.loss*100+'%';
+  $('lectura').textContent='Con '+la.toFixed(2).replace('.',',')+' vs '+lb.toFixed(2).replace('.',',')+' xG, '+na+' ganaría unas '+Math.round(r.win*100)+' de cada 100, empatarían '+Math.round(r.draw*100)+' y '+nb+' ganaría '+Math.round(r.loss*100)+'.';
+  $('over25').textContent=pct(r.over);$('btts').textContent=pct(r.btts);
+  $('cleanA').textContent=pct(r.cleanA);$('cleanALab').textContent='Portería a cero '+na;
+  const top=r.scores.slice(0,8),max=top[0].p;
+  $('scores').innerHTML=top.map(s=>`<tr><td>${na} ${s.i}–${s.j} ${nb}</td><td style="text-align:left"><span class="mini-bar" style="width:${Math.round(s.p/max*140)}px"></span></td><td>${pct(s.p)}</td><td>${(1/s.p).toFixed(1).replace('.',',')}</td></tr>`).join('');
+  history.replaceState(null,'','?'+new URLSearchParams({nameA:na,xgA:la,nameB:nb,xgB:lb}));
+}
+for(const k of['nameA','xgA','nameB','xgB']) $(k).addEventListener('input',actualizar);
+$('sliderA').addEventListener('input',e=>{$('xgA').value=e.target.value;actualizar();});
+$('sliderB').addEventListener('input',e=>{$('xgB').value=e.target.value;actualizar();});
+document.querySelectorAll('[data-preset]').forEach(btn=>btn.addEventListener('click',()=>{
+  const p=btn.dataset.preset;
+  if(p==='final'){$('nameA').value='Argentina';$('xgA').value=2.76;$('nameB').value='Francia';$('xgB').value=2.27;}
+  if(p==='parejo'){$('nameA').value='Local';$('xgA').value=1.30;$('nameB').value='Visitante';$('xgB').value=1.10;}
+  if(p==='cerrado'){$('nameA').value='Local';$('xgA').value=0.80;$('nameB').value='Visitante';$('xgB').value=0.70;}
+  actualizar();}));
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);$('copied').textContent='Enlace copiado: quien lo abra verá estos mismos números.';}catch(e){$('copied').textContent='Copia el enlace de la barra de direcciones: ya lleva tus números.';}});
+leerURL();actualizar();
+</script></body></html>

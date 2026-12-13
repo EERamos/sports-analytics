@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora Elo → probabilidad · Herramientas · Sports Analytics</title>
+<meta name="description" content="Convierte la diferencia de Elo entre dos equipos en probabilidad de victoria. Definición simple, ejemplo Bills/49ers 1697 y enlace compartible.">
+<meta name="theme-color" content="#f4efe3">
+<meta property="og:title" content="Calculadora Elo → probabilidad">
+<meta property="og:description" content="¿Cuánto vale una ventaja de 100 puntos Elo? Mueve el deslizador y míralo.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../style.css">
+<style>
+:root{--terra:#b5502a;--terra-soft:#e8c9b8}
+.tool-h1{font-family:Fraunces,serif;font-weight:900;letter-spacing:-.025em;font-size:clamp(40px,7vw,76px);line-height:.98;margin:30px 0 18px;max-width:14ch}
+.tool-h1 em{font-style:italic;font-weight:400;color:var(--terra)}
+.def{font-size:clamp(20px,2.4vw,25px);line-height:1.45;max-width:62ch;margin:0 0 8px}
+.def::first-letter{font-family:Fraunces,serif;font-weight:900;font-size:3em;float:left;line-height:.82;padding:6px 10px 0 0;color:var(--terra)}
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,56px);align-items:start;margin:34px 0}
+@media(max-width:820px){.grid{grid-template-columns:1fr}}
+.card{background:var(--paper-2);border:1px solid var(--ink);border-top:4px solid var(--terra);padding:22px}
+.card h2,.sec h2{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);margin:0 0 16px}
+label{display:block;font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin:16px 0 6px}
+label:first-of-type{margin-top:0}
+input[type=number],input[type=text]{width:100%;font-family:"IBM Plex Mono",monospace;font-size:20px;padding:10px 12px;background:var(--paper);border:1px solid var(--ink);color:var(--ink)}
+input[type=range]{width:100%;accent-color:var(--terra);height:32px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.presets{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+button{font-family:"IBM Plex Mono",monospace;font-size:13px;padding:9px 13px;background:transparent;border:1px solid var(--ink);color:var(--ink);cursor:pointer}
+button:hover{background:var(--terra);border-color:var(--terra);color:var(--paper)}
+.big{font-family:Fraunces,serif;font-weight:900;font-size:clamp(72px,12vw,128px);line-height:.9;margin:6px 0;color:var(--terra);font-variant-numeric:tabular-nums}
+.bar{height:22px;border:1px solid var(--ink);display:flex;overflow:hidden;margin:14px 0 8px;background:var(--paper)}
+.bar i{display:block;height:100%;background:var(--terra);transition:width .25s}
+.bar i:last-child{background:var(--terra-soft)}
+.legend{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",monospace;font-size:13px;gap:12px;flex-wrap:wrap}
+.formula{font-family:"IBM Plex Mono",monospace;font-size:15px;background:var(--paper);border-left:4px solid var(--terra);padding:12px 16px;overflow-x:auto;white-space:nowrap}
+table{width:100%;border-collapse:collapse;font-family:"IBM Plex Mono",monospace;font-size:15px}
+th,td{padding:8px 10px;border-bottom:1px solid #c9bfa5;text-align:right;font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:left} th{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+tr.hl td{background:var(--terra-soft);font-weight:700}
+.sec{margin:44px 0}.note{color:var(--ink-soft);font-size:17px;max-width:68ch}
+.disclaimer{border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);padding:14px 0;margin:48px 0 30px;font-size:16px;color:var(--ink-soft)}
+.tools-nav{display:flex;gap:18px;flex-wrap:wrap;font-family:"IBM Plex Mono",monospace;font-size:13.5px;margin:18px 0 0}
+</style></head><body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="masthead">
+<div class="mast-row"><p class="mast-name">Sports&nbsp;Analytics</p><p class="mast-meta">Eduardo Ramos, CFA · Datos reproducibles</p></div>
+<div class="rule-double" aria-hidden="true"></div>
+<p class="dateline">Herramientas · Elo · probabilidad de victoria</p>
+<nav class="tools-nav" aria-label="Herramientas"><a href="../index.html">★ Inicio</a><a href="elo-probabilidad.html" aria-current="page">Elo → probabilidad</a><a href="xg-simulador.html">Simulador xG</a><a href="kelly-deportivo.html">Kelly deportivo</a></nav>
+</header>
+<main id="contenido">
+<h1 class="tool-h1">¿Cuánto vale ser <em>mejor</em>?</h1>
+<p class="def"><strong>En simple:</strong> el Elo es un número que resume qué tan fuerte es un equipo. No importa el número solo: importa la <strong>diferencia</strong> contra el rival. Si los dos tienen el mismo Elo, es un volado: 50% y 50%. Cada 100 puntos de ventaja te acercan a ganar unas 64 de cada 100 veces; 400 puntos, unas 91 de cada 100.</p>
+<p class="note">Ejemplo de la casa: en nuestro Elo de la NFL, <strong>Bills y 49ers comparten la cima con 1697</strong>. Contra un rival de 1600, el favorito gana cerca del 64%. Entre ellos, 50% clavado. Pruébalo abajo: todo es editable y el enlace guarda tus números.</p>
+
+<div class="grid">
+<section class="card" aria-label="Datos de entrada">
+<h2>1 · Los dos equipos</h2>
+<div class="row2">
+<div><label for="nameA">Equipo A</label><input type="text" id="nameA" value="Bills"></div>
+<div><label for="eloA">Elo de A</label><input type="number" id="eloA" value="1697" step="1"></div>
+<div><label for="nameB">Equipo B</label><input type="text" id="nameB" value="Rival"></div>
+<div><label for="eloB">Elo de B</label><input type="number" id="eloB" value="1600" step="1"></div>
+</div>
+<label for="home">Ventaja de local para A (puntos Elo, opcional)</label>
+<input type="number" id="home" value="0" step="1">
+<label for="diff">O mueve directo la diferencia (A − B): <span id="diffVal" class="mono"></span></label>
+<input type="range" id="diff" min="-600" max="600" step="1" value="97">
+<div class="presets">
+<button type="button" data-preset="bills-rival">Bills 1697 vs rival 1600</button>
+<button type="button" data-preset="bills-49ers">Bills 1697 vs 49ers 1697</button>
+<button type="button" data-preset="paliza">+400 (casi seguro)</button>
+<button type="button" id="copy">Copiar enlace con estos números</button>
+</div>
+<p class="note" id="copied" role="status"></p>
+</section>
+
+<section aria-label="Resultado">
+<h2 style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);margin:0">2 · Probabilidad de que gane <span id="resNameA">Bills</span></h2>
+<p class="big" id="pA">—</p>
+<div class="bar" aria-hidden="true"><i id="barA"></i><i id="barB"></i></div>
+<div class="legend"><span id="legA"></span><span id="legB"></span></div>
+<p class="note" id="lectura"></p>
+<p class="formula">P(A) = 1 / (1 + 10<sup>−(EloA − EloB + local)/400</sup>)</p>
+<p class="note">La fórmula es la clásica de Elo (nació para el ajedrez): el 400 es la escala. Una ventaja de 400 puntos significa ganar 10 de cada 11 veces, porque 10<sup>400/400</sup> = 10.</p>
+</section>
+</div>
+
+<section class="sec"><h2>La tabla de bolsillo</h2>
+<table><thead><tr><th>Diferencia Elo</th><th>Gana el favorito</th><th>En palabras</th></tr></thead><tbody id="tabla"></tbody></table>
+<p class="note">Ojo: esto no incluye empates. En deportes con empate (fútbol), el Elo reparte entre ganar, empatar y perder con un modelo extra; aquí es solo “¿quién gana?”.</p>
+</section>
+
+<div class="disclaimer"><strong>Aviso:</strong> herramienta educativa y de simulación. Una probabilidad no es una promesa: el 64% pierde 36 de cada 100 veces. No es consejo de apuestas.</div>
+</main>
+<footer><p class="mast-meta">Sports Analytics · Herramientas · <a href="../nfl/elo.html">Nuestro Elo de la NFL</a></p></footer>
+<script>
+const $=id=>document.getElementById(id);
+const eloProb=d=>1/(1+Math.pow(10,-d/400));
+const pct=p=>(p*100).toFixed(1).replace('.',',')+'%';
+function leerURL(){const q=new URLSearchParams(location.search);
+  for(const k of['nameA','eloA','nameB','eloB','home']) if(q.has(k)) $(k).value=q.get(k);}
+function actualizar(desdeSlider){
+  let a=parseFloat($('eloA').value)||0,b=parseFloat($('eloB').value)||0,h=parseFloat($('home').value)||0;
+  if(desdeSlider){b=a-(parseFloat($('diff').value)||0);$('eloB').value=Math.round(b);}
+  const d=a-b+h,p=eloProb(d);
+  if(!desdeSlider)$('diff').value=Math.max(-600,Math.min(600,Math.round(a-b)));
+  $('diffVal').textContent=(d>=0?'+':'')+Math.round(d)+' pts';
+  $('resNameA').textContent=$('nameA').value||'A';
+  $('pA').textContent=pct(p);
+  $('barA').style.width=(p*100)+'%';$('barB').style.width=((1-p)*100)+'%';
+  $('legA').textContent=($('nameA').value||'A')+' '+pct(p);
+  $('legB').textContent=($('nameB').value||'B')+' '+pct(1-p);
+  $('lectura').textContent='Si este partido se jugara 100 veces con la misma diferencia, '+($('nameA').value||'A')+' ganaría unas '+Math.round(p*100)+' y perdería unas '+Math.round((1-p)*100)+'.';
+  document.querySelectorAll('#tabla tr').forEach(tr=>tr.classList.toggle('hl',Math.abs(+tr.dataset.d-d)<25));
+  const q=new URLSearchParams({nameA:$('nameA').value,eloA:a,nameB:$('nameB').value,eloB:Math.round(b),home:h});
+  history.replaceState(null,'','?'+q);
+}
+const filas=[[0,'Un volado'],[50,'Ligera ventaja'],[100,'Favorito claro'],[200,'Favorito fuerte'],[300,'Muy favorito'],[400,'10 de cada 11'],[600,'Casi trámite']];
+$('tabla').innerHTML=filas.map(([d,t])=>`<tr data-d="${d}"><td>+${d}</td><td>${pct(eloProb(d))}</td><td>${t}</td></tr>`).join('');
+for(const k of['nameA','eloA','nameB','eloB','home']) $(k).addEventListener('input',()=>actualizar(false));
+$('diff').addEventListener('input',()=>actualizar(true));
+document.querySelectorAll('[data-preset]').forEach(btn=>btn.addEventListener('click',()=>{
+  const p=btn.dataset.preset;
+  if(p==='bills-rival'){$('nameA').value='Bills';$('eloA').value=1697;$('nameB').value='Rival';$('eloB').value=1600;}
+  if(p==='bills-49ers'){$('nameA').value='Bills';$('eloA').value=1697;$('nameB').value='49ers';$('eloB').value=1697;}
+  if(p==='paliza'){$('eloB').value=(parseFloat($('eloA').value)||0)-400;}
+  $('home').value=0;actualizar(false);}));
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);$('copied').textContent='Enlace copiado: quien lo abra verá estos mismos números.';}catch(e){$('copied').textContent='Copia el enlace de la barra de direcciones: ya lleva tus números.';}});
+leerURL();actualizar(false);
+</script></body></html>
