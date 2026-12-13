@@ -4,158 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Exit velocity 2026: la física del batazo · Sports Analytics</title>
-<meta name="description" content="Velocidad de salida y resultados en MLB 2026 con Statcast: 123,430 bolas en juego, qué pasa a 95, 100 y 110 mph, y por qué el ángulo manda tanto como la fuerza.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<meta name="description" content="Esta página se mudó a mlb/mlb.html. Redirección automática a la URL limpia por deporte.">
+<meta http-equiv="refresh" content="0; url=mlb/mlb.html">
+<link rel="canonical" href="https://eeramos.github.io/sports-analytics/mlb/mlb.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="masthead">
-  <div class="mast-row">
-    <p class="mast-name">Sports&nbsp;Analytics</p>
-    <p class="mast-meta">Eduardo Ramos, CFA · Datos reproducibles</p>
-  </div>
-  <div class="rule-double" aria-hidden="true"></div>
-  <p class="dateline">MLB 2026 · Temporada regular completa · Análisis Nº 4: béisbol</p>
-  <nav class="site-nav" aria-label="Análisis">
-    <a href="index.html">xG de la final</a>
-    <a href="pases.html">Red de pases</a>
-    <a href="nfl.html">NFL · EPA</a>
-    <a href="mlb.html" aria-current="page">MLB · Exit velocity</a>
-  </nav>
-</header>
-
-<main>
-  <section class="lede">
-    <h1 class="small">A 100 mph, el batazo <em>cambia de especie</em></h1>
-    <div class="lede-grid">
-      <p class="standfirst">De las 123,430 bolas en juego de la temporada regular 2026, las
-      que salieron entre 90 y 95 mph batearon .242 con slugging de .313. Las de 100 a
-      105 mph: .528 y 1.070. No hay una rampa suave: hay un escalón, y está justo donde
-      Statcast pone el hard-hit, en 95 mph.</p>
-      <aside class="verdict" aria-label="Veredicto">
-        <h2>El veredicto</h2>
-        <p>La fuerza manda, pero el ángulo decide. Un batazo duro (95+ mph) entre 25° y 35°
-        fue jonrón el 47.7% de las veces; el mismo batazo duro hacia abajo (&lt;0°) produjo
-        slugging de apenas .286. Pegar fuerte y elevar: las dos cosas.</p>
-      </aside>
-    </div>
-  </section>
-
-  <dl class="kpi-strip" aria-label="Cifras clave">
-    <div class="kpi"><dt>Bolas en juego</dt><dd>123,430</dd>
-      <p class="kpi-note">25 mar – 27 sep 2026 · 2,429 partidos</p></div>
-    <div class="kpi"><dt>Velocidad media</dt><dd>88.3 mph</dd>
-      <p class="kpi-note">hard-hit (95+) el 38.9% · barrels el 7.7%</p></div>
-    <div class="kpi"><dt>La más dura</dt><dd>119.0 mph</dd>
-      <p class="kpi-note">Oneil Cruz, doble el 16 abr 2026</p></div>
-    <div class="kpi"><dt>Mayor EV media (≥250 BBE)</dt><dd>95.4 mph</dd>
-      <p class="kpi-note">James Wood, WSH · 337 bolas en juego</p></div>
-  </dl>
-
-  <section>
-    <div class="section-head">
-      <h2>El escalón de las 95</h2>
-      <p>Slugging en bolas en juego por tramo de velocidad de salida. Por debajo de 95 mph
-      la defensa llega; por encima, no. A 110+ mph el promedio es .775 y uno de cada cuatro
-      batazos es jonrón.</p>
-    </div>
-    <div id="ev-bars"></div>
-    <p class="filter-note">AVG/SLG solo sobre turnos terminados en bola en juego
-    (sin ponches ni bases por bolas; ver metodología).</p>
-  </section>
-
-  <section>
-    <div class="section-head">
-      <h2>Fuerte no basta: el ángulo</h2>
-      <p>Solo batazos duros (95+ mph), por ángulo de salida. La zona 25–35° es la fábrica
-      de jonrones; por encima de 35° el batazo duro se convierte en elevado de rutina
-      (AVG .176) y hacia abajo, en rodado a la defensa.</p>
-    </div>
-    <div id="angle-bars"></div>
-  </section>
-
-  <section class="controls" aria-label="Filtros de bateadores">
-    <label>Mínimo de bolas en juego
-      <input type="range" id="bat-min" min="150" max="400" step="10" value="250">
-      <span class="range-val" id="bat-min-val">250</span>
-    </label>
-  </section>
-  <p class="filter-note" id="bat-note" role="status"></p>
-
-  <section>
-    <div class="section-head">
-      <h2>Quién pega más duro, quién lo aprovecha</h2>
-      <p>Cada punto es un bateador: a la derecha, mayor velocidad media; arriba, mayor
-      porcentaje de barrels (fuerza + ángulo óptimo). James Wood lidera en velocidad media
-      entre los de 250+ bolas en juego; Munetaka Murakami convierte en barrels el 20.6%.</p>
-    </div>
-    <div class="map-wrap">
-      <svg id="bat-scatter" viewBox="0 0 1200 640" role="img"
-           aria-label="Dispersión de bateadores: velocidad media contra porcentaje de barrels"></svg>
-      <div class="tooltip" id="bat-tooltip" hidden></div>
-    </div>
-  </section>
-
-  <section class="table-section">
-    <div class="section-head">
-      <h2>La tabla de la fuerza</h2>
-      <p>Ordenable por encabezado. Baja el mínimo y aparece Aaron Judge: 94.0 mph de media
-      y 20.9% de barrels, pero con solo 153 bolas en juego en 2026.</p>
-    </div>
-    <div class="table-scroll">
-      <table id="bat-table">
-        <thead><tr>
-          <th scope="col">Bateador</th><th scope="col">Equipo</th>
-          <th scope="col" class="num sortable" data-key="bbe">BBE</th>
-          <th scope="col" class="num sortable" data-key="avg_ev">EV media</th>
-          <th scope="col" class="num sortable" data-key="max_ev">EV máx</th>
-          <th scope="col" class="num sortable" data-key="hard_hit_pct">Hard-hit %</th>
-          <th scope="col" class="num sortable" data-key="barrel_pct">Barrel %</th>
-          <th scope="col" class="num sortable" data-key="slg_bip">SLG en juego</th>
-          <th scope="col" class="num sortable" data-key="hr">HR</th>
-        </tr></thead>
-        <tbody></tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="method">
-    <h2>Metodología y límites</h2>
-    <ul>
-      <li><strong>Datos:</strong> Baseball Savant / Statcast (MLB), temporada regular 2026
-        completa: 123,430 bolas en juego con velocidad registrada, 25 mar – 27 sep,
-        2,429 partidos. <a href="https://baseballsavant.mlb.com/statcast_search">baseballsavant.mlb.com</a>.
-        Es la misma fuente que consulta pybaseball.</li>
-      <li><strong>Definiciones Statcast:</strong> hard-hit = 95+ mph; barrel = combinación
-        fuerza/ángulo clasificada por Statcast; sweet spot = ángulo 8–32°.</li>
-      <li><strong>AVG/SLG "en juego"</strong> cuentan solo turnos terminados en bola en
-        juego: excluyen ponches y bases por bolas por construcción, así que no son el
-        AVG/SLG oficial. Sirven para comparar tramos de velocidad entre sí.</li>
-      <li><strong>Excluidos:</strong> toques de sacrificio (no son un swing) y bolas en
-        juego sin velocidad registrada. Postemporada fuera.</li>
-      <li><strong>Reproducible:</strong> <span class="mono">mlb/src/mlb_exit_velocity.py</span>
-        descarga el CSV público por ventanas de medio mes y genera
-        <span class="mono">docs/data/mlb_exit_velocity.json</span>. Detalle y validación
-        contra el leaderboard de Savant en <span class="mono">AUDIT.md</span>.</li>
-    </ul>
-  </section>
+<main id="contenido">
+<section class="lede"><h1 class="small">Esta página se mudó.</h1>
+<p class="standfirst">Ahora vive en <a href="mlb/mlb.html">mlb/mlb.html</a>. Si tu navegador no redirige solo, entra por ese enlace. Las URLs planas de siempre quedan como redirección para que nada se rompa.</p>
+</section>
 </main>
-
-<footer>
-  <div class="rule-double" aria-hidden="true"></div>
-  <p class="foot-name">Sports Analytics — Eduardo Ramos, CFA</p>
-  <nav aria-label="Proyectos hermanos">
-    <a href="index.html">xG de la final</a>
-    <a href="https://github.com/EERamos/sports-analytics">Repositorio en GitHub</a>
-    <a href="https://eeramos.github.io/finance-analytics/">Finance Analytics</a>
-    <a href="https://eeramos.github.io/sports-finance-analytics/">Sports + Finance</a>
-  </nav>
-  <p class="foot-note">Data: Baseball Savant / Statcast (MLB), con atribución.
-  Análisis con fines educativos; no es consejo de apuestas ni de inversión.</p>
-</footer>
-
-<script src="mlb.js"></script>
+<script>location.replace("mlb/mlb.html"+location.hash);</script>
 </body>
 </html>
