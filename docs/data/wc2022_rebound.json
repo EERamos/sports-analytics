@@ -1,0 +1,652 @@
+{
+ "meta": {
+  "source": "StatsBomb open data, FIFA World Cup 2022 (43/106)",
+  "license": "Uso no comercial con atribución. Data: StatsBomb open data.",
+  "matches": 64,
+  "shots_non_penalty": 1430,
+  "possessions_with_shot": 1276,
+  "multi_shot_possessions": 134,
+  "second_plus_shots": 154,
+  "gap_median_s": 3.0,
+  "gap_le5_pct": 0.6429,
+  "outcomes_raw": {
+   "Blocked": 379,
+   "Goal": 152,
+   "Wayward": 85,
+   "Off T": 445,
+   "Post": 33,
+   "Saved": 331,
+   "Saved to Post": 3,
+   "Saved Off Target": 2
+  },
+  "limit_label": "Segunda ocasión = tiro de orden 2+ en la misma possession StatsBomb (rechace, bloqueo vivo o poste; no solo rebote del portero). Penales y periodo 5 excluidos. La suma de xG de una posesión doble-cuenta; se contrasta con xG máximo. Un torneo; asociación, no causalidad.",
+  "method": "Orden en posesión, resultado previo, segundos entre tiros, nivel posesión (goles vs xG suma/máx), bandas de xG."
+ },
+ "by_order": [
+  {
+   "group": "1er tiro de la posesión",
+   "n": 1276,
+   "share": 0.8923,
+   "xg_per_shot": 0.09,
+   "xg_total": 114.81,
+   "goals": 134,
+   "conv_pct": 0.105,
+   "gmxg_per100": 1.5,
+   "on_target_pct": 0.3378,
+   "under_pressure_pct": 0.1748,
+   "first_time_pct": 0.3143,
+   "shot_x_mean": 104.2
+  },
+  {
+   "group": "2º tiro (segunda ocasión)",
+   "n": 134,
+   "share": 0.0937,
+   "xg_per_shot": 0.152,
+   "xg_total": 20.34,
+   "goals": 17,
+   "conv_pct": 0.1269,
+   "gmxg_per100": -2.49,
+   "on_target_pct": 0.3358,
+   "under_pressure_pct": 0.0896,
+   "first_time_pct": 0.4328,
+   "shot_x_mean": 105.9
+  },
+  {
+   "group": "3er tiro o más",
+   "n": 20,
+   "share": 0.014,
+   "xg_per_shot": 0.136,
+   "xg_total": 2.73,
+   "goals": 1,
+   "conv_pct": 0.05,
+   "gmxg_per100": -8.63,
+   "on_target_pct": 0.5,
+   "under_pressure_pct": 0.15,
+   "first_time_pct": 0.45,
+   "shot_x_mean": 109.3
+  },
+  {
+   "group": "2º o más (rebote)",
+   "n": 154,
+   "share": 0.1077,
+   "xg_per_shot": 0.15,
+   "xg_total": 23.06,
+   "goals": 18,
+   "conv_pct": 0.1169,
+   "gmxg_per100": -3.29,
+   "on_target_pct": 0.3571,
+   "under_pressure_pct": 0.0974,
+   "first_time_pct": 0.4351,
+   "shot_x_mean": 106.3
+  }
+ ],
+ "by_prev": [
+  {
+   "group": "Tras bloqueo",
+   "prev_outcome": "Blocked",
+   "gap_median_s": 4,
+   "n": 85,
+   "share": 0.0594,
+   "xg_per_shot": 0.112,
+   "xg_total": 9.49,
+   "goals": 5,
+   "conv_pct": 0.0588,
+   "gmxg_per100": -5.28,
+   "on_target_pct": 0.2941,
+   "under_pressure_pct": 0.0588,
+   "first_time_pct": 0.4,
+   "shot_x_mean": 104.7
+  },
+  {
+   "group": "Tras atajada",
+   "prev_outcome": "Saved",
+   "gap_median_s": 2.0,
+   "n": 40,
+   "share": 0.028,
+   "xg_per_shot": 0.215,
+   "xg_total": 8.61,
+   "goals": 8,
+   "conv_pct": 0.2,
+   "gmxg_per100": -1.53,
+   "on_target_pct": 0.45,
+   "under_pressure_pct": 0.15,
+   "first_time_pct": 0.6,
+   "shot_x_mean": 109.4
+  },
+  {
+   "group": "Tras tiro desviado vivo",
+   "prev_outcome": "Wayward",
+   "gap_median_s": 4,
+   "n": 19,
+   "share": 0.0133,
+   "xg_per_shot": 0.171,
+   "xg_total": 3.24,
+   "goals": 5,
+   "conv_pct": 0.2632,
+   "gmxg_per100": 9.26,
+   "on_target_pct": 0.4737,
+   "under_pressure_pct": 0.1579,
+   "first_time_pct": 0.3158,
+   "shot_x_mean": 106.4
+  },
+  {
+   "group": "Tras poste",
+   "prev_outcome": "Post",
+   "gap_median_s": 10,
+   "n": 9,
+   "share": 0.0063,
+   "xg_per_shot": 0.188,
+   "xg_total": 1.69,
+   "goals": 0,
+   "conv_pct": 0.0,
+   "gmxg_per100": -18.76,
+   "on_target_pct": 0.3333,
+   "under_pressure_pct": 0.1111,
+   "first_time_pct": 0.2222,
+   "shot_x_mean": 108.8
+  }
+ ],
+ "by_gap": [
+  {
+   "group": "≤3 s tras el tiro previo",
+   "n": 79,
+   "share": 0.0552,
+   "xg_per_shot": 0.242,
+   "xg_total": 19.08,
+   "goals": 15,
+   "conv_pct": 0.1899,
+   "gmxg_per100": -5.16,
+   "on_target_pct": 0.3924,
+   "under_pressure_pct": 0.0886,
+   "first_time_pct": 0.5949,
+   "shot_x_mean": 109.8
+  },
+  {
+   "group": "4–5 s",
+   "n": 20,
+   "share": 0.014,
+   "xg_per_shot": 0.076,
+   "xg_total": 1.53,
+   "goals": 0,
+   "conv_pct": 0.0,
+   "gmxg_per100": -7.63,
+   "on_target_pct": 0.3,
+   "under_pressure_pct": 0.05,
+   "first_time_pct": 0.45,
+   "shot_x_mean": 103.2
+  },
+  {
+   "group": "6–10 s",
+   "n": 20,
+   "share": 0.014,
+   "xg_per_shot": 0.054,
+   "xg_total": 1.07,
+   "goals": 2,
+   "conv_pct": 0.1,
+   "gmxg_per100": 4.64,
+   "on_target_pct": 0.25,
+   "under_pressure_pct": 0.25,
+   "first_time_pct": 0.2,
+   "shot_x_mean": 102.8
+  },
+  {
+   "group": "11+ s",
+   "n": 35,
+   "share": 0.0245,
+   "xg_per_shot": 0.04,
+   "xg_total": 1.39,
+   "goals": 1,
+   "conv_pct": 0.0286,
+   "gmxg_per100": -1.11,
+   "on_target_pct": 0.3714,
+   "under_pressure_pct": 0.0571,
+   "first_time_pct": 0.2,
+   "shot_x_mean": 102.4
+  }
+ ],
+ "by_possession": [
+  {
+   "group": "Posesión de 1 tiro",
+   "possessions": 1142,
+   "share": 0.895,
+   "goals": 134,
+   "goal_pct": 0.1173,
+   "xg_sum_per_poss": 0.091,
+   "xg_max_per_poss": 0.091,
+   "goals_minus_xgsum_per100": 2.64,
+   "goals_minus_xgmax_per100": 2.64
+  },
+  {
+   "group": "Posesión de 2 tiros",
+   "possessions": 117,
+   "share": 0.0917,
+   "goals": 17,
+   "goal_pct": 0.1453,
+   "xg_sum_per_poss": 0.241,
+   "xg_max_per_poss": 0.187,
+   "goals_minus_xgsum_per100": -9.58,
+   "goals_minus_xgmax_per100": -4.22
+  },
+  {
+   "group": "Posesión de 3+ tiros",
+   "possessions": 17,
+   "share": 0.0133,
+   "goals": 1,
+   "goal_pct": 0.0588,
+   "xg_sum_per_poss": 0.345,
+   "xg_max_per_poss": 0.208,
+   "goals_minus_xgsum_per100": -28.58,
+   "goals_minus_xgmax_per100": -14.93
+  }
+ ],
+ "by_band": [
+  {
+   "group": "xG 0–.05 · 1er tiro",
+   "band": "xG 0–.05",
+   "order_group": "1er tiro",
+   "n": 620,
+   "share": 0.4336,
+   "xg_per_shot": 0.028,
+   "xg_total": 17.13,
+   "goals": 16,
+   "conv_pct": 0.0258,
+   "gmxg_per100": -0.18,
+   "on_target_pct": 0.2629,
+   "under_pressure_pct": 0.129,
+   "first_time_pct": 0.2226,
+   "shot_x_mean": 99.7
+  },
+  {
+   "group": "xG 0–.05 · 2º+",
+   "band": "xG 0–.05",
+   "order_group": "2º+",
+   "n": 64,
+   "share": 0.0448,
+   "xg_per_shot": 0.027,
+   "xg_total": 1.76,
+   "goals": 2,
+   "conv_pct": 0.0312,
+   "gmxg_per100": 0.38,
+   "on_target_pct": 0.2656,
+   "under_pressure_pct": 0.0312,
+   "first_time_pct": 0.3125,
+   "shot_x_mean": 100.0
+  },
+  {
+   "group": "xG .05–.10 · 1er tiro",
+   "band": "xG .05–.10",
+   "order_group": "1er tiro",
+   "n": 338,
+   "share": 0.2364,
+   "xg_per_shot": 0.071,
+   "xg_total": 24.02,
+   "goals": 26,
+   "conv_pct": 0.0769,
+   "gmxg_per100": 0.58,
+   "on_target_pct": 0.2811,
+   "under_pressure_pct": 0.2367,
+   "first_time_pct": 0.3225,
+   "shot_x_mean": 106.5
+  },
+  {
+   "group": "xG .05–.10 · 2º+",
+   "band": "xG .05–.10",
+   "order_group": "2º+",
+   "n": 33,
+   "share": 0.0231,
+   "xg_per_shot": 0.065,
+   "xg_total": 2.13,
+   "goals": 1,
+   "conv_pct": 0.0303,
+   "gmxg_per100": -3.42,
+   "on_target_pct": 0.303,
+   "under_pressure_pct": 0.1515,
+   "first_time_pct": 0.5455,
+   "shot_x_mean": 106.8
+  },
+  {
+   "group": "xG .10–.20 · 1er tiro",
+   "band": "xG .10–.20",
+   "order_group": "1er tiro",
+   "n": 171,
+   "share": 0.1196,
+   "xg_per_shot": 0.137,
+   "xg_total": 23.5,
+   "goals": 33,
+   "conv_pct": 0.193,
+   "gmxg_per100": 5.55,
+   "on_target_pct": 0.4211,
+   "under_pressure_pct": 0.2456,
+   "first_time_pct": 0.4386,
+   "shot_x_mean": 109.4
+  },
+  {
+   "group": "xG .10–.20 · 2º+",
+   "band": "xG .10–.20",
+   "order_group": "2º+",
+   "n": 22,
+   "share": 0.0154,
+   "xg_per_shot": 0.139,
+   "xg_total": 3.06,
+   "goals": 3,
+   "conv_pct": 0.1364,
+   "gmxg_per100": -0.26,
+   "on_target_pct": 0.3636,
+   "under_pressure_pct": 0.2273,
+   "first_time_pct": 0.4091,
+   "shot_x_mean": 111.0
+  },
+  {
+   "group": "xG .20–.35 · 1er tiro",
+   "band": "xG .20–.35",
+   "order_group": "1er tiro",
+   "n": 94,
+   "share": 0.0657,
+   "xg_per_shot": 0.258,
+   "xg_total": 24.28,
+   "goals": 26,
+   "conv_pct": 0.2766,
+   "gmxg_per100": 1.83,
+   "on_target_pct": 0.5745,
+   "under_pressure_pct": 0.1383,
+   "first_time_pct": 0.5426,
+   "shot_x_mean": 111.1
+  },
+  {
+   "group": "xG .20–.35 · 2º+",
+   "band": "xG .20–.35",
+   "order_group": "2º+",
+   "n": 15,
+   "share": 0.0105,
+   "xg_per_shot": 0.264,
+   "xg_total": 3.97,
+   "goals": 2,
+   "conv_pct": 0.1333,
+   "gmxg_per100": -13.1,
+   "on_target_pct": 0.4667,
+   "under_pressure_pct": 0.1333,
+   "first_time_pct": 0.4667,
+   "shot_x_mean": 112.3
+  },
+  {
+   "group": "xG .35+ · 1er tiro",
+   "band": "xG .35+",
+   "order_group": "1er tiro",
+   "n": 53,
+   "share": 0.0371,
+   "xg_per_shot": 0.488,
+   "xg_total": 25.88,
+   "goals": 33,
+   "conv_pct": 0.6226,
+   "gmxg_per100": 13.43,
+   "on_target_pct": 0.8868,
+   "under_pressure_pct": 0.1509,
+   "first_time_pct": 0.5283,
+   "shot_x_mean": 112.2
+  },
+  {
+   "group": "xG .35+ · 2º+",
+   "band": "xG .35+",
+   "order_group": "2º+",
+   "n": 20,
+   "share": 0.014,
+   "xg_per_shot": 0.608,
+   "xg_total": 12.16,
+   "goals": 10,
+   "conv_pct": 0.5,
+   "gmxg_per100": -10.78,
+   "on_target_pct": 0.65,
+   "under_pressure_pct": 0.05,
+   "first_time_pct": 0.65,
+   "shot_x_mean": 116.1
+  }
+ ],
+ "first_outcome": [
+  {
+   "group": "Post",
+   "n": 29,
+   "second_chance_pct": 0.2759,
+   "xg_per_shot": 0.111
+  },
+  {
+   "group": "Wayward",
+   "n": 77,
+   "second_chance_pct": 0.2208,
+   "xg_per_shot": 0.077
+  },
+  {
+   "group": "Blocked",
+   "n": 340,
+   "second_chance_pct": 0.2176,
+   "xg_per_shot": 0.052
+  },
+  {
+   "group": "Saved",
+   "n": 294,
+   "second_chance_pct": 0.1156,
+   "xg_per_shot": 0.093
+  },
+  {
+   "group": "Goal",
+   "n": 134,
+   "second_chance_pct": 0,
+   "xg_per_shot": 0.234
+  },
+  {
+   "group": "Off T",
+   "n": 398,
+   "second_chance_pct": 0,
+   "xg_per_shot": 0.072
+  }
+ ],
+ "players": [
+  {
+   "player": "Serge Gnabry",
+   "team": "Germany",
+   "shots": 12,
+   "second_shots": 5,
+   "second_share": 0.4167,
+   "second_goals": 0,
+   "second_xg": 0.43,
+   "second_xg_per_shot": 0.086
+  },
+  {
+   "player": "Romelu Lukaku Menama",
+   "team": "Belgium",
+   "shots": 5,
+   "second_shots": 3,
+   "second_share": 0.6,
+   "second_goals": 0,
+   "second_xg": 0.81,
+   "second_xg_per_shot": 0.27
+  },
+  {
+   "player": "Kylian Mbappé Lottin",
+   "team": "France",
+   "shots": 29,
+   "second_shots": 3,
+   "second_share": 0.1034,
+   "second_goals": 1,
+   "second_xg": 0.16,
+   "second_xg_per_shot": 0.053
+  },
+  {
+   "player": "Memphis Depay",
+   "team": "Netherlands",
+   "shots": 10,
+   "second_shots": 3,
+   "second_share": 0.3,
+   "second_goals": 0,
+   "second_xg": 0.47,
+   "second_xg_per_shot": 0.155
+  },
+  {
+   "player": "Olivier Giroud",
+   "team": "France",
+   "shots": 17,
+   "second_shots": 3,
+   "second_share": 0.1765,
+   "second_goals": 0,
+   "second_xg": 0.48,
+   "second_xg_per_shot": 0.161
+  },
+  {
+   "player": "Vinícius José Paixão de Oliveira Júnior",
+   "team": "Brazil",
+   "shots": 9,
+   "second_shots": 3,
+   "second_share": 0.3333,
+   "second_goals": 1,
+   "second_xg": 0.2,
+   "second_xg_per_shot": 0.065
+  },
+  {
+   "player": "Lionel Andrés Messi Cuccittini",
+   "team": "Argentina",
+   "shots": 27,
+   "second_shots": 3,
+   "second_share": 0.1111,
+   "second_goals": 1,
+   "second_xg": 0.63,
+   "second_xg_per_shot": 0.21
+  },
+  {
+   "player": "Andrej Kramarić",
+   "team": "Croatia",
+   "shots": 10,
+   "second_shots": 3,
+   "second_share": 0.3,
+   "second_goals": 0,
+   "second_xg": 0.33,
+   "second_xg_per_shot": 0.11
+  }
+ ],
+ "teams": [
+  {
+   "team": "France",
+   "shots": 100,
+   "second_shots": 14,
+   "second_share": 0.14,
+   "second_goals": 3,
+   "second_xg": 1.83,
+   "second_xg_per_shot": 0.131
+  },
+  {
+   "team": "Croatia",
+   "shots": 79,
+   "second_shots": 11,
+   "second_share": 0.1392,
+   "second_goals": 0,
+   "second_xg": 1.11,
+   "second_xg_per_shot": 0.101
+  },
+  {
+   "team": "Germany",
+   "shots": 67,
+   "second_shots": 11,
+   "second_share": 0.1642,
+   "second_goals": 0,
+   "second_xg": 0.91,
+   "second_xg_per_shot": 0.083
+  },
+  {
+   "team": "Japan",
+   "shots": 44,
+   "second_shots": 10,
+   "second_share": 0.2273,
+   "second_goals": 1,
+   "second_xg": 1.14,
+   "second_xg_per_shot": 0.114
+  },
+  {
+   "team": "Brazil",
+   "shots": 94,
+   "second_shots": 10,
+   "second_share": 0.1064,
+   "second_goals": 2,
+   "second_xg": 1.22,
+   "second_xg_per_shot": 0.122
+  },
+  {
+   "team": "Argentina",
+   "shots": 96,
+   "second_shots": 10,
+   "second_share": 0.1042,
+   "second_goals": 1,
+   "second_xg": 1.91,
+   "second_xg_per_shot": 0.191
+  },
+  {
+   "team": "Morocco",
+   "shots": 62,
+   "second_shots": 7,
+   "second_share": 0.1129,
+   "second_goals": 0,
+   "second_xg": 0.79,
+   "second_xg_per_shot": 0.114
+  },
+  {
+   "team": "Iran",
+   "shots": 32,
+   "second_shots": 7,
+   "second_share": 0.2188,
+   "second_goals": 1,
+   "second_xg": 0.41,
+   "second_xg_per_shot": 0.059
+  },
+  {
+   "team": "Netherlands",
+   "shots": 43,
+   "second_shots": 6,
+   "second_share": 0.1395,
+   "second_goals": 2,
+   "second_xg": 1.55,
+   "second_xg_per_shot": 0.258
+  },
+  {
+   "team": "Ecuador",
+   "shots": 29,
+   "second_shots": 5,
+   "second_share": 0.1724,
+   "second_goals": 2,
+   "second_xg": 1.64,
+   "second_xg_per_shot": 0.329
+  },
+  {
+   "team": "Switzerland",
+   "shots": 37,
+   "second_shots": 5,
+   "second_share": 0.1351,
+   "second_goals": 0,
+   "second_xg": 1.14,
+   "second_xg_per_shot": 0.228
+  },
+  {
+   "team": "Denmark",
+   "shots": 35,
+   "second_shots": 5,
+   "second_share": 0.1429,
+   "second_goals": 1,
+   "second_xg": 0.92,
+   "second_xg_per_shot": 0.184
+  },
+  {
+   "team": "Mexico",
+   "shots": 41,
+   "second_shots": 5,
+   "second_share": 0.122,
+   "second_goals": 0,
+   "second_xg": 0.1,
+   "second_xg_per_shot": 0.021
+  },
+  {
+   "team": "South Korea",
+   "shots": 48,
+   "second_shots": 5,
+   "second_share": 0.1042,
+   "second_goals": 0,
+   "second_xg": 0.35,
+   "second_xg_per_shot": 0.069
+  }
+ ]
+}

@@ -1,0 +1,927 @@
+{
+ "meta": {
+  "source": "StatsBomb open data (uso no comercial, con atribución)",
+  "competition": "FIFA World Cup 2022 (43/106)",
+  "matches": 64,
+  "cutoff": "2022-12-18 (final); torneo completo, periodos 1-4",
+  "window_seconds": 15,
+  "penalties_excluded": true,
+  "method": "Ventana 15 s tras el lanzamiento, mismo equipo/periodo, atribuido al lanzamiento más reciente; ver docstring."
+ },
+ "corners": {
+  "total": {
+   "n": 569,
+   "with_shot_pct": 0.301,
+   "shots": 193,
+   "xg": 19.75,
+   "xg_per": 0.0347,
+   "goals": 14,
+   "goal_pct": 0.0246
+  },
+  "sensitivity": {
+   "w10": {
+    "n": 569,
+    "with_shot_pct": 0.279,
+    "shots": 174,
+    "xg": 17.05,
+    "xg_per": 0.03,
+    "goals": 12,
+    "goal_pct": 0.0211
+   },
+   "w15": {
+    "n": 569,
+    "with_shot_pct": 0.301,
+    "shots": 193,
+    "xg": 19.75,
+    "xg_per": 0.0347,
+    "goals": 14,
+    "goal_pct": 0.0246
+   },
+   "w20": {
+    "n": 569,
+    "with_shot_pct": 0.306,
+    "shots": 197,
+    "xg": 19.93,
+    "xg_per": 0.035,
+    "goals": 14,
+    "goal_pct": 0.0246
+   }
+  },
+  "by_technique": [
+   {
+    "group": "Inswinging",
+    "n": 234,
+    "with_shot_pct": 0.244,
+    "shots": 65,
+    "xg": 7.77,
+    "xg_per": 0.0332,
+    "goals": 5,
+    "goal_pct": 0.0214
+   },
+   {
+    "group": "Outswinging",
+    "n": 206,
+    "with_shot_pct": 0.383,
+    "shots": 89,
+    "xg": 8.88,
+    "xg_per": 0.0431,
+    "goals": 7,
+    "goal_pct": 0.034
+   },
+   {
+    "group": "Sin técnica (raso/corto)",
+    "n": 109,
+    "with_shot_pct": 0.248,
+    "shots": 28,
+    "xg": 1.85,
+    "xg_per": 0.017,
+    "goals": 2,
+    "goal_pct": 0.0183
+   },
+   {
+    "group": "Straight",
+    "n": 20,
+    "with_shot_pct": 0.4,
+    "shots": 11,
+    "xg": 1.25,
+    "xg_per": 0.0624,
+    "goals": 0,
+    "goal_pct": 0.0
+   }
+  ],
+  "by_short": [
+   {
+    "group": "Corto/raso",
+    "n": 109,
+    "with_shot_pct": 0.248,
+    "shots": 28,
+    "xg": 1.85,
+    "xg_per": 0.017,
+    "goals": 2,
+    "goal_pct": 0.0183
+   },
+   {
+    "group": "Al área",
+    "n": 460,
+    "with_shot_pct": 0.313,
+    "shots": 165,
+    "xg": 17.89,
+    "xg_per": 0.0389,
+    "goals": 12,
+    "goal_pct": 0.0261
+   }
+  ],
+  "by_zone_x": [
+   {
+    "group": "Zona penal (102–114)",
+    "n": 291,
+    "with_shot_pct": 0.357,
+    "shots": 116,
+    "xg": 11.11,
+    "xg_per": 0.0382,
+    "goals": 10,
+    "goal_pct": 0.0344
+   },
+   {
+    "group": "Área chica (x≥114)",
+    "n": 255,
+    "with_shot_pct": 0.239,
+    "shots": 71,
+    "xg": 8.22,
+    "xg_per": 0.0323,
+    "goals": 4,
+    "goal_pct": 0.0157
+   },
+   {
+    "group": "Fuera del área (x<102)",
+    "n": 23,
+    "with_shot_pct": 0.261,
+    "shots": 6,
+    "xg": 0.41,
+    "xg_per": 0.018,
+    "goals": 0,
+    "goal_pct": 0.0
+   }
+  ],
+  "by_zone_y": [
+   {
+    "group": "Centro",
+    "n": 432,
+    "with_shot_pct": 0.331,
+    "shots": 164,
+    "xg": 17.81,
+    "xg_per": 0.0412,
+    "goals": 12,
+    "goal_pct": 0.0278
+   },
+   {
+    "group": "Primer palo",
+    "n": 114,
+    "with_shot_pct": 0.219,
+    "shots": 26,
+    "xg": 1.74,
+    "xg_per": 0.0153,
+    "goals": 2,
+    "goal_pct": 0.0175
+   },
+   {
+    "group": "Segundo palo",
+    "n": 23,
+    "with_shot_pct": 0.13,
+    "shots": 3,
+    "xg": 0.19,
+    "xg_per": 0.0085,
+    "goals": 0,
+    "goal_pct": 0.0
+   }
+  ],
+  "head_share_window_shots": 0.503
+ },
+ "freekicks_indirect": {
+  "total": {
+   "n": 616,
+   "with_shot_pct": 0.138,
+   "shots": 87,
+   "xg": 8.11,
+   "xg_per": 0.0132,
+   "goals": 9,
+   "goal_pct": 0.0146
+  },
+  "sensitivity": {
+   "w10": {
+    "n": 616,
+    "with_shot_pct": 0.125,
+    "shots": 79,
+    "xg": 7.52,
+    "xg_per": 0.0122,
+    "goals": 8,
+    "goal_pct": 0.013
+   },
+   "w15": {
+    "n": 616,
+    "with_shot_pct": 0.138,
+    "shots": 87,
+    "xg": 8.11,
+    "xg_per": 0.0132,
+    "goals": 9,
+    "goal_pct": 0.0146
+   },
+   "w20": {
+    "n": 616,
+    "with_shot_pct": 0.151,
+    "shots": 96,
+    "xg": 8.63,
+    "xg_per": 0.014,
+    "goals": 10,
+    "goal_pct": 0.0162
+   }
+  },
+  "by_start": [
+   {
+    "group": "x 60–80",
+    "n": 374,
+    "with_shot_pct": 0.053,
+    "shots": 20,
+    "xg": 1.23,
+    "xg_per": 0.0033,
+    "goals": 0,
+    "goal_pct": 0.0
+   },
+   {
+    "group": "x 80–102",
+    "n": 211,
+    "with_shot_pct": 0.246,
+    "shots": 53,
+    "xg": 5.45,
+    "xg_per": 0.0258,
+    "goals": 7,
+    "goal_pct": 0.0332
+   },
+   {
+    "group": "x ≥102 (borde del área)",
+    "n": 31,
+    "with_shot_pct": 0.419,
+    "shots": 14,
+    "xg": 1.43,
+    "xg_per": 0.0462,
+    "goals": 2,
+    "goal_pct": 0.0645
+   }
+  ]
+ },
+ "direct_freekick_shots": {
+  "n": 46,
+  "xg": 1.99,
+  "goals": 2,
+  "xg_per_shot": 0.043
+ },
+ "direct_corner_shots": {
+  "n": 2,
+  "xg": 0.0,
+  "goals": 0
+ },
+ "by_play_pattern": [
+  {
+   "pattern": "Regular Play",
+   "shots": 446,
+   "xg": 43.53,
+   "goals": 51,
+   "xg_per_shot": 0.098
+  },
+  {
+   "pattern": "From Throw In",
+   "shots": 298,
+   "xg": 25.4,
+   "goals": 26,
+   "xg_per_shot": 0.085
+  },
+  {
+   "pattern": "From Free Kick",
+   "shots": 285,
+   "xg": 23.14,
+   "goals": 29,
+   "xg_per_shot": 0.081
+  },
+  {
+   "pattern": "From Corner",
+   "shots": 223,
+   "xg": 22.76,
+   "goals": 17,
+   "xg_per_shot": 0.102
+  },
+  {
+   "pattern": "From Goal Kick",
+   "shots": 80,
+   "xg": 9.59,
+   "goals": 15,
+   "xg_per_shot": 0.12
+  },
+  {
+   "pattern": "From Counter",
+   "shots": 56,
+   "xg": 8.93,
+   "goals": 10,
+   "xg_per_shot": 0.159
+  },
+  {
+   "pattern": "From Keeper",
+   "shots": 21,
+   "xg": 2.22,
+   "goals": 2,
+   "xg_per_shot": 0.106
+  },
+  {
+   "pattern": "From Kick Off",
+   "shots": 17,
+   "xg": 1.61,
+   "goals": 2,
+   "xg_per_shot": 0.095
+  },
+  {
+   "pattern": "Other",
+   "shots": 4,
+   "xg": 0.7,
+   "goals": 0,
+   "xg_per_shot": 0.175
+  }
+ ],
+ "header_share": {
+  "set_piece_pattern": 0.301,
+  "other": 0.107
+ },
+ "teams": [
+  {
+   "team": "France",
+   "corners": 38,
+   "corner_xg_for": 1.84,
+   "corner_xg_per": 0.048,
+   "corner_goals_for": 2,
+   "corner_xg_against": 0.6,
+   "corner_goals_against": 1,
+   "freekicks": 34,
+   "freekick_xg_for": 0.32,
+   "freekick_goals_for": 0,
+   "xg_total_nonpen": 10.25,
+   "sp_share_pattern": 0.312
+  },
+  {
+   "team": "Argentina",
+   "corners": 38,
+   "corner_xg_for": 1.57,
+   "corner_xg_per": 0.041,
+   "corner_goals_for": 1,
+   "corner_xg_against": 0.31,
+   "corner_goals_against": 0,
+   "freekicks": 44,
+   "freekick_xg_for": 0.44,
+   "freekick_goals_for": 1,
+   "xg_total_nonpen": 10.02,
+   "sp_share_pattern": 0.283
+  },
+  {
+   "team": "Denmark",
+   "corners": 21,
+   "corner_xg_for": 1.42,
+   "corner_xg_per": 0.068,
+   "corner_goals_for": 1,
+   "corner_xg_against": 0.91,
+   "corner_goals_against": 0,
+   "freekicks": 10,
+   "freekick_xg_for": 0,
+   "freekick_goals_for": 0,
+   "xg_total_nonpen": 3.19,
+   "sp_share_pattern": 0.446
+  },
+  {
+   "team": "Switzerland",
+   "corners": 20,
+   "corner_xg_for": 1.18,
+   "corner_xg_per": 0.059,
+   "corner_goals_for": 1,
+   "corner_xg_against": 0.61,
+   "corner_goals_against": 1,
+   "freekicks": 14,
+   "freekick_xg_for": 0.77,
+   "freekick_goals_for": 0,
+   "xg_total_nonpen": 6.09,
+   "sp_share_pattern": 0.513
+  },
+  {
+   "team": "Cameroon",
+   "corners": 12,
+   "corner_xg_for": 1.11,
+   "corner_xg_per": 0.093,
+   "corner_goals_for": 1,
+   "corner_xg_against": 0.6,
+   "corner_goals_against": 0,
+   "freekicks": 11,
+   "freekick_xg_for": 0.34,
+   "freekick_goals_for": 0,
+   "xg_total_nonpen": 3.07,
+   "sp_share_pattern": 0.476
+  },
+  {
+   "team": "Ecuador",
+   "corners": 11,
+   "corner_xg_for": 1.1,
+   "corner_xg_per": 0.1,
+   "corner_goals_for": 1,
+   "corner_xg_against": 0.1,
+   "corner_goals_against": 0,
+   "freekicks": 23,
+   "freekick_xg_for": 0.09,
+   "freekick_goals_for": 0,
+   "xg_total_nonpen": 3.02,
+   "sp_share_pattern": 0.409
+  },
+  {
+   "team": "South Korea",
+   "corners": 24,
+   "corner_xg_for": 1.0,
+   "corner_xg_per": 0.041,
+   "corner_goals_for": 1,
+   "corner_xg_against": 0.66,
+   "corner_goals_against": 0,
+   "freekicks": 9,
+   "freekick_xg_for": 0.02,
+   "freekick_goals_for": 1,
+   "xg_total_nonpen": 3.6,
+   "sp_share_pattern": 0.447
+  },
+  {
+   "team": "Brazil",
+   "corners": 36,
+   "corner_xg_for": 0.95,
+   "corner_xg_per": 0.026,
+   "corner_goals_for": 0,
+   "corner_xg_against": 0.44,
+   "corner_goals_against": 0,
+   "freekicks": 32,
+   "freekick_xg_for": 0.14,
+   "freekick_goals_for": 0,
+   "xg_total_nonpen": 9.72,
+   "sp_share_pattern": 0.283
+  },
+  {
+   "team": "United States",
+   "corners": 22,
+   "corner_xg_for": 0.92,
+   "corner_xg_per": 0.042,
+   "corner_goals_for": 1,
+   "corner_xg_against": 0.53,
+   "corner_goals_against": 0,
+   "freekicks": 16,
+   "freekick_xg_for": 0,
+   "freekick_goals_for": 0,
+   "xg_total_nonpen": 3.94,
+   "sp_share_pattern": 0.397
+  },
+  {
+   "team": "England",
+   "corners": 25,
+   "corner_xg_for": 0.89,
+   "corner_xg_per": 0.036,
+   "corner_goals_for": 1,
+   "corner_xg_against": 0.15,
+   "corner_goals_against": 1,
+   "freekicks": 33,
+   "freekick_xg_for": 0.42,
+   "freekick_goals_for": 0,
+   "xg_total_nonpen": 7.17,
+   "sp_share_pattern": 0.335
+  },
+  {
+   "team": "Canada",
+   "corners": 12,
+   "corner_xg_for": 0.83,
+   "corner_xg_per": 0.069,
+   "corner_goals_for": 0,
+   "corner_xg_against": 0.07,
+   "corner_goals_against": 0,
+   "freekicks": 17,
+   "freekick_xg_for": 0,
+   "freekick_goals_for": 0,
+   "xg_total_nonpen": 3.15,
+   "sp_share_pattern": 0.365
+  },
+  {
+   "team": "Japan",
+   "corners": 19,
+   "corner_xg_for": 0.79,
+   "corner_xg_per": 0.041,
+   "corner_goals_for": 1,
+   "corner_xg_against": 0.28,
+   "corner_goals_against": 0,
+   "freekicks": 16,
+   "freekick_xg_for": 0.05,
+   "freekick_goals_for": 0,
+   "xg_total_nonpen": 4.25,
+   "sp_share_pattern": 0.561
+  },
+  {
+   "team": "Germany",
+   "corners": 25,
+   "corner_xg_for": 0.79,
+   "corner_xg_per": 0.032,
+   "corner_goals_for": 0,
+   "corner_xg_against": 0.08,
+   "corner_goals_against": 0,
+   "freekicks": 13,
+   "freekick_xg_for": 0.08,
+   "freekick_goals_for": 0,
+   "xg_total_nonpen": 7.45,
+   "sp_share_pattern": 0.208
+  },
+  {
+   "team": "Mexico",
+   "corners": 16,
+   "corner_xg_for": 0.62,
+   "corner_xg_per": 0.039,
+   "corner_goals_for": 1,
+   "corner_xg_against": 0.35,
+   "corner_goals_against": 1,
+   "freekicks": 21,
+   "freekick_xg_for": 0.4,
+   "freekick_goals_for": 0,
+   "xg_total_nonpen": 3.06,
+   "sp_share_pattern": 0.573
+  },
+  {
+   "team": "Portugal",
+   "corners": 28,
+   "corner_xg_for": 0.57,
+   "corner_xg_per": 0.02,
+   "corner_goals_for": 1,
+   "corner_xg_against": 1.62,
+   "corner_goals_against": 2,
+   "freekicks": 25,
+   "freekick_xg_for": 0.23,
+   "freekick_goals_for": 0,
+   "xg_total_nonpen": 5.75,
+   "sp_share_pattern": 0.263
+  },
+  {
+   "team": "Belgium",
+   "corners": 17,
+   "corner_xg_for": 0.55,
+   "corner_xg_per": 0.033,
+   "corner_goals_for": 0,
+   "corner_xg_against": 0.13,
+   "corner_goals_against": 0,
+   "freekicks": 15,
+   "freekick_xg_for": 0.11,
+   "freekick_goals_for": 0,
+   "xg_total_nonpen": 3.69,
+   "sp_share_pattern": 0.36
+  },
+  {
+   "team": "Tunisia",
+   "corners": 21,
+   "corner_xg_for": 0.41,
+   "corner_xg_per": 0.02,
+   "corner_goals_for": 0,
+   "corner_xg_against": 1.26,
+   "corner_goals_against": 0,
+   "freekicks": 15,
+   "freekick_xg_for": 0,
+   "freekick_goals_for": 0,
+   "xg_total_nonpen": 2.41,
+   "sp_share_pattern": 0.17
+  },
+  {
+   "team": "Croatia",
+   "corners": 30,
+   "corner_xg_for": 0.4,
+   "corner_xg_per": 0.013,
+   "corner_goals_for": 0,
+   "corner_xg_against": 1.07,
+   "corner_goals_against": 1,
+   "freekicks": 33,
+   "freekick_xg_for": 0.34,
+   "freekick_goals_for": 1,
+   "xg_total_nonpen": 6.9,
+   "sp_share_pattern": 0.243
+  },
+  {
+   "team": "Morocco",
+   "corners": 12,
+   "corner_xg_for": 0.36,
+   "corner_xg_per": 0.03,
+   "corner_goals_for": 0,
+   "corner_xg_against": 1.58,
+   "corner_goals_against": 0,
+   "freekicks": 29,
+   "freekick_xg_for": 1.45,
+   "freekick_goals_for": 2,
+   "xg_total_nonpen": 5.54,
+   "sp_share_pattern": 0.553
+  },
+  {
+   "team": "Wales",
+   "corners": 6,
+   "corner_xg_for": 0.34,
+   "corner_xg_per": 0.056,
+   "corner_goals_for": 0,
+   "corner_xg_against": 0.61,
+   "corner_goals_against": 0,
+   "freekicks": 12,
+   "freekick_xg_for": 0.2,
+   "freekick_goals_for": 0,
+   "xg_total_nonpen": 1.44,
+   "sp_share_pattern": 0.474
+  },
+  {
+   "team": "Poland",
+   "corners": 11,
+   "corner_xg_for": 0.32,
+   "corner_xg_per": 0.029,
+   "corner_goals_for": 0,
+   "corner_xg_against": 0.44,
+   "corner_goals_against": 0,
+   "freekicks": 14,
+   "freekick_xg_for": 0.11,
+   "freekick_goals_for": 0,
+   "xg_total_nonpen": 3.1,
+   "sp_share_pattern": 0.382
+  },
+  {
+   "team": "Senegal",
+   "corners": 21,
+   "corner_xg_for": 0.29,
+   "corner_xg_per": 0.014,
+   "corner_goals_for": 1,
+   "corner_xg_against": 0.94,
+   "corner_goals_against": 1,
+   "freekicks": 19,
+   "freekick_xg_for": 0.35,
+   "freekick_goals_for": 1,
+   "xg_total_nonpen": 3.49,
+   "sp_share_pattern": 0.325
+  },
+  {
+   "team": "Netherlands",
+   "corners": 19,
+   "corner_xg_for": 0.28,
+   "corner_xg_per": 0.015,
+   "corner_goals_for": 0,
+   "corner_xg_against": 1.19,
+   "corner_goals_against": 1,
+   "freekicks": 26,
+   "freekick_xg_for": 0.32,
+   "freekick_goals_for": 1,
+   "xg_total_nonpen": 4.99,
+   "sp_share_pattern": 0.154
+  },
+  {
+   "team": "Serbia",
+   "corners": 9,
+   "corner_xg_for": 0.27,
+   "corner_xg_per": 0.03,
+   "corner_goals_for": 0,
+   "corner_xg_against": 1.12,
+   "corner_goals_against": 1,
+   "freekicks": 13,
+   "freekick_xg_for": 0.12,
+   "freekick_goals_for": 1,
+   "xg_total_nonpen": 3.09,
+   "sp_share_pattern": 0.193
+  },
+  {
+   "team": "Ghana",
+   "corners": 13,
+   "corner_xg_for": 0.26,
+   "corner_xg_per": 0.02,
+   "corner_goals_for": 0,
+   "corner_xg_against": 0.46,
+   "corner_goals_against": 0,
+   "freekicks": 13,
+   "freekick_xg_for": 0.43,
+   "freekick_goals_for": 1,
+   "xg_total_nonpen": 2.57,
+   "sp_share_pattern": 0.379
+  },
+  {
+   "team": "Australia",
+   "corners": 8,
+   "corner_xg_for": 0.23,
+   "corner_xg_per": 0.029,
+   "corner_goals_for": 0,
+   "corner_xg_against": 0.6,
+   "corner_goals_against": 1,
+   "freekicks": 14,
+   "freekick_xg_for": 0.1,
+   "freekick_goals_for": 0,
+   "xg_total_nonpen": 1.58,
+   "sp_share_pattern": 0.263
+  },
+  {
+   "team": "Spain",
+   "corners": 21,
+   "corner_xg_for": 0.18,
+   "corner_xg_per": 0.008,
+   "corner_goals_for": 0,
+   "corner_xg_against": 0.07,
+   "corner_goals_against": 0,
+   "freekicks": 25,
+   "freekick_xg_for": 0.07,
+   "freekick_goals_for": 0,
+   "xg_total_nonpen": 3.97,
+   "sp_share_pattern": 0.2
+  },
+  {
+   "team": "Uruguay",
+   "corners": 8,
+   "corner_xg_for": 0.11,
+   "corner_xg_per": 0.013,
+   "corner_goals_for": 0,
+   "corner_xg_against": 0.05,
+   "corner_goals_against": 0,
+   "freekicks": 16,
+   "freekick_xg_for": 0.19,
+   "freekick_goals_for": 0,
+   "xg_total_nonpen": 3.27,
+   "sp_share_pattern": 0.17
+  },
+  {
+   "team": "Qatar",
+   "corners": 9,
+   "corner_xg_for": 0.07,
+   "corner_xg_per": 0.007,
+   "corner_goals_for": 0,
+   "corner_xg_against": 0.41,
+   "corner_goals_against": 1,
+   "freekicks": 14,
+   "freekick_xg_for": 0.19,
+   "freekick_goals_for": 0,
+   "xg_total_nonpen": 1.41,
+   "sp_share_pattern": 0.401
+  },
+  {
+   "team": "Iran",
+   "corners": 8,
+   "corner_xg_for": 0.05,
+   "corner_xg_per": 0.006,
+   "corner_goals_for": 0,
+   "corner_xg_against": 0.17,
+   "corner_goals_against": 1,
+   "freekicks": 12,
+   "freekick_xg_for": 0.37,
+   "freekick_goals_for": 0,
+   "xg_total_nonpen": 3.05,
+   "sp_share_pattern": 0.284
+  },
+  {
+   "team": "Saudi Arabia",
+   "corners": 8,
+   "corner_xg_for": 0.04,
+   "corner_xg_per": 0.005,
+   "corner_goals_for": 0,
+   "corner_xg_against": 1.71,
+   "corner_goals_against": 1,
+   "freekicks": 15,
+   "freekick_xg_for": 0.25,
+   "freekick_goals_for": 0,
+   "xg_total_nonpen": 2.42,
+   "sp_share_pattern": 0.249
+  },
+  {
+   "team": "Costa Rica",
+   "corners": 1,
+   "corner_xg_for": 0,
+   "corner_xg_per": 0.0,
+   "corner_goals_for": 0,
+   "corner_xg_against": 0.63,
+   "corner_goals_against": 0,
+   "freekicks": 13,
+   "freekick_xg_for": 0.2,
+   "freekick_goals_for": 0,
+   "xg_total_nonpen": 1.23,
+   "sp_share_pattern": 0.275
+  }
+ ],
+ "takers_min10": [
+  {
+   "taker": "Christian Dannemann Eriksen",
+   "team": "Denmark",
+   "n": 20,
+   "with_shot_pct": 0.4,
+   "shots": 11,
+   "xg": 1.42,
+   "xg_per": 0.0711,
+   "goals": 1,
+   "goal_pct": 0.05
+  },
+  {
+   "taker": "Antoine Griezmann",
+   "team": "France",
+   "n": 28,
+   "with_shot_pct": 0.571,
+   "shots": 18,
+   "xg": 1.77,
+   "xg_per": 0.0634,
+   "goals": 2,
+   "goal_pct": 0.0714
+  },
+  {
+   "taker": "Lionel Andrés Messi Cuccittini",
+   "team": "Argentina",
+   "n": 20,
+   "with_shot_pct": 0.2,
+   "shots": 5,
+   "xg": 1.25,
+   "xg_per": 0.0626,
+   "goals": 0,
+   "goal_pct": 0.0
+  },
+  {
+   "taker": "Christian Pulisic",
+   "team": "United States",
+   "n": 19,
+   "with_shot_pct": 0.263,
+   "shots": 7,
+   "xg": 0.92,
+   "xg_per": 0.0486,
+   "goals": 1,
+   "goal_pct": 0.0526
+  },
+  {
+   "taker": "Raphael Dias Belloli",
+   "team": "Brazil",
+   "n": 11,
+   "with_shot_pct": 0.273,
+   "shots": 3,
+   "xg": 0.51,
+   "xg_per": 0.0463,
+   "goals": 0,
+   "goal_pct": 0.0
+  },
+  {
+   "taker": "Joshua Kimmich",
+   "team": "Germany",
+   "n": 18,
+   "with_shot_pct": 0.222,
+   "shots": 4,
+   "xg": 0.66,
+   "xg_per": 0.0365,
+   "goals": 0,
+   "goal_pct": 0.0
+  },
+  {
+   "taker": "Hakim Ziyech",
+   "team": "Morocco",
+   "n": 11,
+   "with_shot_pct": 0.455,
+   "shots": 6,
+   "xg": 0.36,
+   "xg_per": 0.0331,
+   "goals": 0,
+   "goal_pct": 0.0
+  },
+  {
+   "taker": "Luis Gerardo Chávez Magallón",
+   "team": "Mexico",
+   "n": 12,
+   "with_shot_pct": 0.167,
+   "shots": 2,
+   "xg": 0.38,
+   "xg_per": 0.0316,
+   "goals": 1,
+   "goal_pct": 0.0833
+  },
+  {
+   "taker": "Bruno Miguel Borges Fernandes",
+   "team": "Portugal",
+   "n": 16,
+   "with_shot_pct": 0.188,
+   "shots": 3,
+   "xg": 0.39,
+   "xg_per": 0.0246,
+   "goals": 1,
+   "goal_pct": 0.0625
+  },
+  {
+   "taker": "Luka Modrić",
+   "team": "Croatia",
+   "n": 19,
+   "with_shot_pct": 0.211,
+   "shots": 4,
+   "xg": 0.38,
+   "xg_per": 0.02,
+   "goals": 0,
+   "goal_pct": 0.0
+  },
+  {
+   "taker": "Cody Mathès Gakpo",
+   "team": "Netherlands",
+   "n": 16,
+   "with_shot_pct": 0.25,
+   "shots": 4,
+   "xg": 0.28,
+   "xg_per": 0.0174,
+   "goals": 0,
+   "goal_pct": 0.0
+  },
+  {
+   "taker": "Heung-Min Son",
+   "team": "South Korea",
+   "n": 18,
+   "with_shot_pct": 0.444,
+   "shots": 9,
+   "xg": 0.31,
+   "xg_per": 0.017,
+   "goals": 0,
+   "goal_pct": 0.0
+  },
+  {
+   "taker": "Daniel Olmo Carvajal",
+   "team": "Spain",
+   "n": 14,
+   "with_shot_pct": 0.143,
+   "shots": 2,
+   "xg": 0.11,
+   "xg_per": 0.008,
+   "goals": 0,
+   "goal_pct": 0.0
+  }
+ ]
+}

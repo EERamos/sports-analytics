@@ -1,0 +1,585 @@
+{
+ "meta": {
+  "source": "StatsBomb open data (no comercial, con atribución)",
+  "matches": 64,
+  "possessions": 11080,
+  "regains": 4032,
+  "open_play_shots_no_pen": 502,
+  "all_shots_no_pen": 1430,
+  "possession_patterns": {
+   "Regular Play": 4081,
+   "From Throw In": 2617,
+   "From Free Kick": 1814,
+   "From Goal Kick": 1002,
+   "From Corner": 571,
+   "From Keeper": 320,
+   "From Kick Off": 306,
+   "Other": 185,
+   "From Counter": 184
+  },
+  "definition": "Recuperación = posesión Regular Play/From Counter con equipo distinto a la posesión anterior del mismo periodo; transición = tiro sin penal ≤10 s del inicio de esa posesión.",
+  "transition_le10": {
+   "shots": 109,
+   "goals": 15,
+   "xg": 12.45,
+   "xg_per_shot": 0.1142,
+   "goal_rate": 0.1376,
+   "xg_per_goal": 0.83
+  },
+  "settled": {
+   "shots": 298,
+   "goals": 33,
+   "xg": 28.17,
+   "xg_per_shot": 0.0945,
+   "goal_rate": 0.1107,
+   "xg_per_goal": 0.85
+  },
+  "regain_shot_le10_rate": 0.0255,
+  "xg_per_regain_le10": 0.0031
+ },
+ "windows": [
+  {
+   "window_s": 5,
+   "transition": {
+    "shots": 22,
+    "goals": 4,
+    "xg": 3.19,
+    "xg_per_shot": 0.145,
+    "goal_rate": 0.1818,
+    "xg_per_goal": 0.8
+   },
+   "settled_gt15_or_nonregain": {
+    "shots": 298,
+    "goals": 33,
+    "xg": 28.17,
+    "xg_per_shot": 0.0945,
+    "goal_rate": 0.1107,
+    "xg_per_goal": 0.85
+   }
+  },
+  {
+   "window_s": 8,
+   "transition": {
+    "shots": 64,
+    "goals": 10,
+    "xg": 8.17,
+    "xg_per_shot": 0.1276,
+    "goal_rate": 0.1562,
+    "xg_per_goal": 0.82
+   },
+   "settled_gt15_or_nonregain": {
+    "shots": 298,
+    "goals": 33,
+    "xg": 28.17,
+    "xg_per_shot": 0.0945,
+    "goal_rate": 0.1107,
+    "xg_per_goal": 0.85
+   }
+  },
+  {
+   "window_s": 10,
+   "transition": {
+    "shots": 109,
+    "goals": 15,
+    "xg": 12.45,
+    "xg_per_shot": 0.1142,
+    "goal_rate": 0.1376,
+    "xg_per_goal": 0.83
+   },
+   "settled_gt15_or_nonregain": {
+    "shots": 298,
+    "goals": 33,
+    "xg": 28.17,
+    "xg_per_shot": 0.0945,
+    "goal_rate": 0.1107,
+    "xg_per_goal": 0.85
+   }
+  },
+  {
+   "window_s": 15,
+   "transition": {
+    "shots": 204,
+    "goals": 28,
+    "xg": 24.29,
+    "xg_per_shot": 0.1191,
+    "goal_rate": 0.1373,
+    "xg_per_goal": 0.87
+   },
+   "settled_gt15_or_nonregain": {
+    "shots": 298,
+    "goals": 33,
+    "xg": 28.17,
+    "xg_per_shot": 0.0945,
+    "goal_rate": 0.1107,
+    "xg_per_goal": 0.85
+   }
+  },
+  {
+   "window_s": 20,
+   "transition": {
+    "shots": 258,
+    "goals": 32,
+    "xg": 29.53,
+    "xg_per_shot": 0.1145,
+    "goal_rate": 0.124,
+    "xg_per_goal": 0.92
+   },
+   "settled_gt15_or_nonregain": {
+    "shots": 298,
+    "goals": 33,
+    "xg": 28.17,
+    "xg_per_shot": 0.0945,
+    "goal_rate": 0.1107,
+    "xg_per_goal": 0.85
+   }
+  }
+ ],
+ "bands": [
+  {
+   "group": "0–5 s",
+   "shots": 20,
+   "goals": 3,
+   "xg": 2.74,
+   "xg_per_shot": 0.1369,
+   "goal_rate": 0.15,
+   "xg_per_goal": 0.91
+  },
+  {
+   "group": "5–10 s",
+   "shots": 89,
+   "goals": 12,
+   "xg": 9.71,
+   "xg_per_shot": 0.1091,
+   "goal_rate": 0.1348,
+   "xg_per_goal": 0.81
+  },
+  {
+   "group": "10–15 s",
+   "shots": 94,
+   "goals": 13,
+   "xg": 11.63,
+   "xg_per_shot": 0.1237,
+   "goal_rate": 0.1383,
+   "xg_per_goal": 0.89
+  },
+  {
+   "group": "15–30 s",
+   "shots": 129,
+   "goals": 19,
+   "xg": 14.54,
+   "xg_per_shot": 0.1127,
+   "goal_rate": 0.1473,
+   "xg_per_goal": 0.77
+  },
+  {
+   "group": "30+ s",
+   "shots": 158,
+   "goals": 13,
+   "xg": 13.21,
+   "xg_per_shot": 0.0836,
+   "goal_rate": 0.0823,
+   "xg_per_goal": 1.02
+  },
+  {
+   "group": "No recuperación (juego abierto)",
+   "shots": 12,
+   "goals": 1,
+   "xg": 0.63,
+   "xg_per_shot": 0.0527,
+   "goal_rate": 0.0833,
+   "xg_per_goal": 0.63
+  }
+ ],
+ "zones": [
+  {
+   "group": "Tercio defensivo (x<40)",
+   "regains": 2339,
+   "shot_le10_rate": 0.0047,
+   "xg_per_regain_le10": 0.0007,
+   "tr_shots": 11,
+   "tr_goals": 2,
+   "tr_xg": 1.59,
+   "tr_xg_per_shot": 0.1449,
+   "tr_goal_rate": 0.1818,
+   "tr_xg_per_goal": 0.8
+  },
+  {
+   "group": "Tercio medio (40–80)",
+   "regains": 1522,
+   "shot_le10_rate": 0.0407,
+   "xg_per_regain_le10": 0.0048,
+   "tr_shots": 68,
+   "tr_goals": 8,
+   "tr_xg": 7.26,
+   "tr_xg_per_shot": 0.1067,
+   "tr_goal_rate": 0.1176,
+   "tr_xg_per_goal": 0.91
+  },
+  {
+   "group": "Tercio de ataque (x≥80)",
+   "regains": 171,
+   "shot_le10_rate": 0.1754,
+   "xg_per_regain_le10": 0.021,
+   "tr_shots": 30,
+   "tr_goals": 5,
+   "tr_xg": 3.6,
+   "tr_xg_per_shot": 0.1199,
+   "tr_goal_rate": 0.1667,
+   "tr_xg_per_goal": 0.72
+  }
+ ],
+ "teams": [
+  {
+   "team": "England",
+   "regains": 143,
+   "shot_le10_rate": 0.035,
+   "tr_shots": 7,
+   "tr_goals": 1,
+   "tr_xg": 1.63,
+   "tr_xg_per_shot": 0.233,
+   "xg_per_regain_le10": 0.0114,
+   "settled_xg_per_shot": 0.077
+  },
+  {
+   "team": "Ecuador",
+   "regains": 89,
+   "shot_le10_rate": 0.0337,
+   "tr_shots": 4,
+   "tr_goals": 1,
+   "tr_xg": 0.98,
+   "tr_xg_per_shot": 0.246,
+   "xg_per_regain_le10": 0.0111,
+   "settled_xg_per_shot": 0.063
+  },
+  {
+   "team": "Iran",
+   "regains": 93,
+   "shot_le10_rate": 0.0645,
+   "tr_shots": 6,
+   "tr_goals": 1,
+   "tr_xg": 0.81,
+   "tr_xg_per_shot": 0.135,
+   "xg_per_regain_le10": 0.0087,
+   "settled_xg_per_shot": 0.062
+  },
+  {
+   "team": "Portugal",
+   "regains": 180,
+   "shot_le10_rate": 0.05,
+   "tr_shots": 9,
+   "tr_goals": 2,
+   "tr_xg": 1.12,
+   "tr_xg_per_shot": 0.124,
+   "xg_per_regain_le10": 0.0062,
+   "settled_xg_per_shot": 0.088
+  },
+  {
+   "team": "France",
+   "regains": 206,
+   "shot_le10_rate": 0.0291,
+   "tr_shots": 7,
+   "tr_goals": 1,
+   "tr_xg": 1.25,
+   "tr_xg_per_shot": 0.179,
+   "xg_per_regain_le10": 0.0061,
+   "settled_xg_per_shot": 0.099
+  },
+  {
+   "team": "Cameroon",
+   "regains": 88,
+   "shot_le10_rate": 0.0114,
+   "tr_shots": 1,
+   "tr_goals": 1,
+   "tr_xg": 0.47,
+   "tr_xg_per_shot": 0.469,
+   "xg_per_regain_le10": 0.0053,
+   "settled_xg_per_shot": 0.041
+  },
+  {
+   "team": "South Korea",
+   "regains": 104,
+   "shot_le10_rate": 0.0192,
+   "tr_shots": 2,
+   "tr_goals": 1,
+   "tr_xg": 0.52,
+   "tr_xg_per_shot": 0.261,
+   "xg_per_regain_le10": 0.005,
+   "settled_xg_per_shot": 0.091
+  },
+  {
+   "team": "Germany",
+   "regains": 114,
+   "shot_le10_rate": 0.0439,
+   "tr_shots": 6,
+   "tr_goals": 1,
+   "tr_xg": 0.55,
+   "tr_xg_per_shot": 0.092,
+   "xg_per_regain_le10": 0.0048,
+   "settled_xg_per_shot": 0.126
+  },
+  {
+   "team": "Argentina",
+   "regains": 218,
+   "shot_le10_rate": 0.0413,
+   "tr_shots": 9,
+   "tr_goals": 1,
+   "tr_xg": 0.94,
+   "tr_xg_per_shot": 0.104,
+   "xg_per_regain_le10": 0.0043,
+   "settled_xg_per_shot": 0.091
+  },
+  {
+   "team": "Brazil",
+   "regains": 192,
+   "shot_le10_rate": 0.0208,
+   "tr_shots": 4,
+   "tr_goals": 0,
+   "tr_xg": 0.68,
+   "tr_xg_per_shot": 0.17,
+   "xg_per_regain_le10": 0.0035,
+   "settled_xg_per_shot": 0.11
+  },
+  {
+   "team": "Mexico",
+   "regains": 90,
+   "shot_le10_rate": 0.0111,
+   "tr_shots": 1,
+   "tr_goals": 0,
+   "tr_xg": 0.27,
+   "tr_xg_per_shot": 0.269,
+   "xg_per_regain_le10": 0.003,
+   "settled_xg_per_shot": 0.012
+  },
+  {
+   "team": "Costa Rica",
+   "regains": 81,
+   "shot_le10_rate": 0.0247,
+   "tr_shots": 2,
+   "tr_goals": 1,
+   "tr_xg": 0.22,
+   "tr_xg_per_shot": 0.11,
+   "xg_per_regain_le10": 0.0027,
+   "settled_xg_per_shot": 0.033
+  },
+  {
+   "team": "Japan",
+   "regains": 127,
+   "shot_le10_rate": 0.0472,
+   "tr_shots": 6,
+   "tr_goals": 1,
+   "tr_xg": 0.32,
+   "tr_xg_per_shot": 0.054,
+   "xg_per_regain_le10": 0.0025,
+   "settled_xg_per_shot": 0.055
+  },
+  {
+   "team": "Netherlands",
+   "regains": 152,
+   "shot_le10_rate": 0.0263,
+   "tr_shots": 4,
+   "tr_goals": 0,
+   "tr_xg": 0.35,
+   "tr_xg_per_shot": 0.087,
+   "xg_per_regain_le10": 0.0023,
+   "settled_xg_per_shot": 0.11
+  },
+  {
+   "team": "Australia",
+   "regains": 97,
+   "shot_le10_rate": 0.0206,
+   "tr_shots": 2,
+   "tr_goals": 0,
+   "tr_xg": 0.21,
+   "tr_xg_per_shot": 0.104,
+   "xg_per_regain_le10": 0.0022,
+   "settled_xg_per_shot": 0.094
+  },
+  {
+   "team": "Belgium",
+   "regains": 88,
+   "shot_le10_rate": 0.0114,
+   "tr_shots": 1,
+   "tr_goals": 0,
+   "tr_xg": 0.19,
+   "tr_xg_per_shot": 0.193,
+   "xg_per_regain_le10": 0.0022,
+   "settled_xg_per_shot": 0.19
+  },
+  {
+   "team": "Serbia",
+   "regains": 115,
+   "shot_le10_rate": 0.0261,
+   "tr_shots": 3,
+   "tr_goals": 2,
+   "tr_xg": 0.26,
+   "tr_xg_per_shot": 0.085,
+   "xg_per_regain_le10": 0.0022,
+   "settled_xg_per_shot": 0.096
+  },
+  {
+   "team": "Tunisia",
+   "regains": 98,
+   "shot_le10_rate": 0.0306,
+   "tr_shots": 3,
+   "tr_goals": 1,
+   "tr_xg": 0.2,
+   "tr_xg_per_shot": 0.067,
+   "xg_per_regain_le10": 0.002,
+   "settled_xg_per_shot": 0.057
+  },
+  {
+   "team": "Senegal",
+   "regains": 120,
+   "shot_le10_rate": 0.0417,
+   "tr_shots": 5,
+   "tr_goals": 0,
+   "tr_xg": 0.2,
+   "tr_xg_per_shot": 0.04,
+   "xg_per_regain_le10": 0.0017,
+   "settled_xg_per_shot": 0.078
+  },
+  {
+   "team": "Uruguay",
+   "regains": 96,
+   "shot_le10_rate": 0.0312,
+   "tr_shots": 3,
+   "tr_goals": 0,
+   "tr_xg": 0.14,
+   "tr_xg_per_shot": 0.048,
+   "xg_per_regain_le10": 0.0015,
+   "settled_xg_per_shot": 0.216
+  },
+  {
+   "team": "Denmark",
+   "regains": 115,
+   "shot_le10_rate": 0.0261,
+   "tr_shots": 3,
+   "tr_goals": 0,
+   "tr_xg": 0.16,
+   "tr_xg_per_shot": 0.053,
+   "xg_per_regain_le10": 0.0014,
+   "settled_xg_per_shot": 0.033
+  },
+  {
+   "team": "Switzerland",
+   "regains": 123,
+   "shot_le10_rate": 0.0325,
+   "tr_shots": 4,
+   "tr_goals": 0,
+   "tr_xg": 0.15,
+   "tr_xg_per_shot": 0.038,
+   "xg_per_regain_le10": 0.0012,
+   "settled_xg_per_shot": 0.209
+  },
+  {
+   "team": "Wales",
+   "regains": 91,
+   "shot_le10_rate": 0.033,
+   "tr_shots": 3,
+   "tr_goals": 0,
+   "tr_xg": 0.11,
+   "tr_xg_per_shot": 0.036,
+   "xg_per_regain_le10": 0.0012,
+   "settled_xg_per_shot": 0.037
+  },
+  {
+   "team": "Saudi Arabia",
+   "regains": 72,
+   "shot_le10_rate": 0.0139,
+   "tr_shots": 1,
+   "tr_goals": 0,
+   "tr_xg": 0.08,
+   "tr_xg_per_shot": 0.076,
+   "xg_per_regain_le10": 0.0011,
+   "settled_xg_per_shot": 0.129
+  },
+  {
+   "team": "Croatia",
+   "regains": 273,
+   "shot_le10_rate": 0.011,
+   "tr_shots": 4,
+   "tr_goals": 0,
+   "tr_xg": 0.22,
+   "tr_xg_per_shot": 0.055,
+   "xg_per_regain_le10": 0.0008,
+   "settled_xg_per_shot": 0.102
+  },
+  {
+   "team": "Morocco",
+   "regains": 207,
+   "shot_le10_rate": 0.0145,
+   "tr_shots": 3,
+   "tr_goals": 0,
+   "tr_xg": 0.16,
+   "tr_xg_per_shot": 0.052,
+   "xg_per_regain_le10": 0.0008,
+   "settled_xg_per_shot": 0.084
+  },
+  {
+   "team": "United States",
+   "regains": 132,
+   "shot_le10_rate": 0.0152,
+   "tr_shots": 2,
+   "tr_goals": 0,
+   "tr_xg": 0.1,
+   "tr_xg_per_shot": 0.052,
+   "xg_per_regain_le10": 0.0008,
+   "settled_xg_per_shot": 0.081
+  },
+  {
+   "team": "Qatar",
+   "regains": 95,
+   "shot_le10_rate": 0.0105,
+   "tr_shots": 1,
+   "tr_goals": 0,
+   "tr_xg": 0.06,
+   "tr_xg_per_shot": 0.057,
+   "xg_per_regain_le10": 0.0006,
+   "settled_xg_per_shot": 0.214
+  },
+  {
+   "team": "Spain",
+   "regains": 136,
+   "shot_le10_rate": 0.0074,
+   "tr_shots": 1,
+   "tr_goals": 0,
+   "tr_xg": 0.07,
+   "tr_xg_per_shot": 0.069,
+   "xg_per_regain_le10": 0.0005,
+   "settled_xg_per_shot": 0.094
+  },
+  {
+   "team": "Ghana",
+   "regains": 96,
+   "shot_le10_rate": 0.0104,
+   "tr_shots": 1,
+   "tr_goals": 0,
+   "tr_xg": 0.02,
+   "tr_xg_per_shot": 0.022,
+   "xg_per_regain_le10": 0.0002,
+   "settled_xg_per_shot": 0.167
+  },
+  {
+   "team": "Poland",
+   "regains": 97,
+   "shot_le10_rate": 0.0103,
+   "tr_shots": 1,
+   "tr_goals": 0,
+   "tr_xg": 0.01,
+   "tr_xg_per_shot": 0.01,
+   "xg_per_regain_le10": 0.0001,
+   "settled_xg_per_shot": 0.049
+  },
+  {
+   "team": "Canada",
+   "regains": 104,
+   "shot_le10_rate": 0.0,
+   "tr_shots": 0,
+   "tr_goals": 0,
+   "tr_xg": 0,
+   "tr_xg_per_shot": null,
+   "xg_per_regain_le10": 0.0,
+   "settled_xg_per_shot": 0.052
+  }
+ ]
+}

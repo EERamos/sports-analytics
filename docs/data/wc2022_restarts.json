@@ -1,0 +1,609 @@
+{
+ "meta": {
+  "source": "StatsBomb open data (uso no comercial, con atribución)",
+  "competition": "FIFA World Cup 2022 (43/106)",
+  "matches": 64,
+  "cutoff": "2022-12-18; torneo completo, periodos 1-4, tanda excluida",
+  "window_seconds": 15,
+  "definition": "xG sin penal a favor/en contra en 15 s, atribuido al reinicio más reciente",
+  "counts": {
+   "Kick Off": 307,
+   "Corner": 569,
+   "Throw-in": 2617,
+   "Goal Kick": 1002,
+   "Free Kick": 1768
+  }
+ },
+ "by_type": [
+  {
+   "group": "Saque de banda",
+   "kind": "Throw-in",
+   "n": 2617,
+   "shots_for": 94,
+   "xg_for": 7.68,
+   "xg_for_per": 0.0029,
+   "goals_for": 5,
+   "xg_against": 1.13,
+   "xg_against_per": 0.0004,
+   "net_xg_per": 0.0025,
+   "with_shot_pct": 0.034,
+   "w30": {
+    "n": 2617,
+    "shots_for": 193,
+    "xg_for": 17.18,
+    "xg_for_per": 0.0066,
+    "goals_for": 18,
+    "xg_against": 6.77,
+    "xg_against_per": 0.0026,
+    "net_xg_per": 0.004,
+    "with_shot_pct": 0.069
+   }
+  },
+  {
+   "group": "Tiro libre",
+   "kind": "Free Kick",
+   "n": 1768,
+   "shots_for": 102,
+   "xg_for": 10.27,
+   "xg_for_per": 0.0058,
+   "goals_for": 11,
+   "xg_against": 0.14,
+   "xg_against_per": 0.0001,
+   "net_xg_per": 0.0057,
+   "with_shot_pct": 0.057,
+   "w30": {
+    "n": 1768,
+    "shots_for": 172,
+    "xg_for": 15.76,
+    "xg_for_per": 0.0089,
+    "goals_for": 19,
+    "xg_against": 2.23,
+    "xg_against_per": 0.0013,
+    "net_xg_per": 0.0077,
+    "with_shot_pct": 0.092
+   }
+  },
+  {
+   "group": "Saque de meta",
+   "kind": "Goal Kick",
+   "n": 1002,
+   "shots_for": 18,
+   "xg_for": 1.87,
+   "xg_for_per": 0.0019,
+   "goals_for": 2,
+   "xg_against": 0.24,
+   "xg_against_per": 0.0002,
+   "net_xg_per": 0.0016,
+   "with_shot_pct": 0.017,
+   "w30": {
+    "n": 1002,
+    "shots_for": 48,
+    "xg_for": 6.02,
+    "xg_for_per": 0.006,
+    "goals_for": 10,
+    "xg_against": 4.3,
+    "xg_against_per": 0.0043,
+    "net_xg_per": 0.0017,
+    "with_shot_pct": 0.046
+   }
+  },
+  {
+   "group": "Saque de centro",
+   "kind": "Kick Off",
+   "n": 307,
+   "shots_for": 4,
+   "xg_for": 0.21,
+   "xg_for_per": 0.0007,
+   "goals_for": 0,
+   "xg_against": 0.0,
+   "xg_against_per": 0.0,
+   "net_xg_per": 0.0007,
+   "with_shot_pct": 0.013,
+   "w30": {
+    "n": 307,
+    "shots_for": 13,
+    "xg_for": 1.0,
+    "xg_for_per": 0.0033,
+    "goals_for": 0,
+    "xg_against": 0.59,
+    "xg_against_per": 0.0019,
+    "net_xg_per": 0.0014,
+    "with_shot_pct": 0.033
+   }
+  },
+  {
+   "group": "Córner (referencia, pieza 17)",
+   "kind": "Corner",
+   "n": 569,
+   "shots_for": 193,
+   "xg_for": 19.75,
+   "xg_for_per": 0.0347,
+   "goals_for": 14,
+   "xg_against": 0.45,
+   "xg_against_per": 0.0008,
+   "net_xg_per": 0.0339,
+   "with_shot_pct": 0.301,
+   "w30": {
+    "n": 569,
+    "shots_for": 202,
+    "xg_for": 20.33,
+    "xg_for_per": 0.0357,
+    "goals_for": 15,
+    "xg_against": 1.11,
+    "xg_against_per": 0.002,
+    "net_xg_per": 0.0338,
+    "with_shot_pct": 0.313
+   }
+  }
+ ],
+ "throwin_by_zone": [
+  {
+   "group": "Tercio defensivo (x<40)",
+   "n": 627,
+   "shots_for": 3,
+   "xg_for": 0.26,
+   "xg_for_per": 0.0004,
+   "goals_for": 0,
+   "xg_against": 0.68,
+   "xg_against_per": 0.0011,
+   "net_xg_per": -0.0007,
+   "with_shot_pct": 0.005,
+   "w30_net_per": -0.0009
+  },
+  {
+   "group": "Tercio medio (40–80)",
+   "n": 1015,
+   "shots_for": 19,
+   "xg_for": 2.58,
+   "xg_for_per": 0.0025,
+   "goals_for": 3,
+   "xg_against": 0.09,
+   "xg_against_per": 0.0001,
+   "net_xg_per": 0.0025,
+   "with_shot_pct": 0.019,
+   "w30_net_per": 0.0037
+  },
+  {
+   "group": "Tercio ofensivo (x≥80)",
+   "n": 975,
+   "shots_for": 72,
+   "xg_for": 4.83,
+   "xg_for_per": 0.005,
+   "goals_for": 2,
+   "xg_against": 0.36,
+   "xg_against_per": 0.0004,
+   "net_xg_per": 0.0046,
+   "with_shot_pct": 0.07,
+   "w30_net_per": 0.0074
+  }
+ ],
+ "freekick_by_zone": [
+  {
+   "group": "Defensivo (x<40)",
+   "n": 693,
+   "shots_for": 9,
+   "xg_for": 1.31,
+   "xg_for_per": 0.0019,
+   "goals_for": 2,
+   "xg_against": 0.14,
+   "xg_against_per": 0.0002,
+   "net_xg_per": 0.0017,
+   "with_shot_pct": 0.013,
+   "w30_net_per": 0.005
+  },
+  {
+   "group": "Medio (40–60)",
+   "n": 459,
+   "shots_for": 6,
+   "xg_for": 0.84,
+   "xg_for_per": 0.0018,
+   "goals_for": 0,
+   "xg_against": 0.0,
+   "xg_against_per": 0.0,
+   "net_xg_per": 0.0018,
+   "with_shot_pct": 0.013,
+   "w30_net_per": 0.0034
+  },
+  {
+   "group": "Ofensivo (x≥60)",
+   "n": 616,
+   "shots_for": 87,
+   "xg_for": 8.11,
+   "xg_for_per": 0.0132,
+   "goals_for": 9,
+   "xg_against": 0.0,
+   "xg_against_per": 0.0,
+   "net_xg_per": 0.0132,
+   "with_shot_pct": 0.138,
+   "w30_net_per": 0.0138
+  }
+ ],
+ "goalkick_by_length": [
+  {
+   "group": "Corto <20 (construir)",
+   "n": 320,
+   "shots_for": 1,
+   "xg_for": 0.1,
+   "xg_for_per": 0.0003,
+   "goals_for": 0,
+   "xg_against": 0.11,
+   "xg_against_per": 0.0003,
+   "net_xg_per": -0.0,
+   "with_shot_pct": 0.003,
+   "complete_pct": 0.997,
+   "mean_length": 12.6,
+   "w30_net_per": 0.0017,
+   "w30_xg_for_per": 0.0045
+  },
+  {
+   "group": "20–35",
+   "n": 169,
+   "shots_for": 0,
+   "xg_for": 0.0,
+   "xg_for_per": 0.0,
+   "goals_for": 0,
+   "xg_against": 0.08,
+   "xg_against_per": 0.0004,
+   "net_xg_per": -0.0004,
+   "with_shot_pct": 0.0,
+   "complete_pct": 0.994,
+   "mean_length": 25.8,
+   "w30_net_per": -0.0019,
+   "w30_xg_for_per": 0.0048
+  },
+  {
+   "group": "35–50",
+   "n": 61,
+   "shots_for": 3,
+   "xg_for": 0.13,
+   "xg_for_per": 0.0021,
+   "goals_for": 0,
+   "xg_against": 0.0,
+   "xg_against_per": 0.0,
+   "net_xg_per": 0.0021,
+   "with_shot_pct": 0.049,
+   "complete_pct": 0.918,
+   "mean_length": 41.9,
+   "w30_net_per": 0.0021,
+   "w30_xg_for_per": 0.0021
+  },
+  {
+   "group": "Largo 50+",
+   "n": 452,
+   "shots_for": 14,
+   "xg_for": 1.64,
+   "xg_for_per": 0.0036,
+   "goals_for": 2,
+   "xg_against": 0.05,
+   "xg_against_per": 0.0001,
+   "net_xg_per": 0.0035,
+   "with_shot_pct": 0.029,
+   "complete_pct": 0.354,
+   "mean_length": 71.8,
+   "w30_net_per": 0.003,
+   "w30_xg_for_per": 0.0081
+  }
+ ],
+ "teams": [
+  {
+   "team": "Switzerland",
+   "restarts": 180,
+   "net_xg": 1.36,
+   "expected_net_xg": 0.58,
+   "residual": 0.78,
+   "residual_per_shrunk": 0.002,
+   "throwins": 82,
+   "goalkicks": 29
+  },
+  {
+   "team": "Poland",
+   "restarts": 177,
+   "net_xg": 1.27,
+   "expected_net_xg": 0.56,
+   "residual": 0.71,
+   "residual_per_shrunk": 0.0019,
+   "throwins": 73,
+   "goalkicks": 42
+  },
+  {
+   "team": "Tunisia",
+   "restarts": 150,
+   "net_xg": 1.09,
+   "expected_net_xg": 0.46,
+   "residual": 0.64,
+   "residual_per_shrunk": 0.0018,
+   "throwins": 93,
+   "goalkicks": 20
+  },
+  {
+   "team": "Morocco",
+   "restarts": 312,
+   "net_xg": 1.84,
+   "expected_net_xg": 1.01,
+   "residual": 0.83,
+   "residual_per_shrunk": 0.0016,
+   "throwins": 126,
+   "goalkicks": 74
+  },
+  {
+   "team": "Japan",
+   "restarts": 151,
+   "net_xg": 0.92,
+   "expected_net_xg": 0.48,
+   "residual": 0.44,
+   "residual_per_shrunk": 0.0013,
+   "throwins": 71,
+   "goalkicks": 27
+  },
+  {
+   "team": "Brazil",
+   "restarts": 216,
+   "net_xg": 1.21,
+   "expected_net_xg": 0.75,
+   "residual": 0.46,
+   "residual_per_shrunk": 0.0011,
+   "throwins": 103,
+   "goalkicks": 26
+  },
+  {
+   "team": "Ghana",
+   "restarts": 138,
+   "net_xg": 0.74,
+   "expected_net_xg": 0.43,
+   "residual": 0.31,
+   "residual_per_shrunk": 0.0009,
+   "throwins": 56,
+   "goalkicks": 31
+  },
+  {
+   "team": "Germany",
+   "restarts": 127,
+   "net_xg": 0.65,
+   "expected_net_xg": 0.41,
+   "residual": 0.24,
+   "residual_per_shrunk": 0.0007,
+   "throwins": 66,
+   "goalkicks": 15
+  },
+  {
+   "team": "Argentina",
+   "restarts": 326,
+   "net_xg": 1.43,
+   "expected_net_xg": 1.13,
+   "residual": 0.3,
+   "residual_per_shrunk": 0.0006,
+   "throwins": 151,
+   "goalkicks": 39
+  },
+  {
+   "team": "Iran",
+   "restarts": 120,
+   "net_xg": 0.41,
+   "expected_net_xg": 0.36,
+   "residual": 0.05,
+   "residual_per_shrunk": 0.0002,
+   "throwins": 55,
+   "goalkicks": 23
+  },
+  {
+   "team": "Denmark",
+   "restarts": 123,
+   "net_xg": 0.36,
+   "expected_net_xg": 0.37,
+   "residual": -0.01,
+   "residual_per_shrunk": -0.0,
+   "throwins": 73,
+   "goalkicks": 16
+  },
+  {
+   "team": "Mexico",
+   "restarts": 144,
+   "net_xg": 0.48,
+   "expected_net_xg": 0.48,
+   "residual": -0.0,
+   "residual_per_shrunk": -0.0,
+   "throwins": 63,
+   "goalkicks": 26
+  },
+  {
+   "team": "United States",
+   "restarts": 156,
+   "net_xg": 0.49,
+   "expected_net_xg": 0.51,
+   "residual": -0.01,
+   "residual_per_shrunk": -0.0,
+   "throwins": 83,
+   "goalkicks": 20
+  },
+  {
+   "team": "Netherlands",
+   "restarts": 222,
+   "net_xg": 0.7,
+   "expected_net_xg": 0.71,
+   "residual": -0.01,
+   "residual_per_shrunk": -0.0,
+   "throwins": 107,
+   "goalkicks": 40
+  },
+  {
+   "team": "Serbia",
+   "restarts": 120,
+   "net_xg": 0.33,
+   "expected_net_xg": 0.36,
+   "residual": -0.03,
+   "residual_per_shrunk": -0.0001,
+   "throwins": 58,
+   "goalkicks": 21
+  },
+  {
+   "team": "Croatia",
+   "restarts": 331,
+   "net_xg": 1.02,
+   "expected_net_xg": 1.08,
+   "residual": -0.07,
+   "residual_per_shrunk": -0.0001,
+   "throwins": 162,
+   "goalkicks": 50
+  },
+  {
+   "team": "Cameroon",
+   "restarts": 132,
+   "net_xg": 0.34,
+   "expected_net_xg": 0.43,
+   "residual": -0.09,
+   "residual_per_shrunk": -0.0003,
+   "throwins": 46,
+   "goalkicks": 34
+  },
+  {
+   "team": "Portugal",
+   "restarts": 211,
+   "net_xg": 0.57,
+   "expected_net_xg": 0.7,
+   "residual": -0.14,
+   "residual_per_shrunk": -0.0003,
+   "throwins": 91,
+   "goalkicks": 37
+  },
+  {
+   "team": "Qatar",
+   "restarts": 145,
+   "net_xg": 0.37,
+   "expected_net_xg": 0.5,
+   "residual": -0.13,
+   "residual_per_shrunk": -0.0004,
+   "throwins": 54,
+   "goalkicks": 25
+  },
+  {
+   "team": "Saudi Arabia",
+   "restarts": 151,
+   "net_xg": 0.33,
+   "expected_net_xg": 0.51,
+   "residual": -0.18,
+   "residual_per_shrunk": -0.0005,
+   "throwins": 59,
+   "goalkicks": 29
+  },
+  {
+   "team": "Wales",
+   "restarts": 143,
+   "net_xg": 0.26,
+   "expected_net_xg": 0.43,
+   "residual": -0.17,
+   "residual_per_shrunk": -0.0005,
+   "throwins": 73,
+   "goalkicks": 25
+  },
+  {
+   "team": "Uruguay",
+   "restarts": 135,
+   "net_xg": 0.26,
+   "expected_net_xg": 0.44,
+   "residual": -0.17,
+   "residual_per_shrunk": -0.0005,
+   "throwins": 64,
+   "goalkicks": 25
+  },
+  {
+   "team": "France",
+   "restarts": 312,
+   "net_xg": 0.7,
+   "expected_net_xg": 1.0,
+   "residual": -0.3,
+   "residual_per_shrunk": -0.0006,
+   "throwins": 136,
+   "goalkicks": 65
+  },
+  {
+   "team": "Senegal",
+   "restarts": 170,
+   "net_xg": 0.35,
+   "expected_net_xg": 0.58,
+   "residual": -0.23,
+   "residual_per_shrunk": -0.0006,
+   "throwins": 72,
+   "goalkicks": 27
+  },
+  {
+   "team": "Belgium",
+   "restarts": 132,
+   "net_xg": 0.23,
+   "expected_net_xg": 0.42,
+   "residual": -0.2,
+   "residual_per_shrunk": -0.0006,
+   "throwins": 49,
+   "goalkicks": 36
+  },
+  {
+   "team": "South Korea",
+   "restarts": 159,
+   "net_xg": 0.22,
+   "expected_net_xg": 0.47,
+   "residual": -0.26,
+   "residual_per_shrunk": -0.0007,
+   "throwins": 79,
+   "goalkicks": 29
+  },
+  {
+   "team": "Canada",
+   "restarts": 142,
+   "net_xg": 0.18,
+   "expected_net_xg": 0.45,
+   "residual": -0.27,
+   "residual_per_shrunk": -0.0008,
+   "throwins": 76,
+   "goalkicks": 15
+  },
+  {
+   "team": "Australia",
+   "restarts": 192,
+   "net_xg": 0.22,
+   "expected_net_xg": 0.58,
+   "residual": -0.35,
+   "residual_per_shrunk": -0.0009,
+   "throwins": 98,
+   "goalkicks": 38
+  },
+  {
+   "team": "Ecuador",
+   "restarts": 142,
+   "net_xg": 0.17,
+   "expected_net_xg": 0.47,
+   "residual": -0.3,
+   "residual_per_shrunk": -0.0009,
+   "throwins": 69,
+   "goalkicks": 22
+  },
+  {
+   "team": "Spain",
+   "restarts": 197,
+   "net_xg": 0.09,
+   "expected_net_xg": 0.66,
+   "residual": -0.57,
+   "residual_per_shrunk": -0.0014,
+   "throwins": 100,
+   "goalkicks": 25
+  },
+  {
+   "team": "England",
+   "restarts": 201,
+   "net_xg": 0.04,
+   "expected_net_xg": 0.68,
+   "residual": -0.64,
+   "residual_per_shrunk": -0.0016,
+   "throwins": 86,
+   "goalkicks": 36
+  },
+  {
+   "team": "Costa Rica",
+   "restarts": 137,
+   "net_xg": -0.13,
+   "expected_net_xg": 0.43,
+   "residual": -0.56,
+   "residual_per_shrunk": -0.0017,
+   "throwins": 43,
+   "goalkicks": 35
+  }
+ ]
+}

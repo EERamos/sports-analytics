@@ -1,0 +1,1237 @@
+{
+ "meta": {
+  "source": "StatsBomb open data (no comercial, con atribución)",
+  "matches": 64,
+  "total_goals": 172,
+  "pens": 23,
+  "pen_goals": 17,
+  "conversion": 0.739,
+  "wilson95": [
+   0.535,
+   0.875
+  ],
+  "pen_xg": 0.7835,
+  "expected_goals": 18.02,
+  "pen_goal_share": 0.0988,
+  "matches_with_pen": 20,
+  "delay_median_s": 144.4,
+  "delay_max_s": 309.7,
+  "var_blocker": "Sin tipo de evento VAR en los 64 partidos: no se pueden contar revisiones ni overturns desde StatsBomb open data. La demora falta->tiro es proxy, no identificación VAR.",
+  "event_types": {
+   "Pass": 68515,
+   "Ball Receipt*": 63699,
+   "Carry": 53764,
+   "Pressure": 16554,
+   "Ball Recovery": 5821,
+   "Duel": 4389,
+   "Clearance": 2684,
+   "Block": 2386,
+   "Dribble": 1793,
+   "Goal Keeper": 1790,
+   "Foul Committed": 1775,
+   "Miscontrol": 1755,
+   "Foul Won": 1693,
+   "Shot": 1494,
+   "Dispossessed": 1431,
+   "Interception": 1371,
+   "Dribbled Past": 1036,
+   "Substitution": 587,
+   "Injury Stoppage": 403,
+   "Half Start": 286,
+   "Half End": 286,
+   "Tactical Shift": 243,
+   "50/50": 236,
+   "Referee Ball-Drop": 162,
+   "Starting XI": 128,
+   "Shield": 104,
+   "Player Off": 74,
+   "Player On": 74,
+   "Bad Behaviour": 44,
+   "Error": 28,
+   "Offside": 26,
+   "Own Goal For": 3,
+   "Own Goal Against": 3
+  }
+ },
+ "pens": [
+  {
+   "match_id": 3857286,
+   "date": "2022-11-20",
+   "stage": "Group Stage",
+   "minute": 15,
+   "team": "Ecuador",
+   "opp": "Qatar",
+   "taker": "Enner Remberto Valencia Lastra",
+   "outcome": "Goal",
+   "goal": true,
+   "xg": 0.7835,
+   "score_for": 0,
+   "score_against": 0,
+   "state": "empatado",
+   "foul_type": null,
+   "foul_card": "Yellow Card",
+   "delay_s": 91.8,
+   "end_y": 43.4,
+   "placement": "derecha",
+   "body_part": "Right Foot"
+  },
+  {
+   "match_id": 3857282,
+   "date": "2022-11-21",
+   "stage": "Group Stage",
+   "minute": 81,
+   "team": "Wales",
+   "opp": "United States",
+   "taker": "Gareth Frank Bale",
+   "outcome": "Goal",
+   "goal": true,
+   "xg": 0.7835,
+   "score_for": 0,
+   "score_against": 1,
+   "state": "perdiendo",
+   "foul_type": null,
+   "foul_card": null,
+   "delay_s": 103.5,
+   "end_y": 43.4,
+   "placement": "derecha",
+   "body_part": "Left Foot"
+  },
+  {
+   "match_id": 3857271,
+   "date": "2022-11-21",
+   "stage": "Group Stage",
+   "minute": 102,
+   "team": "Iran",
+   "opp": "England",
+   "taker": "Mehdi Taremi",
+   "outcome": "Goal",
+   "goal": true,
+   "xg": 0.7835,
+   "score_for": 1,
+   "score_against": 6,
+   "state": "perdiendo",
+   "foul_type": null,
+   "foul_card": null,
+   "delay_s": 209.4,
+   "end_y": 42.3,
+   "placement": "derecha",
+   "body_part": "Right Foot"
+  },
+  {
+   "match_id": 3857300,
+   "date": "2022-11-22",
+   "stage": "Group Stage",
+   "minute": 9,
+   "team": "Argentina",
+   "opp": "Saudi Arabia",
+   "taker": "Lionel Andrés Messi Cuccittini",
+   "outcome": "Goal",
+   "goal": true,
+   "xg": 0.7835,
+   "score_for": 0,
+   "score_against": 0,
+   "state": "empatado",
+   "foul_type": null,
+   "foul_card": null,
+   "delay_s": 195.7,
+   "end_y": 38.7,
+   "placement": "centro",
+   "body_part": "Left Foot"
+  },
+  {
+   "match_id": 3857265,
+   "date": "2022-11-22",
+   "stage": "Group Stage",
+   "minute": 57,
+   "team": "Poland",
+   "opp": "Mexico",
+   "taker": "Robert Lewandowski",
+   "outcome": "Saved",
+   "goal": false,
+   "xg": 0.7835,
+   "score_for": 0,
+   "score_against": 0,
+   "state": "empatado",
+   "foul_type": null,
+   "foul_card": "Yellow Card",
+   "delay_s": 253.9,
+   "end_y": 42.9,
+   "placement": "derecha",
+   "body_part": "Right Foot"
+  },
+  {
+   "match_id": 3857268,
+   "date": "2022-11-23",
+   "stage": "Group Stage",
+   "minute": 10,
+   "team": "Canada",
+   "opp": "Belgium",
+   "taker": "Alphonso Davies",
+   "outcome": "Saved",
+   "goal": false,
+   "xg": 0.7835,
+   "score_for": 0,
+   "score_against": 0,
+   "state": "empatado",
+   "foul_type": "Handball",
+   "foul_card": "Yellow Card",
+   "delay_s": 170.0,
+   "end_y": 38.0,
+   "placement": "centro",
+   "body_part": "Left Foot"
+  },
+  {
+   "match_id": 3857291,
+   "date": "2022-11-23",
+   "stage": "Group Stage",
+   "minute": 30,
+   "team": "Spain",
+   "opp": "Costa Rica",
+   "taker": "Ferrán Torres García",
+   "outcome": "Goal",
+   "goal": true,
+   "xg": 0.7835,
+   "score_for": 2,
+   "score_against": 0,
+   "state": "ganando",
+   "foul_type": null,
+   "foul_card": null,
+   "delay_s": 77.1,
+   "end_y": 37.3,
+   "placement": "izquierda",
+   "body_part": "Right Foot"
+  },
+  {
+   "match_id": 3857284,
+   "date": "2022-11-23",
+   "stage": "Group Stage",
+   "minute": 32,
+   "team": "Germany",
+   "opp": "Japan",
+   "taker": "İlkay Gündoğan",
+   "outcome": "Goal",
+   "goal": true,
+   "xg": 0.7835,
+   "score_for": 0,
+   "score_against": 0,
+   "state": "empatado",
+   "foul_type": null,
+   "foul_card": null,
+   "delay_s": 112.8,
+   "end_y": 39.1,
+   "placement": "centro",
+   "body_part": "Right Foot"
+  },
+  {
+   "match_id": 3857298,
+   "date": "2022-11-24",
+   "stage": "Group Stage",
+   "minute": 64,
+   "team": "Portugal",
+   "opp": "Ghana",
+   "taker": "Cristiano Ronaldo dos Santos Aveiro",
+   "outcome": "Goal",
+   "goal": true,
+   "xg": 0.7835,
+   "score_for": 0,
+   "score_against": 0,
+   "state": "empatado",
+   "foul_type": null,
+   "foul_card": null,
+   "delay_s": 144.4,
+   "end_y": 37.8,
+   "placement": "izquierda",
+   "body_part": "Right Foot"
+  },
+  {
+   "match_id": 3857297,
+   "date": "2022-11-26",
+   "stage": "Group Stage",
+   "minute": 45,
+   "team": "Saudi Arabia",
+   "opp": "Poland",
+   "taker": "Salem Mohammed Al Dawsari",
+   "outcome": "Saved",
+   "goal": false,
+   "xg": 0.7835,
+   "score_for": 0,
+   "score_against": 1,
+   "state": "perdiendo",
+   "foul_type": null,
+   "foul_card": null,
+   "delay_s": 185.7,
+   "end_y": 38.3,
+   "placement": "centro",
+   "body_part": "Right Foot"
+  },
+  {
+   "match_id": 3857270,
+   "date": "2022-11-28",
+   "stage": "Group Stage",
+   "minute": 92,
+   "team": "Portugal",
+   "opp": "Uruguay",
+   "taker": "Bruno Miguel Borges Fernandes",
+   "outcome": "Goal",
+   "goal": true,
+   "xg": 0.7835,
+   "score_for": 1,
+   "score_against": 0,
+   "state": "ganando",
+   "foul_type": "Handball",
+   "foul_card": null,
+   "delay_s": 257.7,
+   "end_y": 38.2,
+   "placement": "centro",
+   "body_part": "Right Foot"
+  },
+  {
+   "match_id": 3857267,
+   "date": "2022-11-29",
+   "stage": "Group Stage",
+   "minute": 43,
+   "team": "Senegal",
+   "opp": "Ecuador",
+   "taker": "Ismaïla Sarr",
+   "outcome": "Goal",
+   "goal": true,
+   "xg": 0.7835,
+   "score_for": 0,
+   "score_against": 0,
+   "state": "empatado",
+   "foul_type": null,
+   "foul_card": null,
+   "delay_s": 145.7,
+   "end_y": 43.4,
+   "placement": "derecha",
+   "body_part": "Right Foot"
+  },
+  {
+   "match_id": 3857264,
+   "date": "2022-11-30",
+   "stage": "Group Stage",
+   "minute": 38,
+   "team": "Argentina",
+   "opp": "Poland",
+   "taker": "Lionel Andrés Messi Cuccittini",
+   "outcome": "Saved",
+   "goal": false,
+   "xg": 0.7835,
+   "score_for": 0,
+   "score_against": 0,
+   "state": "empatado",
+   "foul_type": null,
+   "foul_card": null,
+   "delay_s": 188.6,
+   "end_y": 42.8,
+   "placement": "derecha",
+   "body_part": "Left Foot"
+  },
+  {
+   "match_id": 3857293,
+   "date": "2022-12-02",
+   "stage": "Group Stage",
+   "minute": 20,
+   "team": "Ghana",
+   "opp": "Uruguay",
+   "taker": "André Ayew Pelé",
+   "outcome": "Saved",
+   "goal": false,
+   "xg": 0.7835,
+   "score_for": 0,
+   "score_against": 0,
+   "state": "empatado",
+   "foul_type": null,
+   "foul_card": null,
+   "delay_s": 309.7,
+   "end_y": 42.3,
+   "placement": "derecha",
+   "body_part": "Left Foot"
+  },
+  {
+   "match_id": 3869152,
+   "date": "2022-12-04",
+   "stage": "Round of 16",
+   "minute": 98,
+   "team": "Poland",
+   "opp": "France",
+   "taker": "Robert Lewandowski",
+   "outcome": "Goal",
+   "goal": true,
+   "xg": 0.7835,
+   "score_for": 0,
+   "score_against": 3,
+   "state": "perdiendo",
+   "foul_type": "Handball",
+   "foul_card": null,
+   "delay_s": 212.7,
+   "end_y": 37.4,
+   "placement": "izquierda",
+   "body_part": "Right Foot"
+  },
+  {
+   "match_id": 3869253,
+   "date": "2022-12-05",
+   "stage": "Round of 16",
+   "minute": 12,
+   "team": "Brazil",
+   "opp": "South Korea",
+   "taker": "Neymar da Silva Santos Junior",
+   "outcome": "Goal",
+   "goal": true,
+   "xg": 0.7835,
+   "score_for": 1,
+   "score_against": 0,
+   "state": "ganando",
+   "foul_type": null,
+   "foul_card": null,
+   "delay_s": 126.6,
+   "end_y": 42.3,
+   "placement": "derecha",
+   "body_part": "Right Foot"
+  },
+  {
+   "match_id": 3869321,
+   "date": "2022-12-09",
+   "stage": "Quarter-finals",
+   "minute": 72,
+   "team": "Argentina",
+   "opp": "Netherlands",
+   "taker": "Lionel Andrés Messi Cuccittini",
+   "outcome": "Goal",
+   "goal": true,
+   "xg": 0.7835,
+   "score_for": 1,
+   "score_against": 0,
+   "state": "ganando",
+   "foul_type": null,
+   "foul_card": null,
+   "delay_s": 118.5,
+   "end_y": 43.3,
+   "placement": "derecha",
+   "body_part": "Left Foot"
+  },
+  {
+   "match_id": 3869354,
+   "date": "2022-12-10",
+   "stage": "Quarter-finals",
+   "minute": 53,
+   "team": "England",
+   "opp": "France",
+   "taker": "Harry Kane",
+   "outcome": "Goal",
+   "goal": true,
+   "xg": 0.7835,
+   "score_for": 0,
+   "score_against": 1,
+   "state": "perdiendo",
+   "foul_type": null,
+   "foul_card": null,
+   "delay_s": 118.8,
+   "end_y": 36.4,
+   "placement": "izquierda",
+   "body_part": "Right Foot"
+  },
+  {
+   "match_id": 3869354,
+   "date": "2022-12-10",
+   "stage": "Quarter-finals",
+   "minute": 83,
+   "team": "England",
+   "opp": "France",
+   "taker": "Harry Kane",
+   "outcome": "Off T",
+   "goal": false,
+   "xg": 0.7835,
+   "score_for": 1,
+   "score_against": 2,
+   "state": "perdiendo",
+   "foul_type": null,
+   "foul_card": "Yellow Card",
+   "delay_s": 231.9,
+   "end_y": 38.7,
+   "placement": "centro",
+   "body_part": "Right Foot"
+  },
+  {
+   "match_id": 3869519,
+   "date": "2022-12-13",
+   "stage": "Semi-finals",
+   "minute": 33,
+   "team": "Argentina",
+   "opp": "Croatia",
+   "taker": "Lionel Andrés Messi Cuccittini",
+   "outcome": "Goal",
+   "goal": true,
+   "xg": 0.7835,
+   "score_for": 0,
+   "score_against": 0,
+   "state": "empatado",
+   "foul_type": null,
+   "foul_card": "Yellow Card",
+   "delay_s": 136.2,
+   "end_y": 42.3,
+   "placement": "derecha",
+   "body_part": "Left Foot"
+  },
+  {
+   "match_id": 3869685,
+   "date": "2022-12-18",
+   "stage": "Final",
+   "minute": 22,
+   "team": "Argentina",
+   "opp": "France",
+   "taker": "Lionel Andrés Messi Cuccittini",
+   "outcome": "Goal",
+   "goal": true,
+   "xg": 0.7835,
+   "score_for": 0,
+   "score_against": 0,
+   "state": "empatado",
+   "foul_type": null,
+   "foul_card": null,
+   "delay_s": 90.4,
+   "end_y": 41.8,
+   "placement": "centro",
+   "body_part": "Left Foot"
+  },
+  {
+   "match_id": 3869685,
+   "date": "2022-12-18",
+   "stage": "Final",
+   "minute": 79,
+   "team": "France",
+   "opp": "Argentina",
+   "taker": "Kylian Mbappé Lottin",
+   "outcome": "Goal",
+   "goal": true,
+   "xg": 0.7835,
+   "score_for": 0,
+   "score_against": 2,
+   "state": "perdiendo",
+   "foul_type": null,
+   "foul_card": null,
+   "delay_s": 71.7,
+   "end_y": 37.3,
+   "placement": "izquierda",
+   "body_part": "Right Foot"
+  },
+  {
+   "match_id": 3869685,
+   "date": "2022-12-18",
+   "stage": "Final",
+   "minute": 117,
+   "team": "France",
+   "opp": "Argentina",
+   "taker": "Kylian Mbappé Lottin",
+   "outcome": "Goal",
+   "goal": true,
+   "xg": 0.7835,
+   "score_for": 2,
+   "score_against": 3,
+   "state": "perdiendo",
+   "foul_type": "Handball",
+   "foul_card": "Yellow Card",
+   "delay_s": 86.1,
+   "end_y": 36.7,
+   "placement": "izquierda",
+   "body_part": "Right Foot"
+  }
+ ],
+ "by_stage": [
+  {
+   "group": "Group Stage",
+   "pens": 14,
+   "goals": 9,
+   "conversion": 0.643,
+   "wilson95": [
+    0.388,
+    0.837
+   ]
+  },
+  {
+   "group": "Quarter-finals",
+   "pens": 3,
+   "goals": 2,
+   "conversion": 0.667,
+   "wilson95": [
+    0.208,
+    0.939
+   ]
+  },
+  {
+   "group": "Final",
+   "pens": 3,
+   "goals": 3,
+   "conversion": 1.0,
+   "wilson95": [
+    0.438,
+    1.0
+   ]
+  },
+  {
+   "group": "Round of 16",
+   "pens": 2,
+   "goals": 2,
+   "conversion": 1.0,
+   "wilson95": [
+    0.342,
+    1.0
+   ]
+  },
+  {
+   "group": "Semi-finals",
+   "pens": 1,
+   "goals": 1,
+   "conversion": 1.0,
+   "wilson95": [
+    0.207,
+    1.0
+   ]
+  }
+ ],
+ "by_state": [
+  {
+   "group": "empatado",
+   "pens": 11,
+   "goals": 7,
+   "conversion": 0.636,
+   "wilson95": [
+    0.354,
+    0.848
+   ]
+  },
+  {
+   "group": "perdiendo",
+   "pens": 8,
+   "goals": 6,
+   "conversion": 0.75,
+   "wilson95": [
+    0.409,
+    0.929
+   ]
+  },
+  {
+   "group": "ganando",
+   "pens": 4,
+   "goals": 4,
+   "conversion": 1.0,
+   "wilson95": [
+    0.51,
+    1.0
+   ]
+  }
+ ],
+ "by_placement": [
+  {
+   "group": "derecha",
+   "pens": 10,
+   "goals": 7,
+   "conversion": 0.7,
+   "wilson95": [
+    0.397,
+    0.892
+   ]
+  },
+  {
+   "group": "centro",
+   "pens": 7,
+   "goals": 4,
+   "conversion": 0.571,
+   "wilson95": [
+    0.25,
+    0.842
+   ]
+  },
+  {
+   "group": "izquierda",
+   "pens": 6,
+   "goals": 6,
+   "conversion": 1.0,
+   "wilson95": [
+    0.61,
+    1.0
+   ]
+  }
+ ],
+ "by_minute": [
+  {
+   "group": "0-30",
+   "pens": 6,
+   "goals": 4,
+   "conversion": 0.667,
+   "wilson95": [
+    0.3,
+    0.903
+   ]
+  },
+  {
+   "group": "30-60",
+   "pens": 8,
+   "goals": 5,
+   "conversion": 0.625,
+   "wilson95": [
+    0.306,
+    0.863
+   ]
+  },
+  {
+   "group": "60-90",
+   "pens": 5,
+   "goals": 4,
+   "conversion": 0.8,
+   "wilson95": [
+    0.376,
+    0.964
+   ]
+  },
+  {
+   "group": "90+",
+   "pens": 4,
+   "goals": 4,
+   "conversion": 1.0,
+   "wilson95": [
+    0.51,
+    1.0
+   ]
+  }
+ ],
+ "by_delay": [
+  {
+   "group": "<90 s",
+   "pens": 3,
+   "goals": 3,
+   "conversion": 1.0,
+   "wilson95": [
+    0.438,
+    1.0
+   ]
+  },
+  {
+   "group": "90-150 s",
+   "pens": 10,
+   "goals": 10,
+   "conversion": 1.0,
+   "wilson95": [
+    0.722,
+    1.0
+   ]
+  },
+  {
+   "group": "150+ s",
+   "pens": 10,
+   "goals": 4,
+   "conversion": 0.4,
+   "wilson95": [
+    0.168,
+    0.687
+   ]
+  }
+ ],
+ "teams": [
+  {
+   "team": "Argentina",
+   "for": 5,
+   "for_goals": 4,
+   "against": 2,
+   "against_goals": 2,
+   "net_pens": 3
+  },
+  {
+   "team": "Portugal",
+   "for": 2,
+   "for_goals": 2,
+   "against": 0,
+   "against_goals": 0,
+   "net_pens": 2
+  },
+  {
+   "team": "England",
+   "for": 2,
+   "for_goals": 1,
+   "against": 1,
+   "against_goals": 1,
+   "net_pens": 1
+  },
+  {
+   "team": "Brazil",
+   "for": 1,
+   "for_goals": 1,
+   "against": 0,
+   "against_goals": 0,
+   "net_pens": 1
+  },
+  {
+   "team": "Canada",
+   "for": 1,
+   "for_goals": 0,
+   "against": 0,
+   "against_goals": 0,
+   "net_pens": 1
+  },
+  {
+   "team": "Germany",
+   "for": 1,
+   "for_goals": 1,
+   "against": 0,
+   "against_goals": 0,
+   "net_pens": 1
+  },
+  {
+   "team": "Iran",
+   "for": 1,
+   "for_goals": 1,
+   "against": 0,
+   "against_goals": 0,
+   "net_pens": 1
+  },
+  {
+   "team": "Senegal",
+   "for": 1,
+   "for_goals": 1,
+   "against": 0,
+   "against_goals": 0,
+   "net_pens": 1
+  },
+  {
+   "team": "Spain",
+   "for": 1,
+   "for_goals": 1,
+   "against": 0,
+   "against_goals": 0,
+   "net_pens": 1
+  },
+  {
+   "team": "Wales",
+   "for": 1,
+   "for_goals": 1,
+   "against": 0,
+   "against_goals": 0,
+   "net_pens": 1
+  },
+  {
+   "team": "Poland",
+   "for": 2,
+   "for_goals": 1,
+   "against": 2,
+   "against_goals": 0,
+   "net_pens": 0
+  },
+  {
+   "team": "Ecuador",
+   "for": 1,
+   "for_goals": 1,
+   "against": 1,
+   "against_goals": 1,
+   "net_pens": 0
+  },
+  {
+   "team": "Ghana",
+   "for": 1,
+   "for_goals": 0,
+   "against": 1,
+   "against_goals": 1,
+   "net_pens": 0
+  },
+  {
+   "team": "Saudi Arabia",
+   "for": 1,
+   "for_goals": 0,
+   "against": 1,
+   "against_goals": 1,
+   "net_pens": 0
+  },
+  {
+   "team": "Belgium",
+   "for": 0,
+   "for_goals": 0,
+   "against": 1,
+   "against_goals": 0,
+   "net_pens": -1
+  },
+  {
+   "team": "Costa Rica",
+   "for": 0,
+   "for_goals": 0,
+   "against": 1,
+   "against_goals": 1,
+   "net_pens": -1
+  },
+  {
+   "team": "Croatia",
+   "for": 0,
+   "for_goals": 0,
+   "against": 1,
+   "against_goals": 1,
+   "net_pens": -1
+  },
+  {
+   "team": "Japan",
+   "for": 0,
+   "for_goals": 0,
+   "against": 1,
+   "against_goals": 1,
+   "net_pens": -1
+  },
+  {
+   "team": "Mexico",
+   "for": 0,
+   "for_goals": 0,
+   "against": 1,
+   "against_goals": 0,
+   "net_pens": -1
+  },
+  {
+   "team": "Netherlands",
+   "for": 0,
+   "for_goals": 0,
+   "against": 1,
+   "against_goals": 1,
+   "net_pens": -1
+  },
+  {
+   "team": "Qatar",
+   "for": 0,
+   "for_goals": 0,
+   "against": 1,
+   "against_goals": 1,
+   "net_pens": -1
+  },
+  {
+   "team": "South Korea",
+   "for": 0,
+   "for_goals": 0,
+   "against": 1,
+   "against_goals": 1,
+   "net_pens": -1
+  },
+  {
+   "team": "United States",
+   "for": 0,
+   "for_goals": 0,
+   "against": 1,
+   "against_goals": 1,
+   "net_pens": -1
+  },
+  {
+   "team": "France",
+   "for": 2,
+   "for_goals": 2,
+   "against": 4,
+   "against_goals": 3,
+   "net_pens": -2
+  },
+  {
+   "team": "Uruguay",
+   "for": 0,
+   "for_goals": 0,
+   "against": 2,
+   "against_goals": 1,
+   "net_pens": -2
+  }
+ ],
+ "takers": [
+  {
+   "taker": "Lionel Andrés Messi Cuccittini",
+   "team": "Argentina",
+   "pens": 5,
+   "goals": 4,
+   "conversion": 0.8,
+   "wilson95": [
+    0.376,
+    0.964
+   ]
+  },
+  {
+   "taker": "Kylian Mbappé Lottin",
+   "team": "France",
+   "pens": 2,
+   "goals": 2,
+   "conversion": 1.0,
+   "wilson95": [
+    0.342,
+    1.0
+   ]
+  },
+  {
+   "taker": "Robert Lewandowski",
+   "team": "Poland",
+   "pens": 2,
+   "goals": 1,
+   "conversion": 0.5,
+   "wilson95": [
+    0.095,
+    0.905
+   ]
+  },
+  {
+   "taker": "Harry Kane",
+   "team": "England",
+   "pens": 2,
+   "goals": 1,
+   "conversion": 0.5,
+   "wilson95": [
+    0.095,
+    0.905
+   ]
+  },
+  {
+   "taker": "Enner Remberto Valencia Lastra",
+   "team": "Ecuador",
+   "pens": 1,
+   "goals": 1,
+   "conversion": 1.0,
+   "wilson95": [
+    0.207,
+    1.0
+   ]
+  },
+  {
+   "taker": "Gareth Frank Bale",
+   "team": "Wales",
+   "pens": 1,
+   "goals": 1,
+   "conversion": 1.0,
+   "wilson95": [
+    0.207,
+    1.0
+   ]
+  },
+  {
+   "taker": "Mehdi Taremi",
+   "team": "Iran",
+   "pens": 1,
+   "goals": 1,
+   "conversion": 1.0,
+   "wilson95": [
+    0.207,
+    1.0
+   ]
+  },
+  {
+   "taker": "Ferrán Torres García",
+   "team": "Spain",
+   "pens": 1,
+   "goals": 1,
+   "conversion": 1.0,
+   "wilson95": [
+    0.207,
+    1.0
+   ]
+  },
+  {
+   "taker": "İlkay Gündoğan",
+   "team": "Germany",
+   "pens": 1,
+   "goals": 1,
+   "conversion": 1.0,
+   "wilson95": [
+    0.207,
+    1.0
+   ]
+  },
+  {
+   "taker": "Cristiano Ronaldo dos Santos Aveiro",
+   "team": "Portugal",
+   "pens": 1,
+   "goals": 1,
+   "conversion": 1.0,
+   "wilson95": [
+    0.207,
+    1.0
+   ]
+  },
+  {
+   "taker": "Bruno Miguel Borges Fernandes",
+   "team": "Portugal",
+   "pens": 1,
+   "goals": 1,
+   "conversion": 1.0,
+   "wilson95": [
+    0.207,
+    1.0
+   ]
+  },
+  {
+   "taker": "Ismaïla Sarr",
+   "team": "Senegal",
+   "pens": 1,
+   "goals": 1,
+   "conversion": 1.0,
+   "wilson95": [
+    0.207,
+    1.0
+   ]
+  },
+  {
+   "taker": "Neymar da Silva Santos Junior",
+   "team": "Brazil",
+   "pens": 1,
+   "goals": 1,
+   "conversion": 1.0,
+   "wilson95": [
+    0.207,
+    1.0
+   ]
+  },
+  {
+   "taker": "Alphonso Davies",
+   "team": "Canada",
+   "pens": 1,
+   "goals": 0,
+   "conversion": 0.0,
+   "wilson95": [
+    0.0,
+    0.793
+   ]
+  },
+  {
+   "taker": "Salem Mohammed Al Dawsari",
+   "team": "Saudi Arabia",
+   "pens": 1,
+   "goals": 0,
+   "conversion": 0.0,
+   "wilson95": [
+    0.0,
+    0.793
+   ]
+  },
+  {
+   "taker": "André Ayew Pelé",
+   "team": "Ghana",
+   "pens": 1,
+   "goals": 0,
+   "conversion": 0.0,
+   "wilson95": [
+    0.0,
+    0.793
+   ]
+  }
+ ],
+ "shootout": {
+  "kicks": 41,
+  "goals": 26,
+  "conversion": 0.634,
+  "matches": 5,
+  "first_team_wins": 2,
+  "by_kick": [
+   {
+    "group": "lanzamiento 1",
+    "pens": 10,
+    "goals": 6,
+    "conversion": 0.6,
+    "wilson95": [
+     0.313,
+     0.832
+    ]
+   },
+   {
+    "group": "lanzamiento 2",
+    "pens": 10,
+    "goals": 6,
+    "conversion": 0.6,
+    "wilson95": [
+     0.313,
+     0.832
+    ]
+   },
+   {
+    "group": "lanzamiento 3",
+    "pens": 10,
+    "goals": 6,
+    "conversion": 0.6,
+    "wilson95": [
+     0.313,
+     0.832
+    ]
+   },
+   {
+    "group": "lanzamiento 4",
+    "pens": 9,
+    "goals": 6,
+    "conversion": 0.667,
+    "wilson95": [
+     0.354,
+     0.879
+    ]
+   },
+   {
+    "group": "lanzamiento 5",
+    "pens": 2,
+    "goals": 2,
+    "conversion": 1.0,
+    "wilson95": [
+     0.342,
+     1.0
+    ]
+   }
+  ],
+  "detail": [
+   {
+    "match_id": 3869321,
+    "home": "Netherlands",
+    "away": "Argentina",
+    "score": {
+     "Argentina": 4,
+     "Netherlands": 3
+    },
+    "winner": "Argentina",
+    "first_team": "Netherlands",
+    "kicks": 10
+   },
+   {
+    "match_id": 3869685,
+    "home": "Argentina",
+    "away": "France",
+    "score": {
+     "France": 2,
+     "Argentina": 4
+    },
+    "winner": "Argentina",
+    "first_team": "France",
+    "kicks": 8
+   },
+   {
+    "match_id": 3869420,
+    "home": "Croatia",
+    "away": "Brazil",
+    "score": {
+     "Croatia": 4,
+     "Brazil": 2
+    },
+    "winner": "Croatia",
+    "first_team": "Croatia",
+    "kicks": 8
+   },
+   {
+    "match_id": 3869220,
+    "home": "Morocco",
+    "away": "Spain",
+    "score": {
+     "Morocco": 3
+    },
+    "winner": "Morocco",
+    "first_team": "Morocco",
+    "kicks": 7
+   },
+   {
+    "match_id": 3869219,
+    "home": "Japan",
+    "away": "Croatia",
+    "score": {
+     "Croatia": 3,
+     "Japan": 1
+    },
+    "winner": "Croatia",
+    "first_team": "Japan",
+    "kicks": 8
+   }
+  ],
+  "outcomes": {
+   "Saved": 10,
+   "Goal": 26,
+   "Off T": 2,
+   "Post": 3
+  }
+ }
+}

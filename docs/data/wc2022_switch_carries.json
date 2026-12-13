@@ -1,0 +1,3527 @@
+{
+ "meta": {
+  "source": "StatsBomb open data, FIFA World Cup 2022 (43/106)",
+  "license": "Uso no comercial con atribución. Data: StatsBomb open data.",
+  "matches": 64,
+  "open_play_passes": 62252,
+  "carries": 53764,
+  "limit_label": "xT del torneo (pieza 7); pase no completado suma 0 (cota optimista); periodo 5 excluido; selección: el switch se intenta con espacio.",
+  "method": "Switch |Δy|>=30; diagonal larga long>=35 y |Δy| 20-29; xT rejilla 16x12 pieza 7; tiro posterior en la misma posesión."
+ },
+ "categories": [
+  {
+   "group": "Cambio de orientación (|Δy|≥30)",
+   "key": "switch",
+   "n": 4912,
+   "completion_pct": 0.771,
+   "xt_added_per_attempt": 0.004,
+   "xt_added_per_completed": 0.0051,
+   "dx_mean": 12.32,
+   "dy_mean": 38.59,
+   "shot_after_pct": 0.1417,
+   "xg_after_per_pass": 0.0143
+  },
+  {
+   "group": "Diagonal larga (≥35, |Δy| 20–29)",
+   "key": "diagonal_larga",
+   "n": 1186,
+   "completion_pct": 0.5396,
+   "xt_added_per_attempt": 0.0032,
+   "xt_added_per_completed": 0.006,
+   "dx_mean": 27.83,
+   "dy_mean": 25.09,
+   "shot_after_pct": 0.0987,
+   "xg_after_per_pass": 0.0102
+  },
+  {
+   "group": "Resto de pases abiertos",
+   "key": "resto",
+   "n": 56154,
+   "completion_pct": 0.8385,
+   "xt_added_per_attempt": 0.0013,
+   "xt_added_per_completed": 0.0015,
+   "dx_mean": 4.28,
+   "dy_mean": 10.85,
+   "shot_after_pct": 0.1335,
+   "xg_after_per_pass": 0.015
+  }
+ ],
+ "dy_buckets": [
+  {
+   "group": "|Δy| 0-9",
+   "n": 28964,
+   "completion_pct": 0.7957,
+   "xt_added_per_attempt": 0.0009,
+   "xt_added_per_completed": 0.0011,
+   "dx_mean": 4.72,
+   "dy_mean": 4.83,
+   "shot_after_pct": 0.1274,
+   "xg_after_per_pass": 0.014
+  },
+  {
+   "group": "|Δy| 10-19",
+   "n": 19281,
+   "completion_pct": 0.8761,
+   "xt_added_per_attempt": 0.0013,
+   "xt_added_per_completed": 0.0015,
+   "dx_mean": 4.45,
+   "dy_mean": 14.45,
+   "shot_after_pct": 0.1392,
+   "xg_after_per_pass": 0.0159
+  },
+  {
+   "group": "|Δy| 20-29",
+   "n": 9095,
+   "completion_pct": 0.8562,
+   "xt_added_per_attempt": 0.0026,
+   "xt_added_per_completed": 0.003,
+   "dx_mean": 5.59,
+   "dy_mean": 24.25,
+   "shot_after_pct": 0.1361,
+   "xg_after_per_pass": 0.0161
+  },
+  {
+   "group": "|Δy| 30+",
+   "n": 4912,
+   "completion_pct": 0.771,
+   "xt_added_per_attempt": 0.004,
+   "xt_added_per_completed": 0.0051,
+   "dx_mean": 12.32,
+   "dy_mean": 38.59,
+   "shot_after_pct": 0.1417,
+   "xg_after_per_pass": 0.0143
+  }
+ ],
+ "carry_players": [
+  {
+   "player": "Jamal Musiala",
+   "team": "Germany",
+   "carries": 160,
+   "xt_pos": 1.441,
+   "xt_net": 1.317,
+   "xt_pos_per_carry": 0.009,
+   "progressive": 30,
+   "dx_mean": 4.83
+  },
+  {
+   "player": "Lionel Andrés Messi Cuccittini",
+   "team": "Argentina",
+   "carries": 391,
+   "xt_pos": 1.336,
+   "xt_net": 0.92,
+   "xt_pos_per_carry": 0.0034,
+   "progressive": 56,
+   "dx_mean": 3.48
+  },
+  {
+   "player": "Kylian Mbappé Lottin",
+   "team": "France",
+   "carries": 298,
+   "xt_pos": 1.331,
+   "xt_net": 1.131,
+   "xt_pos_per_carry": 0.0045,
+   "progressive": 55,
+   "dx_mean": 5.12
+  },
+  {
+   "player": "Julián Álvarez",
+   "team": "Argentina",
+   "carries": 106,
+   "xt_pos": 0.766,
+   "xt_net": 0.621,
+   "xt_pos_per_carry": 0.0072,
+   "progressive": 17,
+   "dx_mean": 4.11
+  },
+  {
+   "player": "Neymar da Silva Santos Junior",
+   "team": "Brazil",
+   "carries": 169,
+   "xt_pos": 0.744,
+   "xt_net": 0.441,
+   "xt_pos_per_carry": 0.0044,
+   "progressive": 27,
+   "dx_mean": 3.54
+  },
+  {
+   "player": "Mateo Kovačić",
+   "team": "Croatia",
+   "carries": 404,
+   "xt_pos": 0.708,
+   "xt_net": 0.609,
+   "xt_pos_per_carry": 0.0018,
+   "progressive": 46,
+   "dx_mean": 2.62
+  },
+  {
+   "player": "Vinícius José Paixão de Oliveira Júnior",
+   "team": "Brazil",
+   "carries": 135,
+   "xt_pos": 0.658,
+   "xt_net": 0.612,
+   "xt_pos_per_carry": 0.0049,
+   "progressive": 25,
+   "dx_mean": 5.17
+  },
+  {
+   "player": "Ivan Perišić",
+   "team": "Croatia",
+   "carries": 227,
+   "xt_pos": 0.645,
+   "xt_net": 0.573,
+   "xt_pos_per_carry": 0.0028,
+   "progressive": 35,
+   "dx_mean": 3.68
+  },
+  {
+   "player": "Raphael Dias Belloli",
+   "team": "Brazil",
+   "carries": 148,
+   "xt_pos": 0.61,
+   "xt_net": 0.57,
+   "xt_pos_per_carry": 0.0041,
+   "progressive": 25,
+   "dx_mean": 4.04
+  },
+  {
+   "player": "Ángel Fabián Di María Hernández",
+   "team": "Argentina",
+   "carries": 184,
+   "xt_pos": 0.605,
+   "xt_net": 0.542,
+   "xt_pos_per_carry": 0.0033,
+   "progressive": 27,
+   "dx_mean": 3.22
+  },
+  {
+   "player": "Luka Modrić",
+   "team": "Croatia",
+   "carries": 458,
+   "xt_pos": 0.578,
+   "xt_net": 0.435,
+   "xt_pos_per_carry": 0.0013,
+   "progressive": 51,
+   "dx_mean": 2.29
+  },
+  {
+   "player": "Sergino Dest",
+   "team": "United States",
+   "carries": 184,
+   "xt_pos": 0.543,
+   "xt_net": 0.511,
+   "xt_pos_per_carry": 0.003,
+   "progressive": 32,
+   "dx_mean": 4.26
+  },
+  {
+   "player": "Ousmane Dembélé",
+   "team": "France",
+   "carries": 193,
+   "xt_pos": 0.527,
+   "xt_net": 0.306,
+   "xt_pos_per_carry": 0.0027,
+   "progressive": 32,
+   "dx_mean": 4.09
+  },
+  {
+   "player": "Salem Mohammed Al Dawsari",
+   "team": "Saudi Arabia",
+   "carries": 112,
+   "xt_pos": 0.491,
+   "xt_net": 0.379,
+   "xt_pos_per_carry": 0.0044,
+   "progressive": 14,
+   "dx_mean": 3.31
+  },
+  {
+   "player": "Daniel Olmo Carvajal",
+   "team": "Spain",
+   "carries": 200,
+   "xt_pos": 0.477,
+   "xt_net": 0.328,
+   "xt_pos_per_carry": 0.0024,
+   "progressive": 22,
+   "dx_mean": 2.23
+  },
+  {
+   "player": "Rodrigo Hernández Cascante",
+   "team": "Spain",
+   "carries": 549,
+   "xt_pos": 0.474,
+   "xt_net": 0.421,
+   "xt_pos_per_carry": 0.0009,
+   "progressive": 73,
+   "dx_mean": 3.71
+  },
+  {
+   "player": "Christian Pulisic",
+   "team": "United States",
+   "carries": 146,
+   "xt_pos": 0.472,
+   "xt_net": 0.254,
+   "xt_pos_per_carry": 0.0032,
+   "progressive": 31,
+   "dx_mean": 5.03
+  },
+  {
+   "player": "Heung-Min Son",
+   "team": "South Korea",
+   "carries": 120,
+   "xt_pos": 0.465,
+   "xt_net": 0.351,
+   "xt_pos_per_carry": 0.0039,
+   "progressive": 17,
+   "dx_mean": 4.16
+  },
+  {
+   "player": "Azzedine Ounahi",
+   "team": "Morocco",
+   "carries": 251,
+   "xt_pos": 0.454,
+   "xt_net": 0.391,
+   "xt_pos_per_carry": 0.0018,
+   "progressive": 31,
+   "dx_mean": 2.87
+  },
+  {
+   "player": "Sofiane Boufal",
+   "team": "Morocco",
+   "carries": 160,
+   "xt_pos": 0.453,
+   "xt_net": 0.409,
+   "xt_pos_per_carry": 0.0028,
+   "progressive": 35,
+   "dx_mean": 5.12
+  },
+  {
+   "player": "Hirving Rodrigo Lozano Bahena",
+   "team": "Mexico",
+   "carries": 94,
+   "xt_pos": 0.442,
+   "xt_net": 0.335,
+   "xt_pos_per_carry": 0.0047,
+   "progressive": 20,
+   "dx_mean": 5.99
+  },
+  {
+   "player": "Ismaïla Sarr",
+   "team": "Senegal",
+   "carries": 102,
+   "xt_pos": 0.433,
+   "xt_net": 0.366,
+   "xt_pos_per_carry": 0.0042,
+   "progressive": 18,
+   "dx_mean": 4.15
+  },
+  {
+   "player": "Lautaro Javier Martínez",
+   "team": "Argentina",
+   "carries": 64,
+   "xt_pos": 0.432,
+   "xt_net": 0.399,
+   "xt_pos_per_carry": 0.0067,
+   "progressive": 4,
+   "dx_mean": 1.26
+  },
+  {
+   "player": "Mehdi Taremi",
+   "team": "Iran",
+   "carries": 71,
+   "xt_pos": 0.423,
+   "xt_net": 0.403,
+   "xt_pos_per_carry": 0.006,
+   "progressive": 17,
+   "dx_mean": 5.73
+  },
+  {
+   "player": "João Félix Sequeira",
+   "team": "Portugal",
+   "carries": 125,
+   "xt_pos": 0.406,
+   "xt_net": 0.265,
+   "xt_pos_per_carry": 0.0033,
+   "progressive": 12,
+   "dx_mean": 1.44
+  },
+  {
+   "player": "Antonee Robinson",
+   "team": "United States",
+   "carries": 187,
+   "xt_pos": 0.405,
+   "xt_net": 0.351,
+   "xt_pos_per_carry": 0.0022,
+   "progressive": 28,
+   "dx_mean": 4.19
+  },
+  {
+   "player": "Serge Gnabry",
+   "team": "Germany",
+   "carries": 101,
+   "xt_pos": 0.389,
+   "xt_net": 0.329,
+   "xt_pos_per_carry": 0.0039,
+   "progressive": 8,
+   "dx_mean": 1.69
+  },
+  {
+   "player": "Rodrigo Javier De Paul",
+   "team": "Argentina",
+   "carries": 461,
+   "xt_pos": 0.389,
+   "xt_net": 0.217,
+   "xt_pos_per_carry": 0.0008,
+   "progressive": 41,
+   "dx_mean": 1.88
+  },
+  {
+   "player": "Bernardo Mota Veiga de Carvalho e Silva",
+   "team": "Portugal",
+   "carries": 238,
+   "xt_pos": 0.376,
+   "xt_net": 0.268,
+   "xt_pos_per_carry": 0.0016,
+   "progressive": 41,
+   "dx_mean": 3.07
+  },
+  {
+   "player": "Memphis Depay",
+   "team": "Netherlands",
+   "carries": 111,
+   "xt_pos": 0.37,
+   "xt_net": 0.337,
+   "xt_pos_per_carry": 0.0033,
+   "progressive": 8,
+   "dx_mean": 2.45
+  },
+  {
+   "player": "Marcus Rashford",
+   "team": "England",
+   "carries": 70,
+   "xt_pos": 0.364,
+   "xt_net": 0.333,
+   "xt_pos_per_carry": 0.0052,
+   "progressive": 6,
+   "dx_mean": 1.83
+  },
+  {
+   "player": "Joško Gvardiol",
+   "team": "Croatia",
+   "carries": 422,
+   "xt_pos": 0.364,
+   "xt_net": 0.297,
+   "xt_pos_per_carry": 0.0009,
+   "progressive": 46,
+   "dx_mean": 2.66
+  },
+  {
+   "player": "Bruno Miguel Borges Fernandes",
+   "team": "Portugal",
+   "carries": 184,
+   "xt_pos": 0.363,
+   "xt_net": 0.33,
+   "xt_pos_per_carry": 0.002,
+   "progressive": 15,
+   "dx_mean": 2.4
+  },
+  {
+   "player": "Achraf Hakimi Mouh",
+   "team": "Morocco",
+   "carries": 283,
+   "xt_pos": 0.358,
+   "xt_net": 0.325,
+   "xt_pos_per_carry": 0.0013,
+   "progressive": 26,
+   "dx_mean": 2.73
+  },
+  {
+   "player": "Antoine Griezmann",
+   "team": "France",
+   "carries": 225,
+   "xt_pos": 0.354,
+   "xt_net": 0.269,
+   "xt_pos_per_carry": 0.0016,
+   "progressive": 26,
+   "dx_mean": 2.43
+  },
+  {
+   "player": "Rodrygo Silva de Goes",
+   "team": "Brazil",
+   "carries": 104,
+   "xt_pos": 0.352,
+   "xt_net": 0.283,
+   "xt_pos_per_carry": 0.0034,
+   "progressive": 18,
+   "dx_mean": 5.19
+  },
+  {
+   "player": "Pedro González López",
+   "team": "Spain",
+   "carries": 389,
+   "xt_pos": 0.346,
+   "xt_net": 0.214,
+   "xt_pos_per_carry": 0.0009,
+   "progressive": 17,
+   "dx_mean": 1.13
+  },
+  {
+   "player": "Cody Mathès Gakpo",
+   "team": "Netherlands",
+   "carries": 134,
+   "xt_pos": 0.345,
+   "xt_net": 0.267,
+   "xt_pos_per_carry": 0.0026,
+   "progressive": 18,
+   "dx_mean": 3.3
+  },
+  {
+   "player": "Enzo Fernandez",
+   "team": "Argentina",
+   "carries": 381,
+   "xt_pos": 0.344,
+   "xt_net": 0.257,
+   "xt_pos_per_carry": 0.0009,
+   "progressive": 30,
+   "dx_mean": 1.97
+  },
+  {
+   "player": "Bukayo Saka",
+   "team": "England",
+   "carries": 110,
+   "xt_pos": 0.34,
+   "xt_net": 0.251,
+   "xt_pos_per_carry": 0.0031,
+   "progressive": 16,
+   "dx_mean": 2.56
+  },
+  {
+   "player": "Hakim Ziyech",
+   "team": "Morocco",
+   "carries": 278,
+   "xt_pos": 0.33,
+   "xt_net": 0.179,
+   "xt_pos_per_carry": 0.0012,
+   "progressive": 30,
+   "dx_mean": 2.15
+  },
+  {
+   "player": "Robert Lewandowski",
+   "team": "Poland",
+   "carries": 95,
+   "xt_pos": 0.329,
+   "xt_net": -0.009,
+   "xt_pos_per_carry": 0.0035,
+   "progressive": 9,
+   "dx_mean": 2.18
+  },
+  {
+   "player": "Marcos Javier Acuña",
+   "team": "Argentina",
+   "carries": 168,
+   "xt_pos": 0.327,
+   "xt_net": 0.276,
+   "xt_pos_per_carry": 0.0019,
+   "progressive": 20,
+   "dx_mean": 2.52
+  },
+  {
+   "player": "Adrien Rabiot",
+   "team": "France",
+   "carries": 220,
+   "xt_pos": 0.317,
+   "xt_net": 0.159,
+   "xt_pos_per_carry": 0.0014,
+   "progressive": 16,
+   "dx_mean": 2.03
+  },
+  {
+   "player": "Tajon Buchanan",
+   "team": "Canada",
+   "carries": 111,
+   "xt_pos": 0.314,
+   "xt_net": 0.24,
+   "xt_pos_per_carry": 0.0028,
+   "progressive": 25,
+   "dx_mean": 4.98
+  },
+  {
+   "player": "Marcelo Brozović",
+   "team": "Croatia",
+   "carries": 440,
+   "xt_pos": 0.31,
+   "xt_net": 0.17,
+   "xt_pos_per_carry": 0.0007,
+   "progressive": 27,
+   "dx_mean": 1.24
+  },
+  {
+   "player": "Aziz Eraltay Behich",
+   "team": "Australia",
+   "carries": 145,
+   "xt_pos": 0.307,
+   "xt_net": 0.254,
+   "xt_pos_per_carry": 0.0021,
+   "progressive": 7,
+   "dx_mean": 1.22
+  },
+  {
+   "player": "Alphonso Davies",
+   "team": "Canada",
+   "carries": 110,
+   "xt_pos": 0.305,
+   "xt_net": 0.196,
+   "xt_pos_per_carry": 0.0028,
+   "progressive": 17,
+   "dx_mean": 3.33
+  },
+  {
+   "player": "Jude Bellingham",
+   "team": "England",
+   "carries": 232,
+   "xt_pos": 0.304,
+   "xt_net": 0.199,
+   "xt_pos_per_carry": 0.0013,
+   "progressive": 18,
+   "dx_mean": 1.59
+  },
+  {
+   "player": "Alexis Mac Allister",
+   "team": "Argentina",
+   "carries": 253,
+   "xt_pos": 0.303,
+   "xt_net": 0.065,
+   "xt_pos_per_carry": 0.0012,
+   "progressive": 26,
+   "dx_mean": 2.41
+  },
+  {
+   "player": "Frenkie de Jong",
+   "team": "Netherlands",
+   "carries": 272,
+   "xt_pos": 0.302,
+   "xt_net": 0.234,
+   "xt_pos_per_carry": 0.0011,
+   "progressive": 29,
+   "dx_mean": 2.45
+  },
+  {
+   "player": "Yunus Dimoara Musah",
+   "team": "United States",
+   "carries": 161,
+   "xt_pos": 0.299,
+   "xt_net": 0.251,
+   "xt_pos_per_carry": 0.0019,
+   "progressive": 27,
+   "dx_mean": 4.61
+  },
+  {
+   "player": "Nahuel Molina Lucero",
+   "team": "Argentina",
+   "carries": 238,
+   "xt_pos": 0.295,
+   "xt_net": 0.239,
+   "xt_pos_per_carry": 0.0012,
+   "progressive": 21,
+   "dx_mean": 1.8
+  },
+  {
+   "player": "Harry Maguire",
+   "team": "England",
+   "carries": 325,
+   "xt_pos": 0.287,
+   "xt_net": 0.228,
+   "xt_pos_per_carry": 0.0009,
+   "progressive": 43,
+   "dx_mean": 2.99
+  },
+  {
+   "player": "Andrej Kramarić",
+   "team": "Croatia",
+   "carries": 166,
+   "xt_pos": 0.287,
+   "xt_net": 0.094,
+   "xt_pos_per_carry": 0.0017,
+   "progressive": 13,
+   "dx_mean": 1.01
+  },
+  {
+   "player": "Aymeric Laporte",
+   "team": "Spain",
+   "carries": 348,
+   "xt_pos": 0.285,
+   "xt_net": 0.26,
+   "xt_pos_per_carry": 0.0008,
+   "progressive": 44,
+   "dx_mean": 3.68
+  },
+  {
+   "player": "Antony Matheus dos Santos",
+   "team": "Brazil",
+   "carries": 114,
+   "xt_pos": 0.277,
+   "xt_net": 0.236,
+   "xt_pos_per_carry": 0.0024,
+   "progressive": 16,
+   "dx_mean": 3.93
+  },
+  {
+   "player": "Marcos Aoás Corrêa",
+   "team": "Brazil",
+   "carries": 289,
+   "xt_pos": 0.272,
+   "xt_net": 0.22,
+   "xt_pos_per_carry": 0.0009,
+   "progressive": 44,
+   "dx_mean": 3.66
+  },
+  {
+   "player": "Raphaël Adelino José Guerreiro",
+   "team": "Portugal",
+   "carries": 120,
+   "xt_pos": 0.271,
+   "xt_net": 0.245,
+   "xt_pos_per_carry": 0.0023,
+   "progressive": 22,
+   "dx_mean": 4.35
+  },
+  {
+   "player": "Theo Bernard François Hernández",
+   "team": "France",
+   "carries": 255,
+   "xt_pos": 0.271,
+   "xt_net": 0.193,
+   "xt_pos_per_carry": 0.0011,
+   "progressive": 28,
+   "dx_mean": 2.33
+  },
+  {
+   "player": "Hee-Chan Hwang",
+   "team": "South Korea",
+   "carries": 68,
+   "xt_pos": 0.267,
+   "xt_net": 0.251,
+   "xt_pos_per_carry": 0.0039,
+   "progressive": 9,
+   "dx_mean": 3.1
+  },
+  {
+   "player": "Rodrigo Bentancur Colmán",
+   "team": "Uruguay",
+   "carries": 131,
+   "xt_pos": 0.265,
+   "xt_net": 0.223,
+   "xt_pos_per_carry": 0.002,
+   "progressive": 16,
+   "dx_mean": 2.76
+  },
+  {
+   "player": "Borna Sosa",
+   "team": "Croatia",
+   "carries": 212,
+   "xt_pos": 0.263,
+   "xt_net": 0.223,
+   "xt_pos_per_carry": 0.0012,
+   "progressive": 30,
+   "dx_mean": 2.89
+  },
+  {
+   "player": "João Pedro Cavaco Cancelo",
+   "team": "Portugal",
+   "carries": 226,
+   "xt_pos": 0.26,
+   "xt_net": 0.178,
+   "xt_pos_per_carry": 0.0012,
+   "progressive": 15,
+   "dx_mean": 1.91
+  },
+  {
+   "player": "Nathan Aké",
+   "team": "Netherlands",
+   "carries": 276,
+   "xt_pos": 0.255,
+   "xt_net": 0.206,
+   "xt_pos_per_carry": 0.0009,
+   "progressive": 46,
+   "dx_mean": 3.58
+  },
+  {
+   "player": "Mohammed Kudus",
+   "team": "Ghana",
+   "carries": 100,
+   "xt_pos": 0.255,
+   "xt_net": 0.201,
+   "xt_pos_per_carry": 0.0025,
+   "progressive": 15,
+   "dx_mean": 3.95
+  },
+  {
+   "player": "John Stones",
+   "team": "England",
+   "carries": 380,
+   "xt_pos": 0.247,
+   "xt_net": 0.136,
+   "xt_pos_per_carry": 0.0007,
+   "progressive": 47,
+   "dx_mean": 3.16
+  },
+  {
+   "player": "Jack Grealish",
+   "team": "England",
+   "carries": 61,
+   "xt_pos": 0.246,
+   "xt_net": 0.173,
+   "xt_pos_per_carry": 0.004,
+   "progressive": 8,
+   "dx_mean": 1.88
+  },
+  {
+   "player": "Kevin De Bruyne",
+   "team": "Belgium",
+   "carries": 116,
+   "xt_pos": 0.243,
+   "xt_net": 0.207,
+   "xt_pos_per_carry": 0.0021,
+   "progressive": 18,
+   "dx_mean": 4.98
+  },
+  {
+   "player": "Harry Kane",
+   "team": "England",
+   "carries": 105,
+   "xt_pos": 0.238,
+   "xt_net": 0.177,
+   "xt_pos_per_carry": 0.0023,
+   "progressive": 10,
+   "dx_mean": 2.02
+  },
+  {
+   "player": "Aurélien Djani Tchouaméni",
+   "team": "France",
+   "carries": 390,
+   "xt_pos": 0.238,
+   "xt_net": 0.162,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 22,
+   "dx_mean": 1.7
+  },
+  {
+   "player": "Josip Juranović",
+   "team": "Croatia",
+   "carries": 299,
+   "xt_pos": 0.237,
+   "xt_net": 0.178,
+   "xt_pos_per_carry": 0.0008,
+   "progressive": 31,
+   "dx_mean": 2.87
+  },
+  {
+   "player": "Luke Shaw",
+   "team": "England",
+   "carries": 302,
+   "xt_pos": 0.236,
+   "xt_net": 0.115,
+   "xt_pos_per_carry": 0.0008,
+   "progressive": 19,
+   "dx_mean": 1.23
+  },
+  {
+   "player": "Brenden Aaronson",
+   "team": "United States",
+   "carries": 60,
+   "xt_pos": 0.234,
+   "xt_net": 0.217,
+   "xt_pos_per_carry": 0.0039,
+   "progressive": 7,
+   "dx_mean": 3.28
+  },
+  {
+   "player": "Ruben Vargas",
+   "team": "Switzerland",
+   "carries": 93,
+   "xt_pos": 0.233,
+   "xt_net": 0.14,
+   "xt_pos_per_carry": 0.0025,
+   "progressive": 22,
+   "dx_mean": 5.06
+  },
+  {
+   "player": "Cristiano Ronaldo dos Santos Aveiro",
+   "team": "Portugal",
+   "carries": 66,
+   "xt_pos": 0.233,
+   "xt_net": 0.15,
+   "xt_pos_per_carry": 0.0035,
+   "progressive": 7,
+   "dx_mean": 2.43
+  },
+  {
+   "player": "Krépin Diatta",
+   "team": "Senegal",
+   "carries": 76,
+   "xt_pos": 0.233,
+   "xt_net": 0.2,
+   "xt_pos_per_carry": 0.0031,
+   "progressive": 14,
+   "dx_mean": 4.25
+  },
+  {
+   "player": "Andreas Skov Olsen",
+   "team": "Denmark",
+   "carries": 61,
+   "xt_pos": 0.232,
+   "xt_net": 0.176,
+   "xt_pos_per_carry": 0.0038,
+   "progressive": 10,
+   "dx_mean": 3.72
+  },
+  {
+   "player": "Dušan Tadić",
+   "team": "Serbia",
+   "carries": 121,
+   "xt_pos": 0.232,
+   "xt_net": 0.121,
+   "xt_pos_per_carry": 0.0019,
+   "progressive": 17,
+   "dx_mean": 3.29
+  },
+  {
+   "player": "Christian Dannemann Eriksen",
+   "team": "Denmark",
+   "carries": 187,
+   "xt_pos": 0.228,
+   "xt_net": -0.044,
+   "xt_pos_per_carry": 0.0012,
+   "progressive": 15,
+   "dx_mean": 1.42
+  },
+  {
+   "player": "Pervis Josué Estupiñán Tenorio",
+   "team": "Ecuador",
+   "carries": 133,
+   "xt_pos": 0.227,
+   "xt_net": 0.187,
+   "xt_pos_per_carry": 0.0017,
+   "progressive": 13,
+   "dx_mean": 1.89
+  },
+  {
+   "player": "Nicolás Hernán Otamendi",
+   "team": "Argentina",
+   "carries": 445,
+   "xt_pos": 0.224,
+   "xt_net": 0.157,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 40,
+   "dx_mean": 2.07
+  },
+  {
+   "player": "Ferrán Torres García",
+   "team": "Spain",
+   "carries": 102,
+   "xt_pos": 0.218,
+   "xt_net": 0.171,
+   "xt_pos_per_carry": 0.0021,
+   "progressive": 8,
+   "dx_mean": 1.21
+  },
+  {
+   "player": "Bruno Petković",
+   "team": "Croatia",
+   "carries": 76,
+   "xt_pos": 0.216,
+   "xt_net": 0.101,
+   "xt_pos_per_carry": 0.0028,
+   "progressive": 11,
+   "dx_mean": 2.47
+  },
+  {
+   "player": "Sofyan Amrabat",
+   "team": "Morocco",
+   "carries": 247,
+   "xt_pos": 0.215,
+   "xt_net": 0.17,
+   "xt_pos_per_carry": 0.0009,
+   "progressive": 43,
+   "dx_mean": 3.5
+  },
+  {
+   "player": "Akram Hassan Afif",
+   "team": "Qatar",
+   "carries": 143,
+   "xt_pos": 0.215,
+   "xt_net": 0.111,
+   "xt_pos_per_carry": 0.0015,
+   "progressive": 15,
+   "dx_mean": 1.88
+  },
+  {
+   "player": "Jesper Lindstrøm",
+   "team": "Denmark",
+   "carries": 71,
+   "xt_pos": 0.214,
+   "xt_net": 0.176,
+   "xt_pos_per_carry": 0.003,
+   "progressive": 10,
+   "dx_mean": 3.04
+  },
+  {
+   "player": "Denzel Dumfries",
+   "team": "Netherlands",
+   "carries": 157,
+   "xt_pos": 0.212,
+   "xt_net": 0.178,
+   "xt_pos_per_carry": 0.0014,
+   "progressive": 16,
+   "dx_mean": 2.58
+  },
+  {
+   "player": "Mathew Leckie",
+   "team": "Australia",
+   "carries": 98,
+   "xt_pos": 0.209,
+   "xt_net": 0.174,
+   "xt_pos_per_carry": 0.0021,
+   "progressive": 12,
+   "dx_mean": 2.71
+  },
+  {
+   "player": "Pablo Martín Páez Gavira",
+   "team": "Spain",
+   "carries": 145,
+   "xt_pos": 0.208,
+   "xt_net": 0.065,
+   "xt_pos_per_carry": 0.0014,
+   "progressive": 14,
+   "dx_mean": 1.89
+  },
+  {
+   "player": "Enner Remberto Valencia Lastra",
+   "team": "Ecuador",
+   "carries": 74,
+   "xt_pos": 0.206,
+   "xt_net": 0.174,
+   "xt_pos_per_carry": 0.0028,
+   "progressive": 7,
+   "dx_mean": 2.7
+  },
+  {
+   "player": "Abdelkarim Hassan Al Haj Fadlalla",
+   "team": "Qatar",
+   "carries": 132,
+   "xt_pos": 0.206,
+   "xt_net": 0.175,
+   "xt_pos_per_carry": 0.0016,
+   "progressive": 34,
+   "dx_mean": 5.67
+  },
+  {
+   "player": "Youssouf Sabaly",
+   "team": "Senegal",
+   "carries": 169,
+   "xt_pos": 0.202,
+   "xt_net": 0.159,
+   "xt_pos_per_carry": 0.0012,
+   "progressive": 31,
+   "dx_mean": 3.19
+  },
+  {
+   "player": "Jordi Alba Ramos",
+   "team": "Spain",
+   "carries": 277,
+   "xt_pos": 0.197,
+   "xt_net": 0.127,
+   "xt_pos_per_carry": 0.0007,
+   "progressive": 13,
+   "dx_mean": 1.56
+  },
+  {
+   "player": "Weston McKennie",
+   "team": "United States",
+   "carries": 121,
+   "xt_pos": 0.191,
+   "xt_net": 0.05,
+   "xt_pos_per_carry": 0.0016,
+   "progressive": 21,
+   "dx_mean": 5.1
+  },
+  {
+   "player": "Filip Kostić",
+   "team": "Serbia",
+   "carries": 81,
+   "xt_pos": 0.191,
+   "xt_net": 0.163,
+   "xt_pos_per_carry": 0.0024,
+   "progressive": 13,
+   "dx_mean": 4.79
+  },
+  {
+   "player": "Granit Xhaka",
+   "team": "Switzerland",
+   "carries": 188,
+   "xt_pos": 0.182,
+   "xt_net": 0.146,
+   "xt_pos_per_carry": 0.001,
+   "progressive": 20,
+   "dx_mean": 2.26
+  },
+  {
+   "player": "Saud Abdullah Abdul Hamid",
+   "team": "Saudi Arabia",
+   "carries": 84,
+   "xt_pos": 0.182,
+   "xt_net": 0.162,
+   "xt_pos_per_carry": 0.0022,
+   "progressive": 13,
+   "dx_mean": 4.5
+  },
+  {
+   "player": "Dayotchanculle Upamecano",
+   "team": "France",
+   "carries": 283,
+   "xt_pos": 0.179,
+   "xt_net": 0.138,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 31,
+   "dx_mean": 2.25
+  },
+  {
+   "player": "Wataru Endo",
+   "team": "Japan",
+   "carries": 150,
+   "xt_pos": 0.178,
+   "xt_net": 0.157,
+   "xt_pos_per_carry": 0.0012,
+   "progressive": 10,
+   "dx_mean": 1.8
+  },
+  {
+   "player": "Idrissa Gana Gueye",
+   "team": "Senegal",
+   "carries": 107,
+   "xt_pos": 0.176,
+   "xt_net": 0.078,
+   "xt_pos_per_carry": 0.0016,
+   "progressive": 8,
+   "dx_mean": 1.27
+  },
+  {
+   "player": "Timothy Weah",
+   "team": "United States",
+   "carries": 102,
+   "xt_pos": 0.175,
+   "xt_net": 0.059,
+   "xt_pos_per_carry": 0.0017,
+   "progressive": 10,
+   "dx_mean": 2.17
+  },
+  {
+   "player": "Ricardo Iván Rodríguez Araya",
+   "team": "Switzerland",
+   "carries": 158,
+   "xt_pos": 0.174,
+   "xt_net": 0.125,
+   "xt_pos_per_carry": 0.0011,
+   "progressive": 15,
+   "dx_mean": 2.1
+  },
+  {
+   "player": "In-Beom Hwang",
+   "team": "South Korea",
+   "carries": 206,
+   "xt_pos": 0.173,
+   "xt_net": 0.078,
+   "xt_pos_per_carry": 0.0008,
+   "progressive": 10,
+   "dx_mean": 1.28
+  },
+  {
+   "player": "Marco Asensio Willemsen",
+   "team": "Spain",
+   "carries": 107,
+   "xt_pos": 0.172,
+   "xt_net": 0.076,
+   "xt_pos_per_carry": 0.0016,
+   "progressive": 11,
+   "dx_mean": 1.75
+  },
+  {
+   "player": "Tim Ream",
+   "team": "United States",
+   "carries": 215,
+   "xt_pos": 0.172,
+   "xt_net": 0.143,
+   "xt_pos_per_carry": 0.0008,
+   "progressive": 43,
+   "dx_mean": 4.25
+  },
+  {
+   "player": "Daichi Kamada",
+   "team": "Japan",
+   "carries": 96,
+   "xt_pos": 0.171,
+   "xt_net": 0.138,
+   "xt_pos_per_carry": 0.0018,
+   "progressive": 9,
+   "dx_mean": 2.28
+  },
+  {
+   "player": "Sergej Milinković-Savić",
+   "team": "Serbia",
+   "carries": 107,
+   "xt_pos": 0.168,
+   "xt_net": 0.129,
+   "xt_pos_per_carry": 0.0016,
+   "progressive": 7,
+   "dx_mean": 1.33
+  },
+  {
+   "player": "Pau Francisco Torres",
+   "team": "Spain",
+   "carries": 169,
+   "xt_pos": 0.166,
+   "xt_net": 0.159,
+   "xt_pos_per_carry": 0.001,
+   "progressive": 29,
+   "dx_mean": 4.3
+  },
+  {
+   "player": "Xherdan Shaqiri",
+   "team": "Switzerland",
+   "carries": 97,
+   "xt_pos": 0.164,
+   "xt_net": 0.115,
+   "xt_pos_per_carry": 0.0017,
+   "progressive": 6,
+   "dx_mean": 1.42
+  },
+  {
+   "player": "Selim Amallah",
+   "team": "Morocco",
+   "carries": 94,
+   "xt_pos": 0.162,
+   "xt_net": 0.116,
+   "xt_pos_per_carry": 0.0017,
+   "progressive": 8,
+   "dx_mean": 1.51
+  },
+  {
+   "player": "Richarlison de Andrade",
+   "team": "Brazil",
+   "carries": 66,
+   "xt_pos": 0.162,
+   "xt_net": 0.091,
+   "xt_pos_per_carry": 0.0025,
+   "progressive": 6,
+   "dx_mean": 4.01
+  },
+  {
+   "player": "Ramin Rezaeian",
+   "team": "Iran",
+   "carries": 76,
+   "xt_pos": 0.161,
+   "xt_net": 0.137,
+   "xt_pos_per_carry": 0.0021,
+   "progressive": 12,
+   "dx_mean": 3.99
+  },
+  {
+   "player": "İlkay Gündoğan",
+   "team": "Germany",
+   "carries": 128,
+   "xt_pos": 0.161,
+   "xt_net": 0.084,
+   "xt_pos_per_carry": 0.0013,
+   "progressive": 12,
+   "dx_mean": 2.52
+  },
+  {
+   "player": "Andrija Živković",
+   "team": "Serbia",
+   "carries": 78,
+   "xt_pos": 0.158,
+   "xt_net": 0.14,
+   "xt_pos_per_carry": 0.002,
+   "progressive": 13,
+   "dx_mean": 3.31
+  },
+  {
+   "player": "Kingsley Coman",
+   "team": "France",
+   "carries": 89,
+   "xt_pos": 0.157,
+   "xt_net": 0.114,
+   "xt_pos_per_carry": 0.0018,
+   "progressive": 13,
+   "dx_mean": 3.24
+  },
+  {
+   "player": "Jurriën David Norman Timber",
+   "team": "Netherlands",
+   "carries": 261,
+   "xt_pos": 0.156,
+   "xt_net": 0.111,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 24,
+   "dx_mean": 1.82
+  },
+  {
+   "player": "Gonzalo Jordy Plata Jiménez",
+   "team": "Ecuador",
+   "carries": 83,
+   "xt_pos": 0.156,
+   "xt_net": 0.08,
+   "xt_pos_per_carry": 0.0019,
+   "progressive": 12,
+   "dx_mean": 2.64
+  },
+  {
+   "player": "Ali Abdi",
+   "team": "Tunisia",
+   "carries": 65,
+   "xt_pos": 0.156,
+   "xt_net": 0.108,
+   "xt_pos_per_carry": 0.0024,
+   "progressive": 8,
+   "dx_mean": 2.0
+  },
+  {
+   "player": "Joshua Kimmich",
+   "team": "Germany",
+   "carries": 180,
+   "xt_pos": 0.156,
+   "xt_net": 0.077,
+   "xt_pos_per_carry": 0.0009,
+   "progressive": 11,
+   "dx_mean": 1.25
+  },
+  {
+   "player": "Junya Ito",
+   "team": "Japan",
+   "carries": 78,
+   "xt_pos": 0.154,
+   "xt_net": 0.08,
+   "xt_pos_per_carry": 0.002,
+   "progressive": 19,
+   "dx_mean": 5.89
+  },
+  {
+   "player": "Dejan Lovren",
+   "team": "Croatia",
+   "carries": 357,
+   "xt_pos": 0.153,
+   "xt_net": 0.089,
+   "xt_pos_per_carry": 0.0004,
+   "progressive": 41,
+   "dx_mean": 2.59
+  },
+  {
+   "player": "Raphaël Varane",
+   "team": "France",
+   "carries": 218,
+   "xt_pos": 0.151,
+   "xt_net": 0.108,
+   "xt_pos_per_carry": 0.0007,
+   "progressive": 43,
+   "dx_mean": 3.51
+  },
+  {
+   "player": "Federico Santiago Valverde Dipetta",
+   "team": "Uruguay",
+   "carries": 127,
+   "xt_pos": 0.145,
+   "xt_net": 0.115,
+   "xt_pos_per_carry": 0.0011,
+   "progressive": 23,
+   "dx_mean": 3.84
+  },
+  {
+   "player": "Sergio Busquets i Burgos",
+   "team": "Spain",
+   "carries": 174,
+   "xt_pos": 0.144,
+   "xt_net": 0.107,
+   "xt_pos_per_carry": 0.0008,
+   "progressive": 11,
+   "dx_mean": 1.57
+  },
+  {
+   "player": "Cristian Gabriel Romero",
+   "team": "Argentina",
+   "carries": 291,
+   "xt_pos": 0.144,
+   "xt_net": 0.103,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 29,
+   "dx_mean": 2.4
+  },
+  {
+   "player": "Lovro Majer",
+   "team": "Croatia",
+   "carries": 95,
+   "xt_pos": 0.142,
+   "xt_net": 0.024,
+   "xt_pos_per_carry": 0.0015,
+   "progressive": 9,
+   "dx_mean": 1.63
+  },
+  {
+   "player": "Nikola Vlašić",
+   "team": "Croatia",
+   "carries": 69,
+   "xt_pos": 0.136,
+   "xt_net": 0.103,
+   "xt_pos_per_carry": 0.002,
+   "progressive": 11,
+   "dx_mean": 3.13
+  },
+  {
+   "player": "Manuel Obafemi Akanji",
+   "team": "Switzerland",
+   "carries": 194,
+   "xt_pos": 0.134,
+   "xt_net": 0.104,
+   "xt_pos_per_carry": 0.0007,
+   "progressive": 35,
+   "dx_mean": 3.6
+  },
+  {
+   "player": "Jules Koundé",
+   "team": "France",
+   "carries": 207,
+   "xt_pos": 0.133,
+   "xt_net": 0.087,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 15,
+   "dx_mean": 1.95
+  },
+  {
+   "player": "Mohammed Kanoo",
+   "team": "Saudi Arabia",
+   "carries": 110,
+   "xt_pos": 0.132,
+   "xt_net": 0.098,
+   "xt_pos_per_carry": 0.0012,
+   "progressive": 11,
+   "dx_mean": 2.44
+  },
+  {
+   "player": "Thiago Emiliano da Silva",
+   "team": "Brazil",
+   "carries": 263,
+   "xt_pos": 0.131,
+   "xt_net": 0.092,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 18,
+   "dx_mean": 2.28
+  },
+  {
+   "player": "Declan Rice",
+   "team": "England",
+   "carries": 249,
+   "xt_pos": 0.13,
+   "xt_net": 0.067,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 16,
+   "dx_mean": 1.22
+  },
+  {
+   "player": "Neco Williams",
+   "team": "Wales",
+   "carries": 74,
+   "xt_pos": 0.13,
+   "xt_net": 0.121,
+   "xt_pos_per_carry": 0.0018,
+   "progressive": 14,
+   "dx_mean": 4.68
+  },
+  {
+   "player": "Thomas Meunier",
+   "team": "Belgium",
+   "carries": 109,
+   "xt_pos": 0.129,
+   "xt_net": 0.104,
+   "xt_pos_per_carry": 0.0012,
+   "progressive": 9,
+   "dx_mean": 1.39
+  },
+  {
+   "player": "Mathías Olivera Miramontes",
+   "team": "Uruguay",
+   "carries": 82,
+   "xt_pos": 0.127,
+   "xt_net": 0.101,
+   "xt_pos_per_carry": 0.0015,
+   "progressive": 7,
+   "dx_mean": 1.95
+  },
+  {
+   "player": "Daley Blind",
+   "team": "Netherlands",
+   "carries": 208,
+   "xt_pos": 0.126,
+   "xt_net": 0.041,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 7,
+   "dx_mean": 0.76
+  },
+  {
+   "player": "Abdou Diallo",
+   "team": "Senegal",
+   "carries": 130,
+   "xt_pos": 0.126,
+   "xt_net": 0.117,
+   "xt_pos_per_carry": 0.001,
+   "progressive": 21,
+   "dx_mean": 4.22
+  },
+  {
+   "player": "Piotr Zieliński",
+   "team": "Poland",
+   "carries": 102,
+   "xt_pos": 0.125,
+   "xt_net": 0.106,
+   "xt_pos_per_carry": 0.0012,
+   "progressive": 16,
+   "dx_mean": 3.51
+  },
+  {
+   "player": "David Raum",
+   "team": "Germany",
+   "carries": 117,
+   "xt_pos": 0.125,
+   "xt_net": 0.033,
+   "xt_pos_per_carry": 0.0011,
+   "progressive": 15,
+   "dx_mean": 2.5
+  },
+  {
+   "player": "Nicholas Williams Arthuer",
+   "team": "Spain",
+   "carries": 82,
+   "xt_pos": 0.123,
+   "xt_net": 0.072,
+   "xt_pos_per_carry": 0.0015,
+   "progressive": 11,
+   "dx_mean": 2.41
+  },
+  {
+   "player": "Steven Bergwijn",
+   "team": "Netherlands",
+   "carries": 67,
+   "xt_pos": 0.122,
+   "xt_net": 0.079,
+   "xt_pos_per_carry": 0.0018,
+   "progressive": 4,
+   "dx_mean": 0.77
+  },
+  {
+   "player": "César Azpilicueta Tanco",
+   "team": "Spain",
+   "carries": 149,
+   "xt_pos": 0.122,
+   "xt_net": 0.102,
+   "xt_pos_per_carry": 0.0008,
+   "progressive": 16,
+   "dx_mean": 2.45
+  },
+  {
+   "player": "Joakim Mæhle",
+   "team": "Denmark",
+   "carries": 120,
+   "xt_pos": 0.122,
+   "xt_net": 0.072,
+   "xt_pos_per_carry": 0.001,
+   "progressive": 8,
+   "dx_mean": 1.31
+  },
+  {
+   "player": "Tyler Adams",
+   "team": "United States",
+   "carries": 201,
+   "xt_pos": 0.121,
+   "xt_net": 0.03,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 14,
+   "dx_mean": 1.0
+  },
+  {
+   "player": "Niklas Süle",
+   "team": "Germany",
+   "carries": 189,
+   "xt_pos": 0.121,
+   "xt_net": 0.084,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 21,
+   "dx_mean": 2.45
+  },
+  {
+   "player": "Steven Berghuis",
+   "team": "Netherlands",
+   "carries": 108,
+   "xt_pos": 0.12,
+   "xt_net": 0.09,
+   "xt_pos_per_carry": 0.0011,
+   "progressive": 11,
+   "dx_mean": 1.86
+  },
+  {
+   "player": "Breel-Donald Embolo",
+   "team": "Switzerland",
+   "carries": 75,
+   "xt_pos": 0.12,
+   "xt_net": 0.097,
+   "xt_pos_per_carry": 0.0016,
+   "progressive": 11,
+   "dx_mean": 3.51
+  },
+  {
+   "player": "Héctor Alfredo Moreno Herrera",
+   "team": "Mexico",
+   "carries": 140,
+   "xt_pos": 0.119,
+   "xt_net": -0.155,
+   "xt_pos_per_carry": 0.0008,
+   "progressive": 24,
+   "dx_mean": 4.79
+  },
+  {
+   "player": "Nico Schlotterbeck",
+   "team": "Germany",
+   "carries": 90,
+   "xt_pos": 0.118,
+   "xt_net": 0.109,
+   "xt_pos_per_carry": 0.0013,
+   "progressive": 19,
+   "dx_mean": 4.35
+  },
+  {
+   "player": "Silvan Widmer",
+   "team": "Switzerland",
+   "carries": 106,
+   "xt_pos": 0.117,
+   "xt_net": 0.102,
+   "xt_pos_per_carry": 0.0011,
+   "progressive": 9,
+   "dx_mean": 3.09
+  },
+  {
+   "player": "Thomas Teye Partey",
+   "team": "Ghana",
+   "carries": 135,
+   "xt_pos": 0.117,
+   "xt_net": 0.093,
+   "xt_pos_per_carry": 0.0009,
+   "progressive": 10,
+   "dx_mean": 2.51
+  },
+  {
+   "player": "Strahinja Pavlović",
+   "team": "Serbia",
+   "carries": 121,
+   "xt_pos": 0.117,
+   "xt_net": 0.097,
+   "xt_pos_per_carry": 0.001,
+   "progressive": 15,
+   "dx_mean": 2.92
+  },
+  {
+   "player": "José Diogo Dalot Teixeira",
+   "team": "Portugal",
+   "carries": 97,
+   "xt_pos": 0.117,
+   "xt_net": 0.098,
+   "xt_pos_per_carry": 0.0012,
+   "progressive": 10,
+   "dx_mean": 2.11
+  },
+  {
+   "player": "Moisés Isaac Caicedo Corozo",
+   "team": "Ecuador",
+   "carries": 105,
+   "xt_pos": 0.116,
+   "xt_net": 0.09,
+   "xt_pos_per_carry": 0.0011,
+   "progressive": 7,
+   "dx_mean": 1.55
+  },
+  {
+   "player": "Yahia Attiyat allah",
+   "team": "Morocco",
+   "carries": 98,
+   "xt_pos": 0.116,
+   "xt_net": 0.089,
+   "xt_pos_per_carry": 0.0012,
+   "progressive": 14,
+   "dx_mean": 3.82
+  },
+  {
+   "player": "Ibrahima Konaté",
+   "team": "France",
+   "carries": 195,
+   "xt_pos": 0.114,
+   "xt_net": 0.088,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 20,
+   "dx_mean": 2.6
+  },
+  {
+   "player": "Youssef Msakni",
+   "team": "Tunisia",
+   "carries": 62,
+   "xt_pos": 0.114,
+   "xt_net": 0.027,
+   "xt_pos_per_carry": 0.0018,
+   "progressive": 13,
+   "dx_mean": 3.34
+  },
+  {
+   "player": "Eden Hazard",
+   "team": "Belgium",
+   "carries": 66,
+   "xt_pos": 0.113,
+   "xt_net": 0.072,
+   "xt_pos_per_carry": 0.0017,
+   "progressive": 10,
+   "dx_mean": 3.86
+  },
+  {
+   "player": "Saša Lukić",
+   "team": "Serbia",
+   "carries": 134,
+   "xt_pos": 0.113,
+   "xt_net": 0.095,
+   "xt_pos_per_carry": 0.0008,
+   "progressive": 13,
+   "dx_mean": 2.68
+  },
+  {
+   "player": "Otávio Edmilson da Silva Monteiro",
+   "team": "Portugal",
+   "carries": 104,
+   "xt_pos": 0.112,
+   "xt_net": 0.09,
+   "xt_pos_per_carry": 0.0011,
+   "progressive": 9,
+   "dx_mean": 2.52
+  },
+  {
+   "player": "Joachim Andersen",
+   "team": "Denmark",
+   "carries": 193,
+   "xt_pos": 0.112,
+   "xt_net": 0.091,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 28,
+   "dx_mean": 2.88
+  },
+  {
+   "player": "Andreas Christensen",
+   "team": "Denmark",
+   "carries": 217,
+   "xt_pos": 0.109,
+   "xt_net": 0.082,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 14,
+   "dx_mean": 1.82
+  },
+  {
+   "player": "Nicolás Alejandro Tagliafico",
+   "team": "Argentina",
+   "carries": 122,
+   "xt_pos": 0.109,
+   "xt_net": 0.075,
+   "xt_pos_per_carry": 0.0009,
+   "progressive": 4,
+   "dx_mean": 0.36
+  },
+  {
+   "player": "Vitor Machado Ferreira",
+   "team": "Portugal",
+   "carries": 102,
+   "xt_pos": 0.109,
+   "xt_net": 0.083,
+   "xt_pos_per_carry": 0.0011,
+   "progressive": 6,
+   "dx_mean": 1.44
+  },
+  {
+   "player": "Hidemasa Morita",
+   "team": "Japan",
+   "carries": 124,
+   "xt_pos": 0.108,
+   "xt_net": 0.046,
+   "xt_pos_per_carry": 0.0009,
+   "progressive": 8,
+   "dx_mean": 1.49
+  },
+  {
+   "player": "Aïssa Bilal Laïdouni",
+   "team": "Tunisia",
+   "carries": 103,
+   "xt_pos": 0.108,
+   "xt_net": 0.054,
+   "xt_pos_per_carry": 0.0011,
+   "progressive": 11,
+   "dx_mean": 3.32
+  },
+  {
+   "player": "Pierre-Emile Højbjerg",
+   "team": "Denmark",
+   "carries": 195,
+   "xt_pos": 0.108,
+   "xt_net": 0.068,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 8,
+   "dx_mean": 1.32
+  },
+  {
+   "player": "Alex Sandro Lobo Silva",
+   "team": "Brazil",
+   "carries": 131,
+   "xt_pos": 0.108,
+   "xt_net": 0.071,
+   "xt_pos_per_carry": 0.0008,
+   "progressive": 12,
+   "dx_mean": 1.65
+  },
+  {
+   "player": "Mason Mount",
+   "team": "England",
+   "carries": 65,
+   "xt_pos": 0.107,
+   "xt_net": 0.079,
+   "xt_pos_per_carry": 0.0016,
+   "progressive": 6,
+   "dx_mean": 2.18
+  },
+  {
+   "player": "Matty Cash",
+   "team": "Poland",
+   "carries": 99,
+   "xt_pos": 0.107,
+   "xt_net": 0.076,
+   "xt_pos_per_carry": 0.0011,
+   "progressive": 14,
+   "dx_mean": 3.45
+  },
+  {
+   "player": "Danilo Luiz da Silva",
+   "team": "Brazil",
+   "carries": 205,
+   "xt_pos": 0.107,
+   "xt_net": 0.073,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 12,
+   "dx_mean": 1.49
+  },
+  {
+   "player": "Bryan Mbeumo",
+   "team": "Cameroon",
+   "carries": 67,
+   "xt_pos": 0.106,
+   "xt_net": 0.065,
+   "xt_pos_per_carry": 0.0016,
+   "progressive": 6,
+   "dx_mean": 1.03
+  },
+  {
+   "player": "César Jasib Montes Castro",
+   "team": "Mexico",
+   "carries": 148,
+   "xt_pos": 0.106,
+   "xt_net": 0.088,
+   "xt_pos_per_carry": 0.0007,
+   "progressive": 18,
+   "dx_mean": 3.61
+  },
+  {
+   "player": "Joel Nathaniel Campbell Samuels",
+   "team": "Costa Rica",
+   "carries": 134,
+   "xt_pos": 0.106,
+   "xt_net": 0.044,
+   "xt_pos_per_carry": 0.0008,
+   "progressive": 8,
+   "dx_mean": 0.88
+  },
+  {
+   "player": "Virgil van Dijk",
+   "team": "Netherlands",
+   "carries": 251,
+   "xt_pos": 0.104,
+   "xt_net": 0.076,
+   "xt_pos_per_carry": 0.0004,
+   "progressive": 20,
+   "dx_mean": 2.18
+  },
+  {
+   "player": "Min Jae Kim",
+   "team": "South Korea",
+   "carries": 142,
+   "xt_pos": 0.104,
+   "xt_net": 0.079,
+   "xt_pos_per_carry": 0.0007,
+   "progressive": 17,
+   "dx_mean": 2.88
+  },
+  {
+   "player": "Youssouf Fofana",
+   "team": "France",
+   "carries": 92,
+   "xt_pos": 0.101,
+   "xt_net": 0.076,
+   "xt_pos_per_carry": 0.0011,
+   "progressive": 11,
+   "dx_mean": 4.08
+  },
+  {
+   "player": "Moon-Hwan Kim",
+   "team": "South Korea",
+   "carries": 165,
+   "xt_pos": 0.101,
+   "xt_net": 0.014,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 8,
+   "dx_mean": 0.58
+  },
+  {
+   "player": "Antonio Rüdiger",
+   "team": "Germany",
+   "carries": 193,
+   "xt_pos": 0.1,
+   "xt_net": 0.066,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 9,
+   "dx_mean": 1.42
+  },
+  {
+   "player": "Éder Gabriel Militão",
+   "team": "Brazil",
+   "carries": 213,
+   "xt_pos": 0.1,
+   "xt_net": -0.066,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 18,
+   "dx_mean": 1.99
+  },
+  {
+   "player": "Alistair Johnston",
+   "team": "Canada",
+   "carries": 123,
+   "xt_pos": 0.099,
+   "xt_net": 0.068,
+   "xt_pos_per_carry": 0.0008,
+   "progressive": 12,
+   "dx_mean": 2.1
+  },
+  {
+   "player": "Rúben Diogo Da Silva Neves",
+   "team": "Portugal",
+   "carries": 212,
+   "xt_pos": 0.099,
+   "xt_net": 0.056,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 8,
+   "dx_mean": 1.28
+  },
+  {
+   "player": "Carlos Henrique Casimiro",
+   "team": "Brazil",
+   "carries": 176,
+   "xt_pos": 0.098,
+   "xt_net": 0.079,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 5,
+   "dx_mean": 0.89
+  },
+  {
+   "player": "Jae-Sung Lee",
+   "team": "South Korea",
+   "carries": 75,
+   "xt_pos": 0.097,
+   "xt_net": 0.06,
+   "xt_pos_per_carry": 0.0013,
+   "progressive": 9,
+   "dx_mean": 2.71
+  },
+  {
+   "player": "Djibril Sow",
+   "team": "Switzerland",
+   "carries": 74,
+   "xt_pos": 0.096,
+   "xt_net": 0.052,
+   "xt_pos_per_carry": 0.0013,
+   "progressive": 14,
+   "dx_mean": 3.06
+  },
+  {
+   "player": "Ngoran Suiru Fai Collins",
+   "team": "Cameroon",
+   "carries": 89,
+   "xt_pos": 0.095,
+   "xt_net": 0.084,
+   "xt_pos_per_carry": 0.0011,
+   "progressive": 11,
+   "dx_mean": 2.5
+  },
+  {
+   "player": "Alejandro Darío Gómez",
+   "team": "Argentina",
+   "carries": 64,
+   "xt_pos": 0.094,
+   "xt_net": 0.039,
+   "xt_pos_per_carry": 0.0015,
+   "progressive": 3,
+   "dx_mean": 0.43
+  },
+  {
+   "player": "Rúben Santos Gato Alves Dias",
+   "team": "Portugal",
+   "carries": 216,
+   "xt_pos": 0.093,
+   "xt_net": 0.071,
+   "xt_pos_per_carry": 0.0004,
+   "progressive": 10,
+   "dx_mean": 2.08
+  },
+  {
+   "player": "Alejandro Balde Martínez",
+   "team": "Spain",
+   "carries": 107,
+   "xt_pos": 0.092,
+   "xt_net": 0.058,
+   "xt_pos_per_carry": 0.0009,
+   "progressive": 8,
+   "dx_mean": 1.73
+  },
+  {
+   "player": "Young-Gwon Kim",
+   "team": "South Korea",
+   "carries": 165,
+   "xt_pos": 0.092,
+   "xt_net": 0.069,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 20,
+   "dx_mean": 3.36
+  },
+  {
+   "player": "Kang-In Lee",
+   "team": "South Korea",
+   "carries": 63,
+   "xt_pos": 0.092,
+   "xt_net": 0.052,
+   "xt_pos_per_carry": 0.0015,
+   "progressive": 9,
+   "dx_mean": 3.38
+  },
+  {
+   "player": "Ethan Ampadu",
+   "team": "Wales",
+   "carries": 100,
+   "xt_pos": 0.09,
+   "xt_net": 0.052,
+   "xt_pos_per_carry": 0.0009,
+   "progressive": 16,
+   "dx_mean": 3.08
+  },
+  {
+   "player": "Remo Freuler",
+   "team": "Switzerland",
+   "carries": 113,
+   "xt_pos": 0.09,
+   "xt_net": 0.059,
+   "xt_pos_per_carry": 0.0008,
+   "progressive": 7,
+   "dx_mean": 1.67
+  },
+  {
+   "player": "Teun Koopmeiners",
+   "team": "Netherlands",
+   "carries": 99,
+   "xt_pos": 0.089,
+   "xt_net": 0.065,
+   "xt_pos_per_carry": 0.0009,
+   "progressive": 5,
+   "dx_mean": 1.75
+  },
+  {
+   "player": "Toby Alderweireld",
+   "team": "Belgium",
+   "carries": 234,
+   "xt_pos": 0.088,
+   "xt_net": 0.05,
+   "xt_pos_per_carry": 0.0004,
+   "progressive": 17,
+   "dx_mean": 2.13
+  },
+  {
+   "player": "Leandro Daniel Paredes",
+   "team": "Argentina",
+   "carries": 189,
+   "xt_pos": 0.088,
+   "xt_net": 0.066,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 14,
+   "dx_mean": 2.19
+  },
+  {
+   "player": "Kléper Laveran Lima Ferreira",
+   "team": "Portugal",
+   "carries": 235,
+   "xt_pos": 0.088,
+   "xt_net": 0.046,
+   "xt_pos_per_carry": 0.0004,
+   "progressive": 11,
+   "dx_mean": 1.68
+  },
+  {
+   "player": "Nico Elvedi",
+   "team": "Switzerland",
+   "carries": 110,
+   "xt_pos": 0.087,
+   "xt_net": 0.073,
+   "xt_pos_per_carry": 0.0008,
+   "progressive": 19,
+   "dx_mean": 3.51
+  },
+  {
+   "player": "Luis Gerardo Chávez Magallón",
+   "team": "Mexico",
+   "carries": 107,
+   "xt_pos": 0.087,
+   "xt_net": 0.055,
+   "xt_pos_per_carry": 0.0008,
+   "progressive": 10,
+   "dx_mean": 2.4
+  },
+  {
+   "player": "Ali Gholizadeh",
+   "team": "Iran",
+   "carries": 67,
+   "xt_pos": 0.086,
+   "xt_net": 0.045,
+   "xt_pos_per_carry": 0.0013,
+   "progressive": 6,
+   "dx_mean": 1.53
+  },
+  {
+   "player": "Hassan Khalid Al Heidos",
+   "team": "Qatar",
+   "carries": 73,
+   "xt_pos": 0.086,
+   "xt_net": 0.07,
+   "xt_pos_per_carry": 0.0012,
+   "progressive": 11,
+   "dx_mean": 3.38
+  },
+  {
+   "player": "André-Frank Zambo Anguissa",
+   "team": "Cameroon",
+   "carries": 105,
+   "xt_pos": 0.083,
+   "xt_net": 0.039,
+   "xt_pos_per_carry": 0.0008,
+   "progressive": 11,
+   "dx_mean": 1.69
+  },
+  {
+   "player": "Salis Abdul Samed",
+   "team": "Ghana",
+   "carries": 124,
+   "xt_pos": 0.083,
+   "xt_net": 0.041,
+   "xt_pos_per_carry": 0.0007,
+   "progressive": 8,
+   "dx_mean": 1.33
+  },
+  {
+   "player": "Jakub Piotr Kiwior",
+   "team": "Poland",
+   "carries": 140,
+   "xt_pos": 0.083,
+   "xt_net": 0.069,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 16,
+   "dx_mean": 3.12
+  },
+  {
+   "player": "Romain Saïss",
+   "team": "Morocco",
+   "carries": 128,
+   "xt_pos": 0.081,
+   "xt_net": 0.066,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 15,
+   "dx_mean": 2.78
+  },
+  {
+   "player": "Axel Witsel",
+   "team": "Belgium",
+   "carries": 136,
+   "xt_pos": 0.081,
+   "xt_net": 0.056,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 10,
+   "dx_mean": 1.62
+  },
+  {
+   "player": "Aaron Ramsey",
+   "team": "Wales",
+   "carries": 100,
+   "xt_pos": 0.081,
+   "xt_net": 0.011,
+   "xt_pos_per_carry": 0.0008,
+   "progressive": 4,
+   "dx_mean": 1.07
+  },
+  {
+   "player": "Abdul Rahman Baba",
+   "team": "Ghana",
+   "carries": 71,
+   "xt_pos": 0.081,
+   "xt_net": 0.046,
+   "xt_pos_per_carry": 0.0011,
+   "progressive": 6,
+   "dx_mean": 2.15
+  },
+  {
+   "player": "Edson Omar Álvarez Velázquez",
+   "team": "Mexico",
+   "carries": 76,
+   "xt_pos": 0.081,
+   "xt_net": 0.065,
+   "xt_pos_per_carry": 0.0011,
+   "progressive": 17,
+   "dx_mean": 4.05
+  },
+  {
+   "player": "Boualem Khoukhi",
+   "team": "Qatar",
+   "carries": 146,
+   "xt_pos": 0.08,
+   "xt_net": 0.071,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 12,
+   "dx_mean": 2.92
+  },
+  {
+   "player": "Rasmus Nissen Kristensen",
+   "team": "Denmark",
+   "carries": 129,
+   "xt_pos": 0.08,
+   "xt_net": 0.058,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 10,
+   "dx_mean": 2.17
+  },
+  {
+   "player": "Jackson Irvine",
+   "team": "Australia",
+   "carries": 77,
+   "xt_pos": 0.08,
+   "xt_net": 0.074,
+   "xt_pos_per_carry": 0.001,
+   "progressive": 7,
+   "dx_mean": 2.19
+  },
+  {
+   "player": "Jin-Su Kim",
+   "team": "South Korea",
+   "carries": 89,
+   "xt_pos": 0.08,
+   "xt_net": 0.059,
+   "xt_pos_per_carry": 0.0009,
+   "progressive": 7,
+   "dx_mean": 1.94
+  },
+  {
+   "player": "Yuto Nagatomo",
+   "team": "Japan",
+   "carries": 74,
+   "xt_pos": 0.079,
+   "xt_net": 0.069,
+   "xt_pos_per_carry": 0.0011,
+   "progressive": 9,
+   "dx_mean": 3.05
+  },
+  {
+   "player": "Ben Davies",
+   "team": "Wales",
+   "carries": 105,
+   "xt_pos": 0.079,
+   "xt_net": 0.064,
+   "xt_pos_per_carry": 0.0008,
+   "progressive": 11,
+   "dx_mean": 2.56
+  },
+  {
+   "player": "Nampalys Mendy",
+   "team": "Senegal",
+   "carries": 116,
+   "xt_pos": 0.079,
+   "xt_net": 0.055,
+   "xt_pos_per_carry": 0.0007,
+   "progressive": 10,
+   "dx_mean": 1.79
+  },
+  {
+   "player": "Bartosz Bereszyński",
+   "team": "Poland",
+   "carries": 94,
+   "xt_pos": 0.079,
+   "xt_net": 0.05,
+   "xt_pos_per_carry": 0.0008,
+   "progressive": 5,
+   "dx_mean": 0.48
+  },
+  {
+   "player": "Aaron Mooy",
+   "team": "Australia",
+   "carries": 155,
+   "xt_pos": 0.079,
+   "xt_net": 0.028,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 12,
+   "dx_mean": 1.87
+  },
+  {
+   "player": "Piero Martín Hincapié Reyna",
+   "team": "Ecuador",
+   "carries": 151,
+   "xt_pos": 0.078,
+   "xt_net": 0.051,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 9,
+   "dx_mean": 1.3
+  },
+  {
+   "player": "Homam Alamin Ahmed",
+   "team": "Qatar",
+   "carries": 73,
+   "xt_pos": 0.078,
+   "xt_net": 0.029,
+   "xt_pos_per_carry": 0.0011,
+   "progressive": 14,
+   "dx_mean": 3.23
+  },
+  {
+   "player": "Kamal Miller",
+   "team": "Canada",
+   "carries": 161,
+   "xt_pos": 0.077,
+   "xt_net": 0.056,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 4,
+   "dx_mean": 1.34
+  },
+  {
+   "player": "Carlos Soler Barragán",
+   "team": "Spain",
+   "carries": 69,
+   "xt_pos": 0.075,
+   "xt_net": 0.058,
+   "xt_pos_per_carry": 0.0011,
+   "progressive": 6,
+   "dx_mean": 1.75
+  },
+  {
+   "player": "Jesús Daniel Gallardo Vasconcelos",
+   "team": "Mexico",
+   "carries": 83,
+   "xt_pos": 0.074,
+   "xt_net": 0.045,
+   "xt_pos_per_carry": 0.0009,
+   "progressive": 7,
+   "dx_mean": 1.36
+  },
+  {
+   "player": "Ehsan Hajsafi",
+   "team": "Iran",
+   "carries": 65,
+   "xt_pos": 0.073,
+   "xt_net": 0.059,
+   "xt_pos_per_carry": 0.0011,
+   "progressive": 9,
+   "dx_mean": 3.9
+  },
+  {
+   "player": "Bryan Oviedo",
+   "team": "Costa Rica",
+   "carries": 60,
+   "xt_pos": 0.073,
+   "xt_net": 0.058,
+   "xt_pos_per_carry": 0.0012,
+   "progressive": 8,
+   "dx_mean": 2.42
+  },
+  {
+   "player": "Mario Pašalić",
+   "team": "Croatia",
+   "carries": 87,
+   "xt_pos": 0.072,
+   "xt_net": 0.054,
+   "xt_pos_per_carry": 0.0008,
+   "progressive": 8,
+   "dx_mean": 1.86
+  },
+  {
+   "player": "Steven de Sousa Vitoria",
+   "team": "Canada",
+   "carries": 136,
+   "xt_pos": 0.071,
+   "xt_net": 0.061,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 5,
+   "dx_mean": 2.55
+  },
+  {
+   "player": "Felix Eduardo Torres Caicedo",
+   "team": "Ecuador",
+   "carries": 135,
+   "xt_pos": 0.071,
+   "xt_net": 0.051,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 16,
+   "dx_mean": 3.42
+  },
+  {
+   "player": "Chris Mepham",
+   "team": "Wales",
+   "carries": 126,
+   "xt_pos": 0.071,
+   "xt_net": 0.048,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 20,
+   "dx_mean": 3.66
+  },
+  {
+   "player": "Eduardo Camavinga",
+   "team": "France",
+   "carries": 88,
+   "xt_pos": 0.071,
+   "xt_net": 0.06,
+   "xt_pos_per_carry": 0.0008,
+   "progressive": 2,
+   "dx_mean": 1.61
+  },
+  {
+   "player": "Maya Yoshida",
+   "team": "Japan",
+   "carries": 163,
+   "xt_pos": 0.07,
+   "xt_net": 0.054,
+   "xt_pos_per_carry": 0.0004,
+   "progressive": 6,
+   "dx_mean": 1.74
+  },
+  {
+   "player": "Kalidou Koulibaly",
+   "team": "Senegal",
+   "carries": 141,
+   "xt_pos": 0.07,
+   "xt_net": 0.052,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 12,
+   "dx_mean": 2.27
+  },
+  {
+   "player": "Lucas Tolentino Coelho de Lima",
+   "team": "Brazil",
+   "carries": 152,
+   "xt_pos": 0.07,
+   "xt_net": 0.003,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 3,
+   "dx_mean": 0.34
+  },
+  {
+   "player": "Mohamed Salisu",
+   "team": "Ghana",
+   "carries": 102,
+   "xt_pos": 0.069,
+   "xt_net": 0.054,
+   "xt_pos_per_carry": 0.0007,
+   "progressive": 14,
+   "dx_mean": 3.24
+  },
+  {
+   "player": "Ismail Jakobs",
+   "team": "Senegal",
+   "carries": 81,
+   "xt_pos": 0.069,
+   "xt_net": 0.048,
+   "xt_pos_per_carry": 0.0008,
+   "progressive": 12,
+   "dx_mean": 3.16
+  },
+  {
+   "player": "Woo-Young Jung",
+   "team": "South Korea",
+   "carries": 158,
+   "xt_pos": 0.069,
+   "xt_net": 0.032,
+   "xt_pos_per_carry": 0.0004,
+   "progressive": 5,
+   "dx_mean": 0.96
+  },
+  {
+   "player": "Jordan Brian Henderson",
+   "team": "England",
+   "carries": 133,
+   "xt_pos": 0.068,
+   "xt_net": 0.011,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 9,
+   "dx_mean": 1.37
+  },
+  {
+   "player": "Riley McGree",
+   "team": "Australia",
+   "carries": 61,
+   "xt_pos": 0.065,
+   "xt_net": 0.044,
+   "xt_pos_per_carry": 0.0011,
+   "progressive": 4,
+   "dx_mean": 0.8
+  },
+  {
+   "player": "Timothy Castagne",
+   "team": "Belgium",
+   "carries": 148,
+   "xt_pos": 0.064,
+   "xt_net": 0.021,
+   "xt_pos_per_carry": 0.0004,
+   "progressive": 7,
+   "dx_mean": 0.73
+  },
+  {
+   "player": "José María Giménez de Vargas",
+   "team": "Uruguay",
+   "carries": 117,
+   "xt_pos": 0.064,
+   "xt_net": 0.048,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 7,
+   "dx_mean": 2.3
+  },
+  {
+   "player": "Daniel Amartey",
+   "team": "Ghana",
+   "carries": 113,
+   "xt_pos": 0.063,
+   "xt_net": 0.047,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 12,
+   "dx_mean": 2.1
+  },
+  {
+   "player": "Stephen Antunes Eustáquio",
+   "team": "Canada",
+   "carries": 75,
+   "xt_pos": 0.062,
+   "xt_net": 0.042,
+   "xt_pos_per_carry": 0.0008,
+   "progressive": 1,
+   "dx_mean": 1.05
+  },
+  {
+   "player": "Ko Itakura",
+   "team": "Japan",
+   "carries": 85,
+   "xt_pos": 0.061,
+   "xt_net": 0.048,
+   "xt_pos_per_carry": 0.0007,
+   "progressive": 11,
+   "dx_mean": 3.0
+  },
+  {
+   "player": "Walker Zimmerman",
+   "team": "United States",
+   "carries": 186,
+   "xt_pos": 0.061,
+   "xt_net": 0.046,
+   "xt_pos_per_carry": 0.0003,
+   "progressive": 9,
+   "dx_mean": 1.75
+  },
+  {
+   "player": "Abdulelah Al Amri",
+   "team": "Saudi Arabia",
+   "carries": 65,
+   "xt_pos": 0.061,
+   "xt_net": 0.056,
+   "xt_pos_per_carry": 0.0009,
+   "progressive": 12,
+   "dx_mean": 5.64
+  },
+  {
+   "player": "Craig Goodwin",
+   "team": "Australia",
+   "carries": 68,
+   "xt_pos": 0.061,
+   "xt_net": 0.033,
+   "xt_pos_per_carry": 0.0009,
+   "progressive": 5,
+   "dx_mean": 1.63
+  },
+  {
+   "player": "Montassar Omar Talbi",
+   "team": "Tunisia",
+   "carries": 100,
+   "xt_pos": 0.059,
+   "xt_net": 0.033,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 8,
+   "dx_mean": 0.96
+  },
+  {
+   "player": "Kyle Walker",
+   "team": "England",
+   "carries": 134,
+   "xt_pos": 0.058,
+   "xt_net": 0.022,
+   "xt_pos_per_carry": 0.0004,
+   "progressive": 10,
+   "dx_mean": 0.53
+  },
+  {
+   "player": "Grzegorz Krychowiak",
+   "team": "Poland",
+   "carries": 88,
+   "xt_pos": 0.058,
+   "xt_net": 0.029,
+   "xt_pos_per_carry": 0.0007,
+   "progressive": 5,
+   "dx_mean": 1.7
+  },
+  {
+   "player": "Mikkel Damsgaard",
+   "team": "Denmark",
+   "carries": 67,
+   "xt_pos": 0.058,
+   "xt_net": 0.043,
+   "xt_pos_per_carry": 0.0009,
+   "progressive": 7,
+   "dx_mean": 2.1
+  },
+  {
+   "player": "Lisandro Martínez",
+   "team": "Argentina",
+   "carries": 114,
+   "xt_pos": 0.057,
+   "xt_net": 0.03,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 11,
+   "dx_mean": 2.1
+  },
+  {
+   "player": "Gonzalo Ariel Montiel",
+   "team": "Argentina",
+   "carries": 62,
+   "xt_pos": 0.055,
+   "xt_net": 0.026,
+   "xt_pos_per_carry": 0.0009,
+   "progressive": 8,
+   "dx_mean": 3.65
+  },
+  {
+   "player": "Nikola Milenković",
+   "team": "Serbia",
+   "carries": 109,
+   "xt_pos": 0.055,
+   "xt_net": 0.036,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 7,
+   "dx_mean": 1.25
+  },
+  {
+   "player": "Frederico Rodrigues Santos",
+   "team": "Brazil",
+   "carries": 70,
+   "xt_pos": 0.052,
+   "xt_net": 0.026,
+   "xt_pos_per_carry": 0.0007,
+   "progressive": 2,
+   "dx_mean": 0.34
+  },
+  {
+   "player": "Daniel Carvajal Ramos",
+   "team": "Spain",
+   "carries": 93,
+   "xt_pos": 0.051,
+   "xt_net": 0.033,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 7,
+   "dx_mean": 1.47
+  },
+  {
+   "player": "Ismael Koné",
+   "team": "Canada",
+   "carries": 88,
+   "xt_pos": 0.05,
+   "xt_net": -0.007,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 8,
+   "dx_mean": 0.22
+  },
+  {
+   "player": "Noussair Mazraoui",
+   "team": "Morocco",
+   "carries": 85,
+   "xt_pos": 0.049,
+   "xt_net": 0.014,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 6,
+   "dx_mean": 1.38
+  },
+  {
+   "player": "Ellyes Joris Skhiri",
+   "team": "Tunisia",
+   "carries": 97,
+   "xt_pos": 0.049,
+   "xt_net": 0.033,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 7,
+   "dx_mean": 2.36
+  },
+  {
+   "player": "Pedro Miguel Correia",
+   "team": "Qatar",
+   "carries": 81,
+   "xt_pos": 0.049,
+   "xt_net": 0.03,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 7,
+   "dx_mean": 2.33
+  },
+  {
+   "player": "Jawad El Yamiq",
+   "team": "Morocco",
+   "carries": 123,
+   "xt_pos": 0.047,
+   "xt_net": 0.025,
+   "xt_pos_per_carry": 0.0004,
+   "progressive": 10,
+   "dx_mean": 1.72
+  },
+  {
+   "player": "Jan Vertonghen",
+   "team": "Belgium",
+   "carries": 214,
+   "xt_pos": 0.046,
+   "xt_net": 0.002,
+   "xt_pos_per_carry": 0.0002,
+   "progressive": 8,
+   "dx_mean": 0.96
+  },
+  {
+   "player": "Joe Rodon",
+   "team": "Wales",
+   "carries": 126,
+   "xt_pos": 0.046,
+   "xt_net": 0.027,
+   "xt_pos_per_carry": 0.0004,
+   "progressive": 10,
+   "dx_mean": 1.3
+  },
+  {
+   "player": "Atiba Hutchinson",
+   "team": "Canada",
+   "carries": 81,
+   "xt_pos": 0.045,
+   "xt_net": 0.03,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 6,
+   "dx_mean": 2.0
+  },
+  {
+   "player": "Krystian Bielik",
+   "team": "Poland",
+   "carries": 72,
+   "xt_pos": 0.044,
+   "xt_net": 0.03,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 7,
+   "dx_mean": 1.99
+  },
+  {
+   "player": "Angelo Smit Preciado Quiñónez",
+   "team": "Ecuador",
+   "carries": 81,
+   "xt_pos": 0.043,
+   "xt_net": 0.019,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 4,
+   "dx_mean": 1.82
+  },
+  {
+   "player": "Abdulaziz Hatem Mohammed Abdullah",
+   "team": "Qatar",
+   "carries": 75,
+   "xt_pos": 0.043,
+   "xt_net": 0.009,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 8,
+   "dx_mean": 2.16
+  },
+  {
+   "player": "Marcos Llorente Moreno",
+   "team": "Spain",
+   "carries": 79,
+   "xt_pos": 0.043,
+   "xt_net": 0.033,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 2,
+   "dx_mean": 0.84
+  },
+  {
+   "player": "William Silva de Carvalho",
+   "team": "Portugal",
+   "carries": 140,
+   "xt_pos": 0.042,
+   "xt_net": 0.007,
+   "xt_pos_per_carry": 0.0003,
+   "progressive": 5,
+   "dx_mean": 0.54
+  },
+  {
+   "player": "Amadou Onana",
+   "team": "Belgium",
+   "carries": 60,
+   "xt_pos": 0.042,
+   "xt_net": 0.021,
+   "xt_pos_per_carry": 0.0007,
+   "progressive": 4,
+   "dx_mean": 1.07
+  },
+  {
+   "player": "Milos Veljkovic",
+   "team": "Serbia",
+   "carries": 82,
+   "xt_pos": 0.042,
+   "xt_net": 0.025,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 8,
+   "dx_mean": 2.45
+  },
+  {
+   "player": "Morteza Pouraliganji",
+   "team": "Iran",
+   "carries": 75,
+   "xt_pos": 0.041,
+   "xt_net": 0.027,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 5,
+   "dx_mean": 1.85
+  },
+  {
+   "player": "Jordan Pickford",
+   "team": "England",
+   "carries": 104,
+   "xt_pos": 0.04,
+   "xt_net": 0.035,
+   "xt_pos_per_carry": 0.0004,
+   "progressive": 3,
+   "dx_mean": 2.52
+  },
+  {
+   "player": "Edimilson Fernandes",
+   "team": "Switzerland",
+   "carries": 67,
+   "xt_pos": 0.04,
+   "xt_net": 0.025,
+   "xt_pos_per_carry": 0.0006,
+   "progressive": 4,
+   "dx_mean": 1.86
+  },
+  {
+   "player": "Leander Dendoncker",
+   "team": "Belgium",
+   "carries": 93,
+   "xt_pos": 0.039,
+   "xt_net": 0.028,
+   "xt_pos_per_carry": 0.0004,
+   "progressive": 3,
+   "dx_mean": 1.04
+  },
+  {
+   "player": "Karim Boudiaf",
+   "team": "Qatar",
+   "carries": 87,
+   "xt_pos": 0.038,
+   "xt_net": 0.024,
+   "xt_pos_per_carry": 0.0004,
+   "progressive": 7,
+   "dx_mean": 1.76
+  },
+  {
+   "player": "Nayef Aguerd",
+   "team": "Morocco",
+   "carries": 116,
+   "xt_pos": 0.036,
+   "xt_net": 0.017,
+   "xt_pos_per_carry": 0.0003,
+   "progressive": 11,
+   "dx_mean": 1.6
+  },
+  {
+   "player": "Benjamin Pavard",
+   "team": "France",
+   "carries": 64,
+   "xt_pos": 0.035,
+   "xt_net": 0.027,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 0,
+   "dx_mean": 0.82
+  },
+  {
+   "player": "Daniel Alves da Silva",
+   "team": "Brazil",
+   "carries": 68,
+   "xt_pos": 0.034,
+   "xt_net": 0.028,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 2,
+   "dx_mean": 2.06
+  },
+  {
+   "player": "Yassine Bounou",
+   "team": "Morocco",
+   "carries": 107,
+   "xt_pos": 0.033,
+   "xt_net": 0.026,
+   "xt_pos_per_carry": 0.0003,
+   "progressive": 6,
+   "dx_mean": 1.76
+  },
+  {
+   "player": "Yassine Meriah",
+   "team": "Tunisia",
+   "carries": 126,
+   "xt_pos": 0.033,
+   "xt_net": 0.018,
+   "xt_pos_per_carry": 0.0003,
+   "progressive": 3,
+   "dx_mean": 1.37
+  },
+  {
+   "player": "Jean-Charles Castelletto",
+   "team": "Cameroon",
+   "carries": 63,
+   "xt_pos": 0.033,
+   "xt_net": 0.018,
+   "xt_pos_per_carry": 0.0005,
+   "progressive": 11,
+   "dx_mean": 2.96
+  },
+  {
+   "player": "Achraf Dari",
+   "team": "Morocco",
+   "carries": 79,
+   "xt_pos": 0.033,
+   "xt_net": 0.019,
+   "xt_pos_per_carry": 0.0004,
+   "progressive": 5,
+   "dx_mean": 1.58
+  },
+  {
+   "player": "Kieran Trippier",
+   "team": "England",
+   "carries": 118,
+   "xt_pos": 0.032,
+   "xt_net": -0.002,
+   "xt_pos_per_carry": 0.0003,
+   "progressive": 2,
+   "dx_mean": -0.08
+  },
+  {
+   "player": "Francisco Javier Calvo Quesada",
+   "team": "Costa Rica",
+   "carries": 80,
+   "xt_pos": 0.032,
+   "xt_net": 0.025,
+   "xt_pos_per_carry": 0.0004,
+   "progressive": 12,
+   "dx_mean": 3.2
+  },
+  {
+   "player": "Harry Souttar",
+   "team": "Australia",
+   "carries": 109,
+   "xt_pos": 0.032,
+   "xt_net": 0.023,
+   "xt_pos_per_carry": 0.0003,
+   "progressive": 7,
+   "dx_mean": 2.05
+  },
+  {
+   "player": "Jhegson Sebastián Méndez Carabalí",
+   "team": "Ecuador",
+   "carries": 108,
+   "xt_pos": 0.03,
+   "xt_net": 0.005,
+   "xt_pos_per_carry": 0.0003,
+   "progressive": 0,
+   "dx_mean": 0.5
+  },
+  {
+   "player": "Wojciech Szczęsny",
+   "team": "Poland",
+   "carries": 65,
+   "xt_pos": 0.029,
+   "xt_net": 0.027,
+   "xt_pos_per_carry": 0.0004,
+   "progressive": 13,
+   "dx_mean": 4.7
+  },
+  {
+   "player": "Mathew Ryan",
+   "team": "Australia",
+   "carries": 84,
+   "xt_pos": 0.029,
+   "xt_net": 0.02,
+   "xt_pos_per_carry": 0.0003,
+   "progressive": 7,
+   "dx_mean": 2.17
+  },
+  {
+   "player": "Seyed Majid Hosseini",
+   "team": "Iran",
+   "carries": 72,
+   "xt_pos": 0.028,
+   "xt_net": 0.013,
+   "xt_pos_per_carry": 0.0004,
+   "progressive": 6,
+   "dx_mean": 1.66
+  },
+  {
+   "player": "Danilo Luís Hélio Pereira",
+   "team": "Portugal",
+   "carries": 65,
+   "xt_pos": 0.028,
+   "xt_net": 0.01,
+   "xt_pos_per_carry": 0.0004,
+   "progressive": 4,
+   "dx_mean": 0.99
+  },
+  {
+   "player": "Matthew Charles Turner",
+   "team": "United States",
+   "carries": 75,
+   "xt_pos": 0.025,
+   "xt_net": 0.023,
+   "xt_pos_per_carry": 0.0003,
+   "progressive": 5,
+   "dx_mean": 3.07
+  },
+  {
+   "player": "Connor Roberts",
+   "team": "Wales",
+   "carries": 82,
+   "xt_pos": 0.025,
+   "xt_net": -0.01,
+   "xt_pos_per_carry": 0.0003,
+   "progressive": 2,
+   "dx_mean": 0.42
+  },
+  {
+   "player": "Kye Rowles",
+   "team": "Australia",
+   "carries": 127,
+   "xt_pos": 0.025,
+   "xt_net": 0.004,
+   "xt_pos_per_carry": 0.0002,
+   "progressive": 5,
+   "dx_mean": 1.1
+  },
+  {
+   "player": "Seung-Gyu Kim",
+   "team": "South Korea",
+   "carries": 67,
+   "xt_pos": 0.025,
+   "xt_net": 0.023,
+   "xt_pos_per_carry": 0.0004,
+   "progressive": 4,
+   "dx_mean": 3.13
+  },
+  {
+   "player": "Diego Roberto Godín Leal",
+   "team": "Uruguay",
+   "carries": 73,
+   "xt_pos": 0.025,
+   "xt_net": 0.019,
+   "xt_pos_per_carry": 0.0003,
+   "progressive": 3,
+   "dx_mean": 2.52
+  },
+  {
+   "player": "Gleison Bremer Silva Nascimento",
+   "team": "Brazil",
+   "carries": 68,
+   "xt_pos": 0.025,
+   "xt_net": 0.008,
+   "xt_pos_per_carry": 0.0004,
+   "progressive": 4,
+   "dx_mean": 1.28
+  },
+  {
+   "player": "Celso Borges Mora",
+   "team": "Costa Rica",
+   "carries": 76,
+   "xt_pos": 0.024,
+   "xt_net": 0.015,
+   "xt_pos_per_carry": 0.0003,
+   "progressive": 3,
+   "dx_mean": 1.23
+  },
+  {
+   "player": "Matías Vecino Falero",
+   "team": "Uruguay",
+   "carries": 71,
+   "xt_pos": 0.024,
+   "xt_net": -0.017,
+   "xt_pos_per_carry": 0.0003,
+   "progressive": 3,
+   "dx_mean": 1.21
+  },
+  {
+   "player": "Andries Noppert",
+   "team": "Netherlands",
+   "carries": 93,
+   "xt_pos": 0.023,
+   "xt_net": 0.019,
+   "xt_pos_per_carry": 0.0002,
+   "progressive": 1,
+   "dx_mean": 1.93
+  },
+  {
+   "player": "Dominik Livaković",
+   "team": "Croatia",
+   "carries": 122,
+   "xt_pos": 0.022,
+   "xt_net": 0.016,
+   "xt_pos_per_carry": 0.0002,
+   "progressive": 1,
+   "dx_mean": 1.82
+  },
+  {
+   "player": "Vanja Milinković Savić",
+   "team": "Serbia",
+   "carries": 72,
+   "xt_pos": 0.022,
+   "xt_net": 0.017,
+   "xt_pos_per_carry": 0.0003,
+   "progressive": 4,
+   "dx_mean": 1.81
+  },
+  {
+   "player": "Hugo Lloris",
+   "team": "France",
+   "carries": 73,
+   "xt_pos": 0.021,
+   "xt_net": 0.017,
+   "xt_pos_per_carry": 0.0003,
+   "progressive": 3,
+   "dx_mean": 2.28
+  },
+  {
+   "player": "Manuel Neuer",
+   "team": "Germany",
+   "carries": 78,
+   "xt_pos": 0.021,
+   "xt_net": 0.018,
+   "xt_pos_per_carry": 0.0003,
+   "progressive": 1,
+   "dx_mean": 1.99
+  },
+  {
+   "player": "Damián Emiliano Martínez",
+   "team": "Argentina",
+   "carries": 99,
+   "xt_pos": 0.021,
+   "xt_net": 0.014,
+   "xt_pos_per_carry": 0.0002,
+   "progressive": 4,
+   "dx_mean": 1.59
+  },
+  {
+   "player": "Kamil Glik",
+   "team": "Poland",
+   "carries": 95,
+   "xt_pos": 0.02,
+   "xt_net": 0.002,
+   "xt_pos_per_carry": 0.0002,
+   "progressive": 2,
+   "dx_mean": 0.42
+  },
+  {
+   "player": "Dylan Daniel Mahmoud Bronn",
+   "team": "Tunisia",
+   "carries": 72,
+   "xt_pos": 0.019,
+   "xt_net": 0.015,
+   "xt_pos_per_carry": 0.0003,
+   "progressive": 4,
+   "dx_mean": 1.45
+  },
+  {
+   "player": "Nicolas Alexis Julio N'Koulou Ndoubena",
+   "team": "Cameroon",
+   "carries": 79,
+   "xt_pos": 0.018,
+   "xt_net": -0.003,
+   "xt_pos_per_carry": 0.0002,
+   "progressive": 2,
+   "dx_mean": 0.14
+  },
+  {
+   "player": "Marten de Roon",
+   "team": "Netherlands",
+   "carries": 77,
+   "xt_pos": 0.016,
+   "xt_net": 0.001,
+   "xt_pos_per_carry": 0.0002,
+   "progressive": 1,
+   "dx_mean": 0.09
+  },
+  {
+   "player": "Unai Simón Mendibil",
+   "team": "Spain",
+   "carries": 109,
+   "xt_pos": 0.016,
+   "xt_net": 0.01,
+   "xt_pos_per_carry": 0.0001,
+   "progressive": 1,
+   "dx_mean": 0.73
+  },
+  {
+   "player": "Yann Sommer",
+   "team": "Switzerland",
+   "carries": 79,
+   "xt_pos": 0.013,
+   "xt_net": 0.01,
+   "xt_pos_per_carry": 0.0002,
+   "progressive": 5,
+   "dx_mean": 1.48
+  },
+  {
+   "player": "Diogo Meireles Costa",
+   "team": "Portugal",
+   "carries": 86,
+   "xt_pos": 0.012,
+   "xt_net": 0.008,
+   "xt_pos_per_carry": 0.0001,
+   "progressive": 0,
+   "dx_mean": 1.11
+  },
+  {
+   "player": "Óscar Esau Duarte Gaitán",
+   "team": "Costa Rica",
+   "carries": 63,
+   "xt_pos": 0.01,
+   "xt_net": -0.0,
+   "xt_pos_per_carry": 0.0002,
+   "progressive": 1,
+   "dx_mean": 0.22
+  },
+  {
+   "player": "Thibaut Courtois",
+   "team": "Belgium",
+   "carries": 67,
+   "xt_pos": 0.007,
+   "xt_net": 0.003,
+   "xt_pos_per_carry": 0.0001,
+   "progressive": 1,
+   "dx_mean": 0.74
+  }
+ ],
+ "teams": [
+  {
+   "team": "Spain",
+   "matches": 4,
+   "switches_per_match": 60.0,
+   "switch_completion_pct": 0.9042,
+   "switch_xt_per_match": 0.117,
+   "carry_xt_pos_per_match": 0.842,
+   "carries_per_match": 814.5
+  },
+  {
+   "team": "South Korea",
+   "matches": 4,
+   "switches_per_match": 52.0,
+   "switch_completion_pct": 0.8077,
+   "switch_xt_per_match": 0.316,
+   "carry_xt_pos_per_match": 0.445,
+   "carries_per_match": 387.5
+  },
+  {
+   "team": "Portugal",
+   "matches": 5,
+   "switches_per_match": 50.0,
+   "switch_completion_pct": 0.804,
+   "switch_xt_per_match": 0.193,
+   "carry_xt_pos_per_match": 0.698,
+   "carries_per_match": 502.8
+  },
+  {
+   "team": "Denmark",
+   "matches": 3,
+   "switches_per_match": 49.33,
+   "switch_completion_pct": 0.75,
+   "switch_xt_per_match": 0.158,
+   "carry_xt_pos_per_match": 0.523,
+   "carries_per_match": 542.3
+  },
+  {
+   "team": "Croatia",
+   "matches": 7,
+   "switches_per_match": 47.57,
+   "switch_completion_pct": 0.7808,
+   "switch_xt_per_match": 0.173,
+   "carry_xt_pos_per_match": 0.672,
+   "carries_per_match": 524.9
+  },
+  {
+   "team": "England",
+   "matches": 5,
+   "switches_per_match": 46.4,
+   "switch_completion_pct": 0.8362,
+   "switch_xt_per_match": 0.08,
+   "carry_xt_pos_per_match": 0.619,
+   "carries_per_match": 524.8
+  },
+  {
+   "team": "Argentina",
+   "matches": 7,
+   "switches_per_match": 44.43,
+   "switch_completion_pct": 0.8167,
+   "switch_xt_per_match": 0.067,
+   "carry_xt_pos_per_match": 0.813,
+   "carries_per_match": 537.6
+  },
+  {
+   "team": "Uruguay",
+   "matches": 3,
+   "switches_per_match": 44.0,
+   "switch_completion_pct": 0.7576,
+   "switch_xt_per_match": 0.152,
+   "carry_xt_pos_per_match": 0.528,
+   "carries_per_match": 350.3
+  },
+  {
+   "team": "Germany",
+   "matches": 3,
+   "switches_per_match": 43.33,
+   "switch_completion_pct": 0.7923,
+   "switch_xt_per_match": 0.364,
+   "carry_xt_pos_per_match": 1.143,
+   "carries_per_match": 494.3
+  },
+  {
+   "team": "Canada",
+   "matches": 3,
+   "switches_per_match": 41.33,
+   "switch_completion_pct": 0.7903,
+   "switch_xt_per_match": 0.219,
+   "carry_xt_pos_per_match": 0.57,
+   "carries_per_match": 435.3
+  },
+  {
+   "team": "Belgium",
+   "matches": 3,
+   "switches_per_match": 41.33,
+   "switch_completion_pct": 0.8226,
+   "switch_xt_per_match": 0.071,
+   "carry_xt_pos_per_match": 0.63,
+   "carries_per_match": 510.3
+  },
+  {
+   "team": "Qatar",
+   "matches": 3,
+   "switches_per_match": 41.0,
+   "switch_completion_pct": 0.7236,
+   "switch_xt_per_match": 0.118,
+   "carry_xt_pos_per_match": 0.352,
+   "carries_per_match": 365.7
+  },
+  {
+   "team": "Mexico",
+   "matches": 3,
+   "switches_per_match": 39.67,
+   "switch_completion_pct": 0.6807,
+   "switch_xt_per_match": 0.402,
+   "carry_xt_pos_per_match": 0.468,
+   "carries_per_match": 366.3
+  },
+  {
+   "team": "Morocco",
+   "matches": 7,
+   "switches_per_match": 38.71,
+   "switch_completion_pct": 0.738,
+   "switch_xt_per_match": 0.22,
+   "carry_xt_pos_per_match": 0.447,
+   "carries_per_match": 326.1
+  },
+  {
+   "team": "Wales",
+   "matches": 3,
+   "switches_per_match": 38.67,
+   "switch_completion_pct": 0.7241,
+   "switch_xt_per_match": 0.235,
+   "carry_xt_pos_per_match": 0.274,
+   "carries_per_match": 331.7
+  },
+  {
+   "team": "France",
+   "matches": 7,
+   "switches_per_match": 38.43,
+   "switch_completion_pct": 0.8067,
+   "switch_xt_per_match": 0.216,
+   "carry_xt_pos_per_match": 0.666,
+   "carries_per_match": 453.4
+  },
+  {
+   "team": "Brazil",
+   "matches": 5,
+   "switches_per_match": 36.4,
+   "switch_completion_pct": 0.8132,
+   "switch_xt_per_match": 0.081,
+   "carry_xt_pos_per_match": 0.899,
+   "carries_per_match": 532.8
+  },
+  {
+   "team": "United States",
+   "matches": 4,
+   "switches_per_match": 35.75,
+   "switch_completion_pct": 0.7972,
+   "switch_xt_per_match": 0.073,
+   "carry_xt_pos_per_match": 0.787,
+   "carries_per_match": 459.0
+  },
+  {
+   "team": "Iran",
+   "matches": 3,
+   "switches_per_match": 35.33,
+   "switch_completion_pct": 0.7075,
+   "switch_xt_per_match": 0.272,
+   "carry_xt_pos_per_match": 0.471,
+   "carries_per_match": 260.7
+  },
+  {
+   "team": "Cameroon",
+   "matches": 3,
+   "switches_per_match": 34.33,
+   "switch_completion_pct": 0.6505,
+   "switch_xt_per_match": 0.065,
+   "carry_xt_pos_per_match": 0.429,
+   "carries_per_match": 309.7
+  },
+  {
+   "team": "Netherlands",
+   "matches": 5,
+   "switches_per_match": 33.6,
+   "switch_completion_pct": 0.7857,
+   "switch_xt_per_match": 0.17,
+   "carry_xt_pos_per_match": 0.475,
+   "carries_per_match": 449.0
+  },
+  {
+   "team": "Serbia",
+   "matches": 3,
+   "switches_per_match": 33.0,
+   "switch_completion_pct": 0.7273,
+   "switch_xt_per_match": 0.088,
+   "carry_xt_pos_per_match": 0.481,
+   "carries_per_match": 385.7
+  },
+  {
+   "team": "Senegal",
+   "matches": 4,
+   "switches_per_match": 32.75,
+   "switch_completion_pct": 0.7863,
+   "switch_xt_per_match": 0.202,
+   "carry_xt_pos_per_match": 0.465,
+   "carries_per_match": 323.0
+  },
+  {
+   "team": "Ecuador",
+   "matches": 3,
+   "switches_per_match": 32.33,
+   "switch_completion_pct": 0.7732,
+   "switch_xt_per_match": 0.205,
+   "carry_xt_pos_per_match": 0.403,
+   "carries_per_match": 358.7
+  },
+  {
+   "team": "Ghana",
+   "matches": 3,
+   "switches_per_match": 29.33,
+   "switch_completion_pct": 0.6477,
+   "switch_xt_per_match": 0.148,
+   "carry_xt_pos_per_match": 0.465,
+   "carries_per_match": 329.7
+  },
+  {
+   "team": "Tunisia",
+   "matches": 3,
+   "switches_per_match": 29.0,
+   "switch_completion_pct": 0.7011,
+   "switch_xt_per_match": 0.076,
+   "carry_xt_pos_per_match": 0.393,
+   "carries_per_match": 338.0
+  },
+  {
+   "team": "Saudi Arabia",
+   "matches": 3,
+   "switches_per_match": 29.0,
+   "switch_completion_pct": 0.7011,
+   "switch_xt_per_match": 0.142,
+   "carry_xt_pos_per_match": 0.511,
+   "carries_per_match": 289.0
+  },
+  {
+   "team": "Switzerland",
+   "matches": 4,
+   "switches_per_match": 28.0,
+   "switch_completion_pct": 0.7232,
+   "switch_xt_per_match": 0.045,
+   "carry_xt_pos_per_match": 0.47,
+   "carries_per_match": 392.8
+  },
+  {
+   "team": "Australia",
+   "matches": 4,
+   "switches_per_match": 27.25,
+   "switch_completion_pct": 0.5963,
+   "switch_xt_per_match": 0.085,
+   "carry_xt_pos_per_match": 0.297,
+   "carries_per_match": 290.2
+  },
+  {
+   "team": "Japan",
+   "matches": 4,
+   "switches_per_match": 25.75,
+   "switch_completion_pct": 0.6699,
+   "switch_xt_per_match": 0.087,
+   "carry_xt_pos_per_match": 0.396,
+   "carries_per_match": 317.5
+  },
+  {
+   "team": "Poland",
+   "matches": 4,
+   "switches_per_match": 24.5,
+   "switch_completion_pct": 0.7857,
+   "switch_xt_per_match": 0.045,
+   "carry_xt_pos_per_match": 0.294,
+   "carries_per_match": 270.2
+  },
+  {
+   "team": "Costa Rica",
+   "matches": 3,
+   "switches_per_match": 23.0,
+   "switch_completion_pct": 0.7391,
+   "switch_xt_per_match": 0.032,
+   "carry_xt_pos_per_match": 0.213,
+   "carries_per_match": 267.0
+  }
+ ]
+}

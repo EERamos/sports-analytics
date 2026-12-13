@@ -1,0 +1,2796 @@
+{
+ "meta": {
+  "source": "StatsBomb open data, FIFA World Cup 2022 (competition 43, season 106)",
+  "license": "Uso no comercial con atribución. Data: StatsBomb open data.",
+  "matches": 64,
+  "date_range": [
+   "2022-11-20",
+   "2022-12-18"
+  ],
+  "grid": {
+   "cols": 16,
+   "rows": 12,
+   "cell_w": 7.5,
+   "cell_h": 6.667
+  },
+  "shots_excl_penalties": 1430,
+  "goals_excl_penalties": 152,
+  "moves_completed_passes_carries": 110110,
+  "final_match_id": 3869685,
+  "method": "xT de rejilla: p_tiro*p_gol + p_mov*T*xT (resto = pérdida, valor 0), iteración a 1e-7"
+ },
+ "grid_xt": [
+  [
+   0.0023,
+   0.0037,
+   0.0045,
+   0.0052,
+   0.0056,
+   0.0071,
+   0.008,
+   0.0091,
+   0.0108,
+   0.0128,
+   0.0157,
+   0.018,
+   0.0225,
+   0.0231,
+   0.0243,
+   0.0316
+  ],
+  [
+   0.0024,
+   0.004,
+   0.0051,
+   0.0059,
+   0.0068,
+   0.0078,
+   0.0095,
+   0.0106,
+   0.0123,
+   0.0137,
+   0.0164,
+   0.0198,
+   0.0233,
+   0.0268,
+   0.0332,
+   0.0265
+  ],
+  [
+   0.0033,
+   0.0047,
+   0.0055,
+   0.0064,
+   0.0077,
+   0.0086,
+   0.0098,
+   0.0112,
+   0.0128,
+   0.0143,
+   0.0166,
+   0.0206,
+   0.025,
+   0.0302,
+   0.029,
+   0.041
+  ],
+  [
+   0.0039,
+   0.0051,
+   0.006,
+   0.0068,
+   0.0079,
+   0.0089,
+   0.0101,
+   0.0113,
+   0.0129,
+   0.0147,
+   0.0179,
+   0.0219,
+   0.0258,
+   0.0342,
+   0.0502,
+   0.0331
+  ],
+  [
+   0.0043,
+   0.0052,
+   0.0062,
+   0.0071,
+   0.0081,
+   0.0089,
+   0.0102,
+   0.0117,
+   0.013,
+   0.0153,
+   0.0177,
+   0.0218,
+   0.0304,
+   0.0525,
+   0.1125,
+   0.0645
+  ],
+  [
+   0.0051,
+   0.0055,
+   0.0063,
+   0.0072,
+   0.0079,
+   0.009,
+   0.0103,
+   0.0112,
+   0.0128,
+   0.015,
+   0.0181,
+   0.0206,
+   0.0383,
+   0.0634,
+   0.1463,
+   0.2785
+  ],
+  [
+   0.0051,
+   0.0055,
+   0.0059,
+   0.0071,
+   0.0079,
+   0.0087,
+   0.0103,
+   0.0112,
+   0.0125,
+   0.0147,
+   0.0185,
+   0.0251,
+   0.0266,
+   0.0524,
+   0.145,
+   0.3477
+  ],
+  [
+   0.0041,
+   0.0053,
+   0.006,
+   0.0072,
+   0.008,
+   0.0087,
+   0.01,
+   0.0113,
+   0.0122,
+   0.0145,
+   0.0173,
+   0.0203,
+   0.0229,
+   0.0538,
+   0.0966,
+   0.085
+  ],
+  [
+   0.0041,
+   0.005,
+   0.0057,
+   0.0065,
+   0.0076,
+   0.0086,
+   0.0096,
+   0.0109,
+   0.012,
+   0.0143,
+   0.0163,
+   0.02,
+   0.0226,
+   0.0304,
+   0.0363,
+   0.0313
+  ],
+  [
+   0.0033,
+   0.0045,
+   0.0052,
+   0.0063,
+   0.0072,
+   0.0078,
+   0.0088,
+   0.0101,
+   0.0117,
+   0.0136,
+   0.0162,
+   0.019,
+   0.0231,
+   0.0271,
+   0.0312,
+   0.0403
+  ],
+  [
+   0.0031,
+   0.0036,
+   0.0046,
+   0.0054,
+   0.0066,
+   0.0073,
+   0.0086,
+   0.0094,
+   0.0108,
+   0.0122,
+   0.0147,
+   0.017,
+   0.0196,
+   0.0221,
+   0.0248,
+   0.0236
+  ],
+  [
+   0.0023,
+   0.0033,
+   0.0043,
+   0.0048,
+   0.0058,
+   0.0066,
+   0.0073,
+   0.0085,
+   0.0099,
+   0.0114,
+   0.014,
+   0.0163,
+   0.0182,
+   0.0193,
+   0.0215,
+   0.0355
+  ]
+ ],
+ "grid_counts": [
+  [
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 43,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.6232,
+    "actions": 69
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 154,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.723,
+    "actions": 213
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 263,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8193,
+    "actions": 321
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 358,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8268,
+    "actions": 433
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 508,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8369,
+    "actions": 607
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 714,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8826,
+    "actions": 809
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 860,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8802,
+    "actions": 977
+   },
+   {
+    "shots": 1,
+    "goals": 0,
+    "moves": 774,
+    "p_shot": 0.0012,
+    "p_goal": 0.0,
+    "p_move": 0.901,
+    "actions": 859
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 856,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9204,
+    "actions": 930
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 1174,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9186,
+    "actions": 1278
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 1231,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9354,
+    "actions": 1316
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 1054,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9118,
+    "actions": 1156
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 819,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.913,
+    "actions": 897
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 546,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8491,
+    "actions": 643
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 368,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8307,
+    "actions": 443
+   },
+   {
+    "shots": 1,
+    "goals": 0,
+    "moves": 205,
+    "p_shot": 0.0025,
+    "p_goal": 0.0,
+    "p_move": 0.5049,
+    "actions": 406
+   }
+  ],
+  [
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 58,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.6517,
+    "actions": 89
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 192,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8312,
+    "actions": 231
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 337,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8845,
+    "actions": 381
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 509,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9041,
+    "actions": 563
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 617,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.902,
+    "actions": 684
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 835,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9106,
+    "actions": 917
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 999,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9328,
+    "actions": 1071
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 900,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9395,
+    "actions": 958
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 921,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9322,
+    "actions": 988
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 1073,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9258,
+    "actions": 1159
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 987,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9268,
+    "actions": 1065
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 739,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9261,
+    "actions": 798
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 619,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.883,
+    "actions": 701
+   },
+   {
+    "shots": 1,
+    "goals": 0,
+    "moves": 467,
+    "p_shot": 0.0018,
+    "p_goal": 0.0,
+    "p_move": 0.8414,
+    "actions": 555
+   },
+   {
+    "shots": 1,
+    "goals": 0,
+    "moves": 288,
+    "p_shot": 0.0028,
+    "p_goal": 0.0,
+    "p_move": 0.7934,
+    "actions": 363
+   },
+   {
+    "shots": 1,
+    "goals": 0,
+    "moves": 116,
+    "p_shot": 0.0059,
+    "p_goal": 0.0,
+    "p_move": 0.6824,
+    "actions": 170
+   }
+  ],
+  [
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 60,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.75,
+    "actions": 80
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 239,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8852,
+    "actions": 270
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 372,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9007,
+    "actions": 413
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 545,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9083,
+    "actions": 600
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 793,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9396,
+    "actions": 844
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 967,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9425,
+    "actions": 1026
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 1042,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9413,
+    "actions": 1107
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 899,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9355,
+    "actions": 961
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 951,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9453,
+    "actions": 1006
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 959,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9356,
+    "actions": 1025
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 855,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9184,
+    "actions": 931
+   },
+   {
+    "shots": 2,
+    "goals": 0,
+    "moves": 647,
+    "p_shot": 0.0028,
+    "p_goal": 0.0,
+    "p_move": 0.9036,
+    "actions": 716
+   },
+   {
+    "shots": 2,
+    "goals": 0,
+    "moves": 449,
+    "p_shot": 0.0037,
+    "p_goal": 0.0,
+    "p_move": 0.8254,
+    "actions": 544
+   },
+   {
+    "shots": 9,
+    "goals": 1,
+    "moves": 254,
+    "p_shot": 0.0275,
+    "p_goal": 0.1111,
+    "p_move": 0.7768,
+    "actions": 327
+   },
+   {
+    "shots": 1,
+    "goals": 0,
+    "moves": 191,
+    "p_shot": 0.0039,
+    "p_goal": 0.0,
+    "p_move": 0.7461,
+    "actions": 256
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 86,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.6324,
+    "actions": 136
+   }
+  ],
+  [
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 130,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8176,
+    "actions": 159
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 389,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8984,
+    "actions": 433
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 576,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9128,
+    "actions": 631
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 724,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9306,
+    "actions": 778
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 893,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.948,
+    "actions": 942
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 1099,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9433,
+    "actions": 1165
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 1228,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9396,
+    "actions": 1307
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 960,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9357,
+    "actions": 1026
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 877,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.932,
+    "actions": 941
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 913,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9139,
+    "actions": 999
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 688,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9235,
+    "actions": 745
+   },
+   {
+    "shots": 6,
+    "goals": 0,
+    "moves": 483,
+    "p_shot": 0.011,
+    "p_goal": 0.0,
+    "p_move": 0.8879,
+    "actions": 544
+   },
+   {
+    "shots": 25,
+    "goals": 0,
+    "moves": 419,
+    "p_shot": 0.0488,
+    "p_goal": 0.0,
+    "p_move": 0.8184,
+    "actions": 512
+   },
+   {
+    "shots": 39,
+    "goals": 1,
+    "moves": 275,
+    "p_shot": 0.1057,
+    "p_goal": 0.0256,
+    "p_move": 0.7453,
+    "actions": 369
+   },
+   {
+    "shots": 44,
+    "goals": 4,
+    "moves": 197,
+    "p_shot": 0.1406,
+    "p_goal": 0.0909,
+    "p_move": 0.6294,
+    "actions": 313
+   },
+   {
+    "shots": 7,
+    "goals": 0,
+    "moves": 99,
+    "p_shot": 0.0348,
+    "p_goal": 0.0,
+    "p_move": 0.4925,
+    "actions": 201
+   }
+  ],
+  [
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 164,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8159,
+    "actions": 201
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 485,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8692,
+    "actions": 558
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 491,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9109,
+    "actions": 539
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 632,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9335,
+    "actions": 677
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 807,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9362,
+    "actions": 862
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 991,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9393,
+    "actions": 1055
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 1140,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9406,
+    "actions": 1212
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 813,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9509,
+    "actions": 855
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 678,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9326,
+    "actions": 727
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 721,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.94,
+    "actions": 767
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 613,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8923,
+    "actions": 687
+   },
+   {
+    "shots": 9,
+    "goals": 0,
+    "moves": 372,
+    "p_shot": 0.0213,
+    "p_goal": 0.0,
+    "p_move": 0.8794,
+    "actions": 423
+   },
+   {
+    "shots": 39,
+    "goals": 1,
+    "moves": 302,
+    "p_shot": 0.1034,
+    "p_goal": 0.0256,
+    "p_move": 0.8011,
+    "actions": 377
+   },
+   {
+    "shots": 57,
+    "goals": 3,
+    "moves": 125,
+    "p_shot": 0.2689,
+    "p_goal": 0.0526,
+    "p_move": 0.5896,
+    "actions": 212
+   },
+   {
+    "shots": 85,
+    "goals": 15,
+    "moves": 100,
+    "p_shot": 0.3899,
+    "p_goal": 0.1765,
+    "p_move": 0.4587,
+    "actions": 218
+   },
+   {
+    "shots": 45,
+    "goals": 3,
+    "moves": 25,
+    "p_shot": 0.4891,
+    "p_goal": 0.0667,
+    "p_move": 0.2717,
+    "actions": 92
+   }
+  ],
+  [
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 696,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.7838,
+    "actions": 888
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 742,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8812,
+    "actions": 842
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 475,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8962,
+    "actions": 530
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 479,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9374,
+    "actions": 511
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 619,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.935,
+    "actions": 662
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 858,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9408,
+    "actions": 912
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 673,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.956,
+    "actions": 704
+   },
+   {
+    "shots": 1,
+    "goals": 0,
+    "moves": 1138,
+    "p_shot": 0.0008,
+    "p_goal": 0.0,
+    "p_move": 0.9366,
+    "actions": 1215
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 1056,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9479,
+    "actions": 1114
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 418,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9372,
+    "actions": 446
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 526,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9393,
+    "actions": 560
+   },
+   {
+    "shots": 14,
+    "goals": 0,
+    "moves": 293,
+    "p_shot": 0.0403,
+    "p_goal": 0.0,
+    "p_move": 0.8444,
+    "actions": 347
+   },
+   {
+    "shots": 55,
+    "goals": 3,
+    "moves": 203,
+    "p_shot": 0.193,
+    "p_goal": 0.0545,
+    "p_move": 0.7123,
+    "actions": 285
+   },
+   {
+    "shots": 83,
+    "goals": 6,
+    "moves": 111,
+    "p_shot": 0.3971,
+    "p_goal": 0.0723,
+    "p_move": 0.5311,
+    "actions": 209
+   },
+   {
+    "shots": 134,
+    "goals": 23,
+    "moves": 46,
+    "p_shot": 0.6837,
+    "p_goal": 0.1716,
+    "p_move": 0.2347,
+    "actions": 196
+   },
+   {
+    "shots": 78,
+    "goals": 22,
+    "moves": 10,
+    "p_shot": 0.8764,
+    "p_goal": 0.2821,
+    "p_move": 0.1124,
+    "actions": 89
+   }
+  ],
+  [
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 766,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.7785,
+    "actions": 984
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 778,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8801,
+    "actions": 884
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 487,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8696,
+    "actions": 560
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 526,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9277,
+    "actions": 567
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 628,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9359,
+    "actions": 671
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 919,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9311,
+    "actions": 987
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 649,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9516,
+    "actions": 682
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 1199,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9367,
+    "actions": 1280
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 1107,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9486,
+    "actions": 1167
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 404,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9266,
+    "actions": 436
+   },
+   {
+    "shots": 1,
+    "goals": 0,
+    "moves": 450,
+    "p_shot": 0.0021,
+    "p_goal": 0.0,
+    "p_move": 0.9298,
+    "actions": 484
+   },
+   {
+    "shots": 20,
+    "goals": 2,
+    "moves": 272,
+    "p_shot": 0.0595,
+    "p_goal": 0.1,
+    "p_move": 0.8095,
+    "actions": 336
+   },
+   {
+    "shots": 53,
+    "goals": 1,
+    "moves": 198,
+    "p_shot": 0.1879,
+    "p_goal": 0.0189,
+    "p_move": 0.7021,
+    "actions": 282
+   },
+   {
+    "shots": 48,
+    "goals": 3,
+    "moves": 89,
+    "p_shot": 0.3038,
+    "p_goal": 0.0625,
+    "p_move": 0.5633,
+    "actions": 158
+   },
+   {
+    "shots": 121,
+    "goals": 19,
+    "moves": 45,
+    "p_shot": 0.7202,
+    "p_goal": 0.157,
+    "p_move": 0.2679,
+    "actions": 168
+   },
+   {
+    "shots": 58,
+    "goals": 22,
+    "moves": 9,
+    "p_shot": 0.8286,
+    "p_goal": 0.3793,
+    "p_move": 0.1286,
+    "actions": 70
+   }
+  ],
+  [
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 167,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8308,
+    "actions": 201
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 567,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.863,
+    "actions": 657
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 524,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9003,
+    "actions": 582
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 660,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9388,
+    "actions": 703
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 799,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9546,
+    "actions": 837
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 1126,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.936,
+    "actions": 1203
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 1095,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.944,
+    "actions": 1160
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 783,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9468,
+    "actions": 827
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 668,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9227,
+    "actions": 724
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 789,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9359,
+    "actions": 843
+   },
+   {
+    "shots": 1,
+    "goals": 0,
+    "moves": 551,
+    "p_shot": 0.0016,
+    "p_goal": 0.0,
+    "p_move": 0.8974,
+    "actions": 614
+   },
+   {
+    "shots": 10,
+    "goals": 0,
+    "moves": 412,
+    "p_shot": 0.0212,
+    "p_goal": 0.0,
+    "p_move": 0.8747,
+    "actions": 471
+   },
+   {
+    "shots": 47,
+    "goals": 0,
+    "moves": 285,
+    "p_shot": 0.1237,
+    "p_goal": 0.0,
+    "p_move": 0.75,
+    "actions": 380
+   },
+   {
+    "shots": 70,
+    "goals": 5,
+    "moves": 181,
+    "p_shot": 0.2518,
+    "p_goal": 0.0714,
+    "p_move": 0.6511,
+    "actions": 278
+   },
+   {
+    "shots": 80,
+    "goals": 12,
+    "moves": 105,
+    "p_shot": 0.3721,
+    "p_goal": 0.15,
+    "p_move": 0.4884,
+    "actions": 215
+   },
+   {
+    "shots": 53,
+    "goals": 5,
+    "moves": 14,
+    "p_shot": 0.6463,
+    "p_goal": 0.0943,
+    "p_move": 0.1707,
+    "actions": 82
+   }
+  ],
+  [
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 150,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8242,
+    "actions": 182
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 388,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8739,
+    "actions": 444
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 531,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9124,
+    "actions": 582
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 771,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9234,
+    "actions": 835
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 927,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9469,
+    "actions": 979
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 1096,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9448,
+    "actions": 1160
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 1107,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9389,
+    "actions": 1179
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 829,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9388,
+    "actions": 883
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 798,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9183,
+    "actions": 869
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 875,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9289,
+    "actions": 942
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 702,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9141,
+    "actions": 768
+   },
+   {
+    "shots": 5,
+    "goals": 0,
+    "moves": 514,
+    "p_shot": 0.0087,
+    "p_goal": 0.0,
+    "p_move": 0.8955,
+    "actions": 574
+   },
+   {
+    "shots": 23,
+    "goals": 0,
+    "moves": 378,
+    "p_shot": 0.0478,
+    "p_goal": 0.0,
+    "p_move": 0.7859,
+    "actions": 481
+   },
+   {
+    "shots": 45,
+    "goals": 1,
+    "moves": 267,
+    "p_shot": 0.1261,
+    "p_goal": 0.0222,
+    "p_move": 0.7479,
+    "actions": 357
+   },
+   {
+    "shots": 29,
+    "goals": 0,
+    "moves": 152,
+    "p_shot": 0.1239,
+    "p_goal": 0.0,
+    "p_move": 0.6496,
+    "actions": 234
+   },
+   {
+    "shots": 13,
+    "goals": 0,
+    "moves": 82,
+    "p_shot": 0.0747,
+    "p_goal": 0.0,
+    "p_move": 0.4713,
+    "actions": 174
+   }
+  ],
+  [
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 64,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.7711,
+    "actions": 83
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 226,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.876,
+    "actions": 258
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 361,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9002,
+    "actions": 401
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 543,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.925,
+    "actions": 587
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 704,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9349,
+    "actions": 753
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 855,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9223,
+    "actions": 927
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 990,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9141,
+    "actions": 1083
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 819,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9296,
+    "actions": 881
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 766,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9364,
+    "actions": 818
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 803,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9294,
+    "actions": 864
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 773,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9224,
+    "actions": 838
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 634,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9044,
+    "actions": 701
+   },
+   {
+    "shots": 3,
+    "goals": 0,
+    "moves": 478,
+    "p_shot": 0.0053,
+    "p_goal": 0.0,
+    "p_move": 0.852,
+    "actions": 561
+   },
+   {
+    "shots": 2,
+    "goals": 0,
+    "moves": 317,
+    "p_shot": 0.0054,
+    "p_goal": 0.0,
+    "p_move": 0.8522,
+    "actions": 372
+   },
+   {
+    "shots": 6,
+    "goals": 0,
+    "moves": 177,
+    "p_shot": 0.0237,
+    "p_goal": 0.0,
+    "p_move": 0.6996,
+    "actions": 253
+   },
+   {
+    "shots": 1,
+    "goals": 0,
+    "moves": 93,
+    "p_shot": 0.0073,
+    "p_goal": 0.0,
+    "p_move": 0.6788,
+    "actions": 137
+   }
+  ],
+  [
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 92,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.7931,
+    "actions": 116
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 217,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8127,
+    "actions": 267
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 325,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8598,
+    "actions": 378
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 404,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8783,
+    "actions": 460
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 589,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9174,
+    "actions": 642
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 900,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9221,
+    "actions": 976
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 953,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9234,
+    "actions": 1032
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 901,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9203,
+    "actions": 979
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 837,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9078,
+    "actions": 922
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 948,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9222,
+    "actions": 1028
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 906,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9226,
+    "actions": 982
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 735,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9119,
+    "actions": 806
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 559,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8508,
+    "actions": 657
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 464,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8256,
+    "actions": 562
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 334,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.7786,
+    "actions": 429
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 118,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.6556,
+    "actions": 180
+   }
+  ],
+  [
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 39,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.527,
+    "actions": 74
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 152,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.7136,
+    "actions": 213
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 279,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.7971,
+    "actions": 350
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 371,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8337,
+    "actions": 445
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 578,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8811,
+    "actions": 656
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 737,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.865,
+    "actions": 852
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 840,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8842,
+    "actions": 950
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 755,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8862,
+    "actions": 852
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 775,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8991,
+    "actions": 862
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 1040,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9123,
+    "actions": 1140
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 1169,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.9293,
+    "actions": 1258
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 955,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8925,
+    "actions": 1070
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 852,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8978,
+    "actions": 949
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 633,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.8636,
+    "actions": 733
+   },
+   {
+    "shots": 0,
+    "goals": 0,
+    "moves": 374,
+    "p_shot": 0.0,
+    "p_goal": 0.0,
+    "p_move": 0.7907,
+    "actions": 473
+   },
+   {
+    "shots": 1,
+    "goals": 0,
+    "moves": 212,
+    "p_shot": 0.0023,
+    "p_goal": 0.0,
+    "p_move": 0.4885,
+    "actions": 434
+   }
+  ]
+ ],
+ "column_means": [
+  0.0036,
+  0.0046,
+  0.0055,
+  0.0063,
+  0.0073,
+  0.0082,
+  0.0094,
+  0.0105,
+  0.012,
+  0.0139,
+  0.0166,
+  0.02,
+  0.0249,
+  0.0363,
+  0.0626,
+  0.0865
+ ],
+ "teams": [
+  {
+   "team": "Germany",
+   "matches": 3,
+   "moves": 3166,
+   "xt_positive": 11.177,
+   "xt_net": 8.446,
+   "xt_positive_per_match": 3.726,
+   "xt_net_per_match": 2.815
+  },
+  {
+   "team": "Brazil",
+   "matches": 5,
+   "moves": 5440,
+   "xt_positive": 14.889,
+   "xt_net": 10.915,
+   "xt_positive_per_match": 2.978,
+   "xt_net_per_match": 2.183
+  },
+  {
+   "team": "Spain",
+   "matches": 4,
+   "moves": 6798,
+   "xt_positive": 10.842,
+   "xt_net": 5.836,
+   "xt_positive_per_match": 2.711,
+   "xt_net_per_match": 1.459
+  },
+  {
+   "team": "France",
+   "matches": 7,
+   "moves": 6465,
+   "xt_positive": 17.632,
+   "xt_net": 13.048,
+   "xt_positive_per_match": 2.519,
+   "xt_net_per_match": 1.864
+  },
+  {
+   "team": "Denmark",
+   "matches": 3,
+   "moves": 3240,
+   "xt_positive": 7.032,
+   "xt_net": 4.592,
+   "xt_positive_per_match": 2.344,
+   "xt_net_per_match": 1.531
+  },
+  {
+   "team": "England",
+   "matches": 5,
+   "moves": 5424,
+   "xt_positive": 11.558,
+   "xt_net": 7.554,
+   "xt_positive_per_match": 2.312,
+   "xt_net_per_match": 1.511
+  },
+  {
+   "team": "Belgium",
+   "matches": 3,
+   "moves": 3129,
+   "xt_positive": 6.751,
+   "xt_net": 4.957,
+   "xt_positive_per_match": 2.25,
+   "xt_net_per_match": 1.652
+  },
+  {
+   "team": "Argentina",
+   "matches": 7,
+   "moves": 7702,
+   "xt_positive": 15.636,
+   "xt_net": 10.093,
+   "xt_positive_per_match": 2.234,
+   "xt_net_per_match": 1.442
+  },
+  {
+   "team": "Canada",
+   "matches": 3,
+   "moves": 2624,
+   "xt_positive": 6.602,
+   "xt_net": 4.713,
+   "xt_positive_per_match": 2.201,
+   "xt_net_per_match": 1.571
+  },
+  {
+   "team": "Portugal",
+   "matches": 5,
+   "moves": 5169,
+   "xt_positive": 10.969,
+   "xt_net": 7.069,
+   "xt_positive_per_match": 2.194,
+   "xt_net_per_match": 1.414
+  },
+  {
+   "team": "United States",
+   "matches": 4,
+   "moves": 3658,
+   "xt_positive": 8.657,
+   "xt_net": 5.567,
+   "xt_positive_per_match": 2.164,
+   "xt_net_per_match": 1.392
+  },
+  {
+   "team": "Croatia",
+   "matches": 7,
+   "moves": 7470,
+   "xt_positive": 14.905,
+   "xt_net": 9.864,
+   "xt_positive_per_match": 2.129,
+   "xt_net_per_match": 1.409
+  },
+  {
+   "team": "Mexico",
+   "matches": 3,
+   "moves": 2207,
+   "xt_positive": 6.065,
+   "xt_net": 4.353,
+   "xt_positive_per_match": 2.022,
+   "xt_net_per_match": 1.451
+  },
+  {
+   "team": "Uruguay",
+   "matches": 3,
+   "moves": 2214,
+   "xt_positive": 5.808,
+   "xt_net": 4.393,
+   "xt_positive_per_match": 1.936,
+   "xt_net_per_match": 1.464
+  },
+  {
+   "team": "Serbia",
+   "matches": 3,
+   "moves": 2343,
+   "xt_positive": 5.653,
+   "xt_net": 4.263,
+   "xt_positive_per_match": 1.884,
+   "xt_net_per_match": 1.421
+  },
+  {
+   "team": "Netherlands",
+   "matches": 5,
+   "moves": 4746,
+   "xt_positive": 9.014,
+   "xt_net": 5.972,
+   "xt_positive_per_match": 1.803,
+   "xt_net_per_match": 1.194
+  },
+  {
+   "team": "South Korea",
+   "matches": 4,
+   "moves": 3185,
+   "xt_positive": 7.112,
+   "xt_net": 4.594,
+   "xt_positive_per_match": 1.778,
+   "xt_net_per_match": 1.148
+  },
+  {
+   "team": "Switzerland",
+   "matches": 4,
+   "moves": 3244,
+   "xt_positive": 6.876,
+   "xt_net": 4.804,
+   "xt_positive_per_match": 1.719,
+   "xt_net_per_match": 1.201
+  },
+  {
+   "team": "Senegal",
+   "matches": 4,
+   "moves": 2634,
+   "xt_positive": 6.814,
+   "xt_net": 4.575,
+   "xt_positive_per_match": 1.704,
+   "xt_net_per_match": 1.144
+  },
+  {
+   "team": "Saudi Arabia",
+   "matches": 3,
+   "moves": 1747,
+   "xt_positive": 4.9,
+   "xt_net": 2.915,
+   "xt_positive_per_match": 1.633,
+   "xt_net_per_match": 0.972
+  },
+  {
+   "team": "Ecuador",
+   "matches": 3,
+   "moves": 2229,
+   "xt_positive": 4.687,
+   "xt_net": 3.319,
+   "xt_positive_per_match": 1.562,
+   "xt_net_per_match": 1.106
+  },
+  {
+   "team": "Japan",
+   "matches": 4,
+   "moves": 2625,
+   "xt_positive": 6.187,
+   "xt_net": 4.373,
+   "xt_positive_per_match": 1.547,
+   "xt_net_per_match": 1.093
+  },
+  {
+   "team": "Poland",
+   "matches": 4,
+   "moves": 2272,
+   "xt_positive": 6.128,
+   "xt_net": 4.069,
+   "xt_positive_per_match": 1.532,
+   "xt_net_per_match": 1.017
+  },
+  {
+   "team": "Tunisia",
+   "matches": 3,
+   "moves": 2010,
+   "xt_positive": 4.527,
+   "xt_net": 3.222,
+   "xt_positive_per_match": 1.509,
+   "xt_net_per_match": 1.074
+  },
+  {
+   "team": "Cameroon",
+   "matches": 3,
+   "moves": 1899,
+   "xt_positive": 4.472,
+   "xt_net": 2.988,
+   "xt_positive_per_match": 1.491,
+   "xt_net_per_match": 0.996
+  },
+  {
+   "team": "Qatar",
+   "matches": 3,
+   "moves": 2237,
+   "xt_positive": 4.401,
+   "xt_net": 2.935,
+   "xt_positive_per_match": 1.467,
+   "xt_net_per_match": 0.978
+  },
+  {
+   "team": "Iran",
+   "matches": 3,
+   "moves": 1574,
+   "xt_positive": 4.401,
+   "xt_net": 3.328,
+   "xt_positive_per_match": 1.467,
+   "xt_net_per_match": 1.109
+  },
+  {
+   "team": "Morocco",
+   "matches": 7,
+   "moves": 4575,
+   "xt_positive": 9.881,
+   "xt_net": 7.501,
+   "xt_positive_per_match": 1.412,
+   "xt_net_per_match": 1.072
+  },
+  {
+   "team": "Wales",
+   "matches": 3,
+   "moves": 2046,
+   "xt_positive": 4.188,
+   "xt_net": 2.569,
+   "xt_positive_per_match": 1.396,
+   "xt_net_per_match": 0.856
+  },
+  {
+   "team": "Ghana",
+   "matches": 3,
+   "moves": 1975,
+   "xt_positive": 4.178,
+   "xt_net": 2.829,
+   "xt_positive_per_match": 1.393,
+   "xt_net_per_match": 0.943
+  },
+  {
+   "team": "Australia",
+   "matches": 4,
+   "moves": 2432,
+   "xt_positive": 4.718,
+   "xt_net": 3.138,
+   "xt_positive_per_match": 1.18,
+   "xt_net_per_match": 0.785
+  },
+  {
+   "team": "Costa Rica",
+   "matches": 3,
+   "moves": 1631,
+   "xt_positive": 2.317,
+   "xt_net": 1.416,
+   "xt_positive_per_match": 0.772,
+   "xt_net_per_match": 0.472
+  }
+ ],
+ "players": [
+  {
+   "player": "Antoine Griezmann",
+   "team": "France",
+   "moves": 480,
+   "xt_positive": 3.797,
+   "xt_net": 3.345,
+   "xt_positive_per100": 0.791
+  },
+  {
+   "player": "Lionel Andrés Messi Cuccittini",
+   "team": "Argentina",
+   "moves": 697,
+   "xt_positive": 3.129,
+   "xt_net": 2.252,
+   "xt_positive_per100": 0.449
+  },
+  {
+   "player": "Kylian Mbappé Lottin",
+   "team": "France",
+   "moves": 478,
+   "xt_positive": 2.896,
+   "xt_net": 2.3,
+   "xt_positive_per100": 0.606
+  },
+  {
+   "player": "Raphael Dias Belloli",
+   "team": "Brazil",
+   "moves": 263,
+   "xt_positive": 2.579,
+   "xt_net": 2.412,
+   "xt_positive_per100": 0.981
+  },
+  {
+   "player": "Luka Modrić",
+   "team": "Croatia",
+   "moves": 921,
+   "xt_positive": 2.193,
+   "xt_net": 1.731,
+   "xt_positive_per100": 0.238
+  },
+  {
+   "player": "Ousmane Dembélé",
+   "team": "France",
+   "moves": 342,
+   "xt_positive": 2.006,
+   "xt_net": 1.545,
+   "xt_positive_per100": 0.587
+  },
+  {
+   "player": "Kevin De Bruyne",
+   "team": "Belgium",
+   "moves": 216,
+   "xt_positive": 1.898,
+   "xt_net": 1.793,
+   "xt_positive_per100": 0.879
+  },
+  {
+   "player": "Jamal Musiala",
+   "team": "Germany",
+   "moves": 254,
+   "xt_positive": 1.877,
+   "xt_net": 1.407,
+   "xt_positive_per100": 0.739
+  },
+  {
+   "player": "Bruno Miguel Borges Fernandes",
+   "team": "Portugal",
+   "moves": 370,
+   "xt_positive": 1.866,
+   "xt_net": 1.596,
+   "xt_positive_per100": 0.504
+  },
+  {
+   "player": "Joshua Kimmich",
+   "team": "Germany",
+   "moves": 409,
+   "xt_positive": 1.863,
+   "xt_net": 1.557,
+   "xt_positive_per100": 0.456
+  },
+  {
+   "player": "Luke Shaw",
+   "team": "England",
+   "moves": 641,
+   "xt_positive": 1.838,
+   "xt_net": 1.357,
+   "xt_positive_per100": 0.287
+  },
+  {
+   "player": "Theo Bernard François Hernández",
+   "team": "France",
+   "moves": 545,
+   "xt_positive": 1.733,
+   "xt_net": 1.326,
+   "xt_positive_per100": 0.318
+  },
+  {
+   "player": "Christian Dannemann Eriksen",
+   "team": "Denmark",
+   "moves": 380,
+   "xt_positive": 1.727,
+   "xt_net": 1.173,
+   "xt_positive_per100": 0.455
+  },
+  {
+   "player": "Ángel Fabián Di María Hernández",
+   "team": "Argentina",
+   "moves": 310,
+   "xt_positive": 1.708,
+   "xt_net": 1.331,
+   "xt_positive_per100": 0.551
+  },
+  {
+   "player": "Josip Juranović",
+   "team": "Croatia",
+   "moves": 625,
+   "xt_positive": 1.656,
+   "xt_net": 1.358,
+   "xt_positive_per100": 0.265
+  },
+  {
+   "player": "Mateo Kovačić",
+   "team": "Croatia",
+   "moves": 820,
+   "xt_positive": 1.652,
+   "xt_net": 1.025,
+   "xt_positive_per100": 0.202
+  },
+  {
+   "player": "Cody Mathès Gakpo",
+   "team": "Netherlands",
+   "moves": 232,
+   "xt_positive": 1.602,
+   "xt_net": 1.349,
+   "xt_positive_per100": 0.691
+  },
+  {
+   "player": "Vinícius José Paixão de Oliveira Júnior",
+   "team": "Brazil",
+   "moves": 205,
+   "xt_positive": 1.56,
+   "xt_net": 1.361,
+   "xt_positive_per100": 0.761
+  },
+  {
+   "player": "Rodrigo Hernández Cascante",
+   "team": "Spain",
+   "moves": 1193,
+   "xt_positive": 1.556,
+   "xt_net": 1.022,
+   "xt_positive_per100": 0.13
+  },
+  {
+   "player": "Neymar da Silva Santos Junior",
+   "team": "Brazil",
+   "moves": 292,
+   "xt_positive": 1.486,
+   "xt_net": 1.016,
+   "xt_positive_per100": 0.509
+  },
+  {
+   "player": "Ivan Perišić",
+   "team": "Croatia",
+   "moves": 441,
+   "xt_positive": 1.472,
+   "xt_net": 1.006,
+   "xt_positive_per100": 0.334
+  },
+  {
+   "player": "Christian Pulisic",
+   "team": "United States",
+   "moves": 230,
+   "xt_positive": 1.447,
+   "xt_net": 1.06,
+   "xt_positive_per100": 0.629
+  },
+  {
+   "player": "Marcos Aoás Corrêa",
+   "team": "Brazil",
+   "moves": 634,
+   "xt_positive": 1.369,
+   "xt_net": 1.133,
+   "xt_positive_per100": 0.216
+  },
+  {
+   "player": "Sofiane Boufal",
+   "team": "Morocco",
+   "moves": 267,
+   "xt_positive": 1.355,
+   "xt_net": 1.138,
+   "xt_positive_per100": 0.507
+  },
+  {
+   "player": "Pedro González López",
+   "team": "Spain",
+   "moves": 784,
+   "xt_positive": 1.33,
+   "xt_net": 0.727,
+   "xt_positive_per100": 0.17
+  },
+  {
+   "player": "Rodrigo Javier De Paul",
+   "team": "Argentina",
+   "moves": 936,
+   "xt_positive": 1.317,
+   "xt_net": 0.645,
+   "xt_positive_per100": 0.141
+  },
+  {
+   "player": "Piotr Zieliński",
+   "team": "Poland",
+   "moves": 226,
+   "xt_positive": 1.301,
+   "xt_net": 1.13,
+   "xt_positive_per100": 0.576
+  },
+  {
+   "player": "Aurélien Djani Tchouaméni",
+   "team": "France",
+   "moves": 821,
+   "xt_positive": 1.297,
+   "xt_net": 0.882,
+   "xt_positive_per100": 0.158
+  },
+  {
+   "player": "Borna Sosa",
+   "team": "Croatia",
+   "moves": 434,
+   "xt_positive": 1.279,
+   "xt_net": 1.031,
+   "xt_positive_per100": 0.295
+  },
+  {
+   "player": "Raphaël Adelino José Guerreiro",
+   "team": "Portugal",
+   "moves": 283,
+   "xt_positive": 1.254,
+   "xt_net": 1.013,
+   "xt_positive_per100": 0.443
+  },
+  {
+   "player": "Hakim Ziyech",
+   "team": "Morocco",
+   "moves": 488,
+   "xt_positive": 1.251,
+   "xt_net": 0.927,
+   "xt_positive_per100": 0.256
+  },
+  {
+   "player": "Pervis Josué Estupiñán Tenorio",
+   "team": "Ecuador",
+   "moves": 279,
+   "xt_positive": 1.242,
+   "xt_net": 1.02,
+   "xt_positive_per100": 0.445
+  },
+  {
+   "player": "Enzo Fernandez",
+   "team": "Argentina",
+   "moves": 797,
+   "xt_positive": 1.236,
+   "xt_net": 0.817,
+   "xt_positive_per100": 0.155
+  },
+  {
+   "player": "Jordi Alba Ramos",
+   "team": "Spain",
+   "moves": 606,
+   "xt_positive": 1.232,
+   "xt_net": 0.816,
+   "xt_positive_per100": 0.203
+  },
+  {
+   "player": "Daley Blind",
+   "team": "Netherlands",
+   "moves": 468,
+   "xt_positive": 1.226,
+   "xt_net": 0.829,
+   "xt_positive_per100": 0.262
+  },
+  {
+   "player": "Achraf Hakimi Mouh",
+   "team": "Morocco",
+   "moves": 597,
+   "xt_positive": 1.221,
+   "xt_net": 1.019,
+   "xt_positive_per100": 0.204
+  },
+  {
+   "player": "Sergino Dest",
+   "team": "United States",
+   "moves": 358,
+   "xt_positive": 1.192,
+   "xt_net": 1.04,
+   "xt_positive_per100": 0.333
+  },
+  {
+   "player": "Antonee Robinson",
+   "team": "United States",
+   "moves": 362,
+   "xt_positive": 1.191,
+   "xt_net": 0.949,
+   "xt_positive_per100": 0.329
+  },
+  {
+   "player": "Joško Gvardiol",
+   "team": "Croatia",
+   "moves": 885,
+   "xt_positive": 1.132,
+   "xt_net": 0.894,
+   "xt_positive_per100": 0.128
+  },
+  {
+   "player": "Heung-Min Son",
+   "team": "South Korea",
+   "moves": 204,
+   "xt_positive": 1.106,
+   "xt_net": 0.774,
+   "xt_positive_per100": 0.542
+  },
+  {
+   "player": "Dušan Tadić",
+   "team": "Serbia",
+   "moves": 209,
+   "xt_positive": 1.093,
+   "xt_net": 0.862,
+   "xt_positive_per100": 0.523
+  },
+  {
+   "player": "Salem Mohammed Al Dawsari",
+   "team": "Saudi Arabia",
+   "moves": 204,
+   "xt_positive": 1.042,
+   "xt_net": 0.666,
+   "xt_positive_per100": 0.511
+  },
+  {
+   "player": "David Raum",
+   "team": "Germany",
+   "moves": 268,
+   "xt_positive": 1.03,
+   "xt_net": 0.695,
+   "xt_positive_per100": 0.384
+  },
+  {
+   "player": "Youssouf Sabaly",
+   "team": "Senegal",
+   "moves": 361,
+   "xt_positive": 1.007,
+   "xt_net": 0.785,
+   "xt_positive_per100": 0.279
+  },
+  {
+   "player": "Marcos Javier Acuña",
+   "team": "Argentina",
+   "moves": 338,
+   "xt_positive": 0.997,
+   "xt_net": 0.667,
+   "xt_positive_per100": 0.295
+  },
+  {
+   "player": "Luis Gerardo Chávez Magallón",
+   "team": "Mexico",
+   "moves": 211,
+   "xt_positive": 0.971,
+   "xt_net": 0.81,
+   "xt_positive_per100": 0.46
+  },
+  {
+   "player": "Marcelo Brozović",
+   "team": "Croatia",
+   "moves": 912,
+   "xt_positive": 0.927,
+   "xt_net": 0.297,
+   "xt_positive_per100": 0.102
+  },
+  {
+   "player": "Nahuel Molina Lucero",
+   "team": "Argentina",
+   "moves": 534,
+   "xt_positive": 0.923,
+   "xt_net": 0.647,
+   "xt_positive_per100": 0.173
+  },
+  {
+   "player": "Silvan Widmer",
+   "team": "Switzerland",
+   "moves": 233,
+   "xt_positive": 0.921,
+   "xt_net": 0.791,
+   "xt_positive_per100": 0.395
+  },
+  {
+   "player": "Alexis Mac Allister",
+   "team": "Argentina",
+   "moves": 495,
+   "xt_positive": 0.92,
+   "xt_net": 0.176,
+   "xt_positive_per100": 0.186
+  },
+  {
+   "player": "Thiago Emiliano da Silva",
+   "team": "Brazil",
+   "moves": 583,
+   "xt_positive": 0.917,
+   "xt_net": 0.787,
+   "xt_positive_per100": 0.157
+  },
+  {
+   "player": "Moon-Hwan Kim",
+   "team": "South Korea",
+   "moves": 370,
+   "xt_positive": 0.879,
+   "xt_net": 0.584,
+   "xt_positive_per100": 0.237
+  },
+  {
+   "player": "Daniel Olmo Carvajal",
+   "team": "Spain",
+   "moves": 360,
+   "xt_positive": 0.876,
+   "xt_net": 0.389,
+   "xt_positive_per100": 0.243
+  },
+  {
+   "player": "Azzedine Ounahi",
+   "team": "Morocco",
+   "moves": 472,
+   "xt_positive": 0.865,
+   "xt_net": 0.587,
+   "xt_positive_per100": 0.183
+  },
+  {
+   "player": "Frenkie de Jong",
+   "team": "Netherlands",
+   "moves": 599,
+   "xt_positive": 0.861,
+   "xt_net": 0.407,
+   "xt_positive_per100": 0.144
+  },
+  {
+   "player": "Harry Maguire",
+   "team": "England",
+   "moves": 678,
+   "xt_positive": 0.859,
+   "xt_net": 0.64,
+   "xt_positive_per100": 0.127
+  },
+  {
+   "player": "Nicolás Hernán Otamendi",
+   "team": "Argentina",
+   "moves": 973,
+   "xt_positive": 0.856,
+   "xt_net": 0.575,
+   "xt_positive_per100": 0.088
+  },
+  {
+   "player": "Jordan Brian Henderson",
+   "team": "England",
+   "moves": 274,
+   "xt_positive": 0.848,
+   "xt_net": 0.598,
+   "xt_positive_per100": 0.31
+  },
+  {
+   "player": "Bernardo Mota Veiga de Carvalho e Silva",
+   "team": "Portugal",
+   "moves": 497,
+   "xt_positive": 0.84,
+   "xt_net": 0.406,
+   "xt_positive_per100": 0.169
+  },
+  {
+   "player": "Adrien Rabiot",
+   "team": "France",
+   "moves": 466,
+   "xt_positive": 0.836,
+   "xt_net": 0.288,
+   "xt_positive_per100": 0.179
+  }
+ ],
+ "final": {
+  "France": {
+   "moves": 861,
+   "xt_positive": 1.858,
+   "xt_net": 1.258
+  },
+  "Argentina": {
+   "moves": 1073,
+   "xt_positive": 2.294,
+   "xt_net": 1.687
+  }
+ }
+}

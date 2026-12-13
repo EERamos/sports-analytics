@@ -1,0 +1,789 @@
+{
+ "meta": {
+  "source": "StatsBomb open data (no comercial, con atribución)",
+  "matches": 64,
+  "substitutions": 587,
+  "outcomes": {
+   "Injury": 40,
+   "Tactical": 547
+  },
+  "median_minute": 71.8,
+  "mean_minute": 71.1,
+  "definition": "Impacto = dif. xG sin penales (favor-contra) 15 min después menos 15 min antes del cambio. Línea base: rejilla 50-85' cada 5' por equipo-partido y estado (incluye minutos con cambio: contraste conservador). Exceso = delta cambio (50-85') - delta rejilla, mismo estado. No causal.",
+  "goals_total_shots": 169,
+  "goals_by_substitutes": 30
+ },
+ "timing_buckets_15min": [
+  {
+   "bucket": "0-14",
+   "subs": 1
+  },
+  {
+   "bucket": "15-29",
+   "subs": 2
+  },
+  {
+   "bucket": "30-44",
+   "subs": 7
+  },
+  {
+   "bucket": "45-59",
+   "subs": 115
+  },
+  {
+   "bucket": "60-74",
+   "subs": 225
+  },
+  {
+   "bucket": "75-89",
+   "subs": 186
+  },
+  {
+   "bucket": "90-104",
+   "subs": 34
+  },
+  {
+   "bucket": "105+",
+   "subs": 17
+  }
+ ],
+ "by_state_counts": {
+  "empatado": 188,
+  "perdiendo": 205,
+  "ganando": 194
+ },
+ "impact_15min_all": {
+  "perdiendo": {
+   "n": 205,
+   "xg_diff_before": -0.194,
+   "xg_diff_after": -0.007,
+   "delta": 0.187
+  },
+  "empatado": {
+   "n": 188,
+   "xg_diff_before": -0.063,
+   "xg_diff_after": 0.008,
+   "delta": 0.071
+  },
+  "ganando": {
+   "n": 194,
+   "xg_diff_before": 0.089,
+   "xg_diff_after": 0.022,
+   "delta": -0.067
+  },
+  "todos": {
+   "n": 587,
+   "xg_diff_before": -0.058,
+   "xg_diff_after": 0.007,
+   "delta": 0.066
+  }
+ },
+ "impact_10min_all": {
+  "perdiendo": {
+   "n": 205,
+   "xg_diff_before": -0.124,
+   "xg_diff_after": 0.006,
+   "delta": 0.13
+  },
+  "empatado": {
+   "n": 188,
+   "xg_diff_before": -0.024,
+   "xg_diff_after": 0.039,
+   "delta": 0.063
+  },
+  "ganando": {
+   "n": 194,
+   "xg_diff_before": 0.06,
+   "xg_diff_after": -0.001,
+   "delta": -0.061
+  },
+  "todos": {
+   "n": 587,
+   "xg_diff_before": -0.031,
+   "xg_diff_after": 0.014,
+   "delta": 0.045
+  }
+ },
+ "impact_15min_50_85": {
+  "perdiendo": {
+   "n": 145,
+   "xg_diff_before": -0.168,
+   "xg_diff_after": -0.003,
+   "delta": 0.164
+  },
+  "empatado": {
+   "n": 134,
+   "xg_diff_before": -0.062,
+   "xg_diff_after": 0.007,
+   "delta": 0.069
+  },
+  "ganando": {
+   "n": 144,
+   "xg_diff_before": 0.056,
+   "xg_diff_after": 0.048,
+   "delta": -0.008
+  },
+  "todos": {
+   "n": 423,
+   "xg_diff_before": -0.058,
+   "xg_diff_after": 0.017,
+   "delta": 0.075
+  }
+ },
+ "baseline_grid_50_85": {
+  "perdiendo": {
+   "n": 336,
+   "xg_diff_before": -0.122,
+   "xg_diff_after": -0.039,
+   "delta": 0.083
+  },
+  "empatado": {
+   "n": 352,
+   "xg_diff_before": 0.0,
+   "xg_diff_after": 0.0,
+   "delta": 0.0
+  },
+  "ganando": {
+   "n": 336,
+   "xg_diff_before": 0.122,
+   "xg_diff_after": 0.039,
+   "delta": -0.083
+  },
+  "todos": {
+   "n": 1024,
+   "xg_diff_before": 0.0,
+   "xg_diff_after": 0.0,
+   "delta": 0.0
+  }
+ },
+ "excess_vs_baseline": {
+  "perdiendo": 0.081,
+  "empatado": 0.069,
+  "ganando": 0.075,
+  "todos": 0.075
+ },
+ "impact_first_in_block_15min": {
+  "perdiendo": {
+   "n": 141,
+   "xg_diff_before": -0.177,
+   "xg_diff_after": -0.021,
+   "delta": 0.156
+  },
+  "empatado": {
+   "n": 130,
+   "xg_diff_before": -0.062,
+   "xg_diff_after": -0.003,
+   "delta": 0.058
+  },
+  "ganando": {
+   "n": 131,
+   "xg_diff_before": 0.097,
+   "xg_diff_after": 0.019,
+   "delta": -0.078
+  },
+  "todos": {
+   "n": 402,
+   "xg_diff_before": -0.05,
+   "xg_diff_after": -0.002,
+   "delta": 0.048
+  }
+ },
+ "impact_by_outcome": {
+  "Injury": {
+   "n": 40,
+   "xg_diff_before": -0.16,
+   "xg_diff_after": 0.002,
+   "delta": 0.162
+  },
+  "Tactical": {
+   "n": 547,
+   "xg_diff_before": -0.051,
+   "xg_diff_after": 0.008,
+   "delta": 0.059
+  }
+ },
+ "team_substitutions": [
+  {
+   "team": "Argentina",
+   "subs": 36
+  },
+  {
+   "team": "Morocco",
+   "subs": 35
+  },
+  {
+   "team": "Croatia",
+   "subs": 32
+  },
+  {
+   "team": "France",
+   "subs": 28
+  },
+  {
+   "team": "Brazil",
+   "subs": 25
+  },
+  {
+   "team": "Portugal",
+   "subs": 25
+  },
+  {
+   "team": "Netherlands",
+   "subs": 23
+  },
+  {
+   "team": "England",
+   "subs": 22
+  },
+  {
+   "team": "Japan",
+   "subs": 20
+  },
+  {
+   "team": "Spain",
+   "subs": 20
+  },
+  {
+   "team": "Switzerland",
+   "subs": 19
+  },
+  {
+   "team": "Australia",
+   "subs": 19
+  },
+  {
+   "team": "United States",
+   "subs": 19
+  },
+  {
+   "team": "Senegal",
+   "subs": 17
+  },
+  {
+   "team": "South Korea",
+   "subs": 16
+  },
+  {
+   "team": "Iran",
+   "subs": 16
+  },
+  {
+   "team": "Serbia",
+   "subs": 15
+  },
+  {
+   "team": "Germany",
+   "subs": 15
+  },
+  {
+   "team": "Poland",
+   "subs": 15
+  },
+  {
+   "team": "Canada",
+   "subs": 15
+  },
+  {
+   "team": "Ghana",
+   "subs": 15
+  },
+  {
+   "team": "Saudi Arabia",
+   "subs": 14
+  },
+  {
+   "team": "Belgium",
+   "subs": 14
+  },
+  {
+   "team": "Uruguay",
+   "subs": 14
+  },
+  {
+   "team": "Costa Rica",
+   "subs": 14
+  },
+  {
+   "team": "Denmark",
+   "subs": 13
+  },
+  {
+   "team": "Wales",
+   "subs": 13
+  },
+  {
+   "team": "Tunisia",
+   "subs": 12
+  },
+  {
+   "team": "Cameroon",
+   "subs": 12
+  },
+  {
+   "team": "Mexico",
+   "subs": 12
+  },
+  {
+   "team": "Ecuador",
+   "subs": 11
+  },
+  {
+   "team": "Qatar",
+   "subs": 11
+  }
+ ],
+ "substitutes_by_goals": [
+  {
+   "player": "Niclas Füllkrug",
+   "team": "Germany",
+   "entries": 3,
+   "shots": 8,
+   "xg": 1.689,
+   "goals": 2,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Kai Havertz",
+   "team": "Germany",
+   "entries": 1,
+   "shots": 5,
+   "xg": 1.155,
+   "goals": 2,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Álvaro Borja Morata Martín",
+   "team": "Spain",
+   "entries": 3,
+   "shots": 5,
+   "xg": 0.614,
+   "goals": 2,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Ritsu Doan",
+   "team": "Japan",
+   "entries": 2,
+   "shots": 2,
+   "xg": 0.506,
+   "goals": 2,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Wout Weghorst",
+   "team": "Netherlands",
+   "entries": 4,
+   "shots": 2,
+   "xg": 0.267,
+   "goals": 2,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Rafael Alexandre Conceição Leão",
+   "team": "Portugal",
+   "entries": 5,
+   "shots": 5,
+   "xg": 0.248,
+   "goals": 2,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Randal Kolo Muani",
+   "team": "France",
+   "entries": 2,
+   "shots": 3,
+   "xg": 1.226,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Lovro Majer",
+   "team": "Croatia",
+   "entries": 6,
+   "shots": 4,
+   "xg": 0.809,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Marcus Rashford",
+   "team": "England",
+   "entries": 4,
+   "shots": 5,
+   "xg": 0.72,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Jack Grealish",
+   "team": "England",
+   "entries": 5,
+   "shots": 1,
+   "xg": 0.626,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Zakaria Aboukhlal",
+   "team": "Morocco",
+   "entries": 4,
+   "shots": 3,
+   "xg": 0.597,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Haji Wright",
+   "team": "United States",
+   "entries": 3,
+   "shots": 5,
+   "xg": 0.568,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Takuma Asano",
+   "team": "Japan",
+   "entries": 4,
+   "shots": 8,
+   "xg": 0.496,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Carlos Soler Barragán",
+   "team": "Spain",
+   "entries": 2,
+   "shots": 4,
+   "xg": 0.488,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Hee-Chan Hwang",
+   "team": "South Korea",
+   "entries": 1,
+   "shots": 1,
+   "xg": 0.422,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Cheikh Ahmadou Bamba Mbacke Dieng",
+   "team": "Senegal",
+   "entries": 4,
+   "shots": 4,
+   "xg": 0.384,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Vincent Paté Aboubakar",
+   "team": "Cameroon",
+   "entries": 2,
+   "shots": 3,
+   "xg": 0.361,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Davy Klaassen",
+   "team": "Netherlands",
+   "entries": 1,
+   "shots": 1,
+   "xg": 0.348,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Osman Bukari",
+   "team": "Ghana",
+   "entries": 2,
+   "shots": 3,
+   "xg": 0.246,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Mohammed Muntari",
+   "team": "Qatar",
+   "entries": 3,
+   "shots": 3,
+   "xg": 0.185,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Bruno Petković",
+   "team": "Croatia",
+   "entries": 5,
+   "shots": 1,
+   "xg": 0.1,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Enzo Fernandez",
+   "team": "Argentina",
+   "entries": 2,
+   "shots": 2,
+   "xg": 0.072,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Roozbeh Cheshmi",
+   "team": "Iran",
+   "entries": 1,
+   "shots": 1,
+   "xg": 0.033,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Seung-Ho Paik",
+   "team": "South Korea",
+   "entries": 1,
+   "shots": 1,
+   "xg": 0.023,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Lautaro Javier Martínez",
+   "team": "Argentina",
+   "entries": 4,
+   "shots": 11,
+   "xg": 1.819,
+   "goals": 0,
+   "penalties_taken": 0
+  }
+ ],
+ "substitutes_by_xg": [
+  {
+   "player": "Lautaro Javier Martínez",
+   "team": "Argentina",
+   "entries": 4,
+   "shots": 11,
+   "xg": 1.819,
+   "goals": 0,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Niclas Füllkrug",
+   "team": "Germany",
+   "entries": 3,
+   "shots": 8,
+   "xg": 1.689,
+   "goals": 2,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Romelu Lukaku Menama",
+   "team": "Belgium",
+   "entries": 2,
+   "shots": 5,
+   "xg": 1.684,
+   "goals": 0,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Randal Kolo Muani",
+   "team": "France",
+   "entries": 2,
+   "shots": 3,
+   "xg": 1.226,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Kai Havertz",
+   "team": "Germany",
+   "entries": 1,
+   "shots": 5,
+   "xg": 1.155,
+   "goals": 2,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Lovro Majer",
+   "team": "Croatia",
+   "entries": 6,
+   "shots": 4,
+   "xg": 0.809,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Andreas Evald Cornelius",
+   "team": "Denmark",
+   "entries": 2,
+   "shots": 4,
+   "xg": 0.753,
+   "goals": 0,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Marcus Rashford",
+   "team": "England",
+   "entries": 4,
+   "shots": 5,
+   "xg": 0.72,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Bruno Guimarães Rodriguez Moura",
+   "team": "Brazil",
+   "entries": 2,
+   "shots": 5,
+   "xg": 0.648,
+   "goals": 0,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Jack Grealish",
+   "team": "England",
+   "entries": 5,
+   "shots": 1,
+   "xg": 0.626,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Álvaro Borja Morata Martín",
+   "team": "Spain",
+   "entries": 3,
+   "shots": 5,
+   "xg": 0.614,
+   "goals": 2,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Zakaria Aboukhlal",
+   "team": "Morocco",
+   "entries": 4,
+   "shots": 3,
+   "xg": 0.597,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Haji Wright",
+   "team": "United States",
+   "entries": 3,
+   "shots": 5,
+   "xg": 0.568,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Abderrazak Hamdallah",
+   "team": "Morocco",
+   "entries": 4,
+   "shots": 2,
+   "xg": 0.543,
+   "goals": 0,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Ritsu Doan",
+   "team": "Japan",
+   "entries": 2,
+   "shots": 2,
+   "xg": 0.506,
+   "goals": 2,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Takuma Asano",
+   "team": "Japan",
+   "entries": 4,
+   "shots": 8,
+   "xg": 0.496,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Carlos Soler Barragán",
+   "team": "Spain",
+   "entries": 2,
+   "shots": 4,
+   "xg": 0.488,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Pedro Guilherme Abreu dos Santos",
+   "team": "Brazil",
+   "entries": 2,
+   "shots": 4,
+   "xg": 0.432,
+   "goals": 0,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Hee-Chan Hwang",
+   "team": "South Korea",
+   "entries": 1,
+   "shots": 1,
+   "xg": 0.422,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Saman Ghoddos",
+   "team": "Iran",
+   "entries": 1,
+   "shots": 1,
+   "xg": 0.391,
+   "goals": 0,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Cheikh Ahmadou Bamba Mbacke Dieng",
+   "team": "Senegal",
+   "entries": 4,
+   "shots": 4,
+   "xg": 0.384,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Vincent Paté Aboubakar",
+   "team": "Cameroon",
+   "entries": 2,
+   "shots": 3,
+   "xg": 0.361,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Sardar Azmoun",
+   "team": "Iran",
+   "entries": 1,
+   "shots": 1,
+   "xg": 0.351,
+   "goals": 0,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Davy Klaassen",
+   "team": "Netherlands",
+   "entries": 1,
+   "shots": 1,
+   "xg": 0.348,
+   "goals": 1,
+   "penalties_taken": 0
+  },
+  {
+   "player": "Gleison Bremer Silva Nascimento",
+   "team": "Brazil",
+   "entries": 1,
+   "shots": 1,
+   "xg": 0.344,
+   "goals": 0,
+   "penalties_taken": 0
+  }
+ ]
+}
