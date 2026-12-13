@@ -1,0 +1,815 @@
+{
+ "meta": {
+  "source": "Baseball Savant / Statcast, caché BIP 2026 (solo contacto)",
+  "bip": 123430,
+  "flies_with_dist": 33230,
+  "flies_no_dist": 55,
+  "warning_threshold_ft": 380,
+  "warning_outs": 1284,
+  "league_hr_share_deep_pct": 0.6794,
+  "limit_label": "Warning track = fly out de 380+ ft (umbral editorial sobre hit_distance_sc estimado; sensibilidad 370/390). Parque = home_team proxy, sin dimensiones de barda/clima/roof: comparación de distribución de distancia, no de cercanía literal a cada barda. BIP-only 2026, condicional a contacto.",
+  "method": "Bandas de distancia, percentiles HR/out/hit, parque con encogido n/(n+200), bateadores 4+ warning outs."
+ },
+ "bands": [
+  {
+   "group": "Fly <300 ft",
+   "share_of_flies": 0.4098,
+   "n": 13618,
+   "hr_pct": 0.0001,
+   "out_pct": 0.8718,
+   "hit_non_hr_pct": 0.1262,
+   "ev_mean": 83.7,
+   "la_mean": 44.8,
+   "dist_median": 253.0
+  },
+  {
+   "group": "300–349 ft",
+   "share_of_flies": 0.2607,
+   "n": 8662,
+   "hr_pct": 0.0152,
+   "out_pct": 0.9318,
+   "hit_non_hr_pct": 0.0508,
+   "ev_mean": 93.0,
+   "la_mean": 35.2,
+   "dist_median": 325.0
+  },
+  {
+   "group": "350–374 ft",
+   "share_of_flies": 0.1312,
+   "n": 4361,
+   "hr_pct": 0.1864,
+   "out_pct": 0.7127,
+   "hit_non_hr_pct": 0.0993,
+   "ev_mean": 98.3,
+   "la_mean": 31.4,
+   "dist_median": 362.0
+  },
+  {
+   "group": "375–389 ft",
+   "share_of_flies": 0.0727,
+   "n": 2415,
+   "hr_pct": 0.3934,
+   "out_pct": 0.4675,
+   "hit_non_hr_pct": 0.1383,
+   "ev_mean": 101.1,
+   "la_mean": 29.8,
+   "dist_median": 382.0
+  },
+  {
+   "group": "390–404 ft",
+   "share_of_flies": 0.0574,
+   "n": 1907,
+   "hr_pct": 0.6036,
+   "out_pct": 0.2764,
+   "hit_non_hr_pct": 0.119,
+   "ev_mean": 103.2,
+   "la_mean": 29.2,
+   "dist_median": 396.0
+  },
+  {
+   "group": "405+ ft",
+   "share_of_flies": 0.0682,
+   "n": 2267,
+   "hr_pct": 0.9131,
+   "out_pct": 0.0397,
+   "hit_non_hr_pct": 0.0472,
+   "ev_mean": 106.2,
+   "la_mean": 28.6,
+   "dist_median": 417.0
+  }
+ ],
+ "dist_groups": [
+  {
+   "group": "Jonrón",
+   "n": 5117,
+   "p10": 365.0,
+   "p25": 380.0,
+   "median": 399.0,
+   "p75": 415.0,
+   "p90": 428.0,
+   "ev_mean": 103.8
+  },
+  {
+   "group": "Fly out",
+   "n": 24797,
+   "p10": 225.0,
+   "p25": 260.0,
+   "median": 303.0,
+   "p75": 341.0,
+   "p90": 367.0,
+   "ev_mean": 90.4
+  },
+  {
+   "group": "Hit sin jonrón (fly)",
+   "n": 3259,
+   "p10": 203.0,
+   "p25": 223.0,
+   "median": 272.0,
+   "p75": 368.0,
+   "p90": 390.0,
+   "ev_mean": 85.3
+  }
+ ],
+ "sensitivity": [
+  {
+   "group": "Fly 370+ ft",
+   "threshold_ft": 370,
+   "n": 7443,
+   "hr_pct": 0.5922,
+   "warning_outs": 2244,
+   "warning_per_100_flies": 6.75
+  },
+  {
+   "group": "Fly 380+ ft",
+   "threshold_ft": 380,
+   "n": 5711,
+   "hr_pct": 0.6794,
+   "warning_outs": 1284,
+   "warning_per_100_flies": 3.86
+  },
+  {
+   "group": "Fly 390+ ft",
+   "threshold_ft": 390,
+   "n": 4174,
+   "hr_pct": 0.7717,
+   "warning_outs": 617,
+   "warning_per_100_flies": 1.86
+  }
+ ],
+ "parks": [
+  {
+   "park": "COL",
+   "flies": 1300,
+   "hr": 207,
+   "hr_per_100_flies": 15.92,
+   "deep_flies_380": 341,
+   "warning_outs": 93,
+   "warning_per_100_flies": 7.15,
+   "hr_share_deep_pct": 0.563,
+   "hr_share_deep_shrunk": 0.6061,
+   "hr_dist_median": 422.0,
+   "fly_out_dist_median": 309.0
+  },
+  {
+   "park": "AZ",
+   "flies": 1192,
+   "hr": 161,
+   "hr_per_100_flies": 13.51,
+   "deep_flies_380": 233,
+   "warning_outs": 68,
+   "warning_per_100_flies": 5.7,
+   "hr_share_deep_pct": 0.5751,
+   "hr_share_deep_shrunk": 0.6233,
+   "hr_dist_median": 403.0,
+   "fly_out_dist_median": 306.0
+  },
+  {
+   "park": "TEX",
+   "flies": 1143,
+   "hr": 154,
+   "hr_per_100_flies": 13.47,
+   "deep_flies_380": 200,
+   "warning_outs": 65,
+   "warning_per_100_flies": 5.69,
+   "hr_share_deep_pct": 0.625,
+   "hr_share_deep_shrunk": 0.6522,
+   "hr_dist_median": 403.0,
+   "fly_out_dist_median": 305.0
+  },
+  {
+   "park": "KC",
+   "flies": 1182,
+   "hr": 176,
+   "hr_per_100_flies": 14.89,
+   "deep_flies_380": 232,
+   "warning_outs": 64,
+   "warning_per_100_flies": 5.41,
+   "hr_share_deep_pct": 0.6509,
+   "hr_share_deep_shrunk": 0.6641,
+   "hr_dist_median": 410.0,
+   "fly_out_dist_median": 308.0
+  },
+  {
+   "park": "DET",
+   "flies": 1098,
+   "hr": 154,
+   "hr_per_100_flies": 14.03,
+   "deep_flies_380": 174,
+   "warning_outs": 57,
+   "warning_per_100_flies": 5.19,
+   "hr_share_deep_pct": 0.5747,
+   "hr_share_deep_shrunk": 0.6307,
+   "hr_dist_median": 391.0,
+   "fly_out_dist_median": 304.0
+  },
+  {
+   "park": "ATL",
+   "flies": 1175,
+   "hr": 184,
+   "hr_per_100_flies": 15.66,
+   "deep_flies_380": 217,
+   "warning_outs": 60,
+   "warning_per_100_flies": 5.11,
+   "hr_share_deep_pct": 0.6636,
+   "hr_share_deep_shrunk": 0.6712,
+   "hr_dist_median": 401.0,
+   "fly_out_dist_median": 304.0
+  },
+  {
+   "park": "TB",
+   "flies": 1071,
+   "hr": 179,
+   "hr_per_100_flies": 16.71,
+   "deep_flies_380": 211,
+   "warning_outs": 54,
+   "warning_per_100_flies": 5.04,
+   "hr_share_deep_pct": 0.6161,
+   "hr_share_deep_shrunk": 0.6469,
+   "hr_dist_median": 398.0,
+   "fly_out_dist_median": 302.0
+  },
+  {
+   "park": "STL",
+   "flies": 1011,
+   "hr": 123,
+   "hr_per_100_flies": 12.17,
+   "deep_flies_380": 172,
+   "warning_outs": 46,
+   "warning_per_100_flies": 4.55,
+   "hr_share_deep_pct": 0.6047,
+   "hr_share_deep_shrunk": 0.6448,
+   "hr_dist_median": 406.0,
+   "fly_out_dist_median": 311.0
+  },
+  {
+   "park": "SD",
+   "flies": 995,
+   "hr": 149,
+   "hr_per_100_flies": 14.97,
+   "deep_flies_380": 173,
+   "warning_outs": 45,
+   "warning_per_100_flies": 4.52,
+   "hr_share_deep_pct": 0.6647,
+   "hr_share_deep_shrunk": 0.6726,
+   "hr_dist_median": 397.0,
+   "fly_out_dist_median": 308.0
+  },
+  {
+   "park": "MIA",
+   "flies": 1067,
+   "hr": 137,
+   "hr_per_100_flies": 12.84,
+   "deep_flies_380": 186,
+   "warning_outs": 45,
+   "warning_per_100_flies": 4.22,
+   "hr_share_deep_pct": 0.6398,
+   "hr_share_deep_shrunk": 0.6603,
+   "hr_dist_median": 402.0,
+   "fly_out_dist_median": 300.0
+  },
+  {
+   "park": "NYY",
+   "flies": 1097,
+   "hr": 192,
+   "hr_per_100_flies": 17.5,
+   "deep_flies_380": 180,
+   "warning_outs": 42,
+   "warning_per_100_flies": 3.83,
+   "hr_share_deep_pct": 0.6278,
+   "hr_share_deep_shrunk": 0.6549,
+   "hr_dist_median": 386.5,
+   "fly_out_dist_median": 300.0
+  },
+  {
+   "park": "ATH",
+   "flies": 1238,
+   "hr": 230,
+   "hr_per_100_flies": 18.58,
+   "deep_flies_380": 254,
+   "warning_outs": 46,
+   "warning_per_100_flies": 3.72,
+   "hr_share_deep_pct": 0.7244,
+   "hr_share_deep_shrunk": 0.7046,
+   "hr_dist_median": 402.0,
+   "fly_out_dist_median": 305.0
+  },
+  {
+   "park": "HOU",
+   "flies": 1140,
+   "hr": 193,
+   "hr_per_100_flies": 16.93,
+   "deep_flies_380": 169,
+   "warning_outs": 42,
+   "warning_per_100_flies": 3.68,
+   "hr_share_deep_pct": 0.5799,
+   "hr_share_deep_shrunk": 0.6338,
+   "hr_dist_median": 382.0,
+   "fly_out_dist_median": 294.0
+  },
+  {
+   "park": "MIN",
+   "flies": 1196,
+   "hr": 154,
+   "hr_per_100_flies": 12.88,
+   "deep_flies_380": 186,
+   "warning_outs": 44,
+   "warning_per_100_flies": 3.68,
+   "hr_share_deep_pct": 0.6452,
+   "hr_share_deep_shrunk": 0.6629,
+   "hr_dist_median": 398.0,
+   "fly_out_dist_median": 302.5
+  },
+  {
+   "park": "CIN",
+   "flies": 1156,
+   "hr": 194,
+   "hr_per_100_flies": 16.78,
+   "deep_flies_380": 188,
+   "warning_outs": 41,
+   "warning_per_100_flies": 3.55,
+   "hr_share_deep_pct": 0.7287,
+   "hr_share_deep_shrunk": 0.7033,
+   "hr_dist_median": 392.0,
+   "fly_out_dist_median": 303.5
+  },
+  {
+   "park": "MIL",
+   "flies": 1001,
+   "hr": 155,
+   "hr_per_100_flies": 15.48,
+   "deep_flies_380": 170,
+   "warning_outs": 34,
+   "warning_per_100_flies": 3.4,
+   "hr_share_deep_pct": 0.7412,
+   "hr_share_deep_shrunk": 0.7078,
+   "hr_dist_median": 399.0,
+   "fly_out_dist_median": 303.0
+  },
+  {
+   "park": "BAL",
+   "flies": 1126,
+   "hr": 175,
+   "hr_per_100_flies": 15.54,
+   "deep_flies_380": 192,
+   "warning_outs": 38,
+   "warning_per_100_flies": 3.37,
+   "hr_share_deep_pct": 0.75,
+   "hr_share_deep_shrunk": 0.714,
+   "hr_dist_median": 400.0,
+   "fly_out_dist_median": 301.0
+  },
+  {
+   "park": "CWS",
+   "flies": 1124,
+   "hr": 178,
+   "hr_per_100_flies": 15.84,
+   "deep_flies_380": 160,
+   "warning_outs": 37,
+   "warning_per_100_flies": 3.29,
+   "hr_share_deep_pct": 0.725,
+   "hr_share_deep_shrunk": 0.6997,
+   "hr_dist_median": 391.0,
+   "fly_out_dist_median": 302.5
+  },
+  {
+   "park": "CHC",
+   "flies": 1205,
+   "hr": 221,
+   "hr_per_100_flies": 18.34,
+   "deep_flies_380": 215,
+   "warning_outs": 39,
+   "warning_per_100_flies": 3.24,
+   "hr_share_deep_pct": 0.7767,
+   "hr_share_deep_shrunk": 0.7298,
+   "hr_dist_median": 394.0,
+   "fly_out_dist_median": 301.0
+  },
+  {
+   "park": "LAA",
+   "flies": 1027,
+   "hr": 124,
+   "hr_per_100_flies": 12.07,
+   "deep_flies_380": 137,
+   "warning_outs": 33,
+   "warning_per_100_flies": 3.21,
+   "hr_share_deep_pct": 0.7153,
+   "hr_share_deep_shrunk": 0.694,
+   "hr_dist_median": 398.0,
+   "fly_out_dist_median": 307.0
+  },
+  {
+   "park": "NYM",
+   "flies": 1134,
+   "hr": 173,
+   "hr_per_100_flies": 15.26,
+   "deep_flies_380": 176,
+   "warning_outs": 36,
+   "warning_per_100_flies": 3.17,
+   "hr_share_deep_pct": 0.7386,
+   "hr_share_deep_shrunk": 0.7071,
+   "hr_dist_median": 392.0,
+   "fly_out_dist_median": 303.0
+  },
+  {
+   "park": "SEA",
+   "flies": 1030,
+   "hr": 177,
+   "hr_per_100_flies": 17.18,
+   "deep_flies_380": 153,
+   "warning_outs": 31,
+   "warning_per_100_flies": 3.01,
+   "hr_share_deep_pct": 0.7451,
+   "hr_share_deep_shrunk": 0.7079,
+   "hr_dist_median": 395.0,
+   "fly_out_dist_median": 298.0
+  },
+  {
+   "park": "PHI",
+   "flies": 1017,
+   "hr": 181,
+   "hr_per_100_flies": 17.8,
+   "deep_flies_380": 179,
+   "warning_outs": 30,
+   "warning_per_100_flies": 2.95,
+   "hr_share_deep_pct": 0.7486,
+   "hr_share_deep_shrunk": 0.7121,
+   "hr_dist_median": 397.0,
+   "fly_out_dist_median": 303.0
+  },
+  {
+   "park": "WSH",
+   "flies": 1158,
+   "hr": 224,
+   "hr_per_100_flies": 19.34,
+   "deep_flies_380": 234,
+   "warning_outs": 34,
+   "warning_per_100_flies": 2.94,
+   "hr_share_deep_pct": 0.7906,
+   "hr_share_deep_shrunk": 0.7394,
+   "hr_dist_median": 402.5,
+   "fly_out_dist_median": 304.0
+  },
+  {
+   "park": "SF",
+   "flies": 1118,
+   "hr": 138,
+   "hr_per_100_flies": 12.34,
+   "deep_flies_380": 168,
+   "warning_outs": 32,
+   "warning_per_100_flies": 2.86,
+   "hr_share_deep_pct": 0.6131,
+   "hr_share_deep_shrunk": 0.6491,
+   "hr_dist_median": 402.0,
+   "fly_out_dist_median": 298.5
+  },
+  {
+   "park": "TOR",
+   "flies": 1028,
+   "hr": 152,
+   "hr_per_100_flies": 14.79,
+   "deep_flies_380": 154,
+   "warning_outs": 29,
+   "warning_per_100_flies": 2.82,
+   "hr_share_deep_pct": 0.7143,
+   "hr_share_deep_shrunk": 0.6946,
+   "hr_dist_median": 398.0,
+   "fly_out_dist_median": 299.0
+  },
+  {
+   "park": "PIT",
+   "flies": 1038,
+   "hr": 163,
+   "hr_per_100_flies": 15.7,
+   "deep_flies_380": 188,
+   "warning_outs": 26,
+   "warning_per_100_flies": 2.5,
+   "hr_share_deep_pct": 0.7074,
+   "hr_share_deep_shrunk": 0.693,
+   "hr_dist_median": 400.0,
+   "fly_out_dist_median": 306.0
+  },
+  {
+   "park": "CLE",
+   "flies": 983,
+   "hr": 152,
+   "hr_per_100_flies": 15.46,
+   "deep_flies_380": 148,
+   "warning_outs": 24,
+   "warning_per_100_flies": 2.44,
+   "hr_share_deep_pct": 0.7365,
+   "hr_share_deep_shrunk": 0.7037,
+   "hr_dist_median": 393.0,
+   "fly_out_dist_median": 302.0
+  },
+  {
+   "park": "LAD",
+   "flies": 1101,
+   "hr": 179,
+   "hr_per_100_flies": 16.26,
+   "deep_flies_380": 171,
+   "warning_outs": 26,
+   "warning_per_100_flies": 2.36,
+   "hr_share_deep_pct": 0.8246,
+   "hr_share_deep_shrunk": 0.7463,
+   "hr_dist_median": 396.0,
+   "fly_out_dist_median": 300.0
+  },
+  {
+   "park": "BOS",
+   "flies": 1079,
+   "hr": 138,
+   "hr_per_100_flies": 12.79,
+   "deep_flies_380": 150,
+   "warning_outs": 23,
+   "warning_per_100_flies": 2.13,
+   "hr_share_deep_pct": 0.6933,
+   "hr_share_deep_shrunk": 0.6854,
+   "hr_dist_median": 400.0,
+   "fly_out_dist_median": 296.0
+  }
+ ],
+ "batters": [
+  {
+   "batter": "Baldwin, Drake",
+   "flies": 110,
+   "warning_outs": 12,
+   "hr": 24,
+   "deep_flies_380": 35,
+   "warning_dist_median": 392.0
+  },
+  {
+   "batter": "Nimmo, Brandon",
+   "flies": 119,
+   "warning_outs": 11,
+   "hr": 13,
+   "deep_flies_380": 22,
+   "warning_dist_median": 399.0
+  },
+  {
+   "batter": "Perez, Salvador",
+   "flies": 141,
+   "warning_outs": 11,
+   "hr": 17,
+   "deep_flies_380": 28,
+   "warning_dist_median": 390.0
+  },
+  {
+   "batter": "Vargas, Miguel",
+   "flies": 165,
+   "warning_outs": 11,
+   "hr": 30,
+   "deep_flies_380": 37,
+   "warning_dist_median": 392.0
+  },
+  {
+   "batter": "Alonso, Pete",
+   "flies": 137,
+   "warning_outs": 10,
+   "hr": 41,
+   "deep_flies_380": 47,
+   "warning_dist_median": 386.0
+  },
+  {
+   "batter": "Busch, Michael",
+   "flies": 150,
+   "warning_outs": 10,
+   "hr": 18,
+   "deep_flies_380": 28,
+   "warning_dist_median": 386.5
+  },
+  {
+   "batter": "McGonigle, Kevin",
+   "flies": 179,
+   "warning_outs": 10,
+   "hr": 18,
+   "deep_flies_380": 28,
+   "warning_dist_median": 389.5
+  },
+  {
+   "batter": "Rumfield, TJ",
+   "flies": 130,
+   "warning_outs": 10,
+   "hr": 14,
+   "deep_flies_380": 26,
+   "warning_dist_median": 393.0
+  },
+  {
+   "batter": "Witt Jr., Bobby",
+   "flies": 121,
+   "warning_outs": 9,
+   "hr": 16,
+   "deep_flies_380": 24,
+   "warning_dist_median": 388.0
+  },
+  {
+   "batter": "Alvarez, Yordan",
+   "flies": 170,
+   "warning_outs": 8,
+   "hr": 39,
+   "deep_flies_380": 40,
+   "warning_dist_median": 395.5
+  },
+  {
+   "batter": "Bell, Josh",
+   "flies": 119,
+   "warning_outs": 8,
+   "hr": 19,
+   "deep_flies_380": 28,
+   "warning_dist_median": 390.0
+  },
+  {
+   "batter": "Benintendi, Andrew",
+   "flies": 102,
+   "warning_outs": 8,
+   "hr": 14,
+   "deep_flies_380": 17,
+   "warning_dist_median": 388.5
+  },
+  {
+   "batter": "Burleson, Alec",
+   "flies": 130,
+   "warning_outs": 8,
+   "hr": 24,
+   "deep_flies_380": 32,
+   "warning_dist_median": 392.5
+  },
+  {
+   "batter": "Crews, Dylan",
+   "flies": 82,
+   "warning_outs": 8,
+   "hr": 13,
+   "deep_flies_380": 21,
+   "warning_dist_median": 398.0
+  },
+  {
+   "batter": "Díaz, Yandy",
+   "flies": 102,
+   "warning_outs": 8,
+   "hr": 18,
+   "deep_flies_380": 20,
+   "warning_dist_median": 388.5
+  },
+  {
+   "batter": "Eldridge, Bryce",
+   "flies": 81,
+   "warning_outs": 8,
+   "hr": 17,
+   "deep_flies_380": 24,
+   "warning_dist_median": 384.5
+  },
+  {
+   "batter": "Freeman, Freddie",
+   "flies": 122,
+   "warning_outs": 8,
+   "hr": 16,
+   "deep_flies_380": 21,
+   "warning_dist_median": 384.5
+  },
+  {
+   "batter": "Harris II, Michael",
+   "flies": 109,
+   "warning_outs": 8,
+   "hr": 21,
+   "deep_flies_380": 24,
+   "warning_dist_median": 388.5
+  },
+  {
+   "batter": "Hernández, Heriberto",
+   "flies": 100,
+   "warning_outs": 8,
+   "hr": 24,
+   "deep_flies_380": 33,
+   "warning_dist_median": 389.0
+  },
+  {
+   "batter": "Montgomery, Colson",
+   "flies": 118,
+   "warning_outs": 8,
+   "hr": 26,
+   "deep_flies_380": 31,
+   "warning_dist_median": 387.5
+  },
+  {
+   "batter": "Rice, Ben",
+   "flies": 133,
+   "warning_outs": 8,
+   "hr": 38,
+   "deep_flies_380": 36,
+   "warning_dist_median": 398.0
+  },
+  {
+   "batter": "Seager, Corey",
+   "flies": 87,
+   "warning_outs": 8,
+   "hr": 20,
+   "deep_flies_380": 26,
+   "warning_dist_median": 391.5
+  },
+  {
+   "batter": "Stewart, Sal",
+   "flies": 133,
+   "warning_outs": 8,
+   "hr": 30,
+   "deep_flies_380": 30,
+   "warning_dist_median": 384.0
+  },
+  {
+   "batter": "Wood, James",
+   "flies": 83,
+   "warning_outs": 8,
+   "hr": 26,
+   "deep_flies_380": 33,
+   "warning_dist_median": 388.5
+  },
+  {
+   "batter": "Aranda, Jonathan",
+   "flies": 133,
+   "warning_outs": 7,
+   "hr": 21,
+   "deep_flies_380": 27,
+   "warning_dist_median": 389.0
+  },
+  {
+   "batter": "Caglianone, Jac",
+   "flies": 84,
+   "warning_outs": 7,
+   "hr": 21,
+   "deep_flies_380": 26,
+   "warning_dist_median": 392.0
+  },
+  {
+   "batter": "Ewing, A.J.",
+   "flies": 78,
+   "warning_outs": 7,
+   "hr": 11,
+   "deep_flies_380": 16,
+   "warning_dist_median": 385.0
+  },
+  {
+   "batter": "Massey, Michael",
+   "flies": 106,
+   "warning_outs": 7,
+   "hr": 13,
+   "deep_flies_380": 17,
+   "warning_dist_median": 393.0
+  },
+  {
+   "batter": "Murakami, Munetaka",
+   "flies": 100,
+   "warning_outs": 7,
+   "hr": 35,
+   "deep_flies_380": 38,
+   "warning_dist_median": 387.0
+  },
+  {
+   "batter": "Naylor, Josh",
+   "flies": 108,
+   "warning_outs": 7,
+   "hr": 9,
+   "deep_flies_380": 13,
+   "warning_dist_median": 387.0
+  }
+ ],
+ "ev_bands_deep": [
+  {
+   "group": "Fly 380+ · EV 95–99",
+   "n": 773,
+   "hr_pct": 0.3868,
+   "out_pct": 0.4955,
+   "hit_non_hr_pct": 0.1164,
+   "ev_mean": 98.4,
+   "la_mean": 30.2,
+   "dist_median": 387.0
+  },
+  {
+   "group": "Fly 380+ · EV 100–104",
+   "n": 2770,
+   "hr_pct": 0.6087,
+   "out_pct": 0.2765,
+   "hit_non_hr_pct": 0.1144,
+   "ev_mean": 102.6,
+   "la_mean": 29.4,
+   "dist_median": 396.0
+  },
+  {
+   "group": "Fly 380+ · EV 105+",
+   "n": 2150,
+   "hr_pct": 0.8777,
+   "out_pct": 0.0586,
+   "hit_non_hr_pct": 0.0633,
+   "ev_mean": 107.7,
+   "la_mean": 28.3,
+   "dist_median": 414.0
+  },
+  {
+   "group": "Fly 380+ · EV <95",
+   "n": 18,
+   "hr_pct": 0.4444,
+   "out_pct": 0.5,
+   "hit_non_hr_pct": 0.0556,
+   "ev_mean": 94.0,
+   "la_mean": 30.7,
+   "dist_median": 387.0
+  }
+ ]
+}

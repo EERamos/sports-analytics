@@ -1,0 +1,273 @@
+{
+ "meta": {
+  "source": "nflverse play_by_play (CC-BY 4.0), REG 2021-2026",
+  "license": "CC-BY 4.0 (nflverse).",
+  "pbp_columns": 372,
+  "pairs": 8706,
+  "st_player_games": 12510,
+  "counts": {
+   "st_plays": 27771,
+   "ko_plays": 15773,
+   "st_touchback": 8758,
+   "tackle_credits": 207255,
+   "punt_plays": 11998,
+   "st_tackle_credits": 15646,
+   "st_fair_catch": 3396
+  },
+  "limit_label": "Proxy gunner/cobertura: créditos de tackle en punt/kickoff (deduplicados por jugada), sin designación oficial de gunner ni snaps ST (372 columnas pbp). Distinto de 190 (kicker/punter), 194 (retornador) y 174 (tackles totales). Fair catch/touchback sin crédito; selección; 2026 en curso.",
+  "method": "Bandas de tackles ST previos y acumulado 3; siguiente partido acreditado ST misma temporada: tackles ST, repetición 2+, tackles totales y cuota ST; tipo previo y descanso x carga."
+ },
+ "by_prev_st": [
+  {
+   "group": "1 tackle ST previo",
+   "n": 6740,
+   "next_st_tackles": 1.27,
+   "next_repeat_2plus_pct": 0.2217,
+   "next_total_tackles": 2.26,
+   "next_st_share": 0.8057,
+   "rest_days": 19.9
+  },
+  {
+   "group": "2 tackles ST",
+   "n": 1575,
+   "next_st_tackles": 1.29,
+   "next_repeat_2plus_pct": 0.2381,
+   "next_total_tackles": 2.19,
+   "next_st_share": 0.816,
+   "rest_days": 17.6
+  },
+  {
+   "group": "3+ tackles ST",
+   "n": 391,
+   "next_st_tackles": 1.35,
+   "next_repeat_2plus_pct": 0.2685,
+   "next_total_tackles": 2.15,
+   "next_st_share": 0.8418,
+   "rest_days": 15.3
+  }
+ ],
+ "by_cum3": [
+  {
+   "group": "Acum. 3 partidos <3",
+   "n": 3712,
+   "next_st_tackles": 1.24,
+   "next_repeat_2plus_pct": 0.1969,
+   "next_total_tackles": 2.22,
+   "next_st_share": 0.8039,
+   "rest_days": 23.7
+  },
+  {
+   "group": "3–4",
+   "n": 3869,
+   "next_st_tackles": 1.29,
+   "next_repeat_2plus_pct": 0.2375,
+   "next_total_tackles": 2.26,
+   "next_st_share": 0.807,
+   "rest_days": 16.4
+  },
+  {
+   "group": "5+ en 3 partidos",
+   "n": 1125,
+   "next_st_tackles": 1.37,
+   "next_repeat_2plus_pct": 0.288,
+   "next_total_tackles": 2.25,
+   "next_st_share": 0.8342,
+   "rest_days": 14.5
+  }
+ ],
+ "by_type": [
+  {
+   "group": "Solo punt previo",
+   "n": 3009,
+   "next_st_tackles": 1.24,
+   "next_repeat_2plus_pct": 0.2017,
+   "next_total_tackles": 2.11,
+   "next_st_share": 0.8308,
+   "rest_days": 21.1
+  },
+  {
+   "group": "Solo kickoff previo",
+   "n": 4921,
+   "next_st_tackles": 1.29,
+   "next_repeat_2plus_pct": 0.2378,
+   "next_total_tackles": 2.37,
+   "next_st_share": 0.7887,
+   "rest_days": 18.6
+  },
+  {
+   "group": "Ambos tipos previos",
+   "n": 776,
+   "next_st_tackles": 1.32,
+   "next_repeat_2plus_pct": 0.2539,
+   "next_total_tackles": 1.98,
+   "next_st_share": 0.8559,
+   "rest_days": 16.4
+  }
+ ],
+ "rest_x_load": [
+  {
+   "group": "Descanso corto (≤5 d) tras 2+",
+   "n": 90,
+   "next_st_tackles": 1.27,
+   "next_repeat_2plus_pct": 0.2111,
+   "next_total_tackles": 2,
+   "next_st_share": 0.856,
+   "rest_days": 4.0
+  },
+  {
+   "group": "Descanso normal (6–9 d) tras 2+",
+   "n": 738,
+   "next_st_tackles": 1.34,
+   "next_repeat_2plus_pct": 0.2629,
+   "next_total_tackles": 2.11,
+   "next_st_share": 0.8306,
+   "rest_days": 7.0
+  },
+  {
+   "group": "Descanso largo (10+ d) tras 2+",
+   "n": 1138,
+   "next_st_tackles": 1.28,
+   "next_repeat_2plus_pct": 0.2346,
+   "next_total_tackles": 2.24,
+   "next_st_share": 0.8122,
+   "rest_days": 24.7
+  }
+ ],
+ "leaders": [
+  {
+   "name": "N.Bellore",
+   "st_games": 46,
+   "st_tackles": 71,
+   "per_st_game": 1.54,
+   "solo_share": 0.5775,
+   "punt_share": 0.4366,
+   "st_share_all_tackles": 0.9221
+  },
+  {
+   "name": "L.Gifford",
+   "st_games": 42,
+   "st_tackles": 69,
+   "per_st_game": 1.64,
+   "solo_share": 0.4783,
+   "punt_share": 0.3623,
+   "st_share_all_tackles": 0.5267
+  },
+  {
+   "name": "S.Neal",
+   "st_games": 47,
+   "st_tackles": 67,
+   "per_st_game": 1.43,
+   "solo_share": 0.6269,
+   "punt_share": 0.4328,
+   "st_share_all_tackles": 0.6907
+  },
+  {
+   "name": "J.Gray",
+   "st_games": 43,
+   "st_tackles": 66,
+   "per_st_game": 1.53,
+   "solo_share": 0.6061,
+   "punt_share": 0.5303,
+   "st_share_all_tackles": 0.8354
+  },
+  {
+   "name": "D.Phillips",
+   "st_games": 41,
+   "st_tackles": 66,
+   "per_st_game": 1.61,
+   "solo_share": 0.4394,
+   "punt_share": 0.3333,
+   "st_share_all_tackles": 0.3587
+  },
+  {
+   "name": "S.Franklin",
+   "st_games": 42,
+   "st_tackles": 64,
+   "per_st_game": 1.52,
+   "solo_share": 0.6094,
+   "punt_share": 0.4375,
+   "st_share_all_tackles": 0.5818
+  },
+  {
+   "name": "J.Reaves",
+   "st_games": 41,
+   "st_tackles": 62,
+   "per_st_game": 1.51,
+   "solo_share": 0.5806,
+   "punt_share": 0.4355,
+   "st_share_all_tackles": 0.2331
+  },
+  {
+   "name": "N.Niemann",
+   "st_games": 42,
+   "st_tackles": 59,
+   "per_st_game": 1.4,
+   "solo_share": 0.5763,
+   "punt_share": 0.4068,
+   "st_share_all_tackles": 0.5086
+  },
+  {
+   "name": "M.Ford",
+   "st_games": 41,
+   "st_tackles": 58,
+   "per_st_game": 1.41,
+   "solo_share": 0.569,
+   "punt_share": 0.569,
+   "st_share_all_tackles": 0.6237
+  },
+  {
+   "name": "B.Schooler",
+   "st_games": 40,
+   "st_tackles": 58,
+   "per_st_game": 1.45,
+   "solo_share": 0.6379,
+   "punt_share": 0.569,
+   "st_share_all_tackles": 0.8657
+  },
+  {
+   "name": "O.Burks",
+   "st_games": 40,
+   "st_tackles": 56,
+   "per_st_game": 1.4,
+   "solo_share": 0.5357,
+   "punt_share": 0.2321,
+   "st_share_all_tackles": 0.2489
+  },
+  {
+   "name": "A.Dulin",
+   "st_games": 40,
+   "st_tackles": 55,
+   "per_st_game": 1.38,
+   "solo_share": 0.6545,
+   "punt_share": 0.6364,
+   "st_share_all_tackles": 0.9649
+  },
+  {
+   "name": "N.Hewitt",
+   "st_games": 42,
+   "st_tackles": 54,
+   "per_st_game": 1.29,
+   "solo_share": 0.5185,
+   "punt_share": 0.463,
+   "st_share_all_tackles": 0.3396
+  },
+  {
+   "name": "G.Odum",
+   "st_games": 31,
+   "st_tackles": 52,
+   "per_st_game": 1.68,
+   "solo_share": 0.5192,
+   "punt_share": 0.2885,
+   "st_share_all_tackles": 0.4685
+  },
+  {
+   "name": "M.Killebrew",
+   "st_games": 40,
+   "st_tackles": 52,
+   "per_st_game": 1.3,
+   "solo_share": 0.6346,
+   "punt_share": 0.4231,
+   "st_share_all_tackles": 0.7324
+  }
+ ]
+}

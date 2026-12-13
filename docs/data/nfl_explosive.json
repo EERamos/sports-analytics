@@ -1,0 +1,877 @@
+{
+ "meta": {
+  "source": "nflverse/nflfastR play-by-play (CC-BY 4.0), REG 2021-2026",
+  "plays": 192048,
+  "explosive": 18479,
+  "explosive_rate": 0.0962,
+  "pass_explosive": 9160,
+  "run_explosive": 9319,
+  "yards_share_positive": 0.3876,
+  "epa_share_of_positive": 0.3879,
+  "excluded": {
+   "no_pass_run": 77658
+  },
+  "weeks_2026": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "persistence": {
+   "pairs": 128,
+   "off_r": 0.261,
+   "def_r": 0.228,
+   "off_pass_r": 0.234,
+   "off_run_r": 0.27,
+   "def_pass_r": 0.071,
+   "def_run_r": 0.348,
+   "net_r": 0.363
+  },
+  "split_half_off": {
+   "pairs": 160,
+   "r": 0.514
+  },
+  "split_half_def": {
+   "pairs": 160,
+   "r": 0.248
+  },
+  "limit_label": "Umbral declarado (pase 20+, carrera 10+ yardas ganadas): explosión realizada, no intento — el pase profundo incompleto no cuenta. Sin ajuste por rival/calendario ni por guion de partido. Persistencia solo en temporadas completas 2021-2025; 2026 va parcial y aparte. EPA de nflfastR.",
+  "method": "Tasa explosiva ofensiva y permitida por equipo-temporada (total/pase/carrera), persistencia año->siguiente y split-half por paridad de semana, quintiles, peso en yardas/EPA y tabla 2026 parcial."
+ },
+ "league_by_year": [
+  {
+   "group": "2021",
+   "n": 34139,
+   "explosive_rate": 0.0962,
+   "pass_rate": 0.0823,
+   "run_rate": 0.116
+  },
+  {
+   "group": "2022",
+   "n": 33768,
+   "explosive_rate": 0.0975,
+   "pass_rate": 0.0811,
+   "run_rate": 0.1196
+  },
+  {
+   "group": "2023",
+   "n": 33963,
+   "explosive_rate": 0.0956,
+   "pass_rate": 0.0837,
+   "run_rate": 0.1122
+  },
+  {
+   "group": "2024",
+   "n": 33470,
+   "explosive_rate": 0.0984,
+   "pass_rate": 0.0826,
+   "run_rate": 0.1196
+  },
+  {
+   "group": "2025",
+   "n": 32941,
+   "explosive_rate": 0.0955,
+   "pass_rate": 0.083,
+   "run_rate": 0.112
+  },
+  {
+   "group": "2026",
+   "n": 23767,
+   "explosive_rate": 0.0932,
+   "pass_rate": 0.085,
+   "run_rate": 0.1041
+  }
+ ],
+ "kinds": [
+  {
+   "group": "Pase explosivo (20+)",
+   "n": 9160,
+   "share": 0.0477,
+   "yards_mean": 30.15,
+   "epa_mean": 2.094
+  },
+  {
+   "group": "Carrera explosiva (10+)",
+   "n": 9319,
+   "share": 0.0485,
+   "yards_mean": 16.75,
+   "epa_mean": 1.116
+  },
+  {
+   "group": "Pase no explosivo",
+   "n": 101435,
+   "share": 0.5282,
+   "yards_mean": 3.97,
+   "epa_mean": -0.179
+  },
+  {
+   "group": "Carrera no explosiva",
+   "n": 72134,
+   "share": 0.3756,
+   "yards_mean": 2.9,
+   "epa_mean": -0.138
+  }
+ ],
+ "quintiles_off": [
+  {
+   "group": "Q1",
+   "n": 32,
+   "rate": 0.0746,
+   "next_rate": 0.0932,
+   "next_n": 25
+  },
+  {
+   "group": "Q2",
+   "n": 32,
+   "rate": 0.0882,
+   "next_rate": 0.0949,
+   "next_n": 23
+  },
+  {
+   "group": "Q3",
+   "n": 32,
+   "rate": 0.0969,
+   "next_rate": 0.0969,
+   "next_n": 27
+  },
+  {
+   "group": "Q4",
+   "n": 32,
+   "rate": 0.1051,
+   "next_rate": 0.0928,
+   "next_n": 28
+  },
+  {
+   "group": "Q5",
+   "n": 32,
+   "rate": 0.1189,
+   "next_rate": 0.1069,
+   "next_n": 25
+  }
+ ],
+ "quintiles_def": [
+  {
+   "group": "Q1",
+   "n": 32,
+   "rate": 0.1146,
+   "next_rate": 0.1008,
+   "next_n": 21
+  },
+  {
+   "group": "Q2",
+   "n": 32,
+   "rate": 0.1029,
+   "next_rate": 0.0987,
+   "next_n": 31
+  },
+  {
+   "group": "Q3",
+   "n": 32,
+   "rate": 0.0958,
+   "next_rate": 0.0999,
+   "next_n": 27
+  },
+  {
+   "group": "Q4",
+   "n": 32,
+   "rate": 0.0895,
+   "next_rate": 0.0933,
+   "next_n": 26
+  },
+  {
+   "group": "Q5",
+   "n": 32,
+   "rate": 0.0805,
+   "next_rate": 0.0906,
+   "next_n": 23
+  }
+ ],
+ "teams_2026": [
+  {
+   "team": "SF",
+   "season": 2026,
+   "plays": 704,
+   "off_rate": 0.1264,
+   "def_rate_allowed": 0.0568,
+   "off_pass_rate": 0.1111,
+   "off_run_rate": 0.1442,
+   "def_pass_rate_allowed": 0.0697,
+   "def_run_rate_allowed": 0.0357,
+   "net_rate": 0.0696
+  },
+  {
+   "team": "BUF",
+   "season": 2026,
+   "plays": 753,
+   "off_rate": 0.1248,
+   "def_rate_allowed": 0.0954,
+   "off_pass_rate": 0.1099,
+   "off_run_rate": 0.1402,
+   "def_pass_rate_allowed": 0.0871,
+   "def_run_rate_allowed": 0.1091,
+   "net_rate": 0.0294
+  },
+  {
+   "team": "DET",
+   "season": 2026,
+   "plays": 767,
+   "off_rate": 0.1173,
+   "def_rate_allowed": 0.0946,
+   "off_pass_rate": 0.0946,
+   "off_run_rate": 0.1453,
+   "def_pass_rate_allowed": 0.084,
+   "def_run_rate_allowed": 0.114,
+   "net_rate": 0.0227
+  },
+  {
+   "team": "NE",
+   "season": 2026,
+   "plays": 770,
+   "off_rate": 0.1091,
+   "def_rate_allowed": 0.1027,
+   "off_pass_rate": 0.1033,
+   "off_run_rate": 0.1163,
+   "def_pass_rate_allowed": 0.0973,
+   "def_run_rate_allowed": 0.1098,
+   "net_rate": 0.0064
+  },
+  {
+   "team": "KC",
+   "season": 2026,
+   "plays": 734,
+   "off_rate": 0.1063,
+   "def_rate_allowed": 0.0743,
+   "off_pass_rate": 0.0873,
+   "off_run_rate": 0.1323,
+   "def_pass_rate_allowed": 0.0647,
+   "def_run_rate_allowed": 0.0867,
+   "net_rate": 0.032
+  },
+  {
+   "team": "ATL",
+   "season": 2026,
+   "plays": 715,
+   "off_rate": 0.1021,
+   "def_rate_allowed": 0.1093,
+   "off_pass_rate": 0.0881,
+   "off_run_rate": 0.1185,
+   "def_pass_rate_allowed": 0.0899,
+   "def_run_rate_allowed": 0.1361,
+   "net_rate": -0.0072
+  },
+  {
+   "team": "BAL",
+   "season": 2026,
+   "plays": 714,
+   "off_rate": 0.1008,
+   "def_rate_allowed": 0.0854,
+   "off_pass_rate": 0.0805,
+   "off_run_rate": 0.1246,
+   "def_pass_rate_allowed": 0.0905,
+   "def_run_rate_allowed": 0.0794,
+   "net_rate": 0.0154
+  },
+  {
+   "team": "GB",
+   "season": 2026,
+   "plays": 712,
+   "off_rate": 0.0997,
+   "def_rate_allowed": 0.0817,
+   "off_pass_rate": 0.1133,
+   "off_run_rate": 0.0751,
+   "def_pass_rate_allowed": 0.0636,
+   "def_run_rate_allowed": 0.1039,
+   "net_rate": 0.018
+  },
+  {
+   "team": "HOU",
+   "season": 2026,
+   "plays": 749,
+   "off_rate": 0.0988,
+   "def_rate_allowed": 0.0932,
+   "off_pass_rate": 0.0991,
+   "off_run_rate": 0.0983,
+   "def_pass_rate_allowed": 0.1053,
+   "def_run_rate_allowed": 0.0759,
+   "net_rate": 0.0056
+  },
+  {
+   "team": "CAR",
+   "season": 2026,
+   "plays": 770,
+   "off_rate": 0.0974,
+   "def_rate_allowed": 0.0882,
+   "off_pass_rate": 0.0877,
+   "off_run_rate": 0.1134,
+   "def_pass_rate_allowed": 0.0624,
+   "def_run_rate_allowed": 0.1262,
+   "net_rate": 0.0092
+  },
+  {
+   "team": "JAX",
+   "season": 2026,
+   "plays": 721,
+   "off_rate": 0.0971,
+   "def_rate_allowed": 0.073,
+   "off_pass_rate": 0.1055,
+   "off_run_rate": 0.0867,
+   "def_pass_rate_allowed": 0.0696,
+   "def_run_rate_allowed": 0.0783,
+   "net_rate": 0.0241
+  },
+  {
+   "team": "WAS",
+   "season": 2026,
+   "plays": 728,
+   "off_rate": 0.0962,
+   "def_rate_allowed": 0.0812,
+   "off_pass_rate": 0.0959,
+   "off_run_rate": 0.0965,
+   "def_pass_rate_allowed": 0.083,
+   "def_run_rate_allowed": 0.0786,
+   "net_rate": 0.015
+  },
+  {
+   "team": "NYJ",
+   "season": 2026,
+   "plays": 703,
+   "off_rate": 0.0953,
+   "def_rate_allowed": 0.0935,
+   "off_pass_rate": 0.0893,
+   "off_run_rate": 0.1029,
+   "def_pass_rate_allowed": 0.0749,
+   "def_run_rate_allowed": 0.114,
+   "net_rate": 0.0018
+  },
+  {
+   "team": "MIA",
+   "season": 2026,
+   "plays": 678,
+   "off_rate": 0.0944,
+   "def_rate_allowed": 0.1083,
+   "off_pass_rate": 0.0711,
+   "off_run_rate": 0.1242,
+   "def_pass_rate_allowed": 0.1083,
+   "def_run_rate_allowed": 0.1082,
+   "net_rate": -0.0139
+  },
+  {
+   "team": "PIT",
+   "season": 2026,
+   "plays": 722,
+   "off_rate": 0.0942,
+   "def_rate_allowed": 0.0829,
+   "off_pass_rate": 0.0841,
+   "off_run_rate": 0.1099,
+   "def_pass_rate_allowed": 0.0833,
+   "def_run_rate_allowed": 0.0821,
+   "net_rate": 0.0113
+  },
+  {
+   "team": "MIN",
+   "season": 2026,
+   "plays": 765,
+   "off_rate": 0.0941,
+   "def_rate_allowed": 0.0867,
+   "off_pass_rate": 0.082,
+   "off_run_rate": 0.1104,
+   "def_pass_rate_allowed": 0.0698,
+   "def_run_rate_allowed": 0.1088,
+   "net_rate": 0.0074
+  },
+  {
+   "team": "CIN",
+   "season": 2026,
+   "plays": 725,
+   "off_rate": 0.0924,
+   "def_rate_allowed": 0.1173,
+   "off_pass_rate": 0.087,
+   "off_run_rate": 0.1024,
+   "def_pass_rate_allowed": 0.0972,
+   "def_run_rate_allowed": 0.1462,
+   "net_rate": -0.0249
+  },
+  {
+   "team": "CLE",
+   "season": 2026,
+   "plays": 727,
+   "off_rate": 0.0922,
+   "def_rate_allowed": 0.1121,
+   "off_pass_rate": 0.0909,
+   "off_run_rate": 0.094,
+   "def_pass_rate_allowed": 0.0876,
+   "def_run_rate_allowed": 0.146,
+   "net_rate": -0.0199
+  },
+  {
+   "team": "NYG",
+   "season": 2026,
+   "plays": 751,
+   "off_rate": 0.0919,
+   "def_rate_allowed": 0.0945,
+   "off_pass_rate": 0.0905,
+   "off_run_rate": 0.0938,
+   "def_pass_rate_allowed": 0.0721,
+   "def_run_rate_allowed": 0.1242,
+   "net_rate": -0.0026
+  },
+  {
+   "team": "TB",
+   "season": 2026,
+   "plays": 753,
+   "off_rate": 0.0916,
+   "def_rate_allowed": 0.0808,
+   "off_pass_rate": 0.0599,
+   "off_run_rate": 0.1247,
+   "def_pass_rate_allowed": 0.0678,
+   "def_run_rate_allowed": 0.1007,
+   "net_rate": 0.0108
+  },
+  {
+   "team": "CHI",
+   "season": 2026,
+   "plays": 812,
+   "off_rate": 0.0911,
+   "def_rate_allowed": 0.0933,
+   "off_pass_rate": 0.0957,
+   "off_run_rate": 0.0858,
+   "def_pass_rate_allowed": 0.0773,
+   "def_run_rate_allowed": 0.1188,
+   "net_rate": -0.0022
+  },
+  {
+   "team": "SEA",
+   "season": 2026,
+   "plays": 728,
+   "off_rate": 0.0907,
+   "def_rate_allowed": 0.0612,
+   "off_pass_rate": 0.0899,
+   "off_run_rate": 0.0914,
+   "def_pass_rate_allowed": 0.0551,
+   "def_run_rate_allowed": 0.0691,
+   "net_rate": 0.0295
+  },
+  {
+   "team": "LAC",
+   "season": 2026,
+   "plays": 728,
+   "off_rate": 0.0879,
+   "def_rate_allowed": 0.0924,
+   "off_pass_rate": 0.0649,
+   "off_run_rate": 0.1137,
+   "def_pass_rate_allowed": 0.0892,
+   "def_run_rate_allowed": 0.0959,
+   "net_rate": -0.0045
+  },
+  {
+   "team": "DAL",
+   "season": 2026,
+   "plays": 849,
+   "off_rate": 0.0872,
+   "def_rate_allowed": 0.1096,
+   "off_pass_rate": 0.09,
+   "off_run_rate": 0.0831,
+   "def_pass_rate_allowed": 0.1119,
+   "def_run_rate_allowed": 0.107,
+   "net_rate": -0.0224
+  },
+  {
+   "team": "IND",
+   "season": 2026,
+   "plays": 736,
+   "off_rate": 0.087,
+   "def_rate_allowed": 0.114,
+   "off_pass_rate": 0.0639,
+   "off_run_rate": 0.1155,
+   "def_pass_rate_allowed": 0.1126,
+   "def_run_rate_allowed": 0.1155,
+   "net_rate": -0.027
+  },
+  {
+   "team": "LA",
+   "season": 2026,
+   "plays": 788,
+   "off_rate": 0.0838,
+   "def_rate_allowed": 0.0779,
+   "off_pass_rate": 0.0709,
+   "off_run_rate": 0.0997,
+   "def_pass_rate_allowed": 0.0686,
+   "def_run_rate_allowed": 0.0912,
+   "net_rate": 0.0059
+  },
+  {
+   "team": "LV",
+   "season": 2026,
+   "plays": 724,
+   "off_rate": 0.0801,
+   "def_rate_allowed": 0.1164,
+   "off_pass_rate": 0.092,
+   "off_run_rate": 0.0623,
+   "def_pass_rate_allowed": 0.0987,
+   "def_run_rate_allowed": 0.1366,
+   "net_rate": -0.0363
+  },
+  {
+   "team": "TEN",
+   "season": 2026,
+   "plays": 706,
+   "off_rate": 0.0751,
+   "def_rate_allowed": 0.1111,
+   "off_pass_rate": 0.0672,
+   "off_run_rate": 0.0855,
+   "def_pass_rate_allowed": 0.1203,
+   "def_run_rate_allowed": 0.0997,
+   "net_rate": -0.036
+  },
+  {
+   "team": "NO",
+   "season": 2026,
+   "plays": 797,
+   "off_rate": 0.074,
+   "def_rate_allowed": 0.1053,
+   "off_pass_rate": 0.0599,
+   "off_run_rate": 0.0958,
+   "def_pass_rate_allowed": 0.1041,
+   "def_run_rate_allowed": 0.1066,
+   "net_rate": -0.0313
+  },
+  {
+   "team": "DEN",
+   "season": 2026,
+   "plays": 721,
+   "off_rate": 0.0735,
+   "def_rate_allowed": 0.0911,
+   "off_pass_rate": 0.0754,
+   "off_run_rate": 0.071,
+   "def_pass_rate_allowed": 0.073,
+   "def_run_rate_allowed": 0.1171,
+   "net_rate": -0.0176
+  },
+  {
+   "team": "PHI",
+   "season": 2026,
+   "plays": 699,
+   "off_rate": 0.0701,
+   "def_rate_allowed": 0.1008,
+   "off_pass_rate": 0.0615,
+   "off_run_rate": 0.0833,
+   "def_pass_rate_allowed": 0.1007,
+   "def_run_rate_allowed": 0.1008,
+   "net_rate": -0.0307
+  },
+  {
+   "team": "ARI",
+   "season": 2026,
+   "plays": 818,
+   "off_rate": 0.0636,
+   "def_rate_allowed": 0.093,
+   "off_pass_rate": 0.0591,
+   "off_run_rate": 0.0703,
+   "def_pass_rate_allowed": 0.0885,
+   "def_run_rate_allowed": 0.0979,
+   "net_rate": -0.0294
+  }
+ ],
+ "best_offense_seasons": [
+  {
+   "team": "SF",
+   "season": 2023,
+   "plays": 996,
+   "off_rate": 0.1496,
+   "def_rate_allowed": 0.0812,
+   "off_pass_rate": 0.144,
+   "off_run_rate": 0.1558,
+   "def_pass_rate_allowed": 0.0671,
+   "def_run_rate_allowed": 0.1074,
+   "net_rate": 0.0684
+  },
+  {
+   "team": "BAL",
+   "season": 2024,
+   "plays": 1039,
+   "off_rate": 0.1386,
+   "def_rate_allowed": 0.0784,
+   "off_pass_rate": 0.1124,
+   "off_run_rate": 0.1627,
+   "def_pass_rate_allowed": 0.0848,
+   "def_run_rate_allowed": 0.0668,
+   "net_rate": 0.0602
+  },
+  {
+   "team": "GB",
+   "season": 2024,
+   "plays": 1022,
+   "off_rate": 0.1262,
+   "def_rate_allowed": 0.0915,
+   "off_pass_rate": 0.1168,
+   "off_run_rate": 0.1354,
+   "def_pass_rate_allowed": 0.0787,
+   "def_run_rate_allowed": 0.1103,
+   "net_rate": 0.0347
+  },
+  {
+   "team": "PHI",
+   "season": 2022,
+   "plays": 1105,
+   "off_rate": 0.124,
+   "def_rate_allowed": 0.0905,
+   "off_pass_rate": 0.1086,
+   "off_run_rate": 0.141,
+   "def_pass_rate_allowed": 0.064,
+   "def_run_rate_allowed": 0.1284,
+   "net_rate": 0.0335
+  },
+  {
+   "team": "CLE",
+   "season": 2021,
+   "plays": 1043,
+   "off_rate": 0.1227,
+   "def_rate_allowed": 0.086,
+   "off_pass_rate": 0.0826,
+   "off_run_rate": 0.1709,
+   "def_pass_rate_allowed": 0.0722,
+   "def_run_rate_allowed": 0.1061,
+   "net_rate": 0.0367
+  },
+  {
+   "team": "TB",
+   "season": 2024,
+   "plays": 1084,
+   "off_rate": 0.1218,
+   "def_rate_allowed": 0.0864,
+   "off_pass_rate": 0.0946,
+   "off_run_rate": 0.1571,
+   "def_pass_rate_allowed": 0.0802,
+   "def_run_rate_allowed": 0.0974,
+   "net_rate": 0.0354
+  },
+  {
+   "team": "SF",
+   "season": 2024,
+   "plays": 1014,
+   "off_rate": 0.1213,
+   "def_rate_allowed": 0.0825,
+   "off_pass_rate": 0.117,
+   "off_run_rate": 0.1267,
+   "def_pass_rate_allowed": 0.0704,
+   "def_run_rate_allowed": 0.097,
+   "net_rate": 0.0388
+  },
+  {
+   "team": "BUF",
+   "season": 2025,
+   "plays": 1065,
+   "off_rate": 0.1211,
+   "def_rate_allowed": 0.1084,
+   "off_pass_rate": 0.1123,
+   "off_run_rate": 0.1303,
+   "def_pass_rate_allowed": 0.0752,
+   "def_run_rate_allowed": 0.1461,
+   "net_rate": 0.0127
+  },
+  {
+   "team": "NE",
+   "season": 2025,
+   "plays": 1017,
+   "off_rate": 0.1209,
+   "def_rate_allowed": 0.087,
+   "off_pass_rate": 0.1252,
+   "off_run_rate": 0.1159,
+   "def_pass_rate_allowed": 0.0747,
+   "def_run_rate_allowed": 0.104,
+   "net_rate": 0.0339
+  },
+  {
+   "team": "CHI",
+   "season": 2022,
+   "plays": 985,
+   "off_rate": 0.1208,
+   "def_rate_allowed": 0.1202,
+   "off_pass_rate": 0.0866,
+   "off_run_rate": 0.1484,
+   "def_pass_rate_allowed": 0.0996,
+   "def_run_rate_allowed": 0.1401,
+   "net_rate": 0.0006
+  },
+  {
+   "team": "NE",
+   "season": 2021,
+   "plays": 1037,
+   "off_rate": 0.1205,
+   "def_rate_allowed": 0.0859,
+   "off_pass_rate": 0.1064,
+   "off_run_rate": 0.1374,
+   "def_pass_rate_allowed": 0.066,
+   "def_run_rate_allowed": 0.1114,
+   "net_rate": 0.0346
+  },
+  {
+   "team": "PHI",
+   "season": 2021,
+   "plays": 1067,
+   "off_rate": 0.12,
+   "def_rate_allowed": 0.0783,
+   "off_pass_rate": 0.0968,
+   "off_run_rate": 0.1426,
+   "def_pass_rate_allowed": 0.0614,
+   "def_run_rate_allowed": 0.102,
+   "net_rate": 0.0417
+  }
+ ],
+ "best_defense_seasons": [
+  {
+   "team": "DEN",
+   "season": 2025,
+   "plays": 1079,
+   "off_rate": 0.0908,
+   "def_rate_allowed": 0.0664,
+   "off_pass_rate": 0.0734,
+   "off_run_rate": 0.1162,
+   "def_pass_rate_allowed": 0.0608,
+   "def_run_rate_allowed": 0.0756,
+   "net_rate": 0.0244
+  },
+  {
+   "team": "SEA",
+   "season": 2025,
+   "plays": 997,
+   "off_rate": 0.1123,
+   "def_rate_allowed": 0.0679,
+   "off_pass_rate": 0.1126,
+   "off_run_rate": 0.112,
+   "def_pass_rate_allowed": 0.0677,
+   "def_run_rate_allowed": 0.0681,
+   "net_rate": 0.0444
+  },
+  {
+   "team": "SF",
+   "season": 2022,
+   "plays": 1030,
+   "off_rate": 0.1136,
+   "def_rate_allowed": 0.0698,
+   "off_pass_rate": 0.1031,
+   "off_run_rate": 0.1253,
+   "def_pass_rate_allowed": 0.0751,
+   "def_run_rate_allowed": 0.0608,
+   "net_rate": 0.0438
+  },
+  {
+   "team": "SEA",
+   "season": 2021,
+   "plays": 947,
+   "off_rate": 0.1151,
+   "def_rate_allowed": 0.0748,
+   "off_pass_rate": 0.1033,
+   "off_run_rate": 0.1309,
+   "def_pass_rate_allowed": 0.0707,
+   "def_run_rate_allowed": 0.0805,
+   "net_rate": 0.0403
+  },
+  {
+   "team": "NE",
+   "season": 2023,
+   "plays": 1016,
+   "off_rate": 0.061,
+   "def_rate_allowed": 0.0749,
+   "off_pass_rate": 0.0562,
+   "off_run_rate": 0.0681,
+   "def_pass_rate_allowed": 0.0782,
+   "def_run_rate_allowed": 0.0705,
+   "net_rate": -0.0139
+  },
+  {
+   "team": "GB",
+   "season": 2025,
+   "plays": 993,
+   "off_rate": 0.1158,
+   "def_rate_allowed": 0.0766,
+   "off_pass_rate": 0.1118,
+   "off_run_rate": 0.1203,
+   "def_pass_rate_allowed": 0.0702,
+   "def_run_rate_allowed": 0.0846,
+   "net_rate": 0.0392
+  },
+  {
+   "team": "JAX",
+   "season": 2025,
+   "plays": 1074,
+   "off_rate": 0.0978,
+   "def_rate_allowed": 0.0777,
+   "off_pass_rate": 0.0945,
+   "off_run_rate": 0.1019,
+   "def_pass_rate_allowed": 0.0686,
+   "def_run_rate_allowed": 0.0947,
+   "net_rate": 0.0201
+  },
+  {
+   "team": "PHI",
+   "season": 2021,
+   "plays": 1067,
+   "off_rate": 0.12,
+   "def_rate_allowed": 0.0783,
+   "off_pass_rate": 0.0968,
+   "off_run_rate": 0.1426,
+   "def_pass_rate_allowed": 0.0614,
+   "def_run_rate_allowed": 0.102,
+   "net_rate": 0.0417
+  },
+  {
+   "team": "BAL",
+   "season": 2024,
+   "plays": 1039,
+   "off_rate": 0.1386,
+   "def_rate_allowed": 0.0784,
+   "off_pass_rate": 0.1124,
+   "off_run_rate": 0.1627,
+   "def_pass_rate_allowed": 0.0848,
+   "def_run_rate_allowed": 0.0668,
+   "net_rate": 0.0602
+  },
+  {
+   "team": "KC",
+   "season": 2023,
+   "plays": 1055,
+   "off_rate": 0.0929,
+   "def_rate_allowed": 0.0794,
+   "off_pass_rate": 0.0787,
+   "off_run_rate": 0.1168,
+   "def_pass_rate_allowed": 0.0639,
+   "def_run_rate_allowed": 0.1017,
+   "net_rate": 0.0135
+  },
+  {
+   "team": "LA",
+   "season": 2022,
+   "plays": 987,
+   "off_rate": 0.079,
+   "def_rate_allowed": 0.08,
+   "off_pass_rate": 0.0646,
+   "off_run_rate": 0.1003,
+   "def_pass_rate_allowed": 0.0742,
+   "def_run_rate_allowed": 0.0876,
+   "net_rate": -0.001
+  },
+  {
+   "team": "PHI",
+   "season": 2024,
+   "plays": 1093,
+   "off_rate": 0.1144,
+   "def_rate_allowed": 0.0802,
+   "off_pass_rate": 0.0994,
+   "off_run_rate": 0.1267,
+   "def_pass_rate_allowed": 0.0596,
+   "def_run_rate_allowed": 0.1095,
+   "net_rate": 0.0342
+  }
+ ]
+}

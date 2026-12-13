@@ -1,0 +1,949 @@
+{
+ "meta": {
+  "source": "nflverse/nflfastR play-by-play (CC-BY 4.0)",
+  "seasons": [
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "cutoff": "2026-12-10",
+  "attempts": 6412,
+  "made": 5466,
+  "rate": 0.8525,
+  "results": {
+   "made": 5466,
+   "missed": 827,
+   "blocked": 119
+  },
+  "mean_dist": 39.7,
+  "beta_intercept_at40": 2.0016,
+  "beta_per_yard": -0.1139,
+  "beta_quad_per100": 0.1508,
+  "beta_per_season_adj_dist": 0.041,
+  "pred": {
+   "30": 0.9641,
+   "40": 0.881,
+   "45": 0.813,
+   "50": 0.7337,
+   "55": 0.6531,
+   "60": 0.5811
+  },
+  "pred_no_blocked_50": 0.7537,
+  "weather_coverage": {
+   "temp": 3329,
+   "wind": 3329,
+   "outdoors": 4152,
+   "outdoors_with_wind": 3316
+  }
+ },
+ "buckets": [
+  {
+   "group": "<30 yd",
+   "n": 1387,
+   "made": 1361,
+   "rate": 0.9813,
+   "exp_rate": 0.9812,
+   "obs_minus_exp": 0.1
+  },
+  {
+   "group": "30–39",
+   "n": 1775,
+   "made": 1664,
+   "rate": 0.9375,
+   "exp_rate": 0.9322,
+   "obs_minus_exp": 9.4
+  },
+  {
+   "group": "40–44",
+   "n": 920,
+   "made": 766,
+   "rate": 0.8326,
+   "exp_rate": 0.8547,
+   "obs_minus_exp": -20.3
+  },
+  {
+   "group": "45–49",
+   "n": 897,
+   "made": 687,
+   "rate": 0.7659,
+   "exp_rate": 0.7814,
+   "obs_minus_exp": -13.9
+  },
+  {
+   "group": "50–54",
+   "n": 922,
+   "made": 677,
+   "rate": 0.7343,
+   "exp_rate": 0.7021,
+   "obs_minus_exp": 29.7
+  },
+  {
+   "group": "55–59",
+   "n": 428,
+   "made": 276,
+   "rate": 0.6449,
+   "exp_rate": 0.6312,
+   "obs_minus_exp": 5.9
+  },
+  {
+   "group": "60+",
+   "n": 83,
+   "made": 35,
+   "rate": 0.4217,
+   "exp_rate": 0.5518,
+   "obs_minus_exp": -10.8
+  }
+ ],
+ "seasons": [
+  {
+   "group": "2021",
+   "n": 1076,
+   "made": 918,
+   "rate": 0.8532,
+   "exp_rate": 0.8647,
+   "obs_minus_exp": -12.4,
+   "mean_dist": 38.6
+  },
+  {
+   "group": "2022",
+   "n": 1105,
+   "made": 944,
+   "rate": 0.8543,
+   "exp_rate": 0.8574,
+   "obs_minus_exp": -3.4,
+   "mean_dist": 39.2
+  },
+  {
+   "group": "2023",
+   "n": 1107,
+   "made": 950,
+   "rate": 0.8582,
+   "exp_rate": 0.859,
+   "obs_minus_exp": -0.9,
+   "mean_dist": 39.1
+  },
+  {
+   "group": "2024",
+   "n": 1166,
+   "made": 982,
+   "rate": 0.8422,
+   "exp_rate": 0.8485,
+   "obs_minus_exp": -7.4,
+   "mean_dist": 39.9
+  },
+  {
+   "group": "2025",
+   "n": 1140,
+   "made": 976,
+   "rate": 0.8561,
+   "exp_rate": 0.8438,
+   "obs_minus_exp": 14.1,
+   "mean_dist": 40.5
+  },
+  {
+   "group": "2026",
+   "n": 818,
+   "made": 696,
+   "rate": 0.8509,
+   "exp_rate": 0.8385,
+   "obs_minus_exp": 10.1,
+   "mean_dist": 40.9
+  }
+ ],
+ "roofs": [
+  {
+   "group": "closed",
+   "n": 856,
+   "made": 730,
+   "rate": 0.8528,
+   "exp_rate": 0.8338,
+   "obs_minus_exp": 16.3
+  },
+  {
+   "group": "dome",
+   "n": 1226,
+   "made": 1057,
+   "rate": 0.8622,
+   "exp_rate": 0.8475,
+   "obs_minus_exp": 18.0
+  },
+  {
+   "group": "open",
+   "n": 178,
+   "made": 164,
+   "rate": 0.9213,
+   "exp_rate": 0.8543,
+   "obs_minus_exp": 11.9
+  },
+  {
+   "group": "outdoors",
+   "n": 4152,
+   "made": 3515,
+   "rate": 0.8466,
+   "exp_rate": 0.8577,
+   "obs_minus_exp": -46.2
+  }
+ ],
+ "wind_outdoor": [
+  {
+   "group": "Viento 0–4 mph",
+   "n": 780,
+   "made": 679,
+   "rate": 0.8705,
+   "exp_rate": 0.8613,
+   "obs_minus_exp": 7.2
+  },
+  {
+   "group": "5–9",
+   "n": 1394,
+   "made": 1164,
+   "rate": 0.835,
+   "exp_rate": 0.8565,
+   "obs_minus_exp": -29.9
+  },
+  {
+   "group": "10–14",
+   "n": 800,
+   "made": 660,
+   "rate": 0.825,
+   "exp_rate": 0.8596,
+   "obs_minus_exp": -27.6
+  },
+  {
+   "group": "15+",
+   "n": 342,
+   "made": 300,
+   "rate": 0.8772,
+   "exp_rate": 0.8704,
+   "obs_minus_exp": 2.3
+  }
+ ],
+ "temp_outdoor": [
+  {
+   "group": "≤32 °F",
+   "n": 219,
+   "made": 181,
+   "rate": 0.8265,
+   "exp_rate": 0.8747,
+   "obs_minus_exp": -10.6
+  },
+  {
+   "group": "33–50",
+   "n": 881,
+   "made": 741,
+   "rate": 0.8411,
+   "exp_rate": 0.8679,
+   "obs_minus_exp": -23.6
+  },
+  {
+   "group": "51–70",
+   "n": 1267,
+   "made": 1065,
+   "rate": 0.8406,
+   "exp_rate": 0.857,
+   "obs_minus_exp": -20.8
+  },
+  {
+   "group": "70+",
+   "n": 949,
+   "made": 816,
+   "rate": 0.8599,
+   "exp_rate": 0.8526,
+   "obs_minus_exp": 6.9
+  }
+ ],
+ "kickers_min50": [
+  {
+   "kicker": "C.Dicker",
+   "n": 171,
+   "made": 159,
+   "rate": 0.9298,
+   "exp_rate": 0.866,
+   "obs_minus_exp": 10.9,
+   "mean_dist": 38.5,
+   "excess_shrunk": 8.4,
+   "teams": [
+    "LAC",
+    "PHI"
+   ]
+  },
+  {
+   "kicker": "K.Fairbairn",
+   "n": 210,
+   "made": 187,
+   "rate": 0.8905,
+   "exp_rate": 0.8443,
+   "obs_minus_exp": 9.7,
+   "mean_dist": 40.3,
+   "excess_shrunk": 7.8,
+   "teams": [
+    "HOU"
+   ]
+  },
+  {
+   "kicker": "N.Folk",
+   "n": 176,
+   "made": 160,
+   "rate": 0.9091,
+   "exp_rate": 0.8577,
+   "obs_minus_exp": 9.0,
+   "mean_dist": 39.4,
+   "excess_shrunk": 7.0,
+   "teams": [
+    "ATL",
+    "NE",
+    "NYJ",
+    "TEN"
+   ]
+  },
+  {
+   "kicker": "C.Boswell",
+   "n": 209,
+   "made": 182,
+   "rate": 0.8708,
+   "exp_rate": 0.8354,
+   "obs_minus_exp": 7.4,
+   "mean_dist": 40.9,
+   "excess_shrunk": 6.0,
+   "teams": [
+    "PIT"
+   ]
+  },
+  {
+   "kicker": "B.Aubrey",
+   "n": 156,
+   "made": 135,
+   "rate": 0.8654,
+   "exp_rate": 0.8171,
+   "obs_minus_exp": 7.5,
+   "mean_dist": 42.4,
+   "excess_shrunk": 5.7,
+   "teams": [
+    "DAL"
+   ]
+  },
+  {
+   "kicker": "C.McLaughlin",
+   "n": 191,
+   "made": 166,
+   "rate": 0.8691,
+   "exp_rate": 0.8394,
+   "obs_minus_exp": 5.7,
+   "mean_dist": 40.6,
+   "excess_shrunk": 4.5,
+   "teams": [
+    "CLE",
+    "IND",
+    "TB"
+   ]
+  },
+  {
+   "kicker": "E.Pineiro",
+   "n": 146,
+   "made": 131,
+   "rate": 0.8973,
+   "exp_rate": 0.8568,
+   "obs_minus_exp": 5.9,
+   "mean_dist": 39.6,
+   "excess_shrunk": 4.4,
+   "teams": [
+    "CAR",
+    "NYJ",
+    "SF"
+   ]
+  },
+  {
+   "kicker": "C.Little",
+   "n": 93,
+   "made": 84,
+   "rate": 0.9032,
+   "exp_rate": 0.8335,
+   "obs_minus_exp": 6.5,
+   "mean_dist": 41.3,
+   "excess_shrunk": 4.2,
+   "teams": [
+    "JAX"
+   ]
+  },
+  {
+   "kicker": "E.McPherson",
+   "n": 181,
+   "made": 156,
+   "rate": 0.8619,
+   "exp_rate": 0.8352,
+   "obs_minus_exp": 4.8,
+   "mean_dist": 40.9,
+   "excess_shrunk": 3.8,
+   "teams": [
+    "CIN"
+   ]
+  },
+  {
+   "kicker": "W.Reichard",
+   "n": 99,
+   "made": 86,
+   "rate": 0.8687,
+   "exp_rate": 0.8133,
+   "obs_minus_exp": 5.5,
+   "mean_dist": 42.9,
+   "excess_shrunk": 3.7,
+   "teams": [
+    "MIN"
+   ]
+  },
+  {
+   "kicker": "D.Carlson",
+   "n": 199,
+   "made": 174,
+   "rate": 0.8744,
+   "exp_rate": 0.8524,
+   "obs_minus_exp": 4.4,
+   "mean_dist": 39.3,
+   "excess_shrunk": 3.5,
+   "teams": [
+    "LV",
+    "MIA",
+    "NO"
+   ]
+  },
+  {
+   "kicker": "M.Prater",
+   "n": 127,
+   "made": 110,
+   "rate": 0.8661,
+   "exp_rate": 0.8406,
+   "obs_minus_exp": 3.2,
+   "mean_dist": 40.8,
+   "excess_shrunk": 2.3,
+   "teams": [
+    "ARI",
+    "BUF"
+   ]
+  },
+  {
+   "kicker": "M.Gay",
+   "n": 202,
+   "made": 174,
+   "rate": 0.8614,
+   "exp_rate": 0.8491,
+   "obs_minus_exp": 2.5,
+   "mean_dist": 39.8,
+   "excess_shrunk": 2.0,
+   "teams": [
+    "IND",
+    "LA",
+    "LV",
+    "SF",
+    "WAS"
+   ]
+  },
+  {
+   "kicker": "C.Santos",
+   "n": 175,
+   "made": 152,
+   "rate": 0.8686,
+   "exp_rate": 0.8537,
+   "obs_minus_exp": 2.6,
+   "mean_dist": 39.7,
+   "excess_shrunk": 2.0,
+   "teams": [
+    "CHI"
+   ]
+  },
+  {
+   "kicker": "S.Shrader",
+   "n": 50,
+   "made": 45,
+   "rate": 0.9,
+   "exp_rate": 0.8238,
+   "obs_minus_exp": 3.8,
+   "mean_dist": 42.0,
+   "excess_shrunk": 1.9,
+   "teams": [
+    "IND",
+    "KC",
+    "NYJ"
+   ]
+  },
+  {
+   "kicker": "J.Tucker",
+   "n": 157,
+   "made": 135,
+   "rate": 0.8599,
+   "exp_rate": 0.8477,
+   "obs_minus_exp": 1.9,
+   "mean_dist": 39.9,
+   "excess_shrunk": 1.4,
+   "teams": [
+    "BAL",
+    "KC"
+   ]
+  },
+  {
+   "kicker": "J.Elliott",
+   "n": 184,
+   "made": 159,
+   "rate": 0.8641,
+   "exp_rate": 0.8547,
+   "obs_minus_exp": 1.7,
+   "mean_dist": 39.5,
+   "excess_shrunk": 1.3,
+   "teams": [
+    "PHI"
+   ]
+  },
+  {
+   "kicker": "J.Myers",
+   "n": 212,
+   "made": 182,
+   "rate": 0.8585,
+   "exp_rate": 0.8514,
+   "obs_minus_exp": 1.5,
+   "mean_dist": 39.9,
+   "excess_shrunk": 1.2,
+   "teams": [
+    "SEA"
+   ]
+  },
+  {
+   "kicker": "A.Szmyt",
+   "n": 55,
+   "made": 49,
+   "rate": 0.8909,
+   "exp_rate": 0.8581,
+   "obs_minus_exp": 1.8,
+   "mean_dist": 39.5,
+   "excess_shrunk": 0.9,
+   "teams": [
+    "CLE"
+   ]
+  },
+  {
+   "kicker": "J.Bates",
+   "n": 88,
+   "made": 75,
+   "rate": 0.8523,
+   "exp_rate": 0.84,
+   "obs_minus_exp": 1.1,
+   "mean_dist": 40.6,
+   "excess_shrunk": 0.7,
+   "teams": [
+    "DET"
+   ]
+  },
+  {
+   "kicker": "R.Fitzgerald",
+   "n": 51,
+   "made": 44,
+   "rate": 0.8627,
+   "exp_rate": 0.8484,
+   "obs_minus_exp": 0.7,
+   "mean_dist": 40.4,
+   "excess_shrunk": 0.4,
+   "teams": [
+    "CAR"
+   ]
+  },
+  {
+   "kicker": "G.Gano",
+   "n": 104,
+   "made": 88,
+   "rate": 0.8462,
+   "exp_rate": 0.8417,
+   "obs_minus_exp": 0.5,
+   "mean_dist": 40.9,
+   "excess_shrunk": 0.3,
+   "teams": [
+    "NYG"
+   ]
+  },
+  {
+   "kicker": "B.Maher",
+   "n": 78,
+   "made": 67,
+   "rate": 0.859,
+   "exp_rate": 0.8526,
+   "obs_minus_exp": 0.5,
+   "mean_dist": 39.6,
+   "excess_shrunk": 0.3,
+   "teams": [
+    "DAL",
+    "LA",
+    "NO"
+   ]
+  },
+  {
+   "kicker": "J.Sanders",
+   "n": 169,
+   "made": 143,
+   "rate": 0.8462,
+   "exp_rate": 0.8444,
+   "obs_minus_exp": 0.3,
+   "mean_dist": 40.3,
+   "excess_shrunk": 0.2,
+   "teams": [
+    "MIA",
+    "NYJ"
+   ]
+  },
+  {
+   "kicker": "R.Gould",
+   "n": 69,
+   "made": 61,
+   "rate": 0.8841,
+   "exp_rate": 0.8803,
+   "obs_minus_exp": 0.3,
+   "mean_dist": 36.8,
+   "excess_shrunk": 0.2,
+   "teams": [
+    "SF"
+   ]
+  },
+  {
+   "kicker": "Z.Gonzalez",
+   "n": 69,
+   "made": 57,
+   "rate": 0.8261,
+   "exp_rate": 0.8197,
+   "obs_minus_exp": 0.4,
+   "mean_dist": 42.9,
+   "excess_shrunk": 0.2,
+   "teams": [
+    "ATL",
+    "CAR",
+    "MIA",
+    "WAS"
+   ]
+  },
+  {
+   "kicker": "M.Wright",
+   "n": 64,
+   "made": 56,
+   "rate": 0.875,
+   "exp_rate": 0.8685,
+   "obs_minus_exp": 0.4,
+   "mean_dist": 38.4,
+   "excess_shrunk": 0.2,
+   "teams": [
+    "CAR",
+    "HOU",
+    "JAX",
+    "KC",
+    "PIT",
+    "SF",
+    "TEN"
+   ]
+  },
+  {
+   "kicker": "M.Badgley",
+   "n": 69,
+   "made": 60,
+   "rate": 0.8696,
+   "exp_rate": 0.8747,
+   "obs_minus_exp": -0.4,
+   "mean_dist": 38.3,
+   "excess_shrunk": -0.2,
+   "teams": [
+    "BUF",
+    "CHI",
+    "DET",
+    "IND",
+    "TEN"
+   ]
+  },
+  {
+   "kicker": "T.Bass",
+   "n": 163,
+   "made": 141,
+   "rate": 0.865,
+   "exp_rate": 0.8683,
+   "obs_minus_exp": -0.5,
+   "mean_dist": 38.4,
+   "excess_shrunk": -0.4,
+   "teams": [
+    "BUF"
+   ]
+  },
+  {
+   "kicker": "T.Loop",
+   "n": 51,
+   "made": 43,
+   "rate": 0.8431,
+   "exp_rate": 0.8668,
+   "obs_minus_exp": -1.2,
+   "mean_dist": 38.2,
+   "excess_shrunk": -0.6,
+   "teams": [
+    "BAL"
+   ]
+  },
+  {
+   "kicker": "J.Slye",
+   "n": 171,
+   "made": 143,
+   "rate": 0.8363,
+   "exp_rate": 0.8425,
+   "obs_minus_exp": -1.1,
+   "mean_dist": 40.4,
+   "excess_shrunk": -0.9,
+   "teams": [
+    "HOU",
+    "NE",
+    "SF",
+    "TEN",
+    "WAS"
+   ]
+  },
+  {
+   "kicker": "R.Bullock",
+   "n": 58,
+   "made": 49,
+   "rate": 0.8448,
+   "exp_rate": 0.8727,
+   "obs_minus_exp": -1.6,
+   "mean_dist": 38.9,
+   "excess_shrunk": -0.9,
+   "teams": [
+    "NYG",
+    "TEN"
+   ]
+  },
+  {
+   "kicker": "D.Hopkins",
+   "n": 107,
+   "made": 90,
+   "rate": 0.8411,
+   "exp_rate": 0.8564,
+   "obs_minus_exp": -1.6,
+   "mean_dist": 39.4,
+   "excess_shrunk": -1.1,
+   "teams": [
+    "CLE",
+    "LAC",
+    "WAS"
+   ]
+  },
+  {
+   "kicker": "R.Patterson",
+   "n": 122,
+   "made": 106,
+   "rate": 0.8689,
+   "exp_rate": 0.882,
+   "obs_minus_exp": -1.6,
+   "mean_dist": 37.7,
+   "excess_shrunk": -1.1,
+   "teams": [
+    "ATL",
+    "BAL",
+    "CLE",
+    "DET",
+    "JAX",
+    "MIA"
+   ]
+  },
+  {
+   "kicker": "A.Carlson",
+   "n": 51,
+   "made": 42,
+   "rate": 0.8235,
+   "exp_rate": 0.8693,
+   "obs_minus_exp": -2.3,
+   "mean_dist": 38.6,
+   "excess_shrunk": -1.2,
+   "teams": [
+    "GB",
+    "NYJ",
+    "SF"
+   ]
+  },
+  {
+   "kicker": "A.Borregales",
+   "n": 59,
+   "made": 49,
+   "rate": 0.8305,
+   "exp_rate": 0.8751,
+   "obs_minus_exp": -2.6,
+   "mean_dist": 37.8,
+   "excess_shrunk": -1.4,
+   "teams": [
+    "NE"
+   ]
+  },
+  {
+   "kicker": "H.Butker",
+   "n": 200,
+   "made": 170,
+   "rate": 0.85,
+   "exp_rate": 0.8598,
+   "obs_minus_exp": -2.0,
+   "mean_dist": 38.9,
+   "excess_shrunk": -1.6,
+   "teams": [
+    "KC"
+   ]
+  },
+  {
+   "kicker": "J.Karty",
+   "n": 53,
+   "made": 43,
+   "rate": 0.8113,
+   "exp_rate": 0.8741,
+   "obs_minus_exp": -3.3,
+   "mean_dist": 37.6,
+   "excess_shrunk": -1.7,
+   "teams": [
+    "LA"
+   ]
+  },
+  {
+   "kicker": "B.Grupe",
+   "n": 106,
+   "made": 87,
+   "rate": 0.8208,
+   "exp_rate": 0.8488,
+   "obs_minus_exp": -3.0,
+   "mean_dist": 40.1,
+   "excess_shrunk": -2.0,
+   "teams": [
+    "IND",
+    "LA",
+    "NO"
+   ]
+  },
+  {
+   "kicker": "Y.Koo",
+   "n": 146,
+   "made": 122,
+   "rate": 0.8356,
+   "exp_rate": 0.8571,
+   "obs_minus_exp": -3.1,
+   "mean_dist": 39.0,
+   "excess_shrunk": -2.3,
+   "teams": [
+    "ATL",
+    "NYG"
+   ]
+  },
+  {
+   "kicker": "G.Zuerlein",
+   "n": 126,
+   "made": 104,
+   "rate": 0.8254,
+   "exp_rate": 0.8567,
+   "obs_minus_exp": -3.9,
+   "mean_dist": 39.6,
+   "excess_shrunk": -2.8,
+   "teams": [
+    "DAL",
+    "NYJ"
+   ]
+  },
+  {
+   "kicker": "R.Succop",
+   "n": 72,
+   "made": 59,
+   "rate": 0.8194,
+   "exp_rate": 0.8847,
+   "obs_minus_exp": -4.7,
+   "mean_dist": 36.7,
+   "excess_shrunk": -2.8,
+   "teams": [
+    "TB"
+   ]
+  },
+  {
+   "kicker": "W.Lutz",
+   "n": 162,
+   "made": 136,
+   "rate": 0.8395,
+   "exp_rate": 0.8644,
+   "obs_minus_exp": -4.0,
+   "mean_dist": 38.6,
+   "excess_shrunk": -3.1,
+   "teams": [
+    "DEN",
+    "NO"
+   ]
+  },
+  {
+   "kicker": "G.Joseph",
+   "n": 122,
+   "made": 100,
+   "rate": 0.8197,
+   "exp_rate": 0.8603,
+   "obs_minus_exp": -5.0,
+   "mean_dist": 38.8,
+   "excess_shrunk": -3.5,
+   "teams": [
+    "MIN",
+    "NYG",
+    "NYJ",
+    "WAS"
+   ]
+  },
+  {
+   "kicker": "B.McManus",
+   "n": 170,
+   "made": 139,
+   "rate": 0.8176,
+   "exp_rate": 0.8473,
+   "obs_minus_exp": -5.0,
+   "mean_dist": 39.8,
+   "excess_shrunk": -3.9,
+   "teams": [
+    "DEN",
+    "GB",
+    "JAX",
+    "LA"
+   ]
+  },
+  {
+   "kicker": "C.Ryland",
+   "n": 119,
+   "made": 96,
+   "rate": 0.8067,
+   "exp_rate": 0.8528,
+   "obs_minus_exp": -5.5,
+   "mean_dist": 39.9,
+   "excess_shrunk": -3.9,
+   "teams": [
+    "ARI",
+    "NE"
+   ]
+  },
+  {
+   "kicker": "M.Crosby",
+   "n": 72,
+   "made": 56,
+   "rate": 0.7778,
+   "exp_rate": 0.8822,
+   "obs_minus_exp": -7.5,
+   "mean_dist": 37.2,
+   "excess_shrunk": -4.4,
+   "teams": [
+    "GB",
+    "NYG"
+   ]
+  },
+  {
+   "kicker": "J.Moody",
+   "n": 94,
+   "made": 74,
+   "rate": 0.7872,
+   "exp_rate": 0.8635,
+   "obs_minus_exp": -7.2,
+   "mean_dist": 38.6,
+   "excess_shrunk": -4.7,
+   "teams": [
+    "ATL",
+    "BAL",
+    "CHI",
+    "SF",
+    "WAS"
+   ]
+  }
+ ]
+}

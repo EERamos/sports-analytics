@@ -1,0 +1,559 @@
+{
+ "meta": {
+  "bip": 123869,
+  "date_range": [
+   "2026-03-25",
+   "2026-09-27"
+  ],
+  "league": {
+   "n": 123869,
+   "xwoba": 0.362,
+   "ev": 88.3,
+   "hr_rate": 0.045,
+   "hard_hit_rate": 0.3893
+  },
+  "source": "Baseball Savant / Statcast (MLB), caché BIP 2026",
+  "limit_label": "Condicional a contacto: caché solo bolas en juego 2026, sin whiffs/ponches/bases; el valor total por tipo está en la pieza 16."
+ },
+ "by_type": [
+  {
+   "pitch_type": "FF",
+   "group": "Recta 4 costuras (FF)",
+   "share": 0.2885,
+   "residual_vs_count": 0.022,
+   "n": 35736,
+   "xwoba": 0.384,
+   "ev": 90.5,
+   "hr_rate": 0.0541,
+   "hard_hit_rate": 0.4431
+  },
+  {
+   "pitch_type": "KC",
+   "group": "Knuckle-curve (KC)",
+   "share": 0.0144,
+   "residual_vs_count": 0.024,
+   "n": 1789,
+   "xwoba": 0.38,
+   "ev": 88.7,
+   "hr_rate": 0.0458,
+   "hard_hit_rate": 0.4055
+  },
+  {
+   "pitch_type": "FC",
+   "group": "Cutter (FC)",
+   "share": 0.0842,
+   "residual_vs_count": 0.001,
+   "n": 10434,
+   "xwoba": 0.368,
+   "ev": 87.7,
+   "hr_rate": 0.0509,
+   "hard_hit_rate": 0.3729
+  },
+  {
+   "pitch_type": "SL",
+   "group": "Slider (SL)",
+   "share": 0.1234,
+   "residual_vs_count": 0.002,
+   "n": 15289,
+   "xwoba": 0.362,
+   "ev": 87.4,
+   "hr_rate": 0.051,
+   "hard_hit_rate": 0.3651
+  },
+  {
+   "pitch_type": "CU",
+   "group": "Curva (CU)",
+   "share": 0.051,
+   "residual_vs_count": -0.001,
+   "n": 6312,
+   "xwoba": 0.356,
+   "ev": 87.3,
+   "hr_rate": 0.0461,
+   "hard_hit_rate": 0.359
+  },
+  {
+   "pitch_type": "SI",
+   "group": "Sinker (SI)",
+   "share": 0.2017,
+   "residual_vs_count": -0.012,
+   "n": 24990,
+   "xwoba": 0.355,
+   "ev": 89.1,
+   "hr_rate": 0.0309,
+   "hard_hit_rate": 0.4248
+  },
+  {
+   "pitch_type": "ST",
+   "group": "Sweeper (ST)",
+   "share": 0.073,
+   "residual_vs_count": -0.015,
+   "n": 9047,
+   "xwoba": 0.341,
+   "ev": 85.8,
+   "hr_rate": 0.0504,
+   "hard_hit_rate": 0.3044
+  },
+  {
+   "pitch_type": "FS",
+   "group": "Splitter (FS)",
+   "share": 0.0327,
+   "residual_vs_count": -0.02,
+   "n": 4050,
+   "xwoba": 0.336,
+   "ev": 86.3,
+   "hr_rate": 0.0365,
+   "hard_hit_rate": 0.3262
+  },
+  {
+   "pitch_type": "CH",
+   "group": "Cambio (CH)",
+   "share": 0.1211,
+   "residual_vs_count": -0.025,
+   "n": 14995,
+   "xwoba": 0.334,
+   "ev": 85.9,
+   "hr_rate": 0.0337,
+   "hard_hit_rate": 0.3182
+  }
+ ],
+ "by_count": [
+  {
+   "group": "0-0",
+   "n": 20541,
+   "xwoba": 0.372,
+   "ev": 88.0,
+   "hr_rate": 0.0502,
+   "hard_hit_rate": 0.4072
+  },
+  {
+   "group": "0-1",
+   "n": 15880,
+   "xwoba": 0.354,
+   "ev": 87.4,
+   "hr_rate": 0.0393,
+   "hard_hit_rate": 0.3654
+  },
+  {
+   "group": "0-2",
+   "n": 8509,
+   "xwoba": 0.325,
+   "ev": 86.1,
+   "hr_rate": 0.027,
+   "hard_hit_rate": 0.3073
+  },
+  {
+   "group": "1-0",
+   "n": 11222,
+   "xwoba": 0.384,
+   "ev": 89.9,
+   "hr_rate": 0.0562,
+   "hard_hit_rate": 0.4378
+  },
+  {
+   "group": "1-1",
+   "n": 14005,
+   "xwoba": 0.366,
+   "ev": 88.4,
+   "hr_rate": 0.047,
+   "hard_hit_rate": 0.389
+  },
+  {
+   "group": "1-2",
+   "n": 14079,
+   "xwoba": 0.333,
+   "ev": 86.9,
+   "hr_rate": 0.0308,
+   "hard_hit_rate": 0.3322
+  },
+  {
+   "group": "2-0",
+   "n": 3634,
+   "xwoba": 0.395,
+   "ev": 91.4,
+   "hr_rate": 0.0726,
+   "hard_hit_rate": 0.4767
+  },
+  {
+   "group": "2-1",
+   "n": 8110,
+   "xwoba": 0.383,
+   "ev": 89.9,
+   "hr_rate": 0.0523,
+   "hard_hit_rate": 0.4377
+  },
+  {
+   "group": "2-2",
+   "n": 14102,
+   "xwoba": 0.349,
+   "ev": 87.9,
+   "hr_rate": 0.0388,
+   "hard_hit_rate": 0.3614
+  },
+  {
+   "group": "3-0",
+   "n": 245,
+   "xwoba": 0.463,
+   "ev": 95.0,
+   "hr_rate": 0.1224,
+   "hard_hit_rate": 0.5796
+  },
+  {
+   "group": "3-1",
+   "n": 3260,
+   "xwoba": 0.407,
+   "ev": 91.8,
+   "hr_rate": 0.0696,
+   "hard_hit_rate": 0.4889
+  },
+  {
+   "group": "3-2",
+   "n": 10282,
+   "xwoba": 0.364,
+   "ev": 89.5,
+   "hr_rate": 0.0457,
+   "hard_hit_rate": 0.4162
+  }
+ ],
+ "by_group": [
+  {
+   "group": "Adelante el bateador",
+   "n": 26471,
+   "xwoba": 0.389,
+   "ev": 90.4,
+   "hr_rate": 0.0595,
+   "hard_hit_rate": 0.4507
+  },
+  {
+   "group": "Parejo",
+   "n": 34546,
+   "xwoba": 0.37,
+   "ev": 88.2,
+   "hr_rate": 0.0489,
+   "hard_hit_rate": 0.3998
+  },
+  {
+   "group": "Adelante el lanzador",
+   "n": 15880,
+   "xwoba": 0.354,
+   "ev": 87.4,
+   "hr_rate": 0.0393,
+   "hard_hit_rate": 0.3654
+  },
+  {
+   "group": "Dos strikes",
+   "n": 46972,
+   "xwoba": 0.343,
+   "ev": 87.6,
+   "hr_rate": 0.0358,
+   "hard_hit_rate": 0.3549
+  }
+ ],
+ "matrix": [
+  {
+   "pitch_type": "FF",
+   "group": "Recta 4 costuras",
+   "cells": {
+    "Adelante el bateador": {
+     "n": 8542,
+     "xwoba": 0.406,
+     "ev": 92.2,
+     "hr_rate": 0.0712,
+     "hard_hit_rate": 0.4942
+    },
+    "Parejo": {
+     "n": 9529,
+     "xwoba": 0.392,
+     "ev": 90.2,
+     "hr_rate": 0.0578,
+     "hard_hit_rate": 0.4527
+    },
+    "Adelante el lanzador": {
+     "n": 3587,
+     "xwoba": 0.378,
+     "ev": 89.4,
+     "hr_rate": 0.0482,
+     "hard_hit_rate": 0.4155
+    },
+    "Dos strikes": {
+     "n": 14078,
+     "xwoba": 0.367,
+     "ev": 89.9,
+     "hr_rate": 0.0428,
+     "hard_hit_rate": 0.4125
+    }
+   }
+  },
+  {
+   "pitch_type": "KC",
+   "group": "Knuckle-curve",
+   "cells": {
+    "Adelante el bateador": {
+     "n": 199,
+     "xwoba": 0.452,
+     "ev": 90.4,
+     "hr_rate": 0.0452,
+     "hard_hit_rate": 0.4824
+    },
+    "Parejo": {
+     "n": 462,
+     "xwoba": 0.4,
+     "ev": 89.7,
+     "hr_rate": 0.0498,
+     "hard_hit_rate": 0.4587
+    },
+    "Adelante el lanzador": {
+     "n": 249,
+     "xwoba": 0.357,
+     "ev": 87.3,
+     "hr_rate": 0.0522,
+     "hard_hit_rate": 0.3614
+    },
+    "Dos strikes": {
+     "n": 879,
+     "xwoba": 0.36,
+     "ev": 88.2,
+     "hr_rate": 0.0421,
+     "hard_hit_rate": 0.3726
+    }
+   }
+  },
+  {
+   "pitch_type": "FC",
+   "group": "Cutter",
+   "cells": {
+    "Adelante el bateador": {
+     "n": 2908,
+     "xwoba": 0.374,
+     "ev": 89.4,
+     "hr_rate": 0.0616,
+     "hard_hit_rate": 0.4125
+    },
+    "Parejo": {
+     "n": 3430,
+     "xwoba": 0.362,
+     "ev": 86.6,
+     "hr_rate": 0.0499,
+     "hard_hit_rate": 0.3604
+    },
+    "Adelante el lanzador": {
+     "n": 1416,
+     "xwoba": 0.386,
+     "ev": 86.8,
+     "hr_rate": 0.0494,
+     "hard_hit_rate": 0.3555
+    },
+    "Dos strikes": {
+     "n": 2680,
+     "xwoba": 0.358,
+     "ev": 87.6,
+     "hr_rate": 0.0414,
+     "hard_hit_rate": 0.3549
+    }
+   }
+  },
+  {
+   "pitch_type": "SL",
+   "group": "Slider",
+   "cells": {
+    "Adelante el bateador": {
+     "n": 2599,
+     "xwoba": 0.391,
+     "ev": 88.7,
+     "hr_rate": 0.0743,
+     "hard_hit_rate": 0.4112
+    },
+    "Parejo": {
+     "n": 4085,
+     "xwoba": 0.372,
+     "ev": 87.5,
+     "hr_rate": 0.0543,
+     "hard_hit_rate": 0.3864
+    },
+    "Adelante el lanzador": {
+     "n": 2048,
+     "xwoba": 0.366,
+     "ev": 87.0,
+     "hr_rate": 0.0483,
+     "hard_hit_rate": 0.3563
+    },
+    "Dos strikes": {
+     "n": 6557,
+     "xwoba": 0.342,
+     "ev": 86.9,
+     "hr_rate": 0.0406,
+     "hard_hit_rate": 0.3362
+    }
+   }
+  },
+  {
+   "pitch_type": "CU",
+   "group": "Curva",
+   "cells": {
+    "Adelante el bateador": {
+     "n": 683,
+     "xwoba": 0.399,
+     "ev": 88.6,
+     "hr_rate": 0.0776,
+     "hard_hit_rate": 0.4269
+    },
+    "Parejo": {
+     "n": 1746,
+     "xwoba": 0.375,
+     "ev": 87.6,
+     "hr_rate": 0.0538,
+     "hard_hit_rate": 0.3793
+    },
+    "Adelante el lanzador": {
+     "n": 816,
+     "xwoba": 0.362,
+     "ev": 87.5,
+     "hr_rate": 0.0404,
+     "hard_hit_rate": 0.3836
+    },
+    "Dos strikes": {
+     "n": 3067,
+     "xwoba": 0.335,
+     "ev": 86.9,
+     "hr_rate": 0.0362,
+     "hard_hit_rate": 0.3258
+    }
+   }
+  },
+  {
+   "pitch_type": "SI",
+   "group": "Sinker",
+   "cells": {
+    "Adelante el bateador": {
+     "n": 7436,
+     "xwoba": 0.379,
+     "ev": 90.8,
+     "hr_rate": 0.0382,
+     "hard_hit_rate": 0.4697
+    },
+    "Parejo": {
+     "n": 7950,
+     "xwoba": 0.359,
+     "ev": 88.4,
+     "hr_rate": 0.0346,
+     "hard_hit_rate": 0.4193
+    },
+    "Adelante el lanzador": {
+     "n": 3017,
+     "xwoba": 0.322,
+     "ev": 87.9,
+     "hr_rate": 0.0202,
+     "hard_hit_rate": 0.3809
+    },
+    "Dos strikes": {
+     "n": 6587,
+     "xwoba": 0.337,
+     "ev": 88.5,
+     "hr_rate": 0.0229,
+     "hard_hit_rate": 0.4007
+    }
+   }
+  },
+  {
+   "pitch_type": "ST",
+   "group": "Sweeper",
+   "cells": {
+    "Adelante el bateador": {
+     "n": 1086,
+     "xwoba": 0.382,
+     "ev": 87.5,
+     "hr_rate": 0.0709,
+     "hard_hit_rate": 0.3734
+    },
+    "Parejo": {
+     "n": 2196,
+     "xwoba": 0.354,
+     "ev": 86.3,
+     "hr_rate": 0.0624,
+     "hard_hit_rate": 0.3397
+    },
+    "Adelante el lanzador": {
+     "n": 1299,
+     "xwoba": 0.349,
+     "ev": 85.9,
+     "hr_rate": 0.0539,
+     "hard_hit_rate": 0.3087
+    },
+    "Dos strikes": {
+     "n": 4466,
+     "xwoba": 0.323,
+     "ev": 85.0,
+     "hr_rate": 0.0385,
+     "hard_hit_rate": 0.269
+    }
+   }
+  },
+  {
+   "pitch_type": "FS",
+   "group": "Splitter",
+   "cells": {
+    "Adelante el bateador": {
+     "n": 500,
+     "xwoba": 0.397,
+     "ev": 88.5,
+     "hr_rate": 0.066,
+     "hard_hit_rate": 0.3896
+    },
+    "Parejo": {
+     "n": 931,
+     "xwoba": 0.355,
+     "ev": 86.9,
+     "hr_rate": 0.044,
+     "hard_hit_rate": 0.3602
+    },
+    "Adelante el lanzador": {
+     "n": 681,
+     "xwoba": 0.345,
+     "ev": 86.3,
+     "hr_rate": 0.0367,
+     "hard_hit_rate": 0.3432
+    },
+    "Dos strikes": {
+     "n": 1938,
+     "xwoba": 0.309,
+     "ev": 85.5,
+     "hr_rate": 0.0253,
+     "hard_hit_rate": 0.2875
+    }
+   }
+  },
+  {
+   "pitch_type": "CH",
+   "group": "Cambio",
+   "cells": {
+    "Adelante el bateador": {
+     "n": 2281,
+     "xwoba": 0.36,
+     "ev": 87.3,
+     "hr_rate": 0.0513,
+     "hard_hit_rate": 0.374
+    },
+    "Parejo": {
+     "n": 3814,
+     "xwoba": 0.345,
+     "ev": 86.0,
+     "hr_rate": 0.0388,
+     "hard_hit_rate": 0.327
+    },
+    "Adelante el lanzador": {
+     "n": 2590,
+     "xwoba": 0.332,
+     "ev": 85.8,
+     "hr_rate": 0.0286,
+     "hard_hit_rate": 0.316
+    },
+    "Dos strikes": {
+     "n": 6310,
+     "xwoba": 0.319,
+     "ev": 85.3,
+     "hr_rate": 0.0263,
+     "hard_hit_rate": 0.2935
+    }
+   }
+  }
+ ]
+}

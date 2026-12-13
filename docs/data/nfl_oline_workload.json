@@ -1,0 +1,338 @@
+{
+ "meta": {
+  "source": "nflverse play_by_play + players (CC-BY 4.0), REG 2021-2026",
+  "license": "CC-BY 4.0 (nflverse).",
+  "pairs": 2914,
+  "pbp_columns": 372,
+  "sack_like_columns": [
+   "sack",
+   "lateral_sack_player_id",
+   "lateral_sack_player_name",
+   "sack_player_id",
+   "sack_player_name",
+   "half_sack_1_player_id",
+   "half_sack_1_player_name",
+   "half_sack_2_player_id",
+   "half_sack_2_player_name"
+  ],
+  "snap_like_columns": [],
+  "field_counts_reg": {
+   "ol_penalty_credited": 5309,
+   "sack_team": 7485
+  },
+  "ol_penalty_types": {
+   "False Start": 2397,
+   "Offensive Holding": 2116,
+   "Ineligible Downfield Pass": 317,
+   "Illegal Formation": 117,
+   "Unnecessary Roughness": 90,
+   "Illegal Use of Hands": 75,
+   "Face Mask": 49,
+   "Illegal Block Above the Waist": 38
+  },
+  "limit_label": "Carga individual OL NO observable: pbp (372 cols) sin snap counts ni sacks_allowed/bloqueador (sack_player_id es el defensor). Proxy equipo-partido: jugadas dropback+acarreo sin kneel/spike, sacks del equipo y castigos OL acreditados (penalty_player_id con position_group OL). Siguiente partido del equipo misma temporada. QB/esquema/rival mezclados; 2026 en curso.",
+  "method": "Bandas de carga/sacks/castigos OL previos, acumulado 3, descanso x carga; siguiente sack rate, castigos OL y EPA/jugada vs media de temporada."
+ },
+ "by_prev_plays": [
+  {
+   "group": "Carga <55 jugadas",
+   "n": 566,
+   "next_sack_rate": 0.0675,
+   "next_ol_penalties": 1.7,
+   "next_plays": 60.5,
+   "next_epa_play": 0.005,
+   "diff_vs_season": 0.004,
+   "rest_days": 7.4
+  },
+  {
+   "group": "55–64",
+   "n": 1258,
+   "next_sack_rate": 0.0639,
+   "next_ol_penalties": 1.72,
+   "next_plays": 62.1,
+   "next_epa_play": 0.006,
+   "diff_vs_season": 0.002,
+   "rest_days": 7.5
+  },
+  {
+   "group": "65–74",
+   "n": 898,
+   "next_sack_rate": 0.066,
+   "next_ol_penalties": 1.65,
+   "next_plays": 62.2,
+   "next_epa_play": 0.003,
+   "diff_vs_season": -0.003,
+   "rest_days": 7.4
+  },
+  {
+   "group": "75+ jugadas",
+   "n": 192,
+   "next_sack_rate": 0.0599,
+   "next_ol_penalties": 1.82,
+   "next_plays": 62.8,
+   "next_epa_play": 0.008,
+   "diff_vs_season": -0.006,
+   "rest_days": 7.7
+  }
+ ],
+ "by_prev_sacks": [
+  {
+   "group": "0 sacks permitidos",
+   "n": 353,
+   "next_sack_rate": 0.0596,
+   "next_ol_penalties": 1.62,
+   "next_plays": 61.5,
+   "next_epa_play": 0.026,
+   "diff_vs_season": -0.004,
+   "rest_days": 7.4
+  },
+  {
+   "group": "1–2",
+   "n": 1316,
+   "next_sack_rate": 0.0625,
+   "next_ol_penalties": 1.69,
+   "next_plays": 62.3,
+   "next_epa_play": 0.014,
+   "diff_vs_season": -0.001,
+   "rest_days": 7.5
+  },
+  {
+   "group": "3–4",
+   "n": 890,
+   "next_sack_rate": 0.0673,
+   "next_ol_penalties": 1.71,
+   "next_plays": 61.4,
+   "next_epa_play": -0.004,
+   "diff_vs_season": 0.002,
+   "rest_days": 7.4
+  },
+  {
+   "group": "5+ sacks permitidos",
+   "n": 355,
+   "next_sack_rate": 0.0742,
+   "next_ol_penalties": 1.79,
+   "next_plays": 61.6,
+   "next_epa_play": -0.025,
+   "diff_vs_season": 0.005,
+   "rest_days": 7.6
+  }
+ ],
+ "by_prev_ol_penalties": [
+  {
+   "group": "0 castigos OL",
+   "n": 559,
+   "next_sack_rate": 0.0649,
+   "next_ol_penalties": 1.69,
+   "next_plays": 61.4,
+   "next_epa_play": 0.007,
+   "diff_vs_season": -0.001,
+   "rest_days": 7.6
+  },
+  {
+   "group": "1",
+   "n": 874,
+   "next_sack_rate": 0.0669,
+   "next_ol_penalties": 1.65,
+   "next_plays": 61.7,
+   "next_epa_play": 0.011,
+   "diff_vs_season": 0.005,
+   "rest_days": 7.4
+  },
+  {
+   "group": "2",
+   "n": 732,
+   "next_sack_rate": 0.0645,
+   "next_ol_penalties": 1.73,
+   "next_plays": 62.2,
+   "next_epa_play": 0.008,
+   "diff_vs_season": 0.004,
+   "rest_days": 7.4
+  },
+  {
+   "group": "3+ castigos OL",
+   "n": 749,
+   "next_sack_rate": 0.0635,
+   "next_ol_penalties": 1.74,
+   "next_plays": 62.0,
+   "next_epa_play": -0.007,
+   "diff_vs_season": -0.007,
+   "rest_days": 7.4
+  }
+ ],
+ "by_cum3": [
+  {
+   "group": "Acumulado 3 partidos <180",
+   "n": 1277,
+   "next_sack_rate": 0.0663,
+   "next_ol_penalties": 1.73,
+   "next_plays": 60.9,
+   "next_epa_play": 0.002,
+   "diff_vs_season": 0.0,
+   "rest_days": 7.4
+  },
+  {
+   "group": "180–199",
+   "n": 1147,
+   "next_sack_rate": 0.0641,
+   "next_ol_penalties": 1.67,
+   "next_plays": 62.3,
+   "next_epa_play": 0.007,
+   "diff_vs_season": 0.0,
+   "rest_days": 7.5
+  },
+  {
+   "group": "200–219",
+   "n": 452,
+   "next_sack_rate": 0.0642,
+   "next_ol_penalties": 1.68,
+   "next_plays": 63.4,
+   "next_epa_play": 0.01,
+   "diff_vs_season": 0.003,
+   "rest_days": 7.4
+  },
+  {
+   "group": "220+ en 3 partidos",
+   "n": 38,
+   "next_sack_rate": 0.0579,
+   "next_ol_penalties": 1.87,
+   "next_plays": 63.5,
+   "next_epa_play": -0.003,
+   "diff_vs_season": -0.026,
+   "rest_days": 7.6
+  }
+ ],
+ "rest_x_load": [
+  {
+   "group": "Descanso corto (≤5 d) tras 70+",
+   "n": 39,
+   "next_sack_rate": 0.0525,
+   "next_ol_penalties": 1.79,
+   "next_plays": 63.6,
+   "next_epa_play": 0.044,
+   "diff_vs_season": 0.053,
+   "rest_days": 4.1
+  },
+  {
+   "group": "Descanso corto (≤5 d) tras <70",
+   "n": 178,
+   "next_sack_rate": 0.0636,
+   "next_ol_penalties": 1.68,
+   "next_plays": 61.9,
+   "next_epa_play": 0.015,
+   "diff_vs_season": -0.002,
+   "rest_days": 4.1
+  },
+  {
+   "group": "Descanso normal (6–9 d) tras 70+",
+   "n": 411,
+   "next_sack_rate": 0.0655,
+   "next_ol_penalties": 1.85,
+   "next_plays": 62.7,
+   "next_epa_play": -0.001,
+   "diff_vs_season": -0.007,
+   "rest_days": 7.0
+  },
+  {
+   "group": "Descanso largo (10+ d) tras 70+",
+   "n": 74,
+   "next_sack_rate": 0.0603,
+   "next_ol_penalties": 1.65,
+   "next_plays": 63.2,
+   "next_epa_play": 0.035,
+   "diff_vs_season": -0.001,
+   "rest_days": 11.8
+  }
+ ],
+ "leaders": [
+  {
+   "name": "Jawaan Taylor",
+   "ol_penalties": 65,
+   "holding": 28,
+   "false_start": 26
+  },
+  {
+   "name": "Dion Dawkins",
+   "ol_penalties": 52,
+   "holding": 20,
+   "false_start": 25
+  },
+  {
+   "name": "John Simpson",
+   "ol_penalties": 43,
+   "holding": 21,
+   "false_start": 11
+  },
+  {
+   "name": "Garett Bolles",
+   "ol_penalties": 43,
+   "holding": 20,
+   "false_start": 15
+  },
+  {
+   "name": "Laremy Tunsil",
+   "ol_penalties": 42,
+   "holding": 10,
+   "false_start": 28
+  },
+  {
+   "name": "Jermaine Eluemunor",
+   "ol_penalties": 40,
+   "holding": 7,
+   "false_start": 27
+  },
+  {
+   "name": "Spencer Brown",
+   "ol_penalties": 39,
+   "holding": 15,
+   "false_start": 17
+  },
+  {
+   "name": "Luke Goedeke",
+   "ol_penalties": 39,
+   "holding": 15,
+   "false_start": 24
+  },
+  {
+   "name": "Ronnie Stanley",
+   "ol_penalties": 38,
+   "holding": 14,
+   "false_start": 16
+  },
+  {
+   "name": "Ikem Ekwonu",
+   "ol_penalties": 37,
+   "holding": 9,
+   "false_start": 20
+  },
+  {
+   "name": "Landon Dickerson",
+   "ol_penalties": 36,
+   "holding": 13,
+   "false_start": 15
+  },
+  {
+   "name": "Orlando Brown",
+   "ol_penalties": 36,
+   "holding": 12,
+   "false_start": 22
+  },
+  {
+   "name": "Penei Sewell",
+   "ol_penalties": 35,
+   "holding": 15,
+   "false_start": 19
+  },
+  {
+   "name": "Mike McGlinchey",
+   "ol_penalties": 35,
+   "holding": 12,
+   "false_start": 20
+  },
+  {
+   "name": "Jordan Mailata",
+   "ol_penalties": 34,
+   "holding": 12,
+   "false_start": 17
+  }
+ ]
+}

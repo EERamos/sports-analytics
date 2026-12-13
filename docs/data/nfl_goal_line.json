@@ -1,0 +1,895 @@
+{
+ "meta": {
+  "source": "nflverse play-by-play 2021-2026 (CC-BY 4.0) + FTN charting 2022-2026; EPA nflfastR",
+  "plays": 5414,
+  "ftn_plays": 4326,
+  "limit_label": "Sin personnel en pbp ni FTN (cero afirmaciones 11/12/21): backfield/box/qb_location FTN son proxy de formación. Selección situacional: celdas down x yarda para comparar; 2026 en curso.",
+  "method": "REG, yardline_100<=3, run/pass sin kneel/spike; EPA/TD/éxito/turnover; celdas down x yarda; subtipos FTN; 4ª ir vs FG."
+ },
+ "by_type": [
+  {
+   "group": "Carrera",
+   "key": "run",
+   "share": 0.5787,
+   "n": 3133,
+   "epa": 0.14,
+   "td_pct": 0.4631,
+   "success_pct": 0.5573,
+   "turnover_pct": 0.0093,
+   "yards_mean": 0.71
+  },
+  {
+   "group": "Pase",
+   "key": "pass",
+   "share": 0.4213,
+   "n": 2281,
+   "epa": -0.081,
+   "td_pct": 0.3498,
+   "success_pct": 0.4594,
+   "turnover_pct": 0.0184,
+   "yards_mean": 0.67
+  }
+ ],
+ "by_yard": [
+  {
+   "group": "Yarda 1 · carrera",
+   "yardline": 1,
+   "key": "run",
+   "n": 1606,
+   "epa": 0.099,
+   "td_pct": 0.5498,
+   "success_pct": 0.5753,
+   "turnover_pct": 0.0137,
+   "yards_mean": 0.35
+  },
+  {
+   "group": "Yarda 1 · pase",
+   "yardline": 1,
+   "key": "pass",
+   "n": 587,
+   "epa": -0.071,
+   "td_pct": 0.4872,
+   "success_pct": 0.506,
+   "turnover_pct": 0.0136,
+   "yards_mean": 0.19
+  },
+  {
+   "group": "Yarda 2 · carrera",
+   "yardline": 2,
+   "key": "run",
+   "n": 857,
+   "epa": 0.189,
+   "td_pct": 0.3827,
+   "success_pct": 0.5053,
+   "turnover_pct": 0.0047,
+   "yards_mean": 0.92
+  },
+  {
+   "group": "Yarda 2 · pase",
+   "yardline": 2,
+   "key": "pass",
+   "n": 1062,
+   "epa": -0.018,
+   "td_pct": 0.2505,
+   "success_pct": 0.4633,
+   "turnover_pct": 0.0151,
+   "yards_mean": 0.84
+  },
+  {
+   "group": "Yarda 3 · carrera",
+   "yardline": 3,
+   "key": "run",
+   "n": 670,
+   "epa": 0.175,
+   "td_pct": 0.3582,
+   "success_pct": 0.5806,
+   "turnover_pct": 0.0045,
+   "yards_mean": 1.3
+  },
+  {
+   "group": "Yarda 3 · pase",
+   "yardline": 3,
+   "key": "pass",
+   "n": 632,
+   "epa": -0.194,
+   "td_pct": 0.3892,
+   "success_pct": 0.4098,
+   "turnover_pct": 0.0285,
+   "yards_mean": 0.84
+  }
+ ],
+ "cells": [
+  {
+   "group": "1ª y gol · yarda 1 · carrera",
+   "down": 1,
+   "yardline": 1,
+   "key": "run",
+   "n": 634,
+   "epa": 0.069,
+   "td_pct": 0.5568,
+   "success_pct": 0.5568,
+   "turnover_pct": 0.0142,
+   "yards_mean": 0.31
+  },
+  {
+   "group": "1ª y gol · yarda 1 · pase",
+   "down": 1,
+   "yardline": 1,
+   "key": "pass",
+   "n": 203,
+   "epa": -0.008,
+   "td_pct": 0.4975,
+   "success_pct": 0.4975,
+   "turnover_pct": 0.0197,
+   "yards_mean": 0.3
+  },
+  {
+   "group": "1ª y gol · yarda 2 · carrera",
+   "down": 1,
+   "yardline": 2,
+   "key": "run",
+   "n": 304,
+   "epa": 0.085,
+   "td_pct": 0.4342,
+   "success_pct": 0.4408,
+   "turnover_pct": 0.0066,
+   "yards_mean": 0.85
+  },
+  {
+   "group": "1ª y gol · yarda 2 · pase",
+   "down": 1,
+   "yardline": 2,
+   "key": "pass",
+   "n": 139,
+   "epa": 0.113,
+   "td_pct": 0.4532,
+   "success_pct": 0.4532,
+   "turnover_pct": 0.0072,
+   "yards_mean": 0.8
+  },
+  {
+   "group": "1ª y gol · yarda 3 · carrera",
+   "down": 1,
+   "yardline": 3,
+   "key": "run",
+   "n": 321,
+   "epa": 0.093,
+   "td_pct": 0.3614,
+   "success_pct": 0.5607,
+   "turnover_pct": 0.0093,
+   "yards_mean": 1.23
+  },
+  {
+   "group": "1ª y gol · yarda 3 · pase",
+   "down": 1,
+   "yardline": 3,
+   "key": "pass",
+   "n": 154,
+   "epa": -0.02,
+   "td_pct": 0.4351,
+   "success_pct": 0.4481,
+   "turnover_pct": 0.0325,
+   "yards_mean": 1.23
+  },
+  {
+   "group": "2ª y gol · yarda 1 · carrera",
+   "down": 2,
+   "yardline": 1,
+   "key": "run",
+   "n": 486,
+   "epa": 0.245,
+   "td_pct": 0.6049,
+   "success_pct": 0.607,
+   "turnover_pct": 0.0041,
+   "yards_mean": 0.36
+  },
+  {
+   "group": "2ª y gol · yarda 1 · pase",
+   "down": 2,
+   "yardline": 1,
+   "key": "pass",
+   "n": 156,
+   "epa": 0.228,
+   "td_pct": 0.5449,
+   "success_pct": 0.5449,
+   "turnover_pct": 0.0,
+   "yards_mean": 0.41
+  },
+  {
+   "group": "2ª y gol · yarda 2 · carrera",
+   "down": 2,
+   "yardline": 2,
+   "key": "run",
+   "n": 261,
+   "epa": 0.117,
+   "td_pct": 0.4674,
+   "success_pct": 0.4904,
+   "turnover_pct": 0.0077,
+   "yards_mean": 0.87
+  },
+  {
+   "group": "2ª y gol · yarda 2 · pase",
+   "down": 2,
+   "yardline": 2,
+   "key": "pass",
+   "n": 176,
+   "epa": 0.022,
+   "td_pct": 0.5,
+   "success_pct": 0.5057,
+   "turnover_pct": 0.0227,
+   "yards_mean": 0.76
+  },
+  {
+   "group": "2ª y gol · yarda 3 · carrera",
+   "down": 2,
+   "yardline": 3,
+   "key": "run",
+   "n": 228,
+   "epa": 0.07,
+   "td_pct": 0.3377,
+   "success_pct": 0.5746,
+   "turnover_pct": 0.0,
+   "yards_mean": 1.33
+  },
+  {
+   "group": "2ª y gol · yarda 3 · pase",
+   "down": 2,
+   "yardline": 3,
+   "key": "pass",
+   "n": 202,
+   "epa": -0.139,
+   "td_pct": 0.396,
+   "success_pct": 0.4356,
+   "turnover_pct": 0.0149,
+   "yards_mean": 0.89
+  },
+  {
+   "group": "3ª y gol · yarda 1 · carrera",
+   "down": 3,
+   "yardline": 1,
+   "key": "run",
+   "n": 299,
+   "epa": 0.01,
+   "td_pct": 0.5418,
+   "success_pct": 0.5418,
+   "turnover_pct": 0.0201,
+   "yards_mean": 0.27
+  },
+  {
+   "group": "3ª y gol · yarda 1 · pase",
+   "down": 3,
+   "yardline": 1,
+   "key": "pass",
+   "n": 130,
+   "epa": -0.04,
+   "td_pct": 0.5077,
+   "success_pct": 0.5077,
+   "turnover_pct": 0.0154,
+   "yards_mean": -0.1
+  },
+  {
+   "group": "3ª y gol · yarda 2 · carrera",
+   "down": 3,
+   "yardline": 2,
+   "key": "run",
+   "n": 130,
+   "epa": 0.266,
+   "td_pct": 0.4462,
+   "success_pct": 0.5308,
+   "turnover_pct": 0.0,
+   "yards_mean": 0.85
+  },
+  {
+   "group": "3ª y gol · yarda 2 · pase",
+   "down": 3,
+   "yardline": 2,
+   "key": "pass",
+   "n": 169,
+   "epa": -0.352,
+   "td_pct": 0.4201,
+   "success_pct": 0.4201,
+   "turnover_pct": 0.0473,
+   "yards_mean": 0.75
+  },
+  {
+   "group": "3ª y gol · yarda 3 · carrera",
+   "down": 3,
+   "yardline": 3,
+   "key": "run",
+   "n": 96,
+   "epa": 0.365,
+   "td_pct": 0.3958,
+   "success_pct": 0.6146,
+   "turnover_pct": 0.0,
+   "yards_mean": 1.34
+  },
+  {
+   "group": "3ª y gol · yarda 3 · pase",
+   "down": 3,
+   "yardline": 3,
+   "key": "pass",
+   "n": 218,
+   "epa": -0.34,
+   "td_pct": 0.3624,
+   "success_pct": 0.3761,
+   "turnover_pct": 0.0367,
+   "yards_mean": 0.67
+  },
+  {
+   "group": "4ª y gol · yarda 1 · carrera",
+   "down": 4,
+   "yardline": 1,
+   "key": "run",
+   "n": 121,
+   "epa": -0.206,
+   "td_pct": 0.6116,
+   "success_pct": 0.6033,
+   "turnover_pct": 0.0413,
+   "yards_mean": 0.22
+  },
+  {
+   "group": "4ª y gol · yarda 1 · pase",
+   "down": 4,
+   "yardline": 1,
+   "key": "pass",
+   "n": 72,
+   "epa": -0.941,
+   "td_pct": 0.4722,
+   "success_pct": 0.4722,
+   "turnover_pct": 0.0278,
+   "yards_mean": -0.32
+  },
+  {
+   "group": "4ª y gol · yarda 2 · carrera",
+   "down": 4,
+   "yardline": 2,
+   "key": "run",
+   "n": 30,
+   "epa": 1.281,
+   "td_pct": 0.5333,
+   "success_pct": 0.7667,
+   "turnover_pct": 0.0,
+   "yards_mean": 1.33
+  },
+  {
+   "group": "4ª y gol · yarda 2 · pase",
+   "down": 4,
+   "yardline": 2,
+   "key": "pass",
+   "n": 83,
+   "epa": 0.555,
+   "td_pct": 0.5301,
+   "success_pct": 0.5422,
+   "turnover_pct": 0.0361,
+   "yards_mean": 0.86
+  },
+  {
+   "group": "4ª y gol · yarda 3 · carrera",
+   "down": 4,
+   "yardline": 3,
+   "key": "run",
+   "n": 25,
+   "epa": 1.438,
+   "td_pct": 0.36,
+   "success_pct": 0.76,
+   "turnover_pct": 0.0,
+   "yards_mean": 1.76
+  },
+  {
+   "group": "4ª y gol · yarda 3 · pase",
+   "down": 4,
+   "yardline": 3,
+   "key": "pass",
+   "n": 56,
+   "epa": -0.271,
+   "td_pct": 0.3571,
+   "success_pct": 0.3571,
+   "turnover_pct": 0.0357,
+   "yards_mean": 0.36
+  }
+ ],
+ "subtypes": [
+  {
+   "group": "QB sneak (FTN)",
+   "n": 275,
+   "epa": 0.5,
+   "td_pct": 0.5964,
+   "success_pct": 0.6727,
+   "turnover_pct": 0.0073,
+   "yards_mean": 0.74
+  },
+  {
+   "group": "Carrera sin sneak (FTN)",
+   "n": 2292,
+   "epa": 0.096,
+   "td_pct": 0.4533,
+   "success_pct": 0.5428,
+   "turnover_pct": 0.0092,
+   "yards_mean": 0.69
+  },
+  {
+   "group": "Play-action (FTN)",
+   "n": 605,
+   "epa": 0.06,
+   "td_pct": 0.4694,
+   "success_pct": 0.5256,
+   "turnover_pct": 0.0132,
+   "yards_mean": 0.71
+  },
+  {
+   "group": "Pase sin play-action (FTN)",
+   "n": 1154,
+   "epa": -0.177,
+   "td_pct": 0.305,
+   "success_pct": 0.4229,
+   "turnover_pct": 0.0234,
+   "yards_mean": 0.62
+  },
+  {
+   "group": "Carrera shotgun",
+   "n": 1049,
+   "epa": 0.143,
+   "td_pct": 0.4852,
+   "success_pct": 0.551,
+   "turnover_pct": 0.0095,
+   "yards_mean": 0.78
+  },
+  {
+   "group": "Carrera under center",
+   "n": 2084,
+   "epa": 0.139,
+   "td_pct": 0.452,
+   "success_pct": 0.5605,
+   "turnover_pct": 0.0091,
+   "yards_mean": 0.67
+  },
+  {
+   "group": "Pase shotgun",
+   "n": 1097,
+   "epa": -0.205,
+   "td_pct": 0.412,
+   "success_pct": 0.4211,
+   "turnover_pct": 0.0292,
+   "yards_mean": 0.6
+  },
+  {
+   "group": "Pase under center",
+   "n": 1184,
+   "epa": 0.035,
+   "td_pct": 0.2922,
+   "success_pct": 0.4949,
+   "turnover_pct": 0.0084,
+   "yards_mean": 0.74
+  },
+  {
+   "group": "Backfield FTN 0 (proxy, sin personnel)",
+   "n": 228,
+   "epa": 0.002,
+   "td_pct": 0.3114,
+   "success_pct": 0.4868,
+   "turnover_pct": 0.0088,
+   "yards_mean": 0.7
+  },
+  {
+   "group": "Backfield FTN 1 (proxy, sin personnel)",
+   "n": 2556,
+   "epa": 0.005,
+   "td_pct": 0.3991,
+   "success_pct": 0.4961,
+   "turnover_pct": 0.0133,
+   "yards_mean": 0.7
+  },
+  {
+   "group": "Backfield FTN 2 (proxy, sin personnel)",
+   "n": 1507,
+   "epa": 0.117,
+   "td_pct": 0.4864,
+   "success_pct": 0.5561,
+   "turnover_pct": 0.0133,
+   "yards_mean": 0.64
+  },
+  {
+   "group": "Box defensivo ≤6 (FTN)",
+   "n": 1111,
+   "epa": 0.009,
+   "td_pct": 0.3402,
+   "success_pct": 0.4869,
+   "turnover_pct": 0.0171,
+   "yards_mean": 0.82
+  },
+  {
+   "group": "Box defensivo ≤6 (FTN) · carrera",
+   "n": 470,
+   "epa": 0.263,
+   "td_pct": 0.4298,
+   "success_pct": 0.5915,
+   "turnover_pct": 0.0043,
+   "yards_mean": 1.0
+  },
+  {
+   "group": "Box defensivo 7 (FTN)",
+   "n": 1429,
+   "epa": 0.068,
+   "td_pct": 0.4241,
+   "success_pct": 0.5206,
+   "turnover_pct": 0.0126,
+   "yards_mean": 0.69
+  },
+  {
+   "group": "Box defensivo 7 (FTN) · carrera",
+   "n": 909,
+   "epa": 0.15,
+   "td_pct": 0.4675,
+   "success_pct": 0.5567,
+   "turnover_pct": 0.0088,
+   "yards_mean": 0.7
+  },
+  {
+   "group": "Box defensivo 8+ (FTN)",
+   "n": 1786,
+   "epa": 0.046,
+   "td_pct": 0.4787,
+   "success_pct": 0.5319,
+   "turnover_pct": 0.0118,
+   "yards_mean": 0.57
+  },
+  {
+   "group": "Box defensivo 8+ (FTN) · carrera",
+   "n": 1188,
+   "epa": 0.082,
+   "td_pct": 0.4848,
+   "success_pct": 0.5429,
+   "turnover_pct": 0.0109,
+   "yards_mean": 0.57
+  }
+ ],
+ "teams": [
+  {
+   "team": "PHI",
+   "n": 207,
+   "run_share": 0.7971,
+   "epa_run": 0.337,
+   "epa_pass": -0.186,
+   "td_pct": 0.4396
+  },
+  {
+   "team": "IND",
+   "n": 190,
+   "run_share": 0.6842,
+   "epa_run": 0.097,
+   "epa_pass": -0.273,
+   "td_pct": 0.3789
+  },
+  {
+   "team": "BAL",
+   "n": 164,
+   "run_share": 0.6829,
+   "epa_run": 0.144,
+   "epa_pass": -0.144,
+   "td_pct": 0.4695
+  },
+  {
+   "team": "SEA",
+   "n": 146,
+   "run_share": 0.6507,
+   "epa_run": -0.018,
+   "epa_pass": -0.424,
+   "td_pct": 0.3562
+  },
+  {
+   "team": "BUF",
+   "n": 215,
+   "run_share": 0.6279,
+   "epa_run": 0.185,
+   "epa_pass": -0.203,
+   "td_pct": 0.4186
+  },
+  {
+   "team": "CHI",
+   "n": 178,
+   "run_share": 0.6236,
+   "epa_run": 0.149,
+   "epa_pass": -0.169,
+   "td_pct": 0.4045
+  },
+  {
+   "team": "DET",
+   "n": 197,
+   "run_share": 0.6193,
+   "epa_run": 0.254,
+   "epa_pass": 0.228,
+   "td_pct": 0.5025
+  },
+  {
+   "team": "NO",
+   "n": 141,
+   "run_share": 0.617,
+   "epa_run": 0.082,
+   "epa_pass": 0.031,
+   "td_pct": 0.383
+  },
+  {
+   "team": "SF",
+   "n": 190,
+   "run_share": 0.6158,
+   "epa_run": 0.257,
+   "epa_pass": -0.12,
+   "td_pct": 0.4737
+  },
+  {
+   "team": "PIT",
+   "n": 146,
+   "run_share": 0.6027,
+   "epa_run": 0.161,
+   "epa_pass": -0.068,
+   "td_pct": 0.4041
+  },
+  {
+   "team": "CLE",
+   "n": 144,
+   "run_share": 0.5972,
+   "epa_run": 0.255,
+   "epa_pass": 0.157,
+   "td_pct": 0.4097
+  },
+  {
+   "team": "LV",
+   "n": 140,
+   "run_share": 0.5929,
+   "epa_run": -0.105,
+   "epa_pass": -0.25,
+   "td_pct": 0.3786
+  },
+  {
+   "team": "NYG",
+   "n": 155,
+   "run_share": 0.5871,
+   "epa_run": -0.02,
+   "epa_pass": -0.238,
+   "td_pct": 0.3871
+  },
+  {
+   "team": "JAX",
+   "n": 178,
+   "run_share": 0.5843,
+   "epa_run": -0.0,
+   "epa_pass": -0.063,
+   "td_pct": 0.3933
+  },
+  {
+   "team": "ARI",
+   "n": 171,
+   "run_share": 0.5789,
+   "epa_run": 0.146,
+   "epa_pass": -0.033,
+   "td_pct": 0.3918
+  },
+  {
+   "team": "DAL",
+   "n": 200,
+   "run_share": 0.575,
+   "epa_run": 0.12,
+   "epa_pass": -0.058,
+   "td_pct": 0.42
+  },
+  {
+   "team": "TEN",
+   "n": 128,
+   "run_share": 0.5703,
+   "epa_run": 0.444,
+   "epa_pass": -0.059,
+   "td_pct": 0.4922
+  },
+  {
+   "team": "ATL",
+   "n": 141,
+   "run_share": 0.5674,
+   "epa_run": 0.102,
+   "epa_pass": -0.075,
+   "td_pct": 0.3972
+  },
+  {
+   "team": "CAR",
+   "n": 145,
+   "run_share": 0.5655,
+   "epa_run": 0.251,
+   "epa_pass": -0.373,
+   "td_pct": 0.3724
+  },
+  {
+   "team": "GB",
+   "n": 167,
+   "run_share": 0.5569,
+   "epa_run": 0.217,
+   "epa_pass": 0.237,
+   "td_pct": 0.4731
+  },
+  {
+   "team": "NE",
+   "n": 137,
+   "run_share": 0.5547,
+   "epa_run": 0.11,
+   "epa_pass": 0.11,
+   "td_pct": 0.4453
+  },
+  {
+   "team": "WAS",
+   "n": 192,
+   "run_share": 0.5521,
+   "epa_run": 0.29,
+   "epa_pass": -0.378,
+   "td_pct": 0.3646
+  },
+  {
+   "team": "HOU",
+   "n": 144,
+   "run_share": 0.5486,
+   "epa_run": -0.105,
+   "epa_pass": -0.205,
+   "td_pct": 0.3264
+  },
+  {
+   "team": "DEN",
+   "n": 177,
+   "run_share": 0.5367,
+   "epa_run": -0.056,
+   "epa_pass": 0.011,
+   "td_pct": 0.3955
+  },
+  {
+   "team": "LAC",
+   "n": 170,
+   "run_share": 0.5353,
+   "epa_run": 0.092,
+   "epa_pass": -0.062,
+   "td_pct": 0.4059
+  },
+  {
+   "team": "MIA",
+   "n": 174,
+   "run_share": 0.5287,
+   "epa_run": 0.213,
+   "epa_pass": -0.066,
+   "td_pct": 0.431
+  },
+  {
+   "team": "LA",
+   "n": 183,
+   "run_share": 0.5246,
+   "epa_run": 0.127,
+   "epa_pass": 0.094,
+   "td_pct": 0.4863
+  },
+  {
+   "team": "TB",
+   "n": 173,
+   "run_share": 0.5087,
+   "epa_run": -0.002,
+   "epa_pass": 0.059,
+   "td_pct": 0.4509
+  },
+  {
+   "team": "KC",
+   "n": 208,
+   "run_share": 0.5,
+   "epa_run": 0.298,
+   "epa_pass": 0.099,
+   "td_pct": 0.4712
+  },
+  {
+   "team": "MIN",
+   "n": 158,
+   "run_share": 0.481,
+   "epa_run": -0.089,
+   "epa_pass": -0.123,
+   "td_pct": 0.3861
+  },
+  {
+   "team": "NYJ",
+   "n": 144,
+   "run_share": 0.4653,
+   "epa_run": 0.166,
+   "epa_pass": -0.077,
+   "td_pct": 0.3472
+  },
+  {
+   "team": "CIN",
+   "n": 211,
+   "run_share": 0.4502,
+   "epa_run": 0.107,
+   "epa_pass": -0.188,
+   "td_pct": 0.3791
+  }
+ ],
+ "by_year": [
+  {
+   "group": "2021",
+   "year": 2021,
+   "run_share": 0.5437,
+   "n": 995,
+   "epa": 0.06,
+   "td_pct": 0.4121,
+   "success_pct": 0.5146,
+   "turnover_pct": 0.0131,
+   "yards_mean": 0.74
+  },
+  {
+   "group": "2022",
+   "year": 2022,
+   "run_share": 0.559,
+   "n": 882,
+   "epa": 0.018,
+   "td_pct": 0.4229,
+   "success_pct": 0.5261,
+   "turnover_pct": 0.0159,
+   "yards_mean": 0.75
+  },
+  {
+   "group": "2023",
+   "year": 2023,
+   "run_share": 0.5987,
+   "n": 907,
+   "epa": 0.107,
+   "td_pct": 0.4333,
+   "success_pct": 0.5347,
+   "turnover_pct": 0.0099,
+   "yards_mean": 0.72
+  },
+  {
+   "group": "2024",
+   "year": 2024,
+   "run_share": 0.5808,
+   "n": 978,
+   "epa": 0.024,
+   "td_pct": 0.408,
+   "success_pct": 0.5,
+   "turnover_pct": 0.0123,
+   "yards_mean": 0.62
+  },
+  {
+   "group": "2025",
+   "year": 2025,
+   "run_share": 0.5889,
+   "n": 939,
+   "epa": 0.041,
+   "td_pct": 0.4015,
+   "success_pct": 0.5112,
+   "turnover_pct": 0.0138,
+   "yards_mean": 0.68
+  },
+  {
+   "group": "2026",
+   "year": 2026,
+   "run_share": 0.6101,
+   "n": 713,
+   "epa": 0.028,
+   "td_pct": 0.4165,
+   "success_pct": 0.5105,
+   "turnover_pct": 0.014,
+   "yards_mean": 0.65
+  }
+ ],
+ "fourth_down": [
+  {
+   "group": "4ª · yarda 1",
+   "yardline": 1,
+   "go": 193,
+   "fg": 20,
+   "go_pct": 0.9061
+  },
+  {
+   "group": "4ª · yarda 2",
+   "yardline": 2,
+   "go": 113,
+   "fg": 58,
+   "go_pct": 0.6608
+  },
+  {
+   "group": "4ª · yarda 3",
+   "yardline": 3,
+   "go": 81,
+   "fg": 90,
+   "go_pct": 0.4737
+  }
+ ]
+}

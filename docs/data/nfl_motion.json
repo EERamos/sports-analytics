@@ -1,0 +1,1602 @@
+{
+ "meta": {
+  "source": "nflverse FTN charting + pbp (CC-BY 4.0), EPA nflfastR",
+  "years": [
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "plays_charted": 157316,
+  "pbp_eligible": 157316,
+  "join_coverage": 1.0,
+  "limit_label": "FTN trae is_motion, NO shift; charting humano; selección (no experimento); 2026 en curso.",
+  "method": "REG pass/run down 1-4 con FTN; ajuste propio down x distancia x zona x tipo."
+ },
+ "groups": [
+  {
+   "group": "Todo · con motion",
+   "plays": 76296,
+   "motion_share": 1.0,
+   "epa_per_play": 0.011,
+   "epa_adj_context": 0.004,
+   "success_pct": 0.4479,
+   "yards_per_play": 5.45,
+   "int_pct": 0.0109,
+   "sack_pct": 0.0356
+  },
+  {
+   "group": "Todo · sin motion",
+   "plays": 81020,
+   "motion_share": 0.0,
+   "epa_per_play": 0.002,
+   "epa_adj_context": -0.004,
+   "success_pct": 0.4417,
+   "yards_per_play": 5.44,
+   "int_pct": 0.0133,
+   "sack_pct": 0.0435
+  },
+  {
+   "group": "Pase · con motion",
+   "plays": 41685,
+   "motion_share": 1.0,
+   "epa_per_play": 0.019,
+   "epa_adj_context": 0.007,
+   "success_pct": 0.4563,
+   "yards_per_play": 6.25,
+   "int_pct": 0.0199,
+   "sack_pct": 0.0651
+  },
+  {
+   "group": "Pase · sin motion",
+   "plays": 48478,
+   "motion_share": 0.0,
+   "epa_per_play": -0.003,
+   "epa_adj_context": -0.006,
+   "success_pct": 0.4408,
+   "yards_per_play": 6.06,
+   "int_pct": 0.0223,
+   "sack_pct": 0.0727
+  },
+  {
+   "group": "Carrera · con motion",
+   "plays": 34611,
+   "motion_share": 1.0,
+   "epa_per_play": 0.001,
+   "epa_adj_context": -0.0,
+   "success_pct": 0.4378,
+   "yards_per_play": 4.48,
+   "int_pct": 0.0,
+   "sack_pct": 0.0
+  },
+  {
+   "group": "Carrera · sin motion",
+   "plays": 32542,
+   "motion_share": 0.0,
+   "epa_per_play": 0.008,
+   "epa_adj_context": 0.0,
+   "success_pct": 0.443,
+   "yards_per_play": 4.52,
+   "int_pct": 0.0,
+   "sack_pct": 0.0
+  },
+  {
+   "group": "Shotgun · con motion",
+   "plays": 47540,
+   "motion_share": 1.0,
+   "epa_per_play": 0.007,
+   "epa_adj_context": 0.005,
+   "success_pct": 0.4447,
+   "yards_per_play": 5.61,
+   "int_pct": 0.0138,
+   "sack_pct": 0.0452
+  },
+  {
+   "group": "Shotgun · sin motion",
+   "plays": 59636,
+   "motion_share": 0.0,
+   "epa_per_play": 0.0,
+   "epa_adj_context": 0.0,
+   "success_pct": 0.4384,
+   "yards_per_play": 5.65,
+   "int_pct": 0.0163,
+   "sack_pct": 0.0529
+  },
+  {
+   "group": "Bajo centro · con motion",
+   "plays": 28756,
+   "motion_share": 1.0,
+   "epa_per_play": 0.017,
+   "epa_adj_context": 0.001,
+   "success_pct": 0.4533,
+   "yards_per_play": 5.18,
+   "int_pct": 0.006,
+   "sack_pct": 0.0197
+  },
+  {
+   "group": "Bajo centro · sin motion",
+   "plays": 21384,
+   "motion_share": 0.0,
+   "epa_per_play": 0.005,
+   "epa_adj_context": -0.014,
+   "success_pct": 0.4506,
+   "yards_per_play": 4.86,
+   "int_pct": 0.005,
+   "sack_pct": 0.0175
+  },
+  {
+   "group": "Down 1 · con motion",
+   "plays": 35062,
+   "motion_share": 1.0,
+   "epa_per_play": 0.017,
+   "epa_adj_context": 0.003,
+   "success_pct": 0.4462,
+   "yards_per_play": 5.65,
+   "int_pct": 0.0087,
+   "sack_pct": 0.0222
+  },
+  {
+   "group": "Down 1 · sin motion",
+   "plays": 33618,
+   "motion_share": 0.0,
+   "epa_per_play": 0.017,
+   "epa_adj_context": -0.003,
+   "success_pct": 0.4414,
+   "yards_per_play": 5.52,
+   "int_pct": 0.0092,
+   "sack_pct": 0.0285
+  },
+  {
+   "group": "Down 2 · con motion",
+   "plays": 25220,
+   "motion_share": 1.0,
+   "epa_per_play": 0.021,
+   "epa_adj_context": 0.005,
+   "success_pct": 0.4512,
+   "yards_per_play": 5.32,
+   "int_pct": 0.0098,
+   "sack_pct": 0.032
+  },
+  {
+   "group": "Down 2 · sin motion",
+   "plays": 27070,
+   "motion_share": 0.0,
+   "epa_per_play": 0.014,
+   "epa_adj_context": -0.004,
+   "success_pct": 0.4537,
+   "yards_per_play": 5.46,
+   "int_pct": 0.0125,
+   "sack_pct": 0.0372
+  },
+  {
+   "group": "Down 3 · con motion",
+   "plays": 14468,
+   "motion_share": 1.0,
+   "epa_per_play": -0.031,
+   "epa_adj_context": 0.005,
+   "success_pct": 0.4348,
+   "yards_per_play": 5.28,
+   "int_pct": 0.0169,
+   "sack_pct": 0.0731
+  },
+  {
+   "group": "Down 3 · sin motion",
+   "plays": 18162,
+   "motion_share": 0.0,
+   "epa_per_play": -0.046,
+   "epa_adj_context": -0.004,
+   "success_pct": 0.4148,
+   "yards_per_play": 5.41,
+   "int_pct": 0.0198,
+   "sack_pct": 0.0797
+  },
+  {
+   "group": "Down 4 · con motion",
+   "plays": 1546,
+   "motion_share": 1.0,
+   "epa_per_play": 0.104,
+   "epa_adj_context": -0.007,
+   "success_pct": 0.5563,
+   "yards_per_play": 4.36,
+   "int_pct": 0.022,
+   "sack_pct": 0.0459
+  },
+  {
+   "group": "Down 4 · sin motion",
+   "plays": 2170,
+   "motion_share": 0.0,
+   "epa_per_play": 0.012,
+   "epa_adj_context": 0.005,
+   "success_pct": 0.5203,
+   "yards_per_play": 4.41,
+   "int_pct": 0.0332,
+   "sack_pct": 0.0525
+  },
+  {
+   "group": "Pase · play-action + motion",
+   "plays": 12372,
+   "motion_share": 1.0,
+   "epa_per_play": 0.099,
+   "epa_adj_context": 0.049,
+   "success_pct": 0.496,
+   "yards_per_play": 7.25,
+   "int_pct": 0.0177,
+   "sack_pct": 0.0585
+  },
+  {
+   "group": "Pase · play-action sin motion",
+   "plays": 7438,
+   "motion_share": 0.0,
+   "epa_per_play": 0.064,
+   "epa_adj_context": 0.016,
+   "success_pct": 0.4743,
+   "yards_per_play": 7.12,
+   "int_pct": 0.0198,
+   "sack_pct": 0.0688
+  },
+  {
+   "group": "Pase · sin engaño + motion",
+   "plays": 29313,
+   "motion_share": 1.0,
+   "epa_per_play": -0.014,
+   "epa_adj_context": -0.011,
+   "success_pct": 0.4395,
+   "yards_per_play": 5.83,
+   "int_pct": 0.0208,
+   "sack_pct": 0.0679
+  },
+  {
+   "group": "Pase · sin engaño sin motion",
+   "plays": 41040,
+   "motion_share": 0.0,
+   "epa_per_play": -0.015,
+   "epa_adj_context": -0.01,
+   "success_pct": 0.4347,
+   "yards_per_play": 5.87,
+   "int_pct": 0.0227,
+   "sack_pct": 0.0734
+  }
+ ],
+ "by_year": [
+  {
+   "group": "2022",
+   "plays": 33649,
+   "motion_share": 0.3759,
+   "epa_per_play": 0.002,
+   "epa_adj_context": -0.004,
+   "success_pct": 0.4463,
+   "yards_per_play": 5.49,
+   "int_pct": 0.0124,
+   "sack_pct": 0.0385
+  },
+  {
+   "group": "2023",
+   "plays": 33836,
+   "motion_share": 0.452,
+   "epa_per_play": -0.017,
+   "epa_adj_context": -0.021,
+   "success_pct": 0.4371,
+   "yards_per_play": 5.34,
+   "int_pct": 0.0127,
+   "sack_pct": 0.0417
+  },
+  {
+   "group": "2024",
+   "plays": 33335,
+   "motion_share": 0.4925,
+   "epa_per_play": 0.02,
+   "epa_adj_context": 0.013,
+   "success_pct": 0.4503,
+   "yards_per_play": 5.52,
+   "int_pct": 0.0116,
+   "sack_pct": 0.0394
+  },
+  {
+   "group": "2025",
+   "plays": 32813,
+   "motion_share": 0.5508,
+   "epa_per_play": 0.018,
+   "epa_adj_context": 0.01,
+   "success_pct": 0.448,
+   "yards_per_play": 5.43,
+   "int_pct": 0.0116,
+   "sack_pct": 0.0392
+  },
+  {
+   "group": "2026",
+   "plays": 23683,
+   "motion_share": 0.5854,
+   "epa_per_play": 0.01,
+   "epa_adj_context": 0.003,
+   "success_pct": 0.4409,
+   "yards_per_play": 5.44,
+   "int_pct": 0.0124,
+   "sack_pct": 0.0394
+  }
+ ],
+ "team_season": [
+  {
+   "team": "MIA",
+   "season": 2023,
+   "plays": 1034,
+   "motion_share": 0.794,
+   "epa_adj_motion": 0.122,
+   "epa_adj_all": 0.088
+  },
+  {
+   "team": "LA",
+   "season": 2024,
+   "plays": 1024,
+   "motion_share": 0.7666,
+   "epa_adj_motion": 0.031,
+   "epa_adj_all": 0.015
+  },
+  {
+   "team": "SF",
+   "season": 2026,
+   "plays": 702,
+   "motion_share": 0.7635,
+   "epa_adj_motion": 0.17,
+   "epa_adj_all": 0.183
+  },
+  {
+   "team": "MIA",
+   "season": 2024,
+   "plays": 1071,
+   "motion_share": 0.7619,
+   "epa_adj_motion": -0.025,
+   "epa_adj_all": -0.03
+  },
+  {
+   "team": "LAC",
+   "season": 2026,
+   "plays": 727,
+   "motion_share": 0.7139,
+   "epa_adj_motion": -0.156,
+   "epa_adj_all": -0.128
+  },
+  {
+   "team": "LA",
+   "season": 2026,
+   "plays": 786,
+   "motion_share": 0.7137,
+   "epa_adj_motion": -0.006,
+   "epa_adj_all": 0.052
+  },
+  {
+   "team": "MIA",
+   "season": 2025,
+   "plays": 939,
+   "motion_share": 0.7071,
+   "epa_adj_motion": -0.003,
+   "epa_adj_all": -0.002
+  },
+  {
+   "team": "SF",
+   "season": 2024,
+   "plays": 1012,
+   "motion_share": 0.6966,
+   "epa_adj_motion": 0.044,
+   "epa_adj_all": 0.059
+  },
+  {
+   "team": "SF",
+   "season": 2025,
+   "plays": 1060,
+   "motion_share": 0.684,
+   "epa_adj_motion": 0.023,
+   "epa_adj_all": 0.07
+  },
+  {
+   "team": "MIA",
+   "season": 2026,
+   "plays": 674,
+   "motion_share": 0.684,
+   "epa_adj_motion": -0.106,
+   "epa_adj_all": -0.094
+  },
+  {
+   "team": "MIA",
+   "season": 2022,
+   "plays": 993,
+   "motion_share": 0.6777,
+   "epa_adj_motion": 0.035,
+   "epa_adj_all": 0.046
+  },
+  {
+   "team": "TB",
+   "season": 2026,
+   "plays": 751,
+   "motion_share": 0.6764,
+   "epa_adj_motion": 0.025,
+   "epa_adj_all": -0.043
+  },
+  {
+   "team": "BUF",
+   "season": 2026,
+   "plays": 749,
+   "motion_share": 0.6702,
+   "epa_adj_motion": 0.093,
+   "epa_adj_all": 0.094
+  },
+  {
+   "team": "ATL",
+   "season": 2025,
+   "plays": 1032,
+   "motion_share": 0.6667,
+   "epa_adj_motion": 0.029,
+   "epa_adj_all": -0.014
+  },
+  {
+   "team": "SF",
+   "season": 2023,
+   "plays": 996,
+   "motion_share": 0.6647,
+   "epa_adj_motion": 0.154,
+   "epa_adj_all": 0.152
+  },
+  {
+   "team": "LA",
+   "season": 2023,
+   "plays": 1085,
+   "motion_share": 0.6645,
+   "epa_adj_motion": 0.017,
+   "epa_adj_all": 0.041
+  },
+  {
+   "team": "JAX",
+   "season": 2026,
+   "plays": 719,
+   "motion_share": 0.6537,
+   "epa_adj_motion": 0.119,
+   "epa_adj_all": 0.078
+  },
+  {
+   "team": "LA",
+   "season": 2025,
+   "plays": 1056,
+   "motion_share": 0.6487,
+   "epa_adj_motion": 0.138,
+   "epa_adj_all": 0.124
+  },
+  {
+   "team": "GB",
+   "season": 2024,
+   "plays": 1016,
+   "motion_share": 0.6299,
+   "epa_adj_motion": 0.063,
+   "epa_adj_all": 0.066
+  },
+  {
+   "team": "ATL",
+   "season": 2024,
+   "plays": 1069,
+   "motion_share": 0.6286,
+   "epa_adj_motion": 0.005,
+   "epa_adj_all": 0.033
+  },
+  {
+   "team": "NYJ",
+   "season": 2025,
+   "plays": 1001,
+   "motion_share": 0.6274,
+   "epa_adj_motion": -0.066,
+   "epa_adj_all": -0.105
+  },
+  {
+   "team": "BAL",
+   "season": 2026,
+   "plays": 712,
+   "motion_share": 0.6236,
+   "epa_adj_motion": 0.025,
+   "epa_adj_all": -0.001
+  },
+  {
+   "team": "TB",
+   "season": 2025,
+   "plays": 1057,
+   "motion_share": 0.6216,
+   "epa_adj_motion": 0.048,
+   "epa_adj_all": -0.002
+  },
+  {
+   "team": "NO",
+   "season": 2025,
+   "plays": 1061,
+   "motion_share": 0.6164,
+   "epa_adj_motion": -0.037,
+   "epa_adj_all": -0.066
+  },
+  {
+   "team": "ARI",
+   "season": 2026,
+   "plays": 817,
+   "motion_share": 0.612,
+   "epa_adj_motion": -0.059,
+   "epa_adj_all": -0.057
+  },
+  {
+   "team": "CLE",
+   "season": 2026,
+   "plays": 725,
+   "motion_share": 0.6028,
+   "epa_adj_motion": -0.04,
+   "epa_adj_all": -0.043
+  },
+  {
+   "team": "BUF",
+   "season": 2025,
+   "plays": 1056,
+   "motion_share": 0.6004,
+   "epa_adj_motion": 0.146,
+   "epa_adj_all": 0.116
+  },
+  {
+   "team": "JAX",
+   "season": 2025,
+   "plays": 1070,
+   "motion_share": 0.6,
+   "epa_adj_motion": 0.051,
+   "epa_adj_all": 0.03
+  },
+  {
+   "team": "LV",
+   "season": 2026,
+   "plays": 719,
+   "motion_share": 0.5994,
+   "epa_adj_motion": 0.002,
+   "epa_adj_all": -0.016
+  },
+  {
+   "team": "DET",
+   "season": 2025,
+   "plays": 1050,
+   "motion_share": 0.5981,
+   "epa_adj_motion": 0.126,
+   "epa_adj_all": 0.077
+  },
+  {
+   "team": "IND",
+   "season": 2026,
+   "plays": 736,
+   "motion_share": 0.5978,
+   "epa_adj_motion": -0.092,
+   "epa_adj_all": -0.108
+  },
+  {
+   "team": "GB",
+   "season": 2026,
+   "plays": 710,
+   "motion_share": 0.5944,
+   "epa_adj_motion": -0.018,
+   "epa_adj_all": 0.003
+  },
+  {
+   "team": "KC",
+   "season": 2023,
+   "plays": 1054,
+   "motion_share": 0.5939,
+   "epa_adj_motion": 0.035,
+   "epa_adj_all": 0.026
+  },
+  {
+   "team": "DET",
+   "season": 2024,
+   "plays": 1097,
+   "motion_share": 0.5925,
+   "epa_adj_motion": 0.152,
+   "epa_adj_all": 0.146
+  },
+  {
+   "team": "NO",
+   "season": 2026,
+   "plays": 794,
+   "motion_share": 0.5919,
+   "epa_adj_motion": -0.046,
+   "epa_adj_all": -0.055
+  },
+  {
+   "team": "DAL",
+   "season": 2025,
+   "plays": 1101,
+   "motion_share": 0.5913,
+   "epa_adj_motion": 0.096,
+   "epa_adj_all": 0.077
+  },
+  {
+   "team": "CHI",
+   "season": 2025,
+   "plays": 1090,
+   "motion_share": 0.5798,
+   "epa_adj_motion": 0.089,
+   "epa_adj_all": 0.063
+  },
+  {
+   "team": "NE",
+   "season": 2026,
+   "plays": 768,
+   "motion_share": 0.5742,
+   "epa_adj_motion": 0.033,
+   "epa_adj_all": 0.009
+  },
+  {
+   "team": "DEN",
+   "season": 2026,
+   "plays": 716,
+   "motion_share": 0.574,
+   "epa_adj_motion": 0.021,
+   "epa_adj_all": -0.012
+  },
+  {
+   "team": "PHI",
+   "season": 2026,
+   "plays": 696,
+   "motion_share": 0.5718,
+   "epa_adj_motion": -0.076,
+   "epa_adj_all": -0.075
+  },
+  {
+   "team": "SEA",
+   "season": 2025,
+   "plays": 994,
+   "motion_share": 0.5704,
+   "epa_adj_motion": 0.016,
+   "epa_adj_all": 0.022
+  },
+  {
+   "team": "HOU",
+   "season": 2024,
+   "plays": 1043,
+   "motion_share": 0.5695,
+   "epa_adj_motion": -0.038,
+   "epa_adj_all": -0.031
+  },
+  {
+   "team": "KC",
+   "season": 2024,
+   "plays": 1067,
+   "motion_share": 0.5689,
+   "epa_adj_motion": 0.086,
+   "epa_adj_all": 0.057
+  },
+  {
+   "team": "MIN",
+   "season": 2026,
+   "plays": 763,
+   "motion_share": 0.5662,
+   "epa_adj_motion": -0.1,
+   "epa_adj_all": -0.062
+  },
+  {
+   "team": "WAS",
+   "season": 2026,
+   "plays": 725,
+   "motion_share": 0.5641,
+   "epa_adj_motion": -0.01,
+   "epa_adj_all": -0.014
+  },
+  {
+   "team": "LAC",
+   "season": 2023,
+   "plays": 1095,
+   "motion_share": 0.5626,
+   "epa_adj_motion": -0.074,
+   "epa_adj_all": -0.053
+  },
+  {
+   "team": "ATL",
+   "season": 2026,
+   "plays": 712,
+   "motion_share": 0.5618,
+   "epa_adj_motion": -0.045,
+   "epa_adj_all": -0.1
+  },
+  {
+   "team": "KC",
+   "season": 2026,
+   "plays": 732,
+   "motion_share": 0.5601,
+   "epa_adj_motion": 0.077,
+   "epa_adj_all": 0.113
+  },
+  {
+   "team": "HOU",
+   "season": 2026,
+   "plays": 748,
+   "motion_share": 0.5548,
+   "epa_adj_motion": 0.028,
+   "epa_adj_all": 0.045
+  },
+  {
+   "team": "DET",
+   "season": 2026,
+   "plays": 766,
+   "motion_share": 0.5522,
+   "epa_adj_motion": 0.089,
+   "epa_adj_all": 0.118
+  },
+  {
+   "team": "GB",
+   "season": 2025,
+   "plays": 991,
+   "motion_share": 0.552,
+   "epa_adj_motion": 0.081,
+   "epa_adj_all": 0.094
+  },
+  {
+   "team": "GB",
+   "season": 2023,
+   "plays": 1036,
+   "motion_share": 0.5512,
+   "epa_adj_motion": 0.055,
+   "epa_adj_all": 0.055
+  },
+  {
+   "team": "PIT",
+   "season": 2025,
+   "plays": 973,
+   "motion_share": 0.5509,
+   "epa_adj_motion": -0.007,
+   "epa_adj_all": 0.026
+  },
+  {
+   "team": "CAR",
+   "season": 2026,
+   "plays": 764,
+   "motion_share": 0.5484,
+   "epa_adj_motion": 0.069,
+   "epa_adj_all": 0.047
+  },
+  {
+   "team": "WAS",
+   "season": 2025,
+   "plays": 972,
+   "motion_share": 0.5453,
+   "epa_adj_motion": 0.043,
+   "epa_adj_all": 0.017
+  },
+  {
+   "team": "HOU",
+   "season": 2025,
+   "plays": 1072,
+   "motion_share": 0.5401,
+   "epa_adj_motion": 0.002,
+   "epa_adj_all": -0.008
+  },
+  {
+   "team": "BAL",
+   "season": 2025,
+   "plays": 954,
+   "motion_share": 0.5398,
+   "epa_adj_motion": -0.01,
+   "epa_adj_all": 0.031
+  },
+  {
+   "team": "LV",
+   "season": 2024,
+   "plays": 1049,
+   "motion_share": 0.5357,
+   "epa_adj_motion": -0.109,
+   "epa_adj_all": -0.107
+  },
+  {
+   "team": "CHI",
+   "season": 2026,
+   "plays": 811,
+   "motion_share": 0.5314,
+   "epa_adj_motion": -0.0,
+   "epa_adj_all": 0.028
+  },
+  {
+   "team": "IND",
+   "season": 2025,
+   "plays": 1004,
+   "motion_share": 0.5309,
+   "epa_adj_motion": 0.101,
+   "epa_adj_all": 0.049
+  },
+  {
+   "team": "CIN",
+   "season": 2025,
+   "plays": 1044,
+   "motion_share": 0.5297,
+   "epa_adj_motion": -0.078,
+   "epa_adj_all": -0.01
+  },
+  {
+   "team": "ATL",
+   "season": 2023,
+   "plays": 1079,
+   "motion_share": 0.5292,
+   "epa_adj_motion": -0.101,
+   "epa_adj_all": -0.082
+  },
+  {
+   "team": "SEA",
+   "season": 2026,
+   "plays": 726,
+   "motion_share": 0.5289,
+   "epa_adj_motion": -0.025,
+   "epa_adj_all": -0.006
+  },
+  {
+   "team": "NE",
+   "season": 2025,
+   "plays": 1014,
+   "motion_share": 0.5286,
+   "epa_adj_motion": 0.164,
+   "epa_adj_all": 0.128
+  },
+  {
+   "team": "LV",
+   "season": 2025,
+   "plays": 939,
+   "motion_share": 0.524,
+   "epa_adj_motion": -0.145,
+   "epa_adj_all": -0.155
+  },
+  {
+   "team": "MIN",
+   "season": 2024,
+   "plays": 1028,
+   "motion_share": 0.5233,
+   "epa_adj_motion": -0.018,
+   "epa_adj_all": 0.026
+  },
+  {
+   "team": "LAC",
+   "season": 2025,
+   "plays": 1079,
+   "motion_share": 0.5227,
+   "epa_adj_motion": -0.017,
+   "epa_adj_all": -0.004
+  },
+  {
+   "team": "MIN",
+   "season": 2025,
+   "plays": 939,
+   "motion_share": 0.5176,
+   "epa_adj_motion": -0.114,
+   "epa_adj_all": -0.077
+  },
+  {
+   "team": "SF",
+   "season": 2022,
+   "plays": 1030,
+   "motion_share": 0.5146,
+   "epa_adj_motion": 0.12,
+   "epa_adj_all": 0.077
+  },
+  {
+   "team": "CIN",
+   "season": 2026,
+   "plays": 724,
+   "motion_share": 0.5138,
+   "epa_adj_motion": 0.021,
+   "epa_adj_all": 0.094
+  },
+  {
+   "team": "BUF",
+   "season": 2024,
+   "plays": 1004,
+   "motion_share": 0.511,
+   "epa_adj_motion": 0.242,
+   "epa_adj_all": 0.154
+  },
+  {
+   "team": "LAC",
+   "season": 2024,
+   "plays": 993,
+   "motion_share": 0.5086,
+   "epa_adj_motion": 0.052,
+   "epa_adj_all": 0.038
+  },
+  {
+   "team": "DET",
+   "season": 2023,
+   "plays": 1112,
+   "motion_share": 0.5063,
+   "epa_adj_motion": 0.057,
+   "epa_adj_all": 0.068
+  },
+  {
+   "team": "NO",
+   "season": 2024,
+   "plays": 1022,
+   "motion_share": 0.5059,
+   "epa_adj_motion": 0.004,
+   "epa_adj_all": -0.029
+  },
+  {
+   "team": "TEN",
+   "season": 2026,
+   "plays": 703,
+   "motion_share": 0.5036,
+   "epa_adj_motion": -0.098,
+   "epa_adj_all": -0.042
+  },
+  {
+   "team": "NYJ",
+   "season": 2026,
+   "plays": 700,
+   "motion_share": 0.5014,
+   "epa_adj_motion": -0.051,
+   "epa_adj_all": 0.001
+  },
+  {
+   "team": "HOU",
+   "season": 2023,
+   "plays": 1073,
+   "motion_share": 0.4986,
+   "epa_adj_motion": -0.019,
+   "epa_adj_all": -0.009
+  },
+  {
+   "team": "TB",
+   "season": 2024,
+   "plays": 1081,
+   "motion_share": 0.4986,
+   "epa_adj_motion": 0.103,
+   "epa_adj_all": 0.106
+  },
+  {
+   "team": "NYG",
+   "season": 2026,
+   "plays": 747,
+   "motion_share": 0.498,
+   "epa_adj_motion": 0.049,
+   "epa_adj_all": 0.005
+  },
+  {
+   "team": "KC",
+   "season": 2025,
+   "plays": 1045,
+   "motion_share": 0.4967,
+   "epa_adj_motion": 0.047,
+   "epa_adj_all": 0.019
+  },
+  {
+   "team": "LV",
+   "season": 2023,
+   "plays": 993,
+   "motion_share": 0.4965,
+   "epa_adj_motion": -0.076,
+   "epa_adj_all": -0.069
+  },
+  {
+   "team": "KC",
+   "season": 2022,
+   "plays": 1080,
+   "motion_share": 0.4963,
+   "epa_adj_motion": 0.158,
+   "epa_adj_all": 0.147
+  },
+  {
+   "team": "CLE",
+   "season": 2025,
+   "plays": 1024,
+   "motion_share": 0.4941,
+   "epa_adj_motion": -0.064,
+   "epa_adj_all": -0.139
+  },
+  {
+   "team": "PIT",
+   "season": 2023,
+   "plays": 1005,
+   "motion_share": 0.4886,
+   "epa_adj_motion": -0.074,
+   "epa_adj_all": -0.047
+  },
+  {
+   "team": "CHI",
+   "season": 2023,
+   "plays": 1085,
+   "motion_share": 0.4829,
+   "epa_adj_motion": -0.064,
+   "epa_adj_all": -0.035
+  },
+  {
+   "team": "DET",
+   "season": 2022,
+   "plays": 1075,
+   "motion_share": 0.4781,
+   "epa_adj_motion": 0.055,
+   "epa_adj_all": 0.061
+  },
+  {
+   "team": "CIN",
+   "season": 2024,
+   "plays": 1066,
+   "motion_share": 0.4775,
+   "epa_adj_motion": 0.021,
+   "epa_adj_all": 0.071
+  },
+  {
+   "team": "DAL",
+   "season": 2026,
+   "plays": 842,
+   "motion_share": 0.4762,
+   "epa_adj_motion": 0.094,
+   "epa_adj_all": 0.099
+  },
+  {
+   "team": "PHI",
+   "season": 2025,
+   "plays": 992,
+   "motion_share": 0.4758,
+   "epa_adj_motion": 0.009,
+   "epa_adj_all": 0.031
+  },
+  {
+   "team": "BAL",
+   "season": 2023,
+   "plays": 1062,
+   "motion_share": 0.4718,
+   "epa_adj_motion": 0.081,
+   "epa_adj_all": 0.052
+  },
+  {
+   "team": "PIT",
+   "season": 2026,
+   "plays": 719,
+   "motion_share": 0.4715,
+   "epa_adj_motion": -0.065,
+   "epa_adj_all": -0.027
+  },
+  {
+   "team": "ATL",
+   "season": 2022,
+   "plays": 997,
+   "motion_share": 0.4714,
+   "epa_adj_motion": -0.009,
+   "epa_adj_all": 0.009
+  },
+  {
+   "team": "NYJ",
+   "season": 2022,
+   "plays": 1063,
+   "motion_share": 0.4704,
+   "epa_adj_motion": -0.098,
+   "epa_adj_all": -0.063
+  },
+  {
+   "team": "MIN",
+   "season": 2023,
+   "plays": 1062,
+   "motion_share": 0.4689,
+   "epa_adj_motion": -0.11,
+   "epa_adj_all": -0.025
+  },
+  {
+   "team": "BAL",
+   "season": 2022,
+   "plays": 1028,
+   "motion_share": 0.4679,
+   "epa_adj_motion": -0.022,
+   "epa_adj_all": -0.008
+  },
+  {
+   "team": "CHI",
+   "season": 2024,
+   "plays": 1049,
+   "motion_share": 0.4633,
+   "epa_adj_motion": -0.085,
+   "epa_adj_all": -0.047
+  },
+  {
+   "team": "DEN",
+   "season": 2025,
+   "plays": 1073,
+   "motion_share": 0.4632,
+   "epa_adj_motion": 0.057,
+   "epa_adj_all": 0.045
+  },
+  {
+   "team": "WAS",
+   "season": 2022,
+   "plays": 1128,
+   "motion_share": 0.4592,
+   "epa_adj_motion": -0.053,
+   "epa_adj_all": -0.064
+  },
+  {
+   "team": "NYJ",
+   "season": 2024,
+   "plays": 1005,
+   "motion_share": 0.4577,
+   "epa_adj_motion": -0.019,
+   "epa_adj_all": -0.012
+  },
+  {
+   "team": "BAL",
+   "season": 2024,
+   "plays": 1036,
+   "motion_share": 0.4575,
+   "epa_adj_motion": 0.218,
+   "epa_adj_all": 0.186
+  },
+  {
+   "team": "NE",
+   "season": 2023,
+   "plays": 1014,
+   "motion_share": 0.4566,
+   "epa_adj_motion": -0.175,
+   "epa_adj_all": -0.153
+  },
+  {
+   "team": "TEN",
+   "season": 2025,
+   "plays": 995,
+   "motion_share": 0.4472,
+   "epa_adj_motion": -0.13,
+   "epa_adj_all": -0.118
+  },
+  {
+   "team": "PHI",
+   "season": 2024,
+   "plays": 1087,
+   "motion_share": 0.4443,
+   "epa_adj_motion": 0.091,
+   "epa_adj_all": 0.097
+  },
+  {
+   "team": "DAL",
+   "season": 2024,
+   "plays": 1092,
+   "motion_share": 0.4432,
+   "epa_adj_motion": -0.089,
+   "epa_adj_all": -0.085
+  },
+  {
+   "team": "DAL",
+   "season": 2023,
+   "plays": 1099,
+   "motion_share": 0.4395,
+   "epa_adj_motion": 0.1,
+   "epa_adj_all": 0.082
+  },
+  {
+   "team": "ARI",
+   "season": 2025,
+   "plays": 1070,
+   "motion_share": 0.4393,
+   "epa_adj_motion": 0.023,
+   "epa_adj_all": -0.01
+  },
+  {
+   "team": "SEA",
+   "season": 2023,
+   "plays": 981,
+   "motion_share": 0.4332,
+   "epa_adj_motion": 0.029,
+   "epa_adj_all": 0.014
+  },
+  {
+   "team": "SEA",
+   "season": 2024,
+   "plays": 1015,
+   "motion_share": 0.4325,
+   "epa_adj_motion": -0.096,
+   "epa_adj_all": -0.014
+  },
+  {
+   "team": "IND",
+   "season": 2023,
+   "plays": 1082,
+   "motion_share": 0.4307,
+   "epa_adj_motion": -0.058,
+   "epa_adj_all": -0.031
+  },
+  {
+   "team": "CAR",
+   "season": 2025,
+   "plays": 991,
+   "motion_share": 0.4289,
+   "epa_adj_motion": 0.01,
+   "epa_adj_all": -0.029
+  },
+  {
+   "team": "JAX",
+   "season": 2023,
+   "plays": 1096,
+   "motion_share": 0.4288,
+   "epa_adj_motion": 0.019,
+   "epa_adj_all": -0.058
+  },
+  {
+   "team": "WAS",
+   "season": 2024,
+   "plays": 1085,
+   "motion_share": 0.4258,
+   "epa_adj_motion": 0.011,
+   "epa_adj_all": 0.115
+  },
+  {
+   "team": "NYG",
+   "season": 2023,
+   "plays": 1045,
+   "motion_share": 0.4249,
+   "epa_adj_motion": -0.173,
+   "epa_adj_all": -0.135
+  },
+  {
+   "team": "JAX",
+   "season": 2022,
+   "plays": 1059,
+   "motion_share": 0.424,
+   "epa_adj_motion": 0.062,
+   "epa_adj_all": 0.034
+  },
+  {
+   "team": "NYG",
+   "season": 2024,
+   "plays": 1044,
+   "motion_share": 0.4195,
+   "epa_adj_motion": -0.108,
+   "epa_adj_all": -0.084
+  },
+  {
+   "team": "PIT",
+   "season": 2024,
+   "plays": 1064,
+   "motion_share": 0.4192,
+   "epa_adj_motion": -0.0,
+   "epa_adj_all": -0.017
+  },
+  {
+   "team": "LA",
+   "season": 2022,
+   "plays": 987,
+   "motion_share": 0.4164,
+   "epa_adj_motion": -0.005,
+   "epa_adj_all": -0.064
+  },
+  {
+   "team": "BUF",
+   "season": 2023,
+   "plays": 1091,
+   "motion_share": 0.4152,
+   "epa_adj_motion": 0.112,
+   "epa_adj_all": 0.088
+  },
+  {
+   "team": "IND",
+   "season": 2024,
+   "plays": 1029,
+   "motion_share": 0.4082,
+   "epa_adj_motion": -0.017,
+   "epa_adj_all": -0.046
+  },
+  {
+   "team": "TEN",
+   "season": 2024,
+   "plays": 1026,
+   "motion_share": 0.4074,
+   "epa_adj_motion": -0.001,
+   "epa_adj_all": -0.085
+  },
+  {
+   "team": "TB",
+   "season": 2022,
+   "plays": 1139,
+   "motion_share": 0.3933,
+   "epa_adj_motion": -0.019,
+   "epa_adj_all": -0.035
+  },
+  {
+   "team": "CLE",
+   "season": 2023,
+   "plays": 1172,
+   "motion_share": 0.3933,
+   "epa_adj_motion": -0.188,
+   "epa_adj_all": -0.111
+  },
+  {
+   "team": "DAL",
+   "season": 2022,
+   "plays": 1099,
+   "motion_share": 0.3931,
+   "epa_adj_motion": -0.007,
+   "epa_adj_all": 0.019
+  },
+  {
+   "team": "NE",
+   "season": 2024,
+   "plays": 1017,
+   "motion_share": 0.3913,
+   "epa_adj_motion": -0.039,
+   "epa_adj_all": -0.057
+  },
+  {
+   "team": "CLE",
+   "season": 2024,
+   "plays": 1113,
+   "motion_share": 0.3872,
+   "epa_adj_motion": -0.253,
+   "epa_adj_all": -0.146
+  },
+  {
+   "team": "GB",
+   "season": 2022,
+   "plays": 1033,
+   "motion_share": 0.3853,
+   "epa_adj_motion": -0.031,
+   "epa_adj_all": 0.003
+  },
+  {
+   "team": "NYG",
+   "season": 2025,
+   "plays": 1075,
+   "motion_share": 0.3842,
+   "epa_adj_motion": 0.019,
+   "epa_adj_all": 0.006
+  },
+  {
+   "team": "TB",
+   "season": 2023,
+   "plays": 1025,
+   "motion_share": 0.3824,
+   "epa_adj_motion": 0.063,
+   "epa_adj_all": -0.008
+  },
+  {
+   "team": "CIN",
+   "season": 2023,
+   "plays": 1031,
+   "motion_share": 0.3802,
+   "epa_adj_motion": 0.017,
+   "epa_adj_all": -0.013
+  },
+  {
+   "team": "CHI",
+   "season": 2022,
+   "plays": 980,
+   "motion_share": 0.3786,
+   "epa_adj_motion": -0.024,
+   "epa_adj_all": -0.034
+  },
+  {
+   "team": "NE",
+   "season": 2022,
+   "plays": 982,
+   "motion_share": 0.3727,
+   "epa_adj_motion": -0.04,
+   "epa_adj_all": -0.049
+  },
+  {
+   "team": "CLE",
+   "season": 2022,
+   "plays": 1097,
+   "motion_share": 0.3665,
+   "epa_adj_motion": 0.03,
+   "epa_adj_all": 0.01
+  },
+  {
+   "team": "BUF",
+   "season": 2022,
+   "plays": 1015,
+   "motion_share": 0.3655,
+   "epa_adj_motion": 0.084,
+   "epa_adj_all": 0.095
+  },
+  {
+   "team": "PIT",
+   "season": 2022,
+   "plays": 1098,
+   "motion_share": 0.3652,
+   "epa_adj_motion": -0.017,
+   "epa_adj_all": 0.005
+  },
+  {
+   "team": "ARI",
+   "season": 2024,
+   "plays": 1026,
+   "motion_share": 0.3626,
+   "epa_adj_motion": 0.065,
+   "epa_adj_all": 0.052
+  },
+  {
+   "team": "MIN",
+   "season": 2022,
+   "plays": 1110,
+   "motion_share": 0.3622,
+   "epa_adj_motion": -0.038,
+   "epa_adj_all": 0.005
+  },
+  {
+   "team": "WAS",
+   "season": 2023,
+   "plays": 1056,
+   "motion_share": 0.3598,
+   "epa_adj_motion": -0.075,
+   "epa_adj_all": -0.087
+  },
+  {
+   "team": "CAR",
+   "season": 2024,
+   "plays": 984,
+   "motion_share": 0.3577,
+   "epa_adj_motion": -0.03,
+   "epa_adj_all": -0.033
+  },
+  {
+   "team": "DEN",
+   "season": 2024,
+   "plays": 1037,
+   "motion_share": 0.3549,
+   "epa_adj_motion": -0.021,
+   "epa_adj_all": 0.028
+  },
+  {
+   "team": "TEN",
+   "season": 2022,
+   "plays": 978,
+   "motion_share": 0.3548,
+   "epa_adj_motion": 0.027,
+   "epa_adj_all": -0.031
+  },
+  {
+   "team": "LV",
+   "season": 2022,
+   "plays": 1043,
+   "motion_share": 0.3509,
+   "epa_adj_motion": -0.106,
+   "epa_adj_all": 0.02
+  },
+  {
+   "team": "JAX",
+   "season": 2024,
+   "plays": 984,
+   "motion_share": 0.3404,
+   "epa_adj_motion": -0.102,
+   "epa_adj_all": -0.01
+  },
+  {
+   "team": "LAC",
+   "season": 2022,
+   "plays": 1135,
+   "motion_share": 0.3357,
+   "epa_adj_motion": -0.034,
+   "epa_adj_all": 0.018
+  },
+  {
+   "team": "TEN",
+   "season": 2023,
+   "plays": 983,
+   "motion_share": 0.3347,
+   "epa_adj_motion": -0.01,
+   "epa_adj_all": -0.033
+  },
+  {
+   "team": "ARI",
+   "season": 2023,
+   "plays": 1059,
+   "motion_share": 0.3324,
+   "epa_adj_motion": -0.053,
+   "epa_adj_all": -0.04
+  },
+  {
+   "team": "NYJ",
+   "season": 2023,
+   "plays": 1045,
+   "motion_share": 0.3234,
+   "epa_adj_motion": -0.149,
+   "epa_adj_all": -0.207
+  },
+  {
+   "team": "DEN",
+   "season": 2023,
+   "plays": 995,
+   "motion_share": 0.3226,
+   "epa_adj_motion": -0.009,
+   "epa_adj_all": -0.042
+  },
+  {
+   "team": "CAR",
+   "season": 2023,
+   "plays": 1091,
+   "motion_share": 0.3217,
+   "epa_adj_motion": -0.185,
+   "epa_adj_all": -0.141
+  },
+  {
+   "team": "HOU",
+   "season": 2022,
+   "plays": 1006,
+   "motion_share": 0.3211,
+   "epa_adj_motion": -0.166,
+   "epa_adj_all": -0.147
+  },
+  {
+   "team": "NYG",
+   "season": 2022,
+   "plays": 1070,
+   "motion_share": 0.314,
+   "epa_adj_motion": 0.016,
+   "epa_adj_all": 0.031
+  },
+  {
+   "team": "CAR",
+   "season": 2022,
+   "plays": 967,
+   "motion_share": 0.3102,
+   "epa_adj_motion": -0.062,
+   "epa_adj_all": -0.028
+  },
+  {
+   "team": "DEN",
+   "season": 2022,
+   "plays": 1068,
+   "motion_share": 0.3052,
+   "epa_adj_motion": -0.115,
+   "epa_adj_all": -0.082
+  },
+  {
+   "team": "NO",
+   "season": 2023,
+   "plays": 1098,
+   "motion_share": 0.2987,
+   "epa_adj_motion": 0.063,
+   "epa_adj_all": -0.002
+  },
+  {
+   "team": "NO",
+   "season": 2022,
+   "plays": 1001,
+   "motion_share": 0.2957,
+   "epa_adj_motion": -0.019,
+   "epa_adj_all": -0.024
+  },
+  {
+   "team": "ARI",
+   "season": 2022,
+   "plays": 1133,
+   "motion_share": 0.2842,
+   "epa_adj_motion": -0.076,
+   "epa_adj_all": -0.071
+  },
+  {
+   "team": "IND",
+   "season": 2022,
+   "plays": 1095,
+   "motion_share": 0.2584,
+   "epa_adj_motion": -0.116,
+   "epa_adj_all": -0.139
+  },
+  {
+   "team": "SEA",
+   "season": 2022,
+   "plays": 1031,
+   "motion_share": 0.2522,
+   "epa_adj_motion": 0.112,
+   "epa_adj_all": -0.0
+  },
+  {
+   "team": "PHI",
+   "season": 2023,
+   "plays": 1102,
+   "motion_share": 0.2305,
+   "epa_adj_motion": -0.146,
+   "epa_adj_all": 0.033
+  },
+  {
+   "team": "CIN",
+   "season": 2022,
+   "plays": 1028,
+   "motion_share": 0.2043,
+   "epa_adj_motion": -0.017,
+   "epa_adj_all": 0.059
+  },
+  {
+   "team": "PHI",
+   "season": 2022,
+   "plays": 1101,
+   "motion_share": 0.2035,
+   "epa_adj_motion": 0.075,
+   "epa_adj_all": 0.079
+  }
+ ],
+ "usage_persistence_r": 0.744,
+ "usage_pairs": 128
+}

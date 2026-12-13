@@ -1,0 +1,2909 @@
+{
+ "meta": {
+  "source": "Baseball Savant / Statcast 2026, caché BIP",
+  "bip": 123430,
+  "median_date": "2026-06-26",
+  "first_date": "2026-03-25",
+  "last_date": "2026-09-27",
+  "sweet_share_league": 0.3534,
+  "piece35_split_half_r": 0.265,
+  "limit_label": "Condicional a contacto (sin ponches/tomados); una temporada: persistencia dentro de 2026, no entre años; sweet spot 8-32° pieza 35; xwOBA Statcast.",
+  "method": "Mitades temporales vs split alterno (100+ BIP/mitad), quintiles regresión a la media, pares mes a mes 40+, lanzadores 150+/mitad."
+ },
+ "temporal": {
+  "batters": 218,
+  "metrics": {
+   "sweet_share": {
+    "r": 0.265,
+    "slope": 0.271
+   },
+   "ev_mean": {
+    "r": 0.781,
+    "slope": 0.797
+   },
+   "xwoba": {
+    "r": 0.681,
+    "slope": 0.667
+   },
+   "barrel_rate": {
+    "r": 0.665,
+    "slope": 0.65
+   },
+   "angle_mean": {
+    "r": 0.754,
+    "slope": 0.77
+   }
+  }
+ },
+ "alternating": {
+  "batters": 218,
+  "metrics": {
+   "sweet_share": {
+    "r": 0.226,
+    "slope": 0.227
+   },
+   "ev_mean": {
+    "r": 0.857,
+    "slope": 0.82
+   },
+   "xwoba": {
+    "r": 0.707,
+    "slope": 0.705
+   },
+   "barrel_rate": {
+    "r": 0.756,
+    "slope": 0.774
+   },
+   "angle_mean": {
+    "r": 0.774,
+    "slope": 0.776
+   }
+  }
+ },
+ "quintiles": [
+  {
+   "group": "Q1 sweet mitad 1",
+   "n": 43,
+   "sweet_h1": 0.3011,
+   "sweet_h2": 0.3383,
+   "xwoba_h2": 0.362
+  },
+  {
+   "group": "Q2 sweet mitad 1",
+   "n": 44,
+   "sweet_h1": 0.3356,
+   "sweet_h2": 0.3501,
+   "xwoba_h2": 0.364
+  },
+  {
+   "group": "Q3 sweet mitad 1",
+   "n": 43,
+   "sweet_h1": 0.3549,
+   "sweet_h2": 0.3492,
+   "xwoba_h2": 0.365
+  },
+  {
+   "group": "Q4 sweet mitad 1",
+   "n": 44,
+   "sweet_h1": 0.3776,
+   "sweet_h2": 0.3703,
+   "xwoba_h2": 0.365
+  },
+  {
+   "group": "Q5 sweet mitad 1",
+   "n": 44,
+   "sweet_h1": 0.417,
+   "sweet_h2": 0.3727,
+   "xwoba_h2": 0.366
+  }
+ ],
+ "monthly": {
+  "pairs": 975,
+  "metrics": {
+   "sweet_share": {
+    "r": 0.131,
+    "slope": 0.13
+   },
+   "xwoba": {
+    "r": 0.497,
+    "slope": 0.492
+   },
+   "ev_mean": {
+    "r": 0.634,
+    "slope": 0.617
+   }
+  }
+ },
+ "pitchers_persistence": {
+  "pitchers": 99,
+  "metrics": {
+   "sweet_share": {
+    "r": 0.159,
+    "slope": 0.161
+   },
+   "ev_mean": {
+    "r": 0.584,
+    "slope": 0.626
+   },
+   "xwoba": {
+    "r": 0.322,
+    "slope": 0.29
+   },
+   "barrel_rate": {
+    "r": 0.183,
+    "slope": 0.154
+   },
+   "angle_mean": {
+    "r": 0.666,
+    "slope": 0.648
+   }
+  }
+ },
+ "pitchers": [
+  {
+   "pitcher": "Walker Buehler",
+   "team": "SD",
+   "bip_h1": 229,
+   "bip_h2": 225,
+   "sweet_allowed_h1": 0.3668,
+   "sweet_allowed_h2": 0.2667,
+   "xwoba_allowed_h2": 0.339
+  },
+  {
+   "pitcher": "Emerson Hancock",
+   "team": "SEA",
+   "bip_h1": 229,
+   "bip_h2": 170,
+   "sweet_allowed_h1": 0.3799,
+   "sweet_allowed_h2": 0.2706,
+   "xwoba_allowed_h2": 0.311
+  },
+  {
+   "pitcher": "Framber Valdez",
+   "team": "DET",
+   "bip_h1": 272,
+   "bip_h2": 266,
+   "sweet_allowed_h1": 0.3088,
+   "sweet_allowed_h2": 0.282,
+   "xwoba_allowed_h2": 0.333
+  },
+  {
+   "pitcher": "Walbert Ureña",
+   "team": "LAA",
+   "bip_h1": 202,
+   "bip_h2": 202,
+   "sweet_allowed_h1": 0.2525,
+   "sweet_allowed_h2": 0.2822,
+   "xwoba_allowed_h2": 0.31
+  },
+  {
+   "pitcher": "Yoshinobu Yamamoto",
+   "team": "LAD",
+   "bip_h1": 243,
+   "bip_h2": 232,
+   "sweet_allowed_h1": 0.321,
+   "sweet_allowed_h2": 0.2845,
+   "xwoba_allowed_h2": 0.293
+  },
+  {
+   "pitcher": "Jesús Luzardo",
+   "team": "PHI",
+   "bip_h1": 246,
+   "bip_h2": 193,
+   "sweet_allowed_h1": 0.374,
+   "sweet_allowed_h2": 0.2902,
+   "xwoba_allowed_h2": 0.304
+  },
+  {
+   "pitcher": "Parker Messick",
+   "team": "CLE",
+   "bip_h1": 240,
+   "bip_h2": 257,
+   "sweet_allowed_h1": 0.3625,
+   "sweet_allowed_h2": 0.2918,
+   "xwoba_allowed_h2": 0.324
+  },
+  {
+   "pitcher": "Andrew Painter",
+   "team": "PHI",
+   "bip_h1": 216,
+   "bip_h2": 164,
+   "sweet_allowed_h1": 0.3333,
+   "sweet_allowed_h2": 0.2927,
+   "xwoba_allowed_h2": 0.34
+  },
+  {
+   "pitcher": "José Soriano",
+   "team": "TOR",
+   "bip_h1": 246,
+   "bip_h2": 243,
+   "sweet_allowed_h1": 0.3333,
+   "sweet_allowed_h2": 0.3086,
+   "xwoba_allowed_h2": 0.358
+  },
+  {
+   "pitcher": "Cade Cavalli",
+   "team": "WSH",
+   "bip_h1": 241,
+   "bip_h2": 197,
+   "sweet_allowed_h1": 0.3693,
+   "sweet_allowed_h2": 0.3096,
+   "xwoba_allowed_h2": 0.351
+  },
+  {
+   "pitcher": "Ryan Weathers",
+   "team": "NYY",
+   "bip_h1": 230,
+   "bip_h2": 151,
+   "sweet_allowed_h1": 0.3522,
+   "sweet_allowed_h2": 0.3113,
+   "xwoba_allowed_h2": 0.358
+  },
+  {
+   "pitcher": "Landen Roupp",
+   "team": "SF",
+   "bip_h1": 228,
+   "bip_h2": 202,
+   "sweet_allowed_h1": 0.364,
+   "sweet_allowed_h2": 0.3119,
+   "xwoba_allowed_h2": 0.323
+  },
+  {
+   "pitcher": "Eury Pérez",
+   "team": "MIA",
+   "bip_h1": 174,
+   "bip_h2": 238,
+   "sweet_allowed_h1": 0.3678,
+   "sweet_allowed_h2": 0.3151,
+   "xwoba_allowed_h2": 0.326
+  },
+  {
+   "pitcher": "Andre Pallante",
+   "team": "STL",
+   "bip_h1": 248,
+   "bip_h2": 259,
+   "sweet_allowed_h1": 0.3185,
+   "sweet_allowed_h2": 0.3166,
+   "xwoba_allowed_h2": 0.345
+  },
+  {
+   "pitcher": "Janson Junk",
+   "team": "MIA",
+   "bip_h1": 197,
+   "bip_h2": 198,
+   "sweet_allowed_h1": 0.3096,
+   "sweet_allowed_h2": 0.3182,
+   "xwoba_allowed_h2": 0.348
+  },
+  {
+   "pitcher": "Brayan Bello",
+   "team": "BOS",
+   "bip_h1": 212,
+   "bip_h2": 155,
+   "sweet_allowed_h1": 0.3491,
+   "sweet_allowed_h2": 0.3226,
+   "xwoba_allowed_h2": 0.331
+  },
+  {
+   "pitcher": "Payton Tolle",
+   "team": "BOS",
+   "bip_h1": 190,
+   "bip_h2": 192,
+   "sweet_allowed_h1": 0.3158,
+   "sweet_allowed_h2": 0.3229,
+   "xwoba_allowed_h2": 0.318
+  },
+  {
+   "pitcher": "Michael Lorenzen",
+   "team": "TOR",
+   "bip_h1": 269,
+   "bip_h2": 198,
+   "sweet_allowed_h1": 0.3792,
+   "sweet_allowed_h2": 0.3232,
+   "xwoba_allowed_h2": 0.387
+  },
+  {
+   "pitcher": "Cam Schlittler",
+   "team": "NYY",
+   "bip_h1": 249,
+   "bip_h2": 210,
+   "sweet_allowed_h1": 0.3534,
+   "sweet_allowed_h2": 0.3238,
+   "xwoba_allowed_h2": 0.351
+  },
+  {
+   "pitcher": "Chris Sale",
+   "team": "ATL",
+   "bip_h1": 213,
+   "bip_h2": 188,
+   "sweet_allowed_h1": 0.3803,
+   "sweet_allowed_h2": 0.3245,
+   "xwoba_allowed_h2": 0.328
+  },
+  {
+   "pitcher": "Nolan McLean",
+   "team": "NYM",
+   "bip_h1": 218,
+   "bip_h2": 242,
+   "sweet_allowed_h1": 0.3578,
+   "sweet_allowed_h2": 0.3264,
+   "xwoba_allowed_h2": 0.339
+  },
+  {
+   "pitcher": "Randy Vásquez",
+   "team": "SD",
+   "bip_h1": 246,
+   "bip_h2": 211,
+   "sweet_allowed_h1": 0.4309,
+   "sweet_allowed_h2": 0.327,
+   "xwoba_allowed_h2": 0.335
+  },
+  {
+   "pitcher": "Trevor Rogers",
+   "team": "BAL",
+   "bip_h1": 249,
+   "bip_h2": 247,
+   "sweet_allowed_h1": 0.3333,
+   "sweet_allowed_h2": 0.3279,
+   "xwoba_allowed_h2": 0.353
+  },
+  {
+   "pitcher": "Eduardo Rodriguez",
+   "team": "AZ",
+   "bip_h1": 280,
+   "bip_h2": 298,
+   "sweet_allowed_h1": 0.3786,
+   "sweet_allowed_h2": 0.3322,
+   "xwoba_allowed_h2": 0.337
+  },
+  {
+   "pitcher": "Keider Montero",
+   "team": "DET",
+   "bip_h1": 270,
+   "bip_h2": 200,
+   "sweet_allowed_h1": 0.3148,
+   "sweet_allowed_h2": 0.335,
+   "xwoba_allowed_h2": 0.311
+  },
+  {
+   "pitcher": "MacKenzie Gore",
+   "team": "TEX",
+   "bip_h1": 246,
+   "bip_h2": 250,
+   "sweet_allowed_h1": 0.378,
+   "sweet_allowed_h2": 0.336,
+   "xwoba_allowed_h2": 0.361
+  },
+  {
+   "pitcher": "Will Warren",
+   "team": "NYY",
+   "bip_h1": 249,
+   "bip_h2": 208,
+   "sweet_allowed_h1": 0.3494,
+   "sweet_allowed_h2": 0.3365,
+   "xwoba_allowed_h2": 0.395
+  },
+  {
+   "pitcher": "Nick Martinez",
+   "team": "TB",
+   "bip_h1": 308,
+   "bip_h2": 273,
+   "sweet_allowed_h1": 0.3896,
+   "sweet_allowed_h2": 0.337,
+   "xwoba_allowed_h2": 0.318
+  },
+  {
+   "pitcher": "Logan Webb",
+   "team": "SF",
+   "bip_h1": 240,
+   "bip_h2": 237,
+   "sweet_allowed_h1": 0.3042,
+   "sweet_allowed_h2": 0.3376,
+   "xwoba_allowed_h2": 0.366
+  },
+  {
+   "pitcher": "Bubba Chandler",
+   "team": "PIT",
+   "bip_h1": 226,
+   "bip_h2": 219,
+   "sweet_allowed_h1": 0.3142,
+   "sweet_allowed_h2": 0.3379,
+   "xwoba_allowed_h2": 0.346
+  },
+  {
+   "pitcher": "Jacob Misiorowski",
+   "team": "MIL",
+   "bip_h1": 195,
+   "bip_h2": 162,
+   "sweet_allowed_h1": 0.3641,
+   "sweet_allowed_h2": 0.3395,
+   "xwoba_allowed_h2": 0.313
+  },
+  {
+   "pitcher": "Tyler Mahle",
+   "team": "ATL",
+   "bip_h1": 178,
+   "bip_h2": 246,
+   "sweet_allowed_h1": 0.3371,
+   "sweet_allowed_h2": 0.3415,
+   "xwoba_allowed_h2": 0.343
+  },
+  {
+   "pitcher": "Reid Detmers",
+   "team": "LAA",
+   "bip_h1": 244,
+   "bip_h2": 228,
+   "sweet_allowed_h1": 0.3279,
+   "sweet_allowed_h2": 0.3421,
+   "xwoba_allowed_h2": 0.394
+  },
+  {
+   "pitcher": "Connor Prielipp",
+   "team": "MIN",
+   "bip_h1": 162,
+   "bip_h2": 189,
+   "sweet_allowed_h1": 0.3827,
+   "sweet_allowed_h2": 0.3439,
+   "xwoba_allowed_h2": 0.351
+  },
+  {
+   "pitcher": "Kyle Freeland",
+   "team": "COL",
+   "bip_h1": 250,
+   "bip_h2": 218,
+   "sweet_allowed_h1": 0.388,
+   "sweet_allowed_h2": 0.344,
+   "xwoba_allowed_h2": 0.393
+  },
+  {
+   "pitcher": "Robbie Ray",
+   "team": "SD",
+   "bip_h1": 240,
+   "bip_h2": 231,
+   "sweet_allowed_h1": 0.3625,
+   "sweet_allowed_h2": 0.3463,
+   "xwoba_allowed_h2": 0.349
+  },
+  {
+   "pitcher": "Davis Martin",
+   "team": "CWS",
+   "bip_h1": 239,
+   "bip_h2": 193,
+   "sweet_allowed_h1": 0.3682,
+   "sweet_allowed_h2": 0.3472,
+   "xwoba_allowed_h2": 0.373
+  },
+  {
+   "pitcher": "Cristopher Sánchez",
+   "team": "PHI",
+   "bip_h1": 297,
+   "bip_h2": 270,
+   "sweet_allowed_h1": 0.3232,
+   "sweet_allowed_h2": 0.3481,
+   "xwoba_allowed_h2": 0.373
+  },
+  {
+   "pitcher": "Ranger Suarez",
+   "team": "BOS",
+   "bip_h1": 226,
+   "bip_h2": 192,
+   "sweet_allowed_h1": 0.3982,
+   "sweet_allowed_h2": 0.349,
+   "xwoba_allowed_h2": 0.344
+  },
+  {
+   "pitcher": "Brandon Young",
+   "team": "BAL",
+   "bip_h1": 209,
+   "bip_h2": 255,
+   "sweet_allowed_h1": 0.3589,
+   "sweet_allowed_h2": 0.349,
+   "xwoba_allowed_h2": 0.364
+  },
+  {
+   "pitcher": "Zack Wheeler",
+   "team": "PHI",
+   "bip_h1": 188,
+   "bip_h2": 212,
+   "sweet_allowed_h1": 0.3404,
+   "sweet_allowed_h2": 0.3491,
+   "xwoba_allowed_h2": 0.338
+  },
+  {
+   "pitcher": "Tyler Phillips",
+   "team": "MIA",
+   "bip_h1": 170,
+   "bip_h2": 206,
+   "sweet_allowed_h1": 0.3118,
+   "sweet_allowed_h2": 0.3495,
+   "xwoba_allowed_h2": 0.377
+  },
+  {
+   "pitcher": "Sonny Gray",
+   "team": "BOS",
+   "bip_h1": 219,
+   "bip_h2": 257,
+   "sweet_allowed_h1": 0.379,
+   "sweet_allowed_h2": 0.3502,
+   "xwoba_allowed_h2": 0.355
+  },
+  {
+   "pitcher": "Anthony Kay",
+   "team": "CWS",
+   "bip_h1": 234,
+   "bip_h2": 254,
+   "sweet_allowed_h1": 0.3803,
+   "sweet_allowed_h2": 0.3504,
+   "xwoba_allowed_h2": 0.363
+  },
+  {
+   "pitcher": "Seth Lugo",
+   "team": "KC",
+   "bip_h1": 278,
+   "bip_h2": 271,
+   "sweet_allowed_h1": 0.4137,
+   "sweet_allowed_h2": 0.3506,
+   "xwoba_allowed_h2": 0.371
+  },
+  {
+   "pitcher": "Sandy Alcantara",
+   "team": "MIA",
+   "bip_h1": 343,
+   "bip_h2": 325,
+   "sweet_allowed_h1": 0.3265,
+   "sweet_allowed_h2": 0.3508,
+   "xwoba_allowed_h2": 0.32
+  },
+  {
+   "pitcher": "Carmen Mlodzinski",
+   "team": "PIT",
+   "bip_h1": 220,
+   "bip_h2": 171,
+   "sweet_allowed_h1": 0.3727,
+   "sweet_allowed_h2": 0.3509,
+   "xwoba_allowed_h2": 0.368
+  },
+  {
+   "pitcher": "Sean Manaea",
+   "team": "NYM",
+   "bip_h1": 169,
+   "bip_h2": 276,
+   "sweet_allowed_h1": 0.3787,
+   "sweet_allowed_h2": 0.3514,
+   "xwoba_allowed_h2": 0.404
+  },
+  {
+   "pitcher": "David Peterson",
+   "team": "CHC",
+   "bip_h1": 219,
+   "bip_h2": 233,
+   "sweet_allowed_h1": 0.3653,
+   "sweet_allowed_h2": 0.3519,
+   "xwoba_allowed_h2": 0.372
+  },
+  {
+   "pitcher": "Zebby Matthews",
+   "team": "MIN",
+   "bip_h1": 152,
+   "bip_h2": 233,
+   "sweet_allowed_h1": 0.3947,
+   "sweet_allowed_h2": 0.3519,
+   "xwoba_allowed_h2": 0.384
+  },
+  {
+   "pitcher": "Logan Gilbert",
+   "team": "SEA",
+   "bip_h1": 241,
+   "bip_h2": 243,
+   "sweet_allowed_h1": 0.4149,
+   "sweet_allowed_h2": 0.3539,
+   "xwoba_allowed_h2": 0.353
+  },
+  {
+   "pitcher": "Noah Cameron",
+   "team": "KC",
+   "bip_h1": 247,
+   "bip_h2": 273,
+   "sweet_allowed_h1": 0.4332,
+   "sweet_allowed_h2": 0.3553,
+   "xwoba_allowed_h2": 0.335
+  },
+  {
+   "pitcher": "Dylan Cease",
+   "team": "TOR",
+   "bip_h1": 168,
+   "bip_h2": 194,
+   "sweet_allowed_h1": 0.3571,
+   "sweet_allowed_h2": 0.3557,
+   "xwoba_allowed_h2": 0.327
+  },
+  {
+   "pitcher": "Martín Pérez",
+   "team": "ATL",
+   "bip_h1": 199,
+   "bip_h2": 227,
+   "sweet_allowed_h1": 0.3618,
+   "sweet_allowed_h2": 0.3568,
+   "xwoba_allowed_h2": 0.342
+  },
+  {
+   "pitcher": "Kumar Rocker",
+   "team": "TEX",
+   "bip_h1": 223,
+   "bip_h2": 218,
+   "sweet_allowed_h1": 0.3184,
+   "sweet_allowed_h2": 0.3578,
+   "xwoba_allowed_h2": 0.361
+  },
+  {
+   "pitcher": "Merrill Kelly",
+   "team": "AZ",
+   "bip_h1": 256,
+   "bip_h2": 257,
+   "sweet_allowed_h1": 0.4219,
+   "sweet_allowed_h2": 0.358,
+   "xwoba_allowed_h2": 0.395
+  },
+  {
+   "pitcher": "Andrew Abbott",
+   "team": "CIN",
+   "bip_h1": 268,
+   "bip_h2": 240,
+   "sweet_allowed_h1": 0.3358,
+   "sweet_allowed_h2": 0.3583,
+   "xwoba_allowed_h2": 0.368
+  },
+  {
+   "pitcher": "Kevin Gausman",
+   "team": "CHC",
+   "bip_h1": 274,
+   "bip_h2": 237,
+   "sweet_allowed_h1": 0.3613,
+   "sweet_allowed_h2": 0.3586,
+   "xwoba_allowed_h2": 0.401
+  },
+  {
+   "pitcher": "Aaron Nola",
+   "team": "PHI",
+   "bip_h1": 242,
+   "bip_h2": 262,
+   "sweet_allowed_h1": 0.376,
+   "sweet_allowed_h2": 0.3588,
+   "xwoba_allowed_h2": 0.373
+  },
+  {
+   "pitcher": "Joey Cantillo",
+   "team": "CLE",
+   "bip_h1": 233,
+   "bip_h2": 192,
+   "sweet_allowed_h1": 0.3305,
+   "sweet_allowed_h2": 0.3594,
+   "xwoba_allowed_h2": 0.334
+  },
+  {
+   "pitcher": "Shane Baz",
+   "team": "BAL",
+   "bip_h1": 286,
+   "bip_h2": 256,
+   "sweet_allowed_h1": 0.3811,
+   "sweet_allowed_h2": 0.3594,
+   "xwoba_allowed_h2": 0.343
+  },
+  {
+   "pitcher": "Tarik Skubal",
+   "team": "LAD",
+   "bip_h1": 157,
+   "bip_h2": 239,
+   "sweet_allowed_h1": 0.3758,
+   "sweet_allowed_h2": 0.3598,
+   "xwoba_allowed_h2": 0.333
+  },
+  {
+   "pitcher": "Jacob deGrom",
+   "team": "TEX",
+   "bip_h1": 228,
+   "bip_h2": 188,
+   "sweet_allowed_h1": 0.4342,
+   "sweet_allowed_h2": 0.3617,
+   "xwoba_allowed_h2": 0.367
+  },
+  {
+   "pitcher": "Braxton Ashcraft",
+   "team": "PIT",
+   "bip_h1": 255,
+   "bip_h2": 193,
+   "sweet_allowed_h1": 0.3098,
+   "sweet_allowed_h2": 0.3627,
+   "xwoba_allowed_h2": 0.395
+  },
+  {
+   "pitcher": "Kyle Leahy",
+   "team": "STL",
+   "bip_h1": 242,
+   "bip_h2": 173,
+   "sweet_allowed_h1": 0.3884,
+   "sweet_allowed_h2": 0.3642,
+   "xwoba_allowed_h2": 0.38
+  },
+  {
+   "pitcher": "Drew Rasmussen",
+   "team": "TB",
+   "bip_h1": 226,
+   "bip_h2": 230,
+   "sweet_allowed_h1": 0.3142,
+   "sweet_allowed_h2": 0.3652,
+   "xwoba_allowed_h2": 0.322
+  },
+  {
+   "pitcher": "Gavin Williams",
+   "team": "CLE",
+   "bip_h1": 244,
+   "bip_h2": 183,
+   "sweet_allowed_h1": 0.3689,
+   "sweet_allowed_h2": 0.3661,
+   "xwoba_allowed_h2": 0.387
+  },
+  {
+   "pitcher": "Paul Skenes",
+   "team": "PIT",
+   "bip_h1": 231,
+   "bip_h2": 217,
+   "sweet_allowed_h1": 0.3636,
+   "sweet_allowed_h2": 0.3687,
+   "xwoba_allowed_h2": 0.37
+  },
+  {
+   "pitcher": "Kyle Bradish",
+   "team": "BAL",
+   "bip_h1": 242,
+   "bip_h2": 206,
+   "sweet_allowed_h1": 0.3306,
+   "sweet_allowed_h2": 0.3689,
+   "xwoba_allowed_h2": 0.37
+  },
+  {
+   "pitcher": "Joe Ryan",
+   "team": "MIN",
+   "bip_h1": 247,
+   "bip_h2": 164,
+   "sweet_allowed_h1": 0.3522,
+   "sweet_allowed_h2": 0.372,
+   "xwoba_allowed_h2": 0.383
+  },
+  {
+   "pitcher": "Michael King",
+   "team": "SD",
+   "bip_h1": 253,
+   "bip_h2": 255,
+   "sweet_allowed_h1": 0.3518,
+   "sweet_allowed_h2": 0.3725,
+   "xwoba_allowed_h2": 0.342
+  },
+  {
+   "pitcher": "Jacob Lopez",
+   "team": "ATH",
+   "bip_h1": 170,
+   "bip_h2": 204,
+   "sweet_allowed_h1": 0.3471,
+   "sweet_allowed_h2": 0.3725,
+   "xwoba_allowed_h2": 0.325
+  },
+  {
+   "pitcher": "Grant Holmes",
+   "team": "ATL",
+   "bip_h1": 216,
+   "bip_h2": 244,
+   "sweet_allowed_h1": 0.3519,
+   "sweet_allowed_h2": 0.373,
+   "xwoba_allowed_h2": 0.378
+  },
+  {
+   "pitcher": "Bailey Ober",
+   "team": "MIN",
+   "bip_h1": 213,
+   "bip_h2": 211,
+   "sweet_allowed_h1": 0.3099,
+   "sweet_allowed_h2": 0.3744,
+   "xwoba_allowed_h2": 0.385
+  },
+  {
+   "pitcher": "Foster Griffin",
+   "team": "CLE",
+   "bip_h1": 253,
+   "bip_h2": 250,
+   "sweet_allowed_h1": 0.3834,
+   "sweet_allowed_h2": 0.376,
+   "xwoba_allowed_h2": 0.378
+  },
+  {
+   "pitcher": "Tanner Bibee",
+   "team": "CLE",
+   "bip_h1": 271,
+   "bip_h2": 295,
+   "sweet_allowed_h1": 0.369,
+   "sweet_allowed_h2": 0.3763,
+   "xwoba_allowed_h2": 0.335
+  },
+  {
+   "pitcher": "George Kirby",
+   "team": "SEA",
+   "bip_h1": 291,
+   "bip_h2": 249,
+   "sweet_allowed_h1": 0.3265,
+   "sweet_allowed_h2": 0.3775,
+   "xwoba_allowed_h2": 0.379
+  },
+  {
+   "pitcher": "Bryce Elder",
+   "team": "ATL",
+   "bip_h1": 286,
+   "bip_h2": 169,
+   "sweet_allowed_h1": 0.3217,
+   "sweet_allowed_h2": 0.3787,
+   "xwoba_allowed_h2": 0.393
+  },
+  {
+   "pitcher": "Michael McGreevy",
+   "team": "STL",
+   "bip_h1": 276,
+   "bip_h2": 261,
+   "sweet_allowed_h1": 0.3659,
+   "sweet_allowed_h2": 0.3793,
+   "xwoba_allowed_h2": 0.379
+  },
+  {
+   "pitcher": "Casey Mize",
+   "team": "SD",
+   "bip_h1": 158,
+   "bip_h2": 237,
+   "sweet_allowed_h1": 0.3354,
+   "sweet_allowed_h2": 0.3797,
+   "xwoba_allowed_h2": 0.35
+  },
+  {
+   "pitcher": "Tomoyuki Sugano",
+   "team": "COL",
+   "bip_h1": 285,
+   "bip_h2": 234,
+   "sweet_allowed_h1": 0.4105,
+   "sweet_allowed_h2": 0.3846,
+   "xwoba_allowed_h2": 0.409
+  },
+  {
+   "pitcher": "Colin Rea",
+   "team": "CHC",
+   "bip_h1": 268,
+   "bip_h2": 161,
+   "sweet_allowed_h1": 0.3731,
+   "sweet_allowed_h2": 0.3851,
+   "xwoba_allowed_h2": 0.387
+  },
+  {
+   "pitcher": "Luis Castillo",
+   "team": "CWS",
+   "bip_h1": 231,
+   "bip_h2": 192,
+   "sweet_allowed_h1": 0.3636,
+   "sweet_allowed_h2": 0.3854,
+   "xwoba_allowed_h2": 0.396
+  },
+  {
+   "pitcher": "Shota Imanaga",
+   "team": "CHC",
+   "bip_h1": 255,
+   "bip_h2": 232,
+   "sweet_allowed_h1": 0.3294,
+   "sweet_allowed_h2": 0.3879,
+   "xwoba_allowed_h2": 0.384
+  },
+  {
+   "pitcher": "Erick Fedde",
+   "team": "CWS",
+   "bip_h1": 242,
+   "bip_h2": 206,
+   "sweet_allowed_h1": 0.3678,
+   "sweet_allowed_h2": 0.3932,
+   "xwoba_allowed_h2": 0.375
+  },
+  {
+   "pitcher": "Freddy Peralta",
+   "team": "TB",
+   "bip_h1": 272,
+   "bip_h2": 226,
+   "sweet_allowed_h1": 0.3456,
+   "sweet_allowed_h2": 0.3938,
+   "xwoba_allowed_h2": 0.335
+  },
+  {
+   "pitcher": "Justin Wrobleski",
+   "team": "LAD",
+   "bip_h1": 271,
+   "bip_h2": 151,
+   "sweet_allowed_h1": 0.3542,
+   "sweet_allowed_h2": 0.3974,
+   "xwoba_allowed_h2": 0.433
+  },
+  {
+   "pitcher": "Zack Littell",
+   "team": "AZ",
+   "bip_h1": 256,
+   "bip_h2": 168,
+   "sweet_allowed_h1": 0.3711,
+   "sweet_allowed_h2": 0.3988,
+   "xwoba_allowed_h2": 0.41
+  },
+  {
+   "pitcher": "Chase Burns",
+   "team": "CIN",
+   "bip_h1": 200,
+   "bip_h2": 178,
+   "sweet_allowed_h1": 0.355,
+   "sweet_allowed_h2": 0.3989,
+   "xwoba_allowed_h2": 0.362
+  },
+  {
+   "pitcher": "Dustin May",
+   "team": "MIL",
+   "bip_h1": 235,
+   "bip_h2": 176,
+   "sweet_allowed_h1": 0.3489,
+   "sweet_allowed_h2": 0.4034,
+   "xwoba_allowed_h2": 0.416
+  },
+  {
+   "pitcher": "Matthew Liberatore",
+   "team": "STL",
+   "bip_h1": 246,
+   "bip_h2": 213,
+   "sweet_allowed_h1": 0.4268,
+   "sweet_allowed_h2": 0.4038,
+   "xwoba_allowed_h2": 0.384
+  },
+  {
+   "pitcher": "Michael Wacha",
+   "team": "KC",
+   "bip_h1": 297,
+   "bip_h2": 294,
+   "sweet_allowed_h1": 0.3333,
+   "sweet_allowed_h2": 0.4048,
+   "xwoba_allowed_h2": 0.352
+  },
+  {
+   "pitcher": "Jeffrey Springs",
+   "team": "ATH",
+   "bip_h1": 267,
+   "bip_h2": 185,
+   "sweet_allowed_h1": 0.3558,
+   "sweet_allowed_h2": 0.4054,
+   "xwoba_allowed_h2": 0.366
+  },
+  {
+   "pitcher": "Rhett Lowder",
+   "team": "CIN",
+   "bip_h1": 173,
+   "bip_h2": 253,
+   "sweet_allowed_h1": 0.3931,
+   "sweet_allowed_h2": 0.4071,
+   "xwoba_allowed_h2": 0.383
+  },
+  {
+   "pitcher": "Sean Burke",
+   "team": "CWS",
+   "bip_h1": 238,
+   "bip_h2": 218,
+   "sweet_allowed_h1": 0.3529,
+   "sweet_allowed_h2": 0.4083,
+   "xwoba_allowed_h2": 0.355
+  },
+  {
+   "pitcher": "Taj Bradley",
+   "team": "MIN",
+   "bip_h1": 229,
+   "bip_h2": 232,
+   "sweet_allowed_h1": 0.4236,
+   "sweet_allowed_h2": 0.4095,
+   "xwoba_allowed_h2": 0.373
+  },
+  {
+   "pitcher": "Brady Singer",
+   "team": "CIN",
+   "bip_h1": 230,
+   "bip_h2": 278,
+   "sweet_allowed_h1": 0.387,
+   "sweet_allowed_h2": 0.4101,
+   "xwoba_allowed_h2": 0.411
+  },
+  {
+   "pitcher": "Bryan Woo",
+   "team": "SEA",
+   "bip_h1": 261,
+   "bip_h2": 226,
+   "sweet_allowed_h1": 0.341,
+   "sweet_allowed_h2": 0.4115,
+   "xwoba_allowed_h2": 0.372
+  },
+  {
+   "pitcher": "Peter Lambert",
+   "team": "HOU",
+   "bip_h1": 188,
+   "bip_h2": 247,
+   "sweet_allowed_h1": 0.2979,
+   "sweet_allowed_h2": 0.413,
+   "xwoba_allowed_h2": 0.349
+  }
+ ],
+ "batters": [
+  {
+   "batter": "Bauers, Jake",
+   "bip": 320,
+   "sweet_h1": 0.3313,
+   "sweet_h2": 0.474,
+   "sweet_proj_h2": 0.3491,
+   "ev_h2": 91.3,
+   "xwoba_h2": 0.478
+  },
+  {
+   "batter": "Kwan, Steven",
+   "bip": 479,
+   "sweet_h1": 0.4036,
+   "sweet_h2": 0.4531,
+   "sweet_proj_h2": 0.3687,
+   "ev_h2": 83.28,
+   "xwoba_h2": 0.327
+  },
+  {
+   "batter": "Greene, Riley",
+   "bip": 359,
+   "sweet_h1": 0.3775,
+   "sweet_h2": 0.4516,
+   "sweet_proj_h2": 0.3616,
+   "ev_h2": 87.53,
+   "xwoba_h2": 0.497
+  },
+  {
+   "batter": "Freeman, Freddie",
+   "bip": 468,
+   "sweet_h1": 0.3967,
+   "sweet_h2": 0.4381,
+   "sweet_proj_h2": 0.3669,
+   "ev_h2": 87.99,
+   "xwoba_h2": 0.39
+  },
+  {
+   "batter": "Keith, Colt",
+   "bip": 301,
+   "sweet_h1": 0.3988,
+   "sweet_h2": 0.4375,
+   "sweet_proj_h2": 0.3674,
+   "ev_h2": 88.89,
+   "xwoba_h2": 0.402
+  },
+  {
+   "batter": "Massey, Michael",
+   "bip": 353,
+   "sweet_h1": 0.3481,
+   "sweet_h2": 0.4359,
+   "sweet_proj_h2": 0.3537,
+   "ev_h2": 87.72,
+   "xwoba_h2": 0.359
+  },
+  {
+   "batter": "Mayo, Coby",
+   "bip": 275,
+   "sweet_h1": 0.2803,
+   "sweet_h2": 0.4336,
+   "sweet_proj_h2": 0.3353,
+   "ev_h2": 90.75,
+   "xwoba_h2": 0.507
+  },
+  {
+   "batter": "McKinstry, Zach",
+   "bip": 303,
+   "sweet_h1": 0.3385,
+   "sweet_h2": 0.4335,
+   "sweet_proj_h2": 0.3511,
+   "ev_h2": 86.16,
+   "xwoba_h2": 0.302
+  },
+  {
+   "batter": "Alonso, Pete",
+   "bip": 437,
+   "sweet_h1": 0.3596,
+   "sweet_h2": 0.4306,
+   "sweet_proj_h2": 0.3568,
+   "ev_h2": 93.64,
+   "xwoba_h2": 0.54
+  },
+  {
+   "batter": "France, Ty",
+   "bip": 339,
+   "sweet_h1": 0.3833,
+   "sweet_h2": 0.4292,
+   "sweet_proj_h2": 0.3632,
+   "ev_h2": 91.83,
+   "xwoba_h2": 0.361
+  },
+  {
+   "batter": "Neto, Zach",
+   "bip": 404,
+   "sweet_h1": 0.3687,
+   "sweet_h2": 0.4272,
+   "sweet_proj_h2": 0.3593,
+   "ev_h2": 89.99,
+   "xwoba_h2": 0.402
+  },
+  {
+   "batter": "Merrill, Jackson",
+   "bip": 455,
+   "sweet_h1": 0.3889,
+   "sweet_h2": 0.4268,
+   "sweet_proj_h2": 0.3647,
+   "ev_h2": 92.9,
+   "xwoba_h2": 0.487
+  },
+  {
+   "batter": "Rutschman, Adley",
+   "bip": 299,
+   "sweet_h1": 0.3941,
+   "sweet_h2": 0.4264,
+   "sweet_proj_h2": 0.3661,
+   "ev_h2": 88.13,
+   "xwoba_h2": 0.319
+  },
+  {
+   "batter": "Bichette, Bo",
+   "bip": 517,
+   "sweet_h1": 0.3619,
+   "sweet_h2": 0.4257,
+   "sweet_proj_h2": 0.3574,
+   "ev_h2": 88.26,
+   "xwoba_h2": 0.367
+  },
+  {
+   "batter": "Suárez, Eugenio",
+   "bip": 263,
+   "sweet_h1": 0.3782,
+   "sweet_h2": 0.4236,
+   "sweet_proj_h2": 0.3618,
+   "ev_h2": 89.93,
+   "xwoba_h2": 0.451
+  },
+  {
+   "batter": "Gilbert, Drew",
+   "bip": 270,
+   "sweet_h1": 0.328,
+   "sweet_h2": 0.4207,
+   "sweet_proj_h2": 0.3482,
+   "ev_h2": 87.89,
+   "xwoba_h2": 0.407
+  },
+  {
+   "batter": "Crow-Armstrong, Pete",
+   "bip": 442,
+   "sweet_h1": 0.3773,
+   "sweet_h2": 0.4189,
+   "sweet_proj_h2": 0.3616,
+   "ev_h2": 89.82,
+   "xwoba_h2": 0.479
+  },
+  {
+   "batter": "Reynolds, Bryan",
+   "bip": 436,
+   "sweet_h1": 0.362,
+   "sweet_h2": 0.4186,
+   "sweet_proj_h2": 0.3574,
+   "ev_h2": 90.31,
+   "xwoba_h2": 0.399
+  },
+  {
+   "batter": "Lile, Daylen",
+   "bip": 481,
+   "sweet_h1": 0.3716,
+   "sweet_h2": 0.4182,
+   "sweet_proj_h2": 0.3601,
+   "ev_h2": 89.93,
+   "xwoba_h2": 0.409
+  },
+  {
+   "batter": "Turang, Brice",
+   "bip": 411,
+   "sweet_h1": 0.3687,
+   "sweet_h2": 0.4178,
+   "sweet_proj_h2": 0.3593,
+   "ev_h2": 88.52,
+   "xwoba_h2": 0.397
+  },
+  {
+   "batter": "Eldridge, Bryce",
+   "bip": 269,
+   "sweet_h1": 0.3107,
+   "sweet_h2": 0.4157,
+   "sweet_proj_h2": 0.3435,
+   "ev_h2": 93.4,
+   "xwoba_h2": 0.453
+  },
+  {
+   "batter": "Aranda, Jonathan",
+   "bip": 424,
+   "sweet_h1": 0.3821,
+   "sweet_h2": 0.4104,
+   "sweet_proj_h2": 0.3629,
+   "ev_h2": 91.37,
+   "xwoba_h2": 0.388
+  },
+  {
+   "batter": "Karros, Kyle",
+   "bip": 313,
+   "sweet_h1": 0.426,
+   "sweet_h2": 0.4097,
+   "sweet_proj_h2": 0.3748,
+   "ev_h2": 89.67,
+   "xwoba_h2": 0.376
+  },
+  {
+   "batter": "Paredes, Isaac",
+   "bip": 480,
+   "sweet_h1": 0.3938,
+   "sweet_h2": 0.4094,
+   "sweet_proj_h2": 0.3661,
+   "ev_h2": 85.02,
+   "xwoba_h2": 0.306
+  },
+  {
+   "batter": "Schanuel, Nolan",
+   "bip": 339,
+   "sweet_h1": 0.3663,
+   "sweet_h2": 0.4088,
+   "sweet_proj_h2": 0.3586,
+   "ev_h2": 87.39,
+   "xwoba_h2": 0.351
+  },
+  {
+   "batter": "Marsee, Jakob",
+   "bip": 389,
+   "sweet_h1": 0.33,
+   "sweet_h2": 0.4074,
+   "sweet_proj_h2": 0.3488,
+   "ev_h2": 86.47,
+   "xwoba_h2": 0.331
+  },
+  {
+   "batter": "Torres, Gleyber",
+   "bip": 279,
+   "sweet_h1": 0.3889,
+   "sweet_h2": 0.4052,
+   "sweet_proj_h2": 0.3647,
+   "ev_h2": 87.04,
+   "xwoba_h2": 0.34
+  },
+  {
+   "batter": "Seager, Corey",
+   "bip": 284,
+   "sweet_h1": 0.3438,
+   "sweet_h2": 0.4038,
+   "sweet_proj_h2": 0.3525,
+   "ev_h2": 92.35,
+   "xwoba_h2": 0.431
+  },
+  {
+   "batter": "Perdomo, Geraldo",
+   "bip": 482,
+   "sweet_h1": 0.3578,
+   "sweet_h2": 0.4,
+   "sweet_proj_h2": 0.3563,
+   "ev_h2": 87.21,
+   "xwoba_h2": 0.319
+  },
+  {
+   "batter": "Stephenson, Tyler",
+   "bip": 283,
+   "sweet_h1": 0.437,
+   "sweet_h2": 0.3986,
+   "sweet_proj_h2": 0.3778,
+   "ev_h2": 90.82,
+   "xwoba_h2": 0.411
+  },
+  {
+   "batter": "Perez, Salvador",
+   "bip": 468,
+   "sweet_h1": 0.343,
+   "sweet_h2": 0.3982,
+   "sweet_proj_h2": 0.3523,
+   "ev_h2": 89.78,
+   "xwoba_h2": 0.409
+  },
+  {
+   "batter": "Larnach, Trevor",
+   "bip": 304,
+   "sweet_h1": 0.3988,
+   "sweet_h2": 0.3972,
+   "sweet_proj_h2": 0.3674,
+   "ev_h2": 89.4,
+   "xwoba_h2": 0.354
+  },
+  {
+   "batter": "Arraez, Luis",
+   "bip": 582,
+   "sweet_h1": 0.4223,
+   "sweet_h2": 0.3951,
+   "sweet_proj_h2": 0.3738,
+   "ev_h2": 85.16,
+   "xwoba_h2": 0.305
+  },
+  {
+   "batter": "Betts, Mookie",
+   "bip": 421,
+   "sweet_h1": 0.45,
+   "sweet_h2": 0.3946,
+   "sweet_proj_h2": 0.3813,
+   "ev_h2": 90.34,
+   "xwoba_h2": 0.338
+  },
+  {
+   "batter": "Trout, Mike",
+   "bip": 349,
+   "sweet_h1": 0.3867,
+   "sweet_h2": 0.3929,
+   "sweet_proj_h2": 0.3641,
+   "ev_h2": 88.8,
+   "xwoba_h2": 0.421
+  },
+  {
+   "batter": "Hoerner, Nico",
+   "bip": 574,
+   "sweet_h1": 0.375,
+   "sweet_h2": 0.3921,
+   "sweet_proj_h2": 0.361,
+   "ev_h2": 86.2,
+   "xwoba_h2": 0.334
+  },
+  {
+   "batter": "Abreu, Wilyer",
+   "bip": 462,
+   "sweet_h1": 0.3766,
+   "sweet_h2": 0.3901,
+   "sweet_proj_h2": 0.3614,
+   "ev_h2": 89.71,
+   "xwoba_h2": 0.407
+  },
+  {
+   "batter": "Antonacci, Sam",
+   "bip": 398,
+   "sweet_h1": 0.407,
+   "sweet_h2": 0.3894,
+   "sweet_proj_h2": 0.3696,
+   "ev_h2": 87.05,
+   "xwoba_h2": 0.327
+  },
+  {
+   "batter": "Riley, Austin",
+   "bip": 370,
+   "sweet_h1": 0.3147,
+   "sweet_h2": 0.3873,
+   "sweet_proj_h2": 0.3446,
+   "ev_h2": 91.63,
+   "xwoba_h2": 0.427
+  },
+  {
+   "batter": "Henderson, Gunnar",
+   "bip": 469,
+   "sweet_h1": 0.3095,
+   "sweet_h2": 0.3871,
+   "sweet_proj_h2": 0.3432,
+   "ev_h2": 88.89,
+   "xwoba_h2": 0.377
+  },
+  {
+   "batter": "Goldschmidt, Paul",
+   "bip": 262,
+   "sweet_h1": 0.3526,
+   "sweet_h2": 0.3868,
+   "sweet_proj_h2": 0.3549,
+   "ev_h2": 86.13,
+   "xwoba_h2": 0.327
+  },
+  {
+   "batter": "Ruiz, Keibert",
+   "bip": 298,
+   "sweet_h1": 0.3108,
+   "sweet_h2": 0.3867,
+   "sweet_proj_h2": 0.3436,
+   "ev_h2": 87.08,
+   "xwoba_h2": 0.304
+  },
+  {
+   "batter": "Young, Jacob",
+   "bip": 345,
+   "sweet_h1": 0.3692,
+   "sweet_h2": 0.3867,
+   "sweet_proj_h2": 0.3594,
+   "ev_h2": 84.99,
+   "xwoba_h2": 0.324
+  },
+  {
+   "batter": "Bellinger, Cody",
+   "bip": 411,
+   "sweet_h1": 0.4153,
+   "sweet_h2": 0.3865,
+   "sweet_proj_h2": 0.3719,
+   "ev_h2": 89.49,
+   "xwoba_h2": 0.329
+  },
+  {
+   "batter": "Bleday, JJ",
+   "bip": 346,
+   "sweet_h1": 0.4444,
+   "sweet_h2": 0.3861,
+   "sweet_proj_h2": 0.3798,
+   "ev_h2": 87.11,
+   "xwoba_h2": 0.362
+  },
+  {
+   "batter": "Pages, Andy",
+   "bip": 404,
+   "sweet_h1": 0.3745,
+   "sweet_h2": 0.3856,
+   "sweet_proj_h2": 0.3608,
+   "ev_h2": 87.97,
+   "xwoba_h2": 0.385
+  },
+  {
+   "batter": "Naylor, Josh",
+   "bip": 517,
+   "sweet_h1": 0.3385,
+   "sweet_h2": 0.3846,
+   "sweet_proj_h2": 0.3511,
+   "ev_h2": 85.95,
+   "xwoba_h2": 0.311
+  },
+  {
+   "batter": "Harper, Bryce",
+   "bip": 436,
+   "sweet_h1": 0.3991,
+   "sweet_h2": 0.3846,
+   "sweet_proj_h2": 0.3675,
+   "ev_h2": 89.05,
+   "xwoba_h2": 0.398
+  },
+  {
+   "batter": "Lowe, Nathaniel",
+   "bip": 285,
+   "sweet_h1": 0.438,
+   "sweet_h2": 0.3841,
+   "sweet_proj_h2": 0.378,
+   "ev_h2": 90.13,
+   "xwoba_h2": 0.372
+  },
+  {
+   "batter": "McCarthy, Jake",
+   "bip": 455,
+   "sweet_h1": 0.392,
+   "sweet_h2": 0.3835,
+   "sweet_proj_h2": 0.3656,
+   "ev_h2": 83.59,
+   "xwoba_h2": 0.358
+  },
+  {
+   "batter": "Horwitz, Spencer",
+   "bip": 317,
+   "sweet_h1": 0.3095,
+   "sweet_h2": 0.3832,
+   "sweet_proj_h2": 0.3432,
+   "ev_h2": 86.37,
+   "xwoba_h2": 0.267
+  },
+  {
+   "batter": "Hamilton, David",
+   "bip": 252,
+   "sweet_h1": 0.2701,
+   "sweet_h2": 0.3826,
+   "sweet_proj_h2": 0.3325,
+   "ev_h2": 84.16,
+   "xwoba_h2": 0.337
+  },
+  {
+   "batter": "Baty, Brett",
+   "bip": 300,
+   "sweet_h1": 0.3659,
+   "sweet_h2": 0.3824,
+   "sweet_proj_h2": 0.3585,
+   "ev_h2": 92.24,
+   "xwoba_h2": 0.436
+  },
+  {
+   "batter": "McGonigle, Kevin",
+   "bip": 508,
+   "sweet_h1": 0.3695,
+   "sweet_h2": 0.3822,
+   "sweet_proj_h2": 0.3595,
+   "ev_h2": 87.68,
+   "xwoba_h2": 0.354
+  },
+  {
+   "batter": "De La Cruz, Elly",
+   "bip": 379,
+   "sweet_h1": 0.3962,
+   "sweet_h2": 0.3818,
+   "sweet_proj_h2": 0.3667,
+   "ev_h2": 94.93,
+   "xwoba_h2": 0.492
+  },
+  {
+   "batter": "McNeil, Jeff",
+   "bip": 423,
+   "sweet_h1": 0.3941,
+   "sweet_h2": 0.3818,
+   "sweet_proj_h2": 0.3661,
+   "ev_h2": 86.19,
+   "xwoba_h2": 0.304
+  },
+  {
+   "batter": "Benge, Carson",
+   "bip": 450,
+   "sweet_h1": 0.4324,
+   "sweet_h2": 0.3816,
+   "sweet_proj_h2": 0.3765,
+   "ev_h2": 87.41,
+   "xwoba_h2": 0.4
+  },
+  {
+   "batter": "Johnston, Troy",
+   "bip": 316,
+   "sweet_h1": 0.4444,
+   "sweet_h2": 0.3814,
+   "sweet_proj_h2": 0.3798,
+   "ev_h2": 90.11,
+   "xwoba_h2": 0.333
+  },
+  {
+   "batter": "Bohm, Alec",
+   "bip": 483,
+   "sweet_h1": 0.3361,
+   "sweet_h2": 0.3808,
+   "sweet_proj_h2": 0.3504,
+   "ev_h2": 91.64,
+   "xwoba_h2": 0.385
+  },
+  {
+   "batter": "Tucker, Kyle",
+   "bip": 439,
+   "sweet_h1": 0.3474,
+   "sweet_h2": 0.3805,
+   "sweet_proj_h2": 0.3535,
+   "ev_h2": 88.21,
+   "xwoba_h2": 0.343
+  },
+  {
+   "batter": "Rumfield, TJ",
+   "bip": 460,
+   "sweet_h1": 0.3889,
+   "sweet_h2": 0.3805,
+   "sweet_proj_h2": 0.3647,
+   "ev_h2": 84.23,
+   "xwoba_h2": 0.333
+  },
+  {
+   "batter": "Straw, Myles",
+   "bip": 254,
+   "sweet_h1": 0.3028,
+   "sweet_h2": 0.3793,
+   "sweet_proj_h2": 0.3414,
+   "ev_h2": 85.2,
+   "xwoba_h2": 0.284
+  },
+  {
+   "batter": "Sanoja, Javier",
+   "bip": 421,
+   "sweet_h1": 0.293,
+   "sweet_h2": 0.3788,
+   "sweet_proj_h2": 0.3387,
+   "ev_h2": 86.65,
+   "xwoba_h2": 0.319
+  },
+  {
+   "batter": "Ohtani, Shohei",
+   "bip": 372,
+   "sweet_h1": 0.4236,
+   "sweet_h2": 0.3787,
+   "sweet_proj_h2": 0.3741,
+   "ev_h2": 92.6,
+   "xwoba_h2": 0.485
+  },
+  {
+   "batter": "Rice, Ben",
+   "bip": 414,
+   "sweet_h1": 0.4183,
+   "sweet_h2": 0.3786,
+   "sweet_proj_h2": 0.3727,
+   "ev_h2": 92.18,
+   "xwoba_h2": 0.459
+  },
+  {
+   "batter": "Grisham, Trent",
+   "bip": 332,
+   "sweet_h1": 0.375,
+   "sweet_h2": 0.3784,
+   "sweet_proj_h2": 0.361,
+   "ev_h2": 90.6,
+   "xwoba_h2": 0.348
+  },
+  {
+   "batter": "Gonzales, Nick",
+   "bip": 451,
+   "sweet_h1": 0.3319,
+   "sweet_h2": 0.3784,
+   "sweet_proj_h2": 0.3493,
+   "ev_h2": 86.75,
+   "xwoba_h2": 0.338
+  },
+  {
+   "batter": "Contreras, Willson",
+   "bip": 314,
+   "sweet_h1": 0.3487,
+   "sweet_h2": 0.3782,
+   "sweet_proj_h2": 0.3538,
+   "ev_h2": 89.35,
+   "xwoba_h2": 0.435
+  },
+  {
+   "batter": "Stott, Bryson",
+   "bip": 438,
+   "sweet_h1": 0.3395,
+   "sweet_h2": 0.3767,
+   "sweet_proj_h2": 0.3514,
+   "ev_h2": 89.31,
+   "xwoba_h2": 0.35
+  },
+  {
+   "batter": "Martínez, Angel",
+   "bip": 299,
+   "sweet_h1": 0.3793,
+   "sweet_h2": 0.376,
+   "sweet_proj_h2": 0.3621,
+   "ev_h2": 86.92,
+   "xwoba_h2": 0.352
+  },
+  {
+   "batter": "Baldwin, Drake",
+   "bip": 419,
+   "sweet_h1": 0.4037,
+   "sweet_h2": 0.376,
+   "sweet_proj_h2": 0.3687,
+   "ev_h2": 91.39,
+   "xwoba_h2": 0.416
+  },
+  {
+   "batter": "Busch, Michael",
+   "bip": 439,
+   "sweet_h1": 0.3578,
+   "sweet_h2": 0.3756,
+   "sweet_proj_h2": 0.3563,
+   "ev_h2": 88.4,
+   "xwoba_h2": 0.358
+  },
+  {
+   "batter": "Rocchio, Brayan",
+   "bip": 451,
+   "sweet_h1": 0.3661,
+   "sweet_h2": 0.3744,
+   "sweet_proj_h2": 0.3586,
+   "ev_h2": 87.17,
+   "xwoba_h2": 0.299
+  },
+  {
+   "batter": "Acuña Jr., Ronald",
+   "bip": 308,
+   "sweet_h1": 0.3379,
+   "sweet_h2": 0.3742,
+   "sweet_proj_h2": 0.3509,
+   "ev_h2": 89.19,
+   "xwoba_h2": 0.425
+  },
+  {
+   "batter": "Benintendi, Andrew",
+   "bip": 312,
+   "sweet_h1": 0.3951,
+   "sweet_h2": 0.3733,
+   "sweet_proj_h2": 0.3664,
+   "ev_h2": 88.86,
+   "xwoba_h2": 0.331
+  },
+  {
+   "batter": "Walls, Taylor",
+   "bip": 267,
+   "sweet_h1": 0.3308,
+   "sweet_h2": 0.3723,
+   "sweet_proj_h2": 0.349,
+   "ev_h2": 82.75,
+   "xwoba_h2": 0.272
+  },
+  {
+   "batter": "Keaschall, Luke",
+   "bip": 448,
+   "sweet_h1": 0.3874,
+   "sweet_h2": 0.3717,
+   "sweet_proj_h2": 0.3643,
+   "ev_h2": 85.64,
+   "xwoba_h2": 0.332
+  },
+  {
+   "batter": "Vargas, Miguel",
+   "bip": 468,
+   "sweet_h1": 0.4286,
+   "sweet_h2": 0.3713,
+   "sweet_proj_h2": 0.3755,
+   "ev_h2": 90.17,
+   "xwoba_h2": 0.389
+  },
+  {
+   "batter": "Burleson, Alec",
+   "bip": 487,
+   "sweet_h1": 0.3502,
+   "sweet_h2": 0.3696,
+   "sweet_proj_h2": 0.3543,
+   "ev_h2": 92.26,
+   "xwoba_h2": 0.433
+  },
+  {
+   "batter": "O'Hearn, Ryan",
+   "bip": 311,
+   "sweet_h1": 0.3492,
+   "sweet_h2": 0.3689,
+   "sweet_proj_h2": 0.354,
+   "ev_h2": 88.27,
+   "xwoba_h2": 0.346
+  },
+  {
+   "batter": "Peña, Jeremy",
+   "bip": 334,
+   "sweet_h1": 0.3542,
+   "sweet_h2": 0.3684,
+   "sweet_proj_h2": 0.3553,
+   "ev_h2": 89.71,
+   "xwoba_h2": 0.419
+  },
+  {
+   "batter": "Bregman, Alex",
+   "bip": 511,
+   "sweet_h1": 0.3372,
+   "sweet_h2": 0.3676,
+   "sweet_proj_h2": 0.3507,
+   "ev_h2": 88.62,
+   "xwoba_h2": 0.339
+  },
+  {
+   "batter": "Torkelson, Spencer",
+   "bip": 335,
+   "sweet_h1": 0.4793,
+   "sweet_h2": 0.3675,
+   "sweet_proj_h2": 0.3892,
+   "ev_h2": 88.84,
+   "xwoba_h2": 0.388
+  },
+  {
+   "batter": "Realmuto, J.T.",
+   "bip": 318,
+   "sweet_h1": 0.3553,
+   "sweet_h2": 0.3675,
+   "sweet_proj_h2": 0.3556,
+   "ev_h2": 89.45,
+   "xwoba_h2": 0.366
+  },
+  {
+   "batter": "Dingler, Dillon",
+   "bip": 416,
+   "sweet_h1": 0.4393,
+   "sweet_h2": 0.3663,
+   "sweet_proj_h2": 0.3784,
+   "ev_h2": 86.88,
+   "xwoba_h2": 0.355
+  },
+  {
+   "batter": "Hicks, Liam",
+   "bip": 429,
+   "sweet_h1": 0.2768,
+   "sweet_h2": 0.3659,
+   "sweet_proj_h2": 0.3344,
+   "ev_h2": 83.56,
+   "xwoba_h2": 0.309
+  },
+  {
+   "batter": "Muncy, Max",
+   "bip": 517,
+   "sweet_h1": 0.3507,
+   "sweet_h2": 0.3655,
+   "sweet_proj_h2": 0.3544,
+   "ev_h2": 88.74,
+   "xwoba_h2": 0.379
+  },
+  {
+   "batter": "Dubón, Mauricio",
+   "bip": 499,
+   "sweet_h1": 0.4017,
+   "sweet_h2": 0.3654,
+   "sweet_proj_h2": 0.3682,
+   "ev_h2": 86.42,
+   "xwoba_h2": 0.291
+  },
+  {
+   "batter": "Marsh, Brandon",
+   "bip": 386,
+   "sweet_h1": 0.4808,
+   "sweet_h2": 0.3652,
+   "sweet_proj_h2": 0.3896,
+   "ev_h2": 88.09,
+   "xwoba_h2": 0.326
+  },
+  {
+   "batter": "Jensen, Carter",
+   "bip": 363,
+   "sweet_h1": 0.3351,
+   "sweet_h2": 0.3652,
+   "sweet_proj_h2": 0.3502,
+   "ev_h2": 92.05,
+   "xwoba_h2": 0.44
+  },
+  {
+   "batter": "Ward, Taylor",
+   "bip": 369,
+   "sweet_h1": 0.3793,
+   "sweet_h2": 0.365,
+   "sweet_proj_h2": 0.3621,
+   "ev_h2": 87.4,
+   "xwoba_h2": 0.312
+  },
+  {
+   "batter": "Stewart, Sal",
+   "bip": 467,
+   "sweet_h1": 0.3727,
+   "sweet_h2": 0.3644,
+   "sweet_proj_h2": 0.3603,
+   "ev_h2": 90.29,
+   "xwoba_h2": 0.401
+  },
+  {
+   "batter": "Loftin, Nick",
+   "bip": 302,
+   "sweet_h1": 0.3814,
+   "sweet_h2": 0.3641,
+   "sweet_proj_h2": 0.3627,
+   "ev_h2": 84.83,
+   "xwoba_h2": 0.29
+  },
+  {
+   "batter": "Moreno, Gabriel",
+   "bip": 402,
+   "sweet_h1": 0.3882,
+   "sweet_h2": 0.364,
+   "sweet_proj_h2": 0.3645,
+   "ev_h2": 88.85,
+   "xwoba_h2": 0.368
+  },
+  {
+   "batter": "Duran, Ezequiel",
+   "bip": 401,
+   "sweet_h1": 0.3536,
+   "sweet_h2": 0.3636,
+   "sweet_proj_h2": 0.3552,
+   "ev_h2": 88.24,
+   "xwoba_h2": 0.35
+  },
+  {
+   "batter": "Cortes, Carlos",
+   "bip": 281,
+   "sweet_h1": 0.3758,
+   "sweet_h2": 0.3629,
+   "sweet_proj_h2": 0.3612,
+   "ev_h2": 86.72,
+   "xwoba_h2": 0.271
+  },
+  {
+   "batter": "Witt Jr., Bobby",
+   "bip": 448,
+   "sweet_h1": 0.4149,
+   "sweet_h2": 0.3623,
+   "sweet_proj_h2": 0.3718,
+   "ev_h2": 91.03,
+   "xwoba_h2": 0.416
+  },
+  {
+   "batter": "Suzuki, Seiya",
+   "bip": 393,
+   "sweet_h1": 0.3905,
+   "sweet_h2": 0.3616,
+   "sweet_proj_h2": 0.3652,
+   "ev_h2": 87.77,
+   "xwoba_h2": 0.384
+  },
+  {
+   "batter": "García Jr., Luis",
+   "bip": 418,
+   "sweet_h1": 0.3415,
+   "sweet_h2": 0.3615,
+   "sweet_proj_h2": 0.3519,
+   "ev_h2": 90.81,
+   "xwoba_h2": 0.413
+  },
+  {
+   "batter": "Machado, Manny",
+   "bip": 453,
+   "sweet_h1": 0.3318,
+   "sweet_h2": 0.3602,
+   "sweet_proj_h2": 0.3493,
+   "ev_h2": 89.91,
+   "xwoba_h2": 0.383
+  },
+  {
+   "batter": "Abrams, CJ",
+   "bip": 426,
+   "sweet_h1": 0.3407,
+   "sweet_h2": 0.36,
+   "sweet_proj_h2": 0.3517,
+   "ev_h2": 89.16,
+   "xwoba_h2": 0.409
+  },
+  {
+   "batter": "Walker, Christian",
+   "bip": 426,
+   "sweet_h1": 0.3077,
+   "sweet_h2": 0.3594,
+   "sweet_proj_h2": 0.3427,
+   "ev_h2": 87.99,
+   "xwoba_h2": 0.364
+  },
+  {
+   "batter": "Church, Nathan",
+   "bip": 358,
+   "sweet_h1": 0.3493,
+   "sweet_h2": 0.3585,
+   "sweet_proj_h2": 0.354,
+   "ev_h2": 83.57,
+   "xwoba_h2": 0.292
+  },
+  {
+   "batter": "Wetherholt, JJ",
+   "bip": 432,
+   "sweet_h1": 0.3682,
+   "sweet_h2": 0.3575,
+   "sweet_proj_h2": 0.3591,
+   "ev_h2": 89.34,
+   "xwoba_h2": 0.367
+  },
+  {
+   "batter": "Alvarez, Yordan",
+   "bip": 450,
+   "sweet_h1": 0.4684,
+   "sweet_h2": 0.3568,
+   "sweet_proj_h2": 0.3863,
+   "ev_h2": 94.46,
+   "xwoba_h2": 0.454
+  },
+  {
+   "batter": "Soto, Juan",
+   "bip": 335,
+   "sweet_h1": 0.3229,
+   "sweet_h2": 0.3566,
+   "sweet_proj_h2": 0.3469,
+   "ev_h2": 91.75,
+   "xwoba_h2": 0.417
+  },
+  {
+   "batter": "Pasquantino, Vinnie",
+   "bip": 349,
+   "sweet_h1": 0.3835,
+   "sweet_h2": 0.3566,
+   "sweet_proj_h2": 0.3633,
+   "ev_h2": 92.04,
+   "xwoba_h2": 0.389
+  },
+  {
+   "batter": "Schwarber, Kyle",
+   "bip": 366,
+   "sweet_h1": 0.4286,
+   "sweet_h2": 0.356,
+   "sweet_proj_h2": 0.3755,
+   "ev_h2": 91.4,
+   "xwoba_h2": 0.418
+  },
+  {
+   "batter": "Ortiz, Joey",
+   "bip": 294,
+   "sweet_h1": 0.2519,
+   "sweet_h2": 0.3558,
+   "sweet_proj_h2": 0.3276,
+   "ev_h2": 89.54,
+   "xwoba_h2": 0.361
+  },
+  {
+   "batter": "Langford, Wyatt",
+   "bip": 305,
+   "sweet_h1": 0.288,
+   "sweet_h2": 0.3556,
+   "sweet_proj_h2": 0.3374,
+   "ev_h2": 88.49,
+   "xwoba_h2": 0.358
+  },
+  {
+   "batter": "Ramos, Heliot",
+   "bip": 282,
+   "sweet_h1": 0.3448,
+   "sweet_h2": 0.3554,
+   "sweet_proj_h2": 0.3528,
+   "ev_h2": 92.28,
+   "xwoba_h2": 0.423
+  },
+  {
+   "batter": "Okamoto, Kazuma",
+   "bip": 388,
+   "sweet_h1": 0.367,
+   "sweet_h2": 0.355,
+   "sweet_proj_h2": 0.3588,
+   "ev_h2": 89.13,
+   "xwoba_h2": 0.391
+  },
+  {
+   "batter": "Lowe, Brandon",
+   "bip": 402,
+   "sweet_h1": 0.3657,
+   "sweet_h2": 0.3548,
+   "sweet_proj_h2": 0.3585,
+   "ev_h2": 91.43,
+   "xwoba_h2": 0.432
+  },
+  {
+   "batter": "Caballero, José",
+   "bip": 304,
+   "sweet_h1": 0.3333,
+   "sweet_h2": 0.3543,
+   "sweet_proj_h2": 0.3497,
+   "ev_h2": 81.21,
+   "xwoba_h2": 0.343
+  },
+  {
+   "batter": "Meidroth, Chase",
+   "bip": 426,
+   "sweet_h1": 0.3507,
+   "sweet_h2": 0.3535,
+   "sweet_proj_h2": 0.3544,
+   "ev_h2": 85.12,
+   "xwoba_h2": 0.34
+  },
+  {
+   "batter": "Adames, Willy",
+   "bip": 326,
+   "sweet_h1": 0.3884,
+   "sweet_h2": 0.3529,
+   "sweet_proj_h2": 0.3646,
+   "ev_h2": 84.85,
+   "xwoba_h2": 0.377
+  },
+  {
+   "batter": "Vivas, Jorbit",
+   "bip": 262,
+   "sweet_h1": 0.3571,
+   "sweet_h2": 0.3529,
+   "sweet_proj_h2": 0.3561,
+   "ev_h2": 82.3,
+   "xwoba_h2": 0.261
+  },
+  {
+   "batter": "Bell, Josh",
+   "bip": 450,
+   "sweet_h1": 0.3694,
+   "sweet_h2": 0.3509,
+   "sweet_proj_h2": 0.3595,
+   "ev_h2": 90.42,
+   "xwoba_h2": 0.387
+  },
+  {
+   "batter": "Mitchell, Garrett",
+   "bip": 295,
+   "sweet_h1": 0.3106,
+   "sweet_h2": 0.3497,
+   "sweet_proj_h2": 0.3435,
+   "ev_h2": 93.81,
+   "xwoba_h2": 0.49
+  },
+  {
+   "batter": "Arozarena, Randy",
+   "bip": 430,
+   "sweet_h1": 0.3971,
+   "sweet_h2": 0.3496,
+   "sweet_proj_h2": 0.367,
+   "ev_h2": 90.13,
+   "xwoba_h2": 0.383
+  },
+  {
+   "batter": "Grissom, Vaughn",
+   "bip": 342,
+   "sweet_h1": 0.3529,
+   "sweet_h2": 0.3495,
+   "sweet_proj_h2": 0.355,
+   "ev_h2": 86.08,
+   "xwoba_h2": 0.337
+  },
+  {
+   "batter": "Canzone, Dominic",
+   "bip": 370,
+   "sweet_h1": 0.4126,
+   "sweet_h2": 0.348,
+   "sweet_proj_h2": 0.3712,
+   "ev_h2": 89.91,
+   "xwoba_h2": 0.399
+  },
+  {
+   "batter": "Triolo, Jared",
+   "bip": 252,
+   "sweet_h1": 0.3429,
+   "sweet_h2": 0.3469,
+   "sweet_proj_h2": 0.3523,
+   "ev_h2": 84.93,
+   "xwoba_h2": 0.307
+  },
+  {
+   "batter": "Jeffers, Ryan",
+   "bip": 254,
+   "sweet_h1": 0.3762,
+   "sweet_h2": 0.3464,
+   "sweet_proj_h2": 0.3613,
+   "ev_h2": 86.87,
+   "xwoba_h2": 0.345
+  },
+  {
+   "batter": "DeLauter, Chase",
+   "bip": 414,
+   "sweet_h1": 0.3756,
+   "sweet_h2": 0.3445,
+   "sweet_proj_h2": 0.3611,
+   "ev_h2": 92.72,
+   "xwoba_h2": 0.372
+  },
+  {
+   "batter": "Lewis, Royce",
+   "bip": 338,
+   "sweet_h1": 0.3659,
+   "sweet_h2": 0.3442,
+   "sweet_proj_h2": 0.3585,
+   "ev_h2": 89.84,
+   "xwoba_h2": 0.379
+  },
+  {
+   "batter": "Castro, Willi",
+   "bip": 299,
+   "sweet_h1": 0.3295,
+   "sweet_h2": 0.3415,
+   "sweet_proj_h2": 0.3486,
+   "ev_h2": 85.72,
+   "xwoba_h2": 0.395
+  },
+  {
+   "batter": "Winn, Masyn",
+   "bip": 360,
+   "sweet_h1": 0.3429,
+   "sweet_h2": 0.34,
+   "sweet_proj_h2": 0.3523,
+   "ev_h2": 89.46,
+   "xwoba_h2": 0.337
+  },
+  {
+   "batter": "Stowers, Kyle",
+   "bip": 288,
+   "sweet_h1": 0.3478,
+   "sweet_h2": 0.34,
+   "sweet_proj_h2": 0.3536,
+   "ev_h2": 94.14,
+   "xwoba_h2": 0.444
+  },
+  {
+   "batter": "Tovar, Ezequiel",
+   "bip": 343,
+   "sweet_h1": 0.3737,
+   "sweet_h2": 0.3399,
+   "sweet_proj_h2": 0.3606,
+   "ev_h2": 84.75,
+   "xwoba_h2": 0.335
+  },
+  {
+   "batter": "Nimmo, Brandon",
+   "bip": 447,
+   "sweet_h1": 0.39,
+   "sweet_h2": 0.3398,
+   "sweet_proj_h2": 0.365,
+   "ev_h2": 91.43,
+   "xwoba_h2": 0.351
+  },
+  {
+   "batter": "Rafaela, Ceddanne",
+   "bip": 423,
+   "sweet_h1": 0.3871,
+   "sweet_h2": 0.3398,
+   "sweet_proj_h2": 0.3643,
+   "ev_h2": 86.4,
+   "xwoba_h2": 0.343
+  },
+  {
+   "batter": "Wilson, Jacob",
+   "bip": 279,
+   "sweet_h1": 0.3239,
+   "sweet_h2": 0.3398,
+   "sweet_proj_h2": 0.3471,
+   "ev_h2": 83.42,
+   "xwoba_h2": 0.307
+  },
+  {
+   "batter": "Edwards, Xavier",
+   "bip": 440,
+   "sweet_h1": 0.393,
+   "sweet_h2": 0.3388,
+   "sweet_proj_h2": 0.3658,
+   "ev_h2": 84.77,
+   "xwoba_h2": 0.288
+  },
+  {
+   "batter": "Ewing, A.J.",
+   "bip": 313,
+   "sweet_h1": 0.42,
+   "sweet_h2": 0.338,
+   "sweet_proj_h2": 0.3732,
+   "ev_h2": 89.16,
+   "xwoba_h2": 0.375
+  },
+  {
+   "batter": "Lee, Jung Hoo",
+   "bip": 485,
+   "sweet_h1": 0.4055,
+   "sweet_h2": 0.3377,
+   "sweet_proj_h2": 0.3692,
+   "ev_h2": 87.0,
+   "xwoba_h2": 0.303
+  },
+  {
+   "batter": "Raleigh, Cal",
+   "bip": 291,
+   "sweet_h1": 0.344,
+   "sweet_h2": 0.3373,
+   "sweet_proj_h2": 0.3526,
+   "ev_h2": 91.86,
+   "xwoba_h2": 0.406
+  },
+  {
+   "batter": "Ramírez, José",
+   "bip": 411,
+   "sweet_h1": 0.3789,
+   "sweet_h2": 0.337,
+   "sweet_proj_h2": 0.362,
+   "ev_h2": 86.48,
+   "xwoba_h2": 0.282
+  },
+  {
+   "batter": "McLain, Matt",
+   "bip": 297,
+   "sweet_h1": 0.4171,
+   "sweet_h2": 0.3361,
+   "sweet_proj_h2": 0.3724,
+   "ev_h2": 84.28,
+   "xwoba_h2": 0.314
+  },
+  {
+   "batter": "Yastrzemski, Mike",
+   "bip": 265,
+   "sweet_h1": 0.3497,
+   "sweet_h2": 0.3361,
+   "sweet_proj_h2": 0.3541,
+   "ev_h2": 89.31,
+   "xwoba_h2": 0.4
+  },
+  {
+   "batter": "Chisholm Jr., Jazz",
+   "bip": 316,
+   "sweet_h1": 0.2984,
+   "sweet_h2": 0.336,
+   "sweet_proj_h2": 0.3402,
+   "ev_h2": 88.8,
+   "xwoba_h2": 0.38
+  },
+  {
+   "batter": "Hernández, Teoscar",
+   "bip": 309,
+   "sweet_h1": 0.3622,
+   "sweet_h2": 0.3352,
+   "sweet_proj_h2": 0.3575,
+   "ev_h2": 90.63,
+   "xwoba_h2": 0.422
+  },
+  {
+   "batter": "Marte, Ketel",
+   "bip": 478,
+   "sweet_h1": 0.3346,
+   "sweet_h2": 0.3349,
+   "sweet_proj_h2": 0.35,
+   "ev_h2": 88.92,
+   "xwoba_h2": 0.339
+  },
+  {
+   "batter": "Lukes, Nathan",
+   "bip": 347,
+   "sweet_h1": 0.3333,
+   "sweet_h2": 0.3348,
+   "sweet_proj_h2": 0.3497,
+   "ev_h2": 86.46,
+   "xwoba_h2": 0.303
+  },
+  {
+   "batter": "Chourio, Jackson",
+   "bip": 389,
+   "sweet_h1": 0.3542,
+   "sweet_h2": 0.3347,
+   "sweet_proj_h2": 0.3553,
+   "ev_h2": 91.15,
+   "xwoba_h2": 0.426
+  },
+  {
+   "batter": "Durbin, Caleb",
+   "bip": 431,
+   "sweet_h1": 0.275,
+   "sweet_h2": 0.3333,
+   "sweet_proj_h2": 0.3339,
+   "ev_h2": 80.66,
+   "xwoba_h2": 0.273
+  },
+  {
+   "batter": "Clemens, Kody",
+   "bip": 405,
+   "sweet_h1": 0.3656,
+   "sweet_h2": 0.3333,
+   "sweet_proj_h2": 0.3584,
+   "ev_h2": 91.15,
+   "xwoba_h2": 0.399
+  },
+  {
+   "batter": "Tatis Jr., Fernando",
+   "bip": 502,
+   "sweet_h1": 0.3417,
+   "sweet_h2": 0.3321,
+   "sweet_proj_h2": 0.3519,
+   "ev_h2": 93.37,
+   "xwoba_h2": 0.457
+  },
+  {
+   "batter": "Lee, Brooks",
+   "bip": 487,
+   "sweet_h1": 0.3417,
+   "sweet_h2": 0.332,
+   "sweet_proj_h2": 0.3519,
+   "ev_h2": 88.61,
+   "xwoba_h2": 0.321
+  },
+  {
+   "batter": "Olson, Matt",
+   "bip": 459,
+   "sweet_h1": 0.3305,
+   "sweet_h2": 0.3319,
+   "sweet_proj_h2": 0.3489,
+   "ev_h2": 92.35,
+   "xwoba_h2": 0.428
+  },
+  {
+   "batter": "Peters, Tristan",
+   "bip": 347,
+   "sweet_h1": 0.3688,
+   "sweet_h2": 0.3316,
+   "sweet_proj_h2": 0.3593,
+   "ev_h2": 86.69,
+   "xwoba_h2": 0.351
+  },
+  {
+   "batter": "Herrera, Iván",
+   "bip": 468,
+   "sweet_h1": 0.3158,
+   "sweet_h2": 0.3292,
+   "sweet_proj_h2": 0.3449,
+   "ev_h2": 88.93,
+   "xwoba_h2": 0.345
+  },
+  {
+   "batter": "Murakami, Munetaka",
+   "bip": 257,
+   "sweet_h1": 0.3083,
+   "sweet_h2": 0.3285,
+   "sweet_proj_h2": 0.3429,
+   "ev_h2": 93.59,
+   "xwoba_h2": 0.473
+  },
+  {
+   "batter": "Hernández, Heriberto",
+   "bip": 315,
+   "sweet_h1": 0.3504,
+   "sweet_h2": 0.3283,
+   "sweet_proj_h2": 0.3543,
+   "ev_h2": 91.29,
+   "xwoba_h2": 0.438
+  },
+  {
+   "batter": "Swanson, Dansby",
+   "bip": 315,
+   "sweet_h1": 0.2895,
+   "sweet_h2": 0.328,
+   "sweet_proj_h2": 0.3378,
+   "ev_h2": 89.07,
+   "xwoba_h2": 0.389
+  },
+  {
+   "batter": "Montgomery, Colson",
+   "bip": 342,
+   "sweet_h1": 0.3722,
+   "sweet_h2": 0.3272,
+   "sweet_proj_h2": 0.3602,
+   "ev_h2": 86.97,
+   "xwoba_h2": 0.382
+  },
+  {
+   "batter": "Caratini, Victor",
+   "bip": 255,
+   "sweet_h1": 0.4156,
+   "sweet_h2": 0.3267,
+   "sweet_proj_h2": 0.372,
+   "ev_h2": 88.97,
+   "xwoba_h2": 0.268
+  },
+  {
+   "batter": "Rodríguez, Julio",
+   "bip": 454,
+   "sweet_h1": 0.3294,
+   "sweet_h2": 0.3267,
+   "sweet_proj_h2": 0.3486,
+   "ev_h2": 90.0,
+   "xwoba_h2": 0.386
+  },
+  {
+   "batter": "Palacios, Richie",
+   "bip": 275,
+   "sweet_h1": 0.3594,
+   "sweet_h2": 0.3265,
+   "sweet_proj_h2": 0.3567,
+   "ev_h2": 86.06,
+   "xwoba_h2": 0.312
+  },
+  {
+   "batter": "Butler, Lawrence",
+   "bip": 334,
+   "sweet_h1": 0.3406,
+   "sweet_h2": 0.3265,
+   "sweet_proj_h2": 0.3516,
+   "ev_h2": 90.63,
+   "xwoba_h2": 0.403
+  },
+  {
+   "batter": "Caglianone, Jac",
+   "bip": 369,
+   "sweet_h1": 0.4,
+   "sweet_h2": 0.3247,
+   "sweet_proj_h2": 0.3677,
+   "ev_h2": 92.6,
+   "xwoba_h2": 0.411
+  },
+  {
+   "batter": "Young, Cole",
+   "bip": 471,
+   "sweet_h1": 0.3539,
+   "sweet_h2": 0.3246,
+   "sweet_proj_h2": 0.3553,
+   "ev_h2": 87.86,
+   "xwoba_h2": 0.321
+  },
+  {
+   "batter": "Harris II, Michael",
+   "bip": 474,
+   "sweet_h1": 0.3349,
+   "sweet_h2": 0.3244,
+   "sweet_proj_h2": 0.3501,
+   "ev_h2": 88.92,
+   "xwoba_h2": 0.368
+  },
+  {
+   "batter": "Moniak, Mickey",
+   "bip": 291,
+   "sweet_h1": 0.3475,
+   "sweet_h2": 0.3237,
+   "sweet_proj_h2": 0.3535,
+   "ev_h2": 89.89,
+   "xwoba_h2": 0.337
+  },
+  {
+   "batter": "Contreras, William",
+   "bip": 481,
+   "sweet_h1": 0.3452,
+   "sweet_h2": 0.3231,
+   "sweet_proj_h2": 0.3529,
+   "ev_h2": 89.99,
+   "xwoba_h2": 0.326
+  },
+  {
+   "batter": "Duran, Jarren",
+   "bip": 390,
+   "sweet_h1": 0.335,
+   "sweet_h2": 0.3209,
+   "sweet_proj_h2": 0.3501,
+   "ev_h2": 88.8,
+   "xwoba_h2": 0.386
+  },
+  {
+   "batter": "Arenado, Nolan",
+   "bip": 416,
+   "sweet_h1": 0.3627,
+   "sweet_h2": 0.3208,
+   "sweet_proj_h2": 0.3576,
+   "ev_h2": 85.19,
+   "xwoba_h2": 0.324
+  },
+  {
+   "batter": "Adell, Jo",
+   "bip": 447,
+   "sweet_h1": 0.3566,
+   "sweet_h2": 0.3202,
+   "sweet_proj_h2": 0.356,
+   "ev_h2": 90.67,
+   "xwoba_h2": 0.41
+  },
+  {
+   "batter": "Giménez, Andrés",
+   "bip": 378,
+   "sweet_h1": 0.3103,
+   "sweet_h2": 0.32,
+   "sweet_proj_h2": 0.3434,
+   "ev_h2": 82.99,
+   "xwoba_h2": 0.318
+  },
+  {
+   "batter": "Goodman, Hunter",
+   "bip": 346,
+   "sweet_h1": 0.3497,
+   "sweet_h2": 0.319,
+   "sweet_proj_h2": 0.3541,
+   "ev_h2": 88.19,
+   "xwoba_h2": 0.42
+  },
+  {
+   "batter": "Diaz, Yainer",
+   "bip": 289,
+   "sweet_h1": 0.2804,
+   "sweet_h2": 0.3187,
+   "sweet_proj_h2": 0.3353,
+   "ev_h2": 90.35,
+   "xwoba_h2": 0.374
+  },
+  {
+   "batter": "Gelof, Zack",
+   "bip": 285,
+   "sweet_h1": 0.3203,
+   "sweet_h2": 0.3182,
+   "sweet_proj_h2": 0.3461,
+   "ev_h2": 89.37,
+   "xwoba_h2": 0.428
+  },
+  {
+   "batter": "Happ, Ian",
+   "bip": 358,
+   "sweet_h1": 0.3243,
+   "sweet_h2": 0.3179,
+   "sweet_proj_h2": 0.3472,
+   "ev_h2": 88.53,
+   "xwoba_h2": 0.35
+  },
+  {
+   "batter": "Mangum, Jake",
+   "bip": 340,
+   "sweet_h1": 0.2766,
+   "sweet_h2": 0.3166,
+   "sweet_proj_h2": 0.3343,
+   "ev_h2": 85.66,
+   "xwoba_h2": 0.319
+  },
+  {
+   "batter": "Lopez, Otto",
+   "bip": 546,
+   "sweet_h1": 0.3212,
+   "sweet_h2": 0.3162,
+   "sweet_proj_h2": 0.3464,
+   "ev_h2": 87.73,
+   "xwoba_h2": 0.324
+  },
+  {
+   "batter": "Turner, Trea",
+   "bip": 500,
+   "sweet_h1": 0.34,
+   "sweet_h2": 0.316,
+   "sweet_proj_h2": 0.3515,
+   "ev_h2": 88.06,
+   "xwoba_h2": 0.339
+  },
+  {
+   "batter": "Springer, George",
+   "bip": 369,
+   "sweet_h1": 0.3187,
+   "sweet_h2": 0.3155,
+   "sweet_proj_h2": 0.3457,
+   "ev_h2": 89.06,
+   "xwoba_h2": 0.34
+  },
+  {
+   "batter": "Kelly, Carson",
+   "bip": 310,
+   "sweet_h1": 0.3268,
+   "sweet_h2": 0.3121,
+   "sweet_proj_h2": 0.3479,
+   "ev_h2": 84.75,
+   "xwoba_h2": 0.308
+  },
+  {
+   "batter": "Semien, Marcus",
+   "bip": 393,
+   "sweet_h1": 0.3901,
+   "sweet_h2": 0.3118,
+   "sweet_proj_h2": 0.3651,
+   "ev_h2": 87.5,
+   "xwoba_h2": 0.279
+  },
+  {
+   "batter": "Walker, Jordan",
+   "bip": 439,
+   "sweet_h1": 0.3527,
+   "sweet_h2": 0.3116,
+   "sweet_proj_h2": 0.3549,
+   "ev_h2": 91.45,
+   "xwoba_h2": 0.4
+  },
+  {
+   "batter": "Vargas, Ildemaro",
+   "bip": 406,
+   "sweet_h1": 0.3184,
+   "sweet_h2": 0.3115,
+   "sweet_proj_h2": 0.3456,
+   "ev_h2": 87.3,
+   "xwoba_h2": 0.282
+  },
+  {
+   "batter": "Bazzana, Travis",
+   "bip": 347,
+   "sweet_h1": 0.3194,
+   "sweet_h2": 0.3103,
+   "sweet_proj_h2": 0.3459,
+   "ev_h2": 86.51,
+   "xwoba_h2": 0.308
+  },
+  {
+   "batter": "Díaz, Yandy",
+   "bip": 520,
+   "sweet_h1": 0.3239,
+   "sweet_h2": 0.3077,
+   "sweet_proj_h2": 0.3471,
+   "ev_h2": 91.11,
+   "xwoba_h2": 0.356
+  },
+  {
+   "batter": "Albies, Ozzie",
+   "bip": 520,
+   "sweet_h1": 0.3603,
+   "sweet_h2": 0.3065,
+   "sweet_proj_h2": 0.357,
+   "ev_h2": 86.92,
+   "xwoba_h2": 0.259
+  },
+  {
+   "batter": "Wood, James",
+   "bip": 337,
+   "sweet_h1": 0.4433,
+   "sweet_h2": 0.306,
+   "sweet_proj_h2": 0.3795,
+   "ev_h2": 95.67,
+   "xwoba_h2": 0.467
+  },
+  {
+   "batter": "Carroll, Corbin",
+   "bip": 434,
+   "sweet_h1": 0.3165,
+   "sweet_h2": 0.3056,
+   "sweet_proj_h2": 0.3451,
+   "ev_h2": 91.8,
+   "xwoba_h2": 0.37
+  },
+  {
+   "batter": "Yelich, Christian",
+   "bip": 310,
+   "sweet_h1": 0.3,
+   "sweet_h2": 0.3056,
+   "sweet_proj_h2": 0.3406,
+   "ev_h2": 88.43,
+   "xwoba_h2": 0.39
+  },
+  {
+   "batter": "Clement, Ernie",
+   "bip": 538,
+   "sweet_h1": 0.3493,
+   "sweet_h2": 0.3045,
+   "sweet_proj_h2": 0.354,
+   "ev_h2": 82.7,
+   "xwoba_h2": 0.245
+  },
+  {
+   "batter": "Rengifo, Luis",
+   "bip": 264,
+   "sweet_h1": 0.2901,
+   "sweet_h2": 0.3039,
+   "sweet_proj_h2": 0.338,
+   "ev_h2": 86.67,
+   "xwoba_h2": 0.329
+  },
+  {
+   "batter": "Altuve, Jose",
+   "bip": 410,
+   "sweet_h1": 0.3526,
+   "sweet_h2": 0.3038,
+   "sweet_proj_h2": 0.3549,
+   "ev_h2": 84.22,
+   "xwoba_h2": 0.269
+  },
+  {
+   "batter": "Smith, Cam",
+   "bip": 365,
+   "sweet_h1": 0.3553,
+   "sweet_h2": 0.3036,
+   "sweet_proj_h2": 0.3556,
+   "ev_h2": 87.85,
+   "xwoba_h2": 0.373
+  },
+  {
+   "batter": "Carter, Evan",
+   "bip": 279,
+   "sweet_h1": 0.3286,
+   "sweet_h2": 0.3022,
+   "sweet_proj_h2": 0.3484,
+   "ev_h2": 84.57,
+   "xwoba_h2": 0.317
+  },
+  {
+   "batter": "Crawford, J.P.",
+   "bip": 317,
+   "sweet_h1": 0.3955,
+   "sweet_h2": 0.3,
+   "sweet_proj_h2": 0.3665,
+   "ev_h2": 87.4,
+   "xwoba_h2": 0.303
+  },
+  {
+   "batter": "Crawford, Justin",
+   "bip": 343,
+   "sweet_h1": 0.3161,
+   "sweet_h2": 0.2959,
+   "sweet_proj_h2": 0.345,
+   "ev_h2": 87.19,
+   "xwoba_h2": 0.322
+  },
+  {
+   "batter": "Pederson, Joc",
+   "bip": 275,
+   "sweet_h1": 0.3515,
+   "sweet_h2": 0.2909,
+   "sweet_proj_h2": 0.3546,
+   "ev_h2": 92.3,
+   "xwoba_h2": 0.41
+  },
+  {
+   "batter": "Devers, Rafael",
+   "bip": 400,
+   "sweet_h1": 0.3458,
+   "sweet_h2": 0.2903,
+   "sweet_proj_h2": 0.3531,
+   "ev_h2": 93.77,
+   "xwoba_h2": 0.447
+  },
+  {
+   "batter": "Varsho, Daulton",
+   "bip": 378,
+   "sweet_h1": 0.3867,
+   "sweet_h2": 0.2893,
+   "sweet_proj_h2": 0.3641,
+   "ev_h2": 86.52,
+   "xwoba_h2": 0.29
+  },
+  {
+   "batter": "Bogaerts, Xander",
+   "bip": 415,
+   "sweet_h1": 0.2857,
+   "sweet_h2": 0.2878,
+   "sweet_proj_h2": 0.3368,
+   "ev_h2": 91.12,
+   "xwoba_h2": 0.342
+  },
+  {
+   "batter": "Collins, Isaac",
+   "bip": 325,
+   "sweet_h1": 0.3293,
+   "sweet_h2": 0.2848,
+   "sweet_proj_h2": 0.3486,
+   "ev_h2": 87.16,
+   "xwoba_h2": 0.29
+  },
+  {
+   "batter": "Guerrero Jr., Vladimir",
+   "bip": 467,
+   "sweet_h1": 0.3008,
+   "sweet_h2": 0.2844,
+   "sweet_proj_h2": 0.3409,
+   "ev_h2": 91.07,
+   "xwoba_h2": 0.34
+  },
+  {
+   "batter": "Caminero, Junior",
+   "bip": 490,
+   "sweet_h1": 0.2929,
+   "sweet_h2": 0.2829,
+   "sweet_proj_h2": 0.3387,
+   "ev_h2": 92.15,
+   "xwoba_h2": 0.414
+  },
+  {
+   "batter": "Burger, Jake",
+   "bip": 391,
+   "sweet_h1": 0.322,
+   "sweet_h2": 0.2796,
+   "sweet_proj_h2": 0.3466,
+   "ev_h2": 89.78,
+   "xwoba_h2": 0.391
+  },
+  {
+   "batter": "DeLuca, Jonny",
+   "bip": 272,
+   "sweet_h1": 0.3333,
+   "sweet_h2": 0.2795,
+   "sweet_proj_h2": 0.3497,
+   "ev_h2": 85.33,
+   "xwoba_h2": 0.292
+  },
+  {
+   "batter": "Simpson, Chandler",
+   "bip": 526,
+   "sweet_h1": 0.261,
+   "sweet_h2": 0.2744,
+   "sweet_proj_h2": 0.3301,
+   "ev_h2": 80.58,
+   "xwoba_h2": 0.276
+  },
+  {
+   "batter": "Nuñez, Nasim",
+   "bip": 329,
+   "sweet_h1": 0.3512,
+   "sweet_h2": 0.2671,
+   "sweet_proj_h2": 0.3545,
+   "ev_h2": 84.05,
+   "xwoba_h2": 0.265
+  },
+  {
+   "batter": "Taveras, Leody",
+   "bip": 305,
+   "sweet_h1": 0.354,
+   "sweet_h2": 0.2569,
+   "sweet_proj_h2": 0.3553,
+   "ev_h2": 86.2,
+   "xwoba_h2": 0.314
+  },
+  {
+   "batter": "Sheets, Gavin",
+   "bip": 280,
+   "sweet_h1": 0.3765,
+   "sweet_h2": 0.2273,
+   "sweet_proj_h2": 0.3614,
+   "ev_h2": 84.58,
+   "xwoba_h2": 0.277
+  },
+  {
+   "batter": "Mullins, Cedric",
+   "bip": 345,
+   "sweet_h1": 0.3077,
+   "sweet_h2": 0.227,
+   "sweet_proj_h2": 0.3427,
+   "ev_h2": 86.42,
+   "xwoba_h2": 0.274
+  }
+ ]
+}

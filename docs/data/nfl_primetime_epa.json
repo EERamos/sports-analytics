@@ -1,0 +1,586 @@
+{
+ "meta": {
+  "source": "nflverse play-by-play 2021-2026 (CC-BY 4.0); EPA de nflfastR",
+  "games_reg": 1553,
+  "overall": {
+   "n": 1553,
+   "plays": 192048,
+   "epa_per_play": 0.0077,
+   "home_epa_pp": 0.0046,
+   "away_epa_pp": 0.0046,
+   "epa_diff_home": -0.0,
+   "abs_epa_diff": 0.1902,
+   "home_win_pct": 0.537,
+   "margin_abs_mean": 11.07,
+   "close_pct": 0.4907,
+   "one_score_pct": 0.5357,
+   "total_points_mean": 45.13,
+   "abs_spread_mean": 5.24,
+   "total_line_mean": 44.59,
+   "pass_rate": 0.5759
+  },
+  "primetime_games": 330,
+  "divisional_games": 540,
+  "start_hour_counts": {
+   "9": 27,
+   "12": 4,
+   "13": 782,
+   "14": 1,
+   "15": 4,
+   "16": 403,
+   "17": 2,
+   "19": 11,
+   "20": 315,
+   "21": 2,
+   "22": 2
+  },
+  "limit_label": "Primetime es proxy por hora de inicio >=19:00 ET en start_time, no la ventana TV oficial; la ventana tardía de domingo (16:25) queda fuera. La selección no es aleatoria: primetime elige partidos atractivos y el divisional repite rival; nada de esto causa EPA. 2026 en curso.",
+  "method": "REG 2021-2026; EPA/jugada pass/run por equipo-partido; diferencial local-visitante, EPA del partido, margen, cerrado <=7; primetime proxy, divisional div_game, cruce 2x2, día, temporada, |spread| como control de selección; equipos primetime mín. 8."
+ },
+ "by_primetime": [
+  {
+   "group": "Primetime (proxy ≥19:00 ET)",
+   "n": 330,
+   "plays": 40883,
+   "epa_per_play": 0.0176,
+   "home_epa_pp": 0.0095,
+   "away_epa_pp": 0.0184,
+   "epa_diff_home": -0.0089,
+   "abs_epa_diff": 0.1832,
+   "home_win_pct": 0.5667,
+   "margin_abs_mean": 10.22,
+   "close_pct": 0.4939,
+   "one_score_pct": 0.5485,
+   "total_points_mean": 44.58,
+   "abs_spread_mean": 4.98,
+   "total_line_mean": 45.61,
+   "pass_rate": 0.5845
+  },
+  {
+   "group": "No primetime",
+   "n": 1223,
+   "plays": 151165,
+   "epa_per_play": 0.005,
+   "home_epa_pp": 0.0033,
+   "away_epa_pp": 0.0009,
+   "epa_diff_home": 0.0024,
+   "abs_epa_diff": 0.1921,
+   "home_win_pct": 0.529,
+   "margin_abs_mean": 11.3,
+   "close_pct": 0.4898,
+   "one_score_pct": 0.5323,
+   "total_points_mean": 45.28,
+   "abs_spread_mean": 5.31,
+   "total_line_mean": 44.31,
+   "pass_rate": 0.5735
+  }
+ ],
+ "by_divisional": [
+  {
+   "group": "Divisional",
+   "n": 540,
+   "plays": 66615,
+   "epa_per_play": 0.0014,
+   "home_epa_pp": -0.0025,
+   "away_epa_pp": 0.0008,
+   "epa_diff_home": -0.0033,
+   "abs_epa_diff": 0.1926,
+   "home_win_pct": 0.5389,
+   "margin_abs_mean": 11.2,
+   "close_pct": 0.4852,
+   "one_score_pct": 0.5241,
+   "total_points_mean": 44.39,
+   "abs_spread_mean": 5.51,
+   "total_line_mean": 44.1,
+   "pass_rate": 0.5743
+  },
+  {
+   "group": "No divisional",
+   "n": 1013,
+   "plays": 125433,
+   "epa_per_play": 0.011,
+   "home_epa_pp": 0.0083,
+   "away_epa_pp": 0.0067,
+   "epa_diff_home": 0.0017,
+   "abs_epa_diff": 0.1889,
+   "home_win_pct": 0.536,
+   "margin_abs_mean": 11.0,
+   "close_pct": 0.4936,
+   "one_score_pct": 0.542,
+   "total_points_mean": 45.53,
+   "abs_spread_mean": 5.1,
+   "total_line_mean": 44.85,
+   "pass_rate": 0.5767
+  }
+ ],
+ "cross": [
+  {
+   "group": "Primetime · divisional",
+   "n": 107,
+   "plays": 13239,
+   "epa_per_play": 0.0238,
+   "home_epa_pp": 0.0126,
+   "away_epa_pp": 0.0262,
+   "epa_diff_home": -0.0136,
+   "abs_epa_diff": 0.1951,
+   "home_win_pct": 0.5701,
+   "margin_abs_mean": 10.78,
+   "close_pct": 0.4766,
+   "one_score_pct": 0.5234,
+   "total_points_mean": 44.64,
+   "abs_spread_mean": 4.92,
+   "total_line_mean": 45.23,
+   "pass_rate": 0.579
+  },
+  {
+   "group": "Primetime · no divisional",
+   "n": 223,
+   "plays": 27644,
+   "epa_per_play": 0.0146,
+   "home_epa_pp": 0.0079,
+   "away_epa_pp": 0.0146,
+   "epa_diff_home": -0.0067,
+   "abs_epa_diff": 0.1775,
+   "home_win_pct": 0.565,
+   "margin_abs_mean": 9.95,
+   "close_pct": 0.5022,
+   "one_score_pct": 0.5605,
+   "total_points_mean": 44.54,
+   "abs_spread_mean": 5.01,
+   "total_line_mean": 45.79,
+   "pass_rate": 0.5872
+  },
+  {
+   "group": "No primetime · divisional",
+   "n": 433,
+   "plays": 53376,
+   "epa_per_play": -0.0041,
+   "home_epa_pp": -0.0062,
+   "away_epa_pp": -0.0055,
+   "epa_diff_home": -0.0007,
+   "abs_epa_diff": 0.192,
+   "home_win_pct": 0.5312,
+   "margin_abs_mean": 11.31,
+   "close_pct": 0.4873,
+   "one_score_pct": 0.5242,
+   "total_points_mean": 44.32,
+   "abs_spread_mean": 5.65,
+   "total_line_mean": 43.82,
+   "pass_rate": 0.5731
+  },
+  {
+   "group": "No primetime · no divisional",
+   "n": 790,
+   "plays": 97789,
+   "epa_per_play": 0.01,
+   "home_epa_pp": 0.0084,
+   "away_epa_pp": 0.0044,
+   "epa_diff_home": 0.004,
+   "abs_epa_diff": 0.1921,
+   "home_win_pct": 0.5278,
+   "margin_abs_mean": 11.3,
+   "close_pct": 0.4911,
+   "one_score_pct": 0.5367,
+   "total_points_mean": 45.81,
+   "abs_spread_mean": 5.12,
+   "total_line_mean": 44.58,
+   "pass_rate": 0.5738
+  }
+ ],
+ "by_weekday": [
+  {
+   "group": "Jueves",
+   "n": 112,
+   "plays": 13966,
+   "epa_per_play": 0.0303,
+   "home_epa_pp": 0.017,
+   "away_epa_pp": 0.0374,
+   "epa_diff_home": -0.0204,
+   "abs_epa_diff": 0.1721,
+   "home_win_pct": 0.5446,
+   "margin_abs_mean": 9.5,
+   "close_pct": 0.5179,
+   "one_score_pct": 0.5982,
+   "total_points_mean": 46.21,
+   "abs_spread_mean": 5.44,
+   "total_line_mean": 45.3,
+   "pass_rate": 0.5884
+  },
+  {
+   "group": "Sábado",
+   "n": 42,
+   "plays": 5200,
+   "epa_per_play": 0.0156,
+   "home_epa_pp": -0.0034,
+   "away_epa_pp": 0.0247,
+   "epa_diff_home": -0.0282,
+   "abs_epa_diff": 0.1813,
+   "home_win_pct": 0.5952,
+   "margin_abs_mean": 9.88,
+   "close_pct": 0.5476,
+   "one_score_pct": 0.5952,
+   "total_points_mean": 43.98,
+   "abs_spread_mean": 5.1,
+   "total_line_mean": 43.55,
+   "pass_rate": 0.556
+  },
+  {
+   "group": "Domingo",
+   "n": 1276,
+   "plays": 157762,
+   "epa_per_play": 0.0061,
+   "home_epa_pp": 0.0052,
+   "away_epa_pp": 0.0011,
+   "epa_diff_home": 0.0041,
+   "abs_epa_diff": 0.1916,
+   "home_win_pct": 0.5345,
+   "margin_abs_mean": 11.27,
+   "close_pct": 0.4898,
+   "one_score_pct": 0.5313,
+   "total_points_mean": 45.23,
+   "abs_spread_mean": 5.24,
+   "total_line_mean": 44.49,
+   "pass_rate": 0.5748
+  },
+  {
+   "group": "Lunes",
+   "n": 111,
+   "plays": 13660,
+   "epa_per_play": 0.002,
+   "home_epa_pp": -0.0074,
+   "away_epa_pp": 0.0038,
+   "epa_diff_home": -0.0112,
+   "abs_epa_diff": 0.1947,
+   "home_win_pct": 0.5225,
+   "margin_abs_mean": 10.65,
+   "close_pct": 0.4685,
+   "one_score_pct": 0.5225,
+   "total_points_mean": 44.04,
+   "abs_spread_mean": 5.01,
+   "total_line_mean": 45.52,
+   "pass_rate": 0.5838
+  }
+ ],
+ "by_year": [
+  {
+   "group": "2021",
+   "n": 272,
+   "plays": 34139,
+   "epa_per_play": 0.0148,
+   "home_epa_pp": 0.009,
+   "away_epa_pp": 0.0133,
+   "epa_diff_home": -0.0043,
+   "abs_epa_diff": 0.2065,
+   "home_win_pct": 0.5147,
+   "margin_abs_mean": 12.18,
+   "close_pct": 0.4265,
+   "one_score_pct": 0.4669,
+   "total_points_mean": 45.96,
+   "abs_spread_mean": 6.04,
+   "total_line_mean": 46.45,
+   "pass_rate": 0.5858,
+   "primetime_n": 56,
+   "primetime_epa_pp": 0.0184,
+   "nonprime_epa_pp": 0.0138
+  },
+  {
+   "group": "2022",
+   "n": 271,
+   "plays": 33768,
+   "epa_per_play": 0.0017,
+   "home_epa_pp": 0.0002,
+   "away_epa_pp": -0.0003,
+   "epa_diff_home": 0.0005,
+   "abs_epa_diff": 0.1658,
+   "home_win_pct": 0.5572,
+   "margin_abs_mean": 9.7,
+   "close_pct": 0.5203,
+   "one_score_pct": 0.5756,
+   "total_points_mean": 43.76,
+   "abs_spread_mean": 5.03,
+   "total_line_mean": 44.1,
+   "pass_rate": 0.5743,
+   "primetime_n": 55,
+   "primetime_epa_pp": 0.0007,
+   "nonprime_epa_pp": 0.0019
+  },
+  {
+   "group": "2023",
+   "n": 272,
+   "plays": 33963,
+   "epa_per_play": -0.0161,
+   "home_epa_pp": -0.0133,
+   "away_epa_pp": -0.0258,
+   "epa_diff_home": 0.0125,
+   "abs_epa_diff": 0.1981,
+   "home_win_pct": 0.5551,
+   "margin_abs_mean": 11.26,
+   "close_pct": 0.4963,
+   "one_score_pct": 0.5404,
+   "total_points_mean": 43.54,
+   "abs_spread_mean": 4.94,
+   "total_line_mean": 42.95,
+   "pass_rate": 0.5812,
+   "primetime_n": 58,
+   "primetime_epa_pp": -0.0208,
+   "nonprime_epa_pp": -0.0148
+  },
+  {
+   "group": "2024",
+   "n": 272,
+   "plays": 33470,
+   "epa_per_play": 0.0195,
+   "home_epa_pp": 0.013,
+   "away_epa_pp": 0.02,
+   "epa_diff_home": -0.007,
+   "abs_epa_diff": 0.1896,
+   "home_win_pct": 0.5331,
+   "margin_abs_mean": 11.2,
+   "close_pct": 0.5184,
+   "one_score_pct": 0.5588,
+   "total_points_mean": 45.82,
+   "abs_spread_mean": 4.92,
+   "total_line_mean": 44.35,
+   "pass_rate": 0.5722,
+   "primetime_n": 59,
+   "primetime_epa_pp": 0.0429,
+   "nonprime_epa_pp": 0.0129
+  },
+  {
+   "group": "2025",
+   "n": 272,
+   "plays": 32941,
+   "epa_per_play": 0.0172,
+   "home_epa_pp": 0.0135,
+   "away_epa_pp": 0.0133,
+   "epa_diff_home": 0.0001,
+   "abs_epa_diff": 0.1954,
+   "home_win_pct": 0.5368,
+   "margin_abs_mean": 11.15,
+   "close_pct": 0.4963,
+   "one_score_pct": 0.5331,
+   "total_points_mean": 46.03,
+   "abs_spread_mean": 5.38,
+   "total_line_mean": 44.88,
+   "pass_rate": 0.5689,
+   "primetime_n": 60,
+   "primetime_epa_pp": 0.0339,
+   "nonprime_epa_pp": 0.0125
+  },
+  {
+   "group": "2026",
+   "n": 194,
+   "plays": 23767,
+   "epa_per_play": 0.0101,
+   "home_epa_pp": 0.0054,
+   "away_epa_pp": 0.0082,
+   "epa_diff_home": -0.0028,
+   "abs_epa_diff": 0.1838,
+   "home_win_pct": 0.5206,
+   "margin_abs_mean": 10.87,
+   "close_pct": 0.4845,
+   "one_score_pct": 0.5412,
+   "total_points_mean": 45.9,
+   "abs_spread_mean": 5.08,
+   "total_line_mean": 44.88,
+   "pass_rate": 0.5709,
+   "primetime_n": 42,
+   "primetime_epa_pp": 0.0334,
+   "nonprime_epa_pp": 0.0037
+  }
+ ],
+ "teams_primetime": [
+  {
+   "team": "BUF",
+   "primetime_games": 30,
+   "epa_diff": 0.1212,
+   "win_pct": 0.7
+  },
+  {
+   "team": "SF",
+   "primetime_games": 29,
+   "epa_diff": 0.1174,
+   "win_pct": 0.6552
+  },
+  {
+   "team": "DET",
+   "primetime_games": 20,
+   "epa_diff": 0.1097,
+   "win_pct": 0.7
+  },
+  {
+   "team": "GB",
+   "primetime_games": 31,
+   "epa_diff": 0.0709,
+   "win_pct": 0.5161
+  },
+  {
+   "team": "BAL",
+   "primetime_games": 28,
+   "epa_diff": 0.0632,
+   "win_pct": 0.6071
+  },
+  {
+   "team": "CLE",
+   "primetime_games": 11,
+   "epa_diff": 0.063,
+   "win_pct": 0.5455
+  },
+  {
+   "team": "KC",
+   "primetime_games": 33,
+   "epa_diff": 0.0624,
+   "win_pct": 0.6667
+  },
+  {
+   "team": "LAC",
+   "primetime_games": 27,
+   "epa_diff": 0.0354,
+   "win_pct": 0.5556
+  },
+  {
+   "team": "ATL",
+   "primetime_games": 15,
+   "epa_diff": 0.032,
+   "win_pct": 0.6
+  },
+  {
+   "team": "DAL",
+   "primetime_games": 34,
+   "epa_diff": 0.0314,
+   "win_pct": 0.5294
+  },
+  {
+   "team": "CAR",
+   "primetime_games": 8,
+   "epa_diff": 0.0296,
+   "win_pct": 0.5
+  },
+  {
+   "team": "CHI",
+   "primetime_games": 22,
+   "epa_diff": 0.0214,
+   "win_pct": 0.4545
+  },
+  {
+   "team": "HOU",
+   "primetime_games": 13,
+   "epa_diff": 0.0155,
+   "win_pct": 0.4615
+  },
+  {
+   "team": "CIN",
+   "primetime_games": 19,
+   "epa_diff": 0.0103,
+   "win_pct": 0.5789
+  },
+  {
+   "team": "TEN",
+   "primetime_games": 11,
+   "epa_diff": 0.0103,
+   "win_pct": 0.5455
+  },
+  {
+   "team": "DEN",
+   "primetime_games": 21,
+   "epa_diff": 0.0096,
+   "win_pct": 0.5238
+  },
+  {
+   "team": "NE",
+   "primetime_games": 19,
+   "epa_diff": 0.0049,
+   "win_pct": 0.4737
+  },
+  {
+   "team": "LA",
+   "primetime_games": 28,
+   "epa_diff": 0.0014,
+   "win_pct": 0.4286
+  },
+  {
+   "team": "PHI",
+   "primetime_games": 27,
+   "epa_diff": -0.0018,
+   "win_pct": 0.5556
+  },
+  {
+   "team": "TB",
+   "primetime_games": 23,
+   "epa_diff": -0.0208,
+   "win_pct": 0.3913
+  },
+  {
+   "team": "SEA",
+   "primetime_games": 25,
+   "epa_diff": -0.0277,
+   "win_pct": 0.48
+  },
+  {
+   "team": "PIT",
+   "primetime_games": 27,
+   "epa_diff": -0.0342,
+   "win_pct": 0.5185
+  },
+  {
+   "team": "JAX",
+   "primetime_games": 9,
+   "epa_diff": -0.0442,
+   "win_pct": 0.5556
+  },
+  {
+   "team": "NYJ",
+   "primetime_games": 14,
+   "epa_diff": -0.056,
+   "win_pct": 0.2143
+  },
+  {
+   "team": "MIA",
+   "primetime_games": 18,
+   "epa_diff": -0.0673,
+   "win_pct": 0.3333
+  },
+  {
+   "team": "ARI",
+   "primetime_games": 11,
+   "epa_diff": -0.0915,
+   "win_pct": 0.2727
+  },
+  {
+   "team": "LV",
+   "primetime_games": 17,
+   "epa_diff": -0.0976,
+   "win_pct": 0.3529
+  },
+  {
+   "team": "WAS",
+   "primetime_games": 20,
+   "epa_diff": -0.1068,
+   "win_pct": 0.45
+  },
+  {
+   "team": "IND",
+   "primetime_games": 14,
+   "epa_diff": -0.1237,
+   "win_pct": 0.3571
+  },
+  {
+   "team": "MIN",
+   "primetime_games": 22,
+   "epa_diff": -0.1478,
+   "win_pct": 0.4091
+  },
+  {
+   "team": "NYG",
+   "primetime_games": 19,
+   "epa_diff": -0.1479,
+   "win_pct": 0.2105
+  },
+  {
+   "team": "NO",
+   "primetime_games": 15,
+   "epa_diff": -0.1916,
+   "win_pct": 0.2
+  }
+ ]
+}

@@ -1,0 +1,804 @@
+{
+ "meta": {
+  "source": "nflverse/nflfastR play-by-play, CC-BY 4.0",
+  "seasons": [
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "season_2026_in_progress": true,
+  "date_range": [
+   "2021-09-09",
+   "2026-12-10"
+  ],
+  "punts": 11998,
+  "decisions_own_territory_neutral": 7672,
+  "conversion_logistic": {
+   "intercept": 0.784,
+   "slope_per_yard": -0.171
+  },
+  "definition": "EV en puntos (EP de nflfastR); ir gana exactamente d; contexto neutral pieza 8",
+  "overall": {
+   "group": "Todos",
+   "n": 11998,
+   "gross": 46.9,
+   "return_yards": 4.0,
+   "net_field": 41.7,
+   "opp_start_yardline": 75.7,
+   "touchback_pct": 0.073,
+   "inside20_pct": 0.382,
+   "fair_catch_pct": 0.275,
+   "blocked": 54
+  }
+ },
+ "punts_by_band": [
+  {
+   "group": "Propia 1–10 (y 90–99)",
+   "n": 515,
+   "gross": 50.2,
+   "return_yards": 7.3,
+   "net_field": 44.9,
+   "opp_start_yardline": 51.5,
+   "touchback_pct": 0,
+   "inside20_pct": 0.006,
+   "fair_catch_pct": 0.157,
+   "blocked": 5
+  },
+  {
+   "group": "Propia 11–20 (y 80–89)",
+   "n": 1537,
+   "gross": 50.2,
+   "return_yards": 6.1,
+   "net_field": 44.6,
+   "opp_start_yardline": 60.8,
+   "touchback_pct": 0.005,
+   "inside20_pct": 0.016,
+   "fair_catch_pct": 0.19,
+   "blocked": 7
+  },
+  {
+   "group": "Propia 21–30 (y 70–79)",
+   "n": 2873,
+   "gross": 49.9,
+   "return_yards": 5.8,
+   "net_field": 44.4,
+   "opp_start_yardline": 70.4,
+   "touchback_pct": 0.015,
+   "inside20_pct": 0.116,
+   "fair_catch_pct": 0.213,
+   "blocked": 11
+  },
+  {
+   "group": "Propia 31–40 (y 60–69)",
+   "n": 3145,
+   "gross": 49.2,
+   "return_yards": 4.3,
+   "net_field": 43.7,
+   "opp_start_yardline": 79.0,
+   "touchback_pct": 0.069,
+   "inside20_pct": 0.429,
+   "fair_catch_pct": 0.253,
+   "blocked": 17
+  },
+  {
+   "group": "Propia 41–50 (y 50–59)",
+   "n": 2322,
+   "gross": 44.2,
+   "return_yards": 1.8,
+   "net_field": 39.4,
+   "opp_start_yardline": 84.6,
+   "touchback_pct": 0.135,
+   "inside20_pct": 0.702,
+   "fair_catch_pct": 0.379,
+   "blocked": 12
+  },
+  {
+   "group": "Rival 49–40 (y 40–49)",
+   "n": 1477,
+   "gross": 37.2,
+   "return_yards": 0.5,
+   "net_field": 32.8,
+   "opp_start_yardline": 87.8,
+   "touchback_pct": 0.179,
+   "inside20_pct": 0.779,
+   "fair_catch_pct": 0.407,
+   "blocked": 2
+  },
+  {
+   "group": "Rival 39 o menos (y ≤39)",
+   "n": 129,
+   "gross": 31.5,
+   "return_yards": 0.6,
+   "net_field": 25.3,
+   "opp_start_yardline": 87.6,
+   "touchback_pct": 0.248,
+   "inside20_pct": 0.713,
+   "fair_catch_pct": 0.271,
+   "blocked": 0
+  }
+ ],
+ "decisions_by_distance": [
+  {
+   "group": "4ª y 1",
+   "n": 737,
+   "go_pct": 0.384,
+   "punt_pct": 0.616,
+   "model_go_pct": 1.0,
+   "punt_when_model_go_pct": 0.616,
+   "ep_left_per_decision": 0.365
+  },
+  {
+   "group": "4ª y 2",
+   "n": 520,
+   "go_pct": 0.069,
+   "punt_pct": 0.931,
+   "model_go_pct": 1.0,
+   "punt_when_model_go_pct": 0.931,
+   "ep_left_per_decision": 0.438
+  },
+  {
+   "group": "4ª y 3",
+   "n": 482,
+   "go_pct": 0.031,
+   "punt_pct": 0.969,
+   "model_go_pct": 1.0,
+   "punt_when_model_go_pct": 0.969,
+   "ep_left_per_decision": 0.313
+  },
+  {
+   "group": "4ª y 4+",
+   "n": 5933,
+   "go_pct": 0.009,
+   "punt_pct": 0.991,
+   "model_go_pct": 0.134,
+   "punt_when_model_go_pct": 0.981,
+   "ep_left_per_decision": 0.017
+  }
+ ],
+ "decisions_by_yardline": [
+  {
+   "group": "Propia 45–36 (y 55–64)",
+   "n": 2367,
+   "go_pct": 0.095,
+   "punt_pct": 0.905,
+   "model_go_pct": 0.456,
+   "punt_when_model_go_pct": 0.799,
+   "ep_left_per_decision": 0.134
+  },
+  {
+   "group": "Propia 35–26 (y 65–74)",
+   "n": 2753,
+   "go_pct": 0.048,
+   "punt_pct": 0.952,
+   "model_go_pct": 0.363,
+   "punt_when_model_go_pct": 0.885,
+   "ep_left_per_decision": 0.106
+  },
+  {
+   "group": "Propia 25–16 (y 75–84)",
+   "n": 1680,
+   "go_pct": 0.014,
+   "punt_pct": 0.986,
+   "model_go_pct": 0.192,
+   "punt_when_model_go_pct": 0.95,
+   "ep_left_per_decision": 0.059
+  },
+  {
+   "group": "Propia 15–1 (y 85–99)",
+   "n": 872,
+   "go_pct": 0.005,
+   "punt_pct": 0.995,
+   "model_go_pct": 0.157,
+   "punt_when_model_go_pct": 0.993,
+   "ep_left_per_decision": 0.047
+  }
+ ],
+ "decisions_overall": {
+  "group": "Todas",
+  "n": 7672,
+  "go_pct": 0.05,
+  "punt_pct": 0.95,
+  "model_go_pct": 0.331,
+  "punt_when_model_go_pct": 0.862,
+  "ep_left_per_decision": 0.098
+ },
+ "punters_min100": [
+  {
+   "punter": "L.Cooke",
+   "punts": 347,
+   "gross": 48.1,
+   "net_field": 43.7,
+   "net_residual": 2.08,
+   "net_residual_shrunk": 1.61,
+   "inside20_pct": 0.424,
+   "touchback_pct": 0.061,
+   "avg_y": 66.0
+  },
+  {
+   "punter": "J.Fox",
+   "punts": 314,
+   "gross": 48.2,
+   "net_field": 43.7,
+   "net_residual": 2.05,
+   "net_residual_shrunk": 1.56,
+   "inside20_pct": 0.408,
+   "touchback_pct": 0.083,
+   "avg_y": 65.6
+  },
+  {
+   "punter": "M.Dickson",
+   "punts": 388,
+   "gross": 48.3,
+   "net_field": 43.3,
+   "net_residual": 1.73,
+   "net_residual_shrunk": 1.37,
+   "inside20_pct": 0.405,
+   "touchback_pct": 0.095,
+   "avg_y": 65.5
+  },
+  {
+   "punter": "A.Cole",
+   "punts": 383,
+   "gross": 49.1,
+   "net_field": 43.5,
+   "net_residual": 1.65,
+   "net_residual_shrunk": 1.31,
+   "inside20_pct": 0.407,
+   "touchback_pct": 0.081,
+   "avg_y": 66.1
+  },
+  {
+   "punter": "T.Townsend",
+   "punts": 327,
+   "gross": 47.9,
+   "net_field": 43.3,
+   "net_residual": 1.61,
+   "net_residual_shrunk": 1.24,
+   "inside20_pct": 0.431,
+   "touchback_pct": 0.092,
+   "avg_y": 65.8
+  },
+  {
+   "punter": "R.Rehkow",
+   "punts": 158,
+   "gross": 49.2,
+   "net_field": 43.0,
+   "net_residual": 1.76,
+   "net_residual_shrunk": 1.08,
+   "inside20_pct": 0.475,
+   "touchback_pct": 0.12,
+   "avg_y": 63.3
+  },
+  {
+   "punter": "B.Anger",
+   "punts": 308,
+   "gross": 48.6,
+   "net_field": 43.5,
+   "net_residual": 1.15,
+   "net_residual_shrunk": 0.87,
+   "inside20_pct": 0.383,
+   "touchback_pct": 0.052,
+   "avg_y": 68.2
+  },
+  {
+   "punter": "T.Way",
+   "punts": 377,
+   "gross": 46.8,
+   "net_field": 42.6,
+   "net_residual": 1.09,
+   "net_residual_shrunk": 0.86,
+   "inside20_pct": 0.419,
+   "touchback_pct": 0.064,
+   "avg_y": 66.2
+  },
+  {
+   "punter": "J.Stout",
+   "punts": 276,
+   "gross": 47.9,
+   "net_field": 42.2,
+   "net_residual": 1.18,
+   "net_residual_shrunk": 0.86,
+   "inside20_pct": 0.438,
+   "touchback_pct": 0.098,
+   "avg_y": 64.9
+  },
+  {
+   "punter": "S.Martin",
+   "punts": 313,
+   "gross": 46.7,
+   "net_field": 42.4,
+   "net_residual": 1.12,
+   "net_residual_shrunk": 0.85,
+   "inside20_pct": 0.46,
+   "touchback_pct": 0.073,
+   "avg_y": 63.9
+  },
+  {
+   "punter": "C.Johnston",
+   "punts": 306,
+   "gross": 47.4,
+   "net_field": 42.5,
+   "net_residual": 0.82,
+   "net_residual_shrunk": 0.62,
+   "inside20_pct": 0.425,
+   "touchback_pct": 0.046,
+   "avg_y": 66.4
+  },
+  {
+   "punter": "A.McNamara",
+   "punts": 115,
+   "gross": 46.9,
+   "net_field": 42.7,
+   "net_residual": 1.12,
+   "net_residual_shrunk": 0.6,
+   "inside20_pct": 0.4,
+   "touchback_pct": 0.07,
+   "avg_y": 65.9
+  },
+  {
+   "punter": "B.Gillikin",
+   "punts": 327,
+   "gross": 47.9,
+   "net_field": 42.4,
+   "net_residual": 0.74,
+   "net_residual_shrunk": 0.56,
+   "inside20_pct": 0.37,
+   "touchback_pct": 0.061,
+   "avg_y": 66.7
+  },
+  {
+   "punter": "D.Whelan",
+   "punts": 204,
+   "gross": 48.2,
+   "net_field": 41.9,
+   "net_residual": 0.68,
+   "net_residual_shrunk": 0.46,
+   "inside20_pct": 0.373,
+   "touchback_pct": 0.118,
+   "avg_y": 65.2
+  },
+  {
+   "punter": "J.Crawshaw",
+   "punts": 130,
+   "gross": 47.7,
+   "net_field": 42.5,
+   "net_residual": 0.77,
+   "net_residual_shrunk": 0.43,
+   "inside20_pct": 0.415,
+   "touchback_pct": 0.085,
+   "avg_y": 65.6
+  },
+  {
+   "punter": "R.Stonehouse",
+   "punts": 219,
+   "gross": 51.5,
+   "net_field": 42.9,
+   "net_residual": 0.6,
+   "net_residual_shrunk": 0.41,
+   "inside20_pct": 0.365,
+   "touchback_pct": 0.119,
+   "avg_y": 67.0
+  },
+  {
+   "punter": "J.Hekker",
+   "punts": 376,
+   "gross": 46.4,
+   "net_field": 42.4,
+   "net_residual": 0.37,
+   "net_residual_shrunk": 0.29,
+   "inside20_pct": 0.356,
+   "touchback_pct": 0.061,
+   "avg_y": 66.9
+  },
+  {
+   "punter": "J.Scott",
+   "punts": 326,
+   "gross": 45.9,
+   "net_field": 42.0,
+   "net_residual": 0.26,
+   "net_residual_shrunk": 0.2,
+   "inside20_pct": 0.377,
+   "touchback_pct": 0.064,
+   "avg_y": 66.2
+  },
+  {
+   "punter": "R.Wright",
+   "punts": 297,
+   "gross": 47.3,
+   "net_field": 42.0,
+   "net_residual": 0.14,
+   "net_residual_shrunk": 0.1,
+   "inside20_pct": 0.387,
+   "touchback_pct": 0.067,
+   "avg_y": 66.1
+  },
+  {
+   "punter": "R.Sanchez",
+   "punts": 282,
+   "gross": 47.9,
+   "net_field": 42.4,
+   "net_residual": 0.07,
+   "net_residual_shrunk": 0.05,
+   "inside20_pct": 0.387,
+   "touchback_pct": 0.035,
+   "avg_y": 67.8
+  },
+  {
+   "punter": "C.Waitman",
+   "punts": 261,
+   "gross": 46.4,
+   "net_field": 41.9,
+   "net_residual": -0.1,
+   "net_residual_shrunk": -0.07,
+   "inside20_pct": 0.375,
+   "touchback_pct": 0.057,
+   "avg_y": 66.2
+  },
+  {
+   "punter": "C.Bojorquez",
+   "punts": 435,
+   "gross": 47.7,
+   "net_field": 41.2,
+   "net_residual": -0.15,
+   "net_residual_shrunk": -0.12,
+   "inside20_pct": 0.338,
+   "touchback_pct": 0.092,
+   "avg_y": 65.9
+  },
+  {
+   "punter": "J.Camarda",
+   "punts": 169,
+   "gross": 49.1,
+   "net_field": 42.0,
+   "net_residual": -0.4,
+   "net_residual_shrunk": -0.25,
+   "inside20_pct": 0.314,
+   "touchback_pct": 0.112,
+   "avg_y": 68.0
+  },
+  {
+   "punter": "M.Araiza",
+   "punts": 160,
+   "gross": 48.7,
+   "net_field": 41.2,
+   "net_residual": -0.44,
+   "net_residual_shrunk": -0.27,
+   "inside20_pct": 0.4,
+   "touchback_pct": 0.119,
+   "avg_y": 65.4
+  },
+  {
+   "punter": "T.Morstead",
+   "punts": 322,
+   "gross": 47.0,
+   "net_field": 41.1,
+   "net_residual": -0.45,
+   "net_residual_shrunk": -0.34,
+   "inside20_pct": 0.391,
+   "touchback_pct": 0.059,
+   "avg_y": 65.3
+  },
+  {
+   "punter": "M.Wishnowsky",
+   "punts": 280,
+   "gross": 45.3,
+   "net_field": 40.3,
+   "net_residual": -0.49,
+   "net_residual_shrunk": -0.36,
+   "inside20_pct": 0.468,
+   "touchback_pct": 0.064,
+   "avg_y": 63.3
+  },
+  {
+   "punter": "T.Taylor",
+   "punts": 179,
+   "gross": 47.7,
+   "net_field": 40.7,
+   "net_residual": -0.59,
+   "net_residual_shrunk": -0.38,
+   "inside20_pct": 0.391,
+   "touchback_pct": 0.078,
+   "avg_y": 64.9
+  },
+  {
+   "punter": "J.Bailey",
+   "punts": 308,
+   "gross": 46.0,
+   "net_field": 40.9,
+   "net_residual": -0.57,
+   "net_residual_shrunk": -0.43,
+   "inside20_pct": 0.373,
+   "touchback_pct": 0.094,
+   "avg_y": 65.4
+  },
+  {
+   "punter": "J.Gillan",
+   "punts": 319,
+   "gross": 45.1,
+   "net_field": 41.0,
+   "net_residual": -0.58,
+   "net_residual_shrunk": -0.44,
+   "inside20_pct": 0.373,
+   "touchback_pct": 0.063,
+   "avg_y": 65.2
+  },
+  {
+   "punter": "B.Baringer",
+   "punts": 218,
+   "gross": 47.9,
+   "net_field": 41.1,
+   "net_residual": -0.63,
+   "net_residual_shrunk": -0.44,
+   "inside20_pct": 0.413,
+   "touchback_pct": 0.092,
+   "avg_y": 65.9
+  },
+  {
+   "punter": "A.Lee",
+   "punts": 119,
+   "gross": 47.5,
+   "net_field": 41.5,
+   "net_residual": -0.93,
+   "net_residual_shrunk": -0.5,
+   "inside20_pct": 0.252,
+   "touchback_pct": 0.076,
+   "avg_y": 69.3
+  },
+  {
+   "punter": "B.Mann",
+   "punts": 352,
+   "gross": 48.2,
+   "net_field": 41.6,
+   "net_residual": -0.77,
+   "net_residual_shrunk": -0.6,
+   "inside20_pct": 0.344,
+   "touchback_pct": 0.077,
+   "avg_y": 68.0
+  },
+  {
+   "punter": "R.Dixon",
+   "punts": 415,
+   "gross": 45.6,
+   "net_field": 41.0,
+   "net_residual": -0.78,
+   "net_residual_shrunk": -0.62,
+   "inside20_pct": 0.354,
+   "touchback_pct": 0.067,
+   "avg_y": 66.0
+  },
+  {
+   "punter": "B.Pinion",
+   "punts": 332,
+   "gross": 45.5,
+   "net_field": 40.7,
+   "net_residual": -0.82,
+   "net_residual_shrunk": -0.63,
+   "inside20_pct": 0.389,
+   "touchback_pct": 0.042,
+   "avg_y": 65.3
+  },
+  {
+   "punter": "E.Evans",
+   "punts": 203,
+   "gross": 47.5,
+   "net_field": 40.1,
+   "net_residual": -1.04,
+   "net_residual_shrunk": -0.69,
+   "inside20_pct": 0.394,
+   "touchback_pct": 0.089,
+   "avg_y": 64.8
+  },
+  {
+   "punter": "A.Siposs",
+   "punts": 107,
+   "gross": 44.2,
+   "net_field": 39.9,
+   "net_residual": -1.52,
+   "net_residual_shrunk": -0.79,
+   "inside20_pct": 0.318,
+   "touchback_pct": 0.056,
+   "avg_y": 67.3
+  },
+  {
+   "punter": "M.Haack",
+   "punts": 170,
+   "gross": 45.3,
+   "net_field": 40.4,
+   "net_residual": -1.4,
+   "net_residual_shrunk": -0.88,
+   "inside20_pct": 0.382,
+   "touchback_pct": 0.065,
+   "avg_y": 65.8
+  },
+  {
+   "punter": "T.Gill",
+   "punts": 156,
+   "gross": 45.4,
+   "net_field": 40.3,
+   "net_residual": -1.52,
+   "net_residual_shrunk": -0.93,
+   "inside20_pct": 0.295,
+   "touchback_pct": 0.077,
+   "avg_y": 66.3
+  },
+  {
+   "punter": "P.O'Donnell",
+   "punts": 150,
+   "gross": 44.8,
+   "net_field": 39.3,
+   "net_residual": -2.09,
+   "net_residual_shrunk": -1.25,
+   "inside20_pct": 0.353,
+   "touchback_pct": 0.053,
+   "avg_y": 65.4
+  },
+  {
+   "punter": "M.Palardy",
+   "punts": 134,
+   "gross": 43.5,
+   "net_field": 38.9,
+   "net_residual": -2.27,
+   "net_residual_shrunk": -1.3,
+   "inside20_pct": 0.313,
+   "touchback_pct": 0.082,
+   "avg_y": 65.0
+  },
+  {
+   "punter": "P.Harvin",
+   "punts": 217,
+   "gross": 43.7,
+   "net_field": 39.5,
+   "net_residual": -2.08,
+   "net_residual_shrunk": -1.42,
+   "inside20_pct": 0.346,
+   "touchback_pct": 0.065,
+   "avg_y": 66.0
+  },
+  {
+   "punter": "K.Kroeger",
+   "punts": 106,
+   "gross": 44.9,
+   "net_field": 39.5,
+   "net_residual": -3.04,
+   "net_residual_shrunk": -1.56,
+   "inside20_pct": 0.302,
+   "touchback_pct": 0.047,
+   "avg_y": 68.9
+  }
+ ],
+ "ep1_curve": [
+  {
+   "yardline_100": 5,
+   "ep": 4.039
+  },
+  {
+   "yardline_100": 10,
+   "ep": 4.039
+  },
+  {
+   "yardline_100": 15,
+   "ep": 3.907
+  },
+  {
+   "yardline_100": 20,
+   "ep": 3.622
+  },
+  {
+   "yardline_100": 25,
+   "ep": 3.339
+  },
+  {
+   "yardline_100": 30,
+   "ep": 3.046
+  },
+  {
+   "yardline_100": 35,
+   "ep": 2.758
+  },
+  {
+   "yardline_100": 40,
+   "ep": 2.503
+  },
+  {
+   "yardline_100": 45,
+   "ep": 2.266
+  },
+  {
+   "yardline_100": 50,
+   "ep": 2.037
+  },
+  {
+   "yardline_100": 55,
+   "ep": 1.816
+  },
+  {
+   "yardline_100": 60,
+   "ep": 1.58
+  },
+  {
+   "yardline_100": 65,
+   "ep": 1.318
+  },
+  {
+   "yardline_100": 70,
+   "ep": 1.101
+  },
+  {
+   "yardline_100": 75,
+   "ep": 0.875
+  },
+  {
+   "yardline_100": 80,
+   "ep": 0.621
+  },
+  {
+   "yardline_100": 85,
+   "ep": 0.381
+  },
+  {
+   "yardline_100": 90,
+   "ep": 0.12
+  },
+  {
+   "yardline_100": 95,
+   "ep": -0.068
+  }
+ ],
+ "punt_value_curve": [
+  {
+   "yardline_100": 35,
+   "ev": -0.233
+  },
+  {
+   "yardline_100": 40,
+   "ev": -0.23
+  },
+  {
+   "yardline_100": 45,
+   "ev": -0.237
+  },
+  {
+   "yardline_100": 50,
+   "ev": -0.285
+  },
+  {
+   "yardline_100": 55,
+   "ev": -0.384
+  },
+  {
+   "yardline_100": 60,
+   "ev": -0.52
+  },
+  {
+   "yardline_100": 65,
+   "ev": -0.677
+  },
+  {
+   "yardline_100": 70,
+   "ev": -0.904
+  },
+  {
+   "yardline_100": 75,
+   "ev": -1.132
+  },
+  {
+   "yardline_100": 80,
+   "ev": -1.343
+  },
+  {
+   "yardline_100": 85,
+   "ev": -1.601
+  },
+  {
+   "yardline_100": 90,
+   "ev": -1.832
+  },
+  {
+   "yardline_100": 95,
+   "ev": -2.037
+  }
+ ]
+}

@@ -1,0 +1,1399 @@
+{
+ "meta": {
+  "source": "Baseball Savant / Statcast (MLB), caché BIP 2026",
+  "date_range": [
+   "2026-03-25",
+   "2026-09-27"
+  ],
+  "bip": 123321,
+  "contact_conditional": true,
+  "seasons_in_cache": [
+   2026
+  ],
+  "shift_ban_comparison": "No posible: la caché solo trae 2026 (post-prohibición); no se afirma comparación pre/post.",
+  "definition": "spray atan2(hc_x-125.42, 198.27-hc_y); pull>15° hacia el lado de pull; alineación categórica Statcast",
+  "overall": {
+   "bip": 123321,
+   "xwoba": 0.361,
+   "avg_bip": 0.322,
+   "ev": 88.3,
+   "pull_rate": 0.448,
+   "gb_rate": 0.419,
+   "hr_per100": 4.47
+  },
+  "paired_summary": {
+   "batters": 173,
+   "xwoba_standard": 0.222,
+   "xwoba_nonstandard": 0.225,
+   "avg_standard": 0.187,
+   "avg_nonstandard": 0.179
+  }
+ },
+ "by_stand_sector": [
+  {
+   "group": "Diestro · Pull",
+   "stand": "R",
+   "sector": "Pull",
+   "bip": 27262,
+   "xwoba": 0.378,
+   "avg_bip": 0.347,
+   "ev": 89.0,
+   "pull_rate": 1,
+   "gb_rate": 0.565,
+   "hr_per100": 7.07
+  },
+  {
+   "group": "Diestro · Centro",
+   "stand": "R",
+   "sector": "Centro",
+   "bip": 18343,
+   "xwoba": 0.409,
+   "avg_bip": 0.325,
+   "ev": 90.1,
+   "pull_rate": 0,
+   "gb_rate": 0.354,
+   "hr_per100": 2.98
+  },
+  {
+   "group": "Diestro · Opuesto",
+   "stand": "R",
+   "sector": "Opuesto",
+   "bip": 17892,
+   "xwoba": 0.272,
+   "avg_bip": 0.276,
+   "ev": 84.9,
+   "pull_rate": 0,
+   "gb_rate": 0.273,
+   "hr_per100": 1.96
+  },
+  {
+   "group": "Zurdo · Pull",
+   "stand": "L",
+   "sector": "Pull",
+   "bip": 27954,
+   "xwoba": 0.385,
+   "avg_bip": 0.328,
+   "ev": 89.4,
+   "pull_rate": 1,
+   "gb_rate": 0.575,
+   "hr_per100": 6.9
+  },
+  {
+   "group": "Zurdo · Centro",
+   "stand": "L",
+   "sector": "Centro",
+   "bip": 16724,
+   "xwoba": 0.419,
+   "avg_bip": 0.329,
+   "ev": 90.7,
+   "pull_rate": 0,
+   "gb_rate": 0.322,
+   "hr_per100": 2.88
+  },
+  {
+   "group": "Zurdo · Opuesto",
+   "stand": "L",
+   "sector": "Opuesto",
+   "bip": 15146,
+   "xwoba": 0.27,
+   "avg_bip": 0.307,
+   "ev": 84.4,
+   "pull_rate": 0,
+   "gb_rate": 0.224,
+   "hr_per100": 1.86
+  }
+ ],
+ "by_bb_type": [
+  {
+   "group": "ground_ball",
+   "bip": 51629,
+   "xwoba": 0.23,
+   "avg_bip": 0.25,
+   "ev": 85.1,
+   "pull_rate": 0.609,
+   "gb_rate": 1,
+   "hr_per100": 0.0
+  },
+  {
+   "group": "line_drive",
+   "bip": 29356,
+   "xwoba": 0.64,
+   "avg_bip": 0.624,
+   "ev": 93.6,
+   "pull_rate": 0.412,
+   "gb_rate": 0,
+   "hr_per100": 1.52
+  },
+  {
+   "group": "fly_ball",
+   "bip": 33223,
+   "xwoba": 0.409,
+   "avg_bip": 0.251,
+   "ev": 91.9,
+   "pull_rate": 0.289,
+   "gb_rate": 0,
+   "hr_per100": 15.27
+  },
+  {
+   "group": "popup",
+   "bip": 9113,
+   "xwoba": 0.031,
+   "avg_bip": 0.017,
+   "ev": 76.6,
+   "pull_rate": 0.226,
+   "gb_rate": 0,
+   "hr_per100": 0
+  }
+ ],
+ "alignment_usage": [
+  {
+   "group": "Standard",
+   "bip": 78302,
+   "xwoba": 0.355,
+   "avg_bip": 0.32,
+   "ev": 88.1,
+   "pull_rate": 0.438,
+   "gb_rate": 0.423,
+   "hr_per100": 4.15,
+   "usage_share": 0.636
+  },
+  {
+   "group": "Infield shade",
+   "bip": 32149,
+   "xwoba": 0.378,
+   "avg_bip": 0.322,
+   "ev": 89.2,
+   "pull_rate": 0.475,
+   "gb_rate": 0.402,
+   "hr_per100": 5.32,
+   "usage_share": 0.261
+  },
+  {
+   "group": "Strategic",
+   "bip": 12601,
+   "xwoba": 0.358,
+   "avg_bip": 0.336,
+   "ev": 87.6,
+   "pull_rate": 0.438,
+   "gb_rate": 0.434,
+   "hr_per100": 4.29,
+   "usage_share": 0.102
+  }
+ ],
+ "alignment_gb_by_stand": [
+  {
+   "group": "Diestro · Standard",
+   "stand": "R",
+   "alignment": "Standard",
+   "bip": 21547,
+   "xwoba": 0.229,
+   "avg_bip": 0.254,
+   "ev": 85.2,
+   "pull_rate": 0.571,
+   "gb_rate": 1,
+   "hr_per100": 0
+  },
+  {
+   "group": "Diestro · Infield shade",
+   "stand": "R",
+   "alignment": "Infield shade",
+   "bip": 2807,
+   "xwoba": 0.231,
+   "avg_bip": 0.24,
+   "ev": 84.7,
+   "pull_rate": 0.615,
+   "gb_rate": 1,
+   "hr_per100": 0
+  },
+  {
+   "group": "Diestro · Strategic",
+   "stand": "R",
+   "alignment": "Strategic",
+   "bip": 2358,
+   "xwoba": 0.232,
+   "avg_bip": 0.281,
+   "ev": 85.6,
+   "pull_rate": 0.559,
+   "gb_rate": 1,
+   "hr_per100": 0
+  },
+  {
+   "group": "Zurdo · Standard",
+   "stand": "L",
+   "alignment": "Standard",
+   "bip": 11558,
+   "xwoba": 0.228,
+   "avg_bip": 0.246,
+   "ev": 84.6,
+   "pull_rate": 0.636,
+   "gb_rate": 1,
+   "hr_per100": 0.01
+  },
+  {
+   "group": "Zurdo · Infield shade",
+   "stand": "L",
+   "alignment": "Infield shade",
+   "bip": 10121,
+   "xwoba": 0.236,
+   "avg_bip": 0.234,
+   "ev": 86.0,
+   "pull_rate": 0.668,
+   "gb_rate": 1,
+   "hr_per100": 0
+  },
+  {
+   "group": "Zurdo · Strategic",
+   "stand": "L",
+   "alignment": "Strategic",
+   "bip": 3110,
+   "xwoba": 0.224,
+   "avg_bip": 0.273,
+   "ev": 83.5,
+   "pull_rate": 0.614,
+   "gb_rate": 1,
+   "hr_per100": 0
+  }
+ ],
+ "alignment_gb_pull_by_stand": [
+  {
+   "group": "Diestro · Standard",
+   "stand": "R",
+   "alignment": "Standard",
+   "bip": 12312,
+   "xwoba": 0.219,
+   "avg_bip": 0.217,
+   "ev": 85.6,
+   "pull_rate": 1,
+   "gb_rate": 1,
+   "hr_per100": 0
+  },
+  {
+   "group": "Diestro · Infield shade",
+   "stand": "R",
+   "alignment": "Infield shade",
+   "bip": 1727,
+   "xwoba": 0.225,
+   "avg_bip": 0.186,
+   "ev": 85.5,
+   "pull_rate": 1,
+   "gb_rate": 1,
+   "hr_per100": 0
+  },
+  {
+   "group": "Diestro · Strategic",
+   "stand": "R",
+   "alignment": "Strategic",
+   "bip": 1318,
+   "xwoba": 0.224,
+   "avg_bip": 0.248,
+   "ev": 86.2,
+   "pull_rate": 1,
+   "gb_rate": 1,
+   "hr_per100": 0
+  },
+  {
+   "group": "Zurdo · Standard",
+   "stand": "L",
+   "alignment": "Standard",
+   "bip": 7355,
+   "xwoba": 0.218,
+   "avg_bip": 0.172,
+   "ev": 85.4,
+   "pull_rate": 1,
+   "gb_rate": 1,
+   "hr_per100": 0
+  },
+  {
+   "group": "Zurdo · Infield shade",
+   "stand": "L",
+   "alignment": "Infield shade",
+   "bip": 6756,
+   "xwoba": 0.229,
+   "avg_bip": 0.171,
+   "ev": 87.0,
+   "pull_rate": 1,
+   "gb_rate": 1,
+   "hr_per100": 0
+  },
+  {
+   "group": "Zurdo · Strategic",
+   "stand": "L",
+   "alignment": "Strategic",
+   "bip": 1911,
+   "xwoba": 0.212,
+   "avg_bip": 0.192,
+   "ev": 84.5,
+   "pull_rate": 1,
+   "gb_rate": 1,
+   "hr_per100": 0
+  }
+ ],
+ "paired_batters": [
+  {
+   "player": "Burleson, Alec",
+   "stand": "L",
+   "n_standard": 53,
+   "n_nonstandard": 102,
+   "xwoba_standard": 0.273,
+   "xwoba_nonstandard": 0.236,
+   "avg_standard": 0.226,
+   "avg_nonstandard": 0.167
+  },
+  {
+   "player": "Simpson, Chandler",
+   "stand": "L",
+   "n_standard": 88,
+   "n_nonstandard": 56,
+   "xwoba_standard": 0.196,
+   "xwoba_nonstandard": 0.191,
+   "avg_standard": 0.193,
+   "avg_nonstandard": 0.232
+  },
+  {
+   "player": "Tatis Jr., Fernando",
+   "stand": "R",
+   "n_standard": 124,
+   "n_nonstandard": 20,
+   "xwoba_standard": 0.226,
+   "xwoba_nonstandard": 0.245,
+   "avg_standard": 0.218,
+   "avg_nonstandard": 0.25
+  },
+  {
+   "player": "Naylor, Josh",
+   "stand": "L",
+   "n_standard": 57,
+   "n_nonstandard": 85,
+   "xwoba_standard": 0.187,
+   "xwoba_nonstandard": 0.178,
+   "avg_standard": 0.14,
+   "avg_nonstandard": 0.153
+  },
+  {
+   "player": "Caminero, Junior",
+   "stand": "R",
+   "n_standard": 95,
+   "n_nonstandard": 41,
+   "xwoba_standard": 0.248,
+   "xwoba_nonstandard": 0.194,
+   "avg_standard": 0.179,
+   "avg_nonstandard": 0.244
+  },
+  {
+   "player": "Young, Cole",
+   "stand": "L",
+   "n_standard": 79,
+   "n_nonstandard": 53,
+   "xwoba_standard": 0.228,
+   "xwoba_nonstandard": 0.229,
+   "avg_standard": 0.228,
+   "avg_nonstandard": 0.113
+  },
+  {
+   "player": "Harper, Bryce",
+   "stand": "L",
+   "n_standard": 35,
+   "n_nonstandard": 94,
+   "xwoba_standard": 0.183,
+   "xwoba_nonstandard": 0.261,
+   "avg_standard": 0.171,
+   "avg_nonstandard": 0.191
+  },
+  {
+   "player": "Lee, Jung Hoo",
+   "stand": "L",
+   "n_standard": 81,
+   "n_nonstandard": 48,
+   "xwoba_standard": 0.214,
+   "xwoba_nonstandard": 0.233,
+   "avg_standard": 0.173,
+   "avg_nonstandard": 0.104
+  },
+  {
+   "player": "McCarthy, Jake",
+   "stand": "L",
+   "n_standard": 80,
+   "n_nonstandard": 49,
+   "xwoba_standard": 0.23,
+   "xwoba_nonstandard": 0.215,
+   "avg_standard": 0.275,
+   "avg_nonstandard": 0.184
+  },
+  {
+   "player": "Bregman, Alex",
+   "stand": "R",
+   "n_standard": 101,
+   "n_nonstandard": 27,
+   "xwoba_standard": 0.208,
+   "xwoba_nonstandard": 0.279,
+   "avg_standard": 0.198,
+   "avg_nonstandard": 0.111
+  },
+  {
+   "player": "Stott, Bryson",
+   "stand": "L",
+   "n_standard": 66,
+   "n_nonstandard": 61,
+   "xwoba_standard": 0.238,
+   "xwoba_nonstandard": 0.258,
+   "avg_standard": 0.136,
+   "avg_nonstandard": 0.148
+  },
+  {
+   "player": "Rice, Ben",
+   "stand": "L",
+   "n_standard": 23,
+   "n_nonstandard": 104,
+   "xwoba_standard": 0.253,
+   "xwoba_nonstandard": 0.243,
+   "avg_standard": 0.217,
+   "avg_nonstandard": 0.163
+  },
+  {
+   "player": "Bogaerts, Xander",
+   "stand": "R",
+   "n_standard": 104,
+   "n_nonstandard": 21,
+   "xwoba_standard": 0.206,
+   "xwoba_nonstandard": 0.229,
+   "avg_standard": 0.183,
+   "avg_nonstandard": 0.19
+  },
+  {
+   "player": "Henderson, Gunnar",
+   "stand": "L",
+   "n_standard": 46,
+   "n_nonstandard": 79,
+   "xwoba_standard": 0.235,
+   "xwoba_nonstandard": 0.242,
+   "avg_standard": 0.109,
+   "avg_nonstandard": 0.165
+  },
+  {
+   "player": "Freeman, Freddie",
+   "stand": "L",
+   "n_standard": 32,
+   "n_nonstandard": 93,
+   "xwoba_standard": 0.178,
+   "xwoba_nonstandard": 0.205,
+   "avg_standard": 0.062,
+   "avg_nonstandard": 0.183
+  },
+  {
+   "player": "Altuve, Jose",
+   "stand": "R",
+   "n_standard": 98,
+   "n_nonstandard": 26,
+   "xwoba_standard": 0.191,
+   "xwoba_nonstandard": 0.223,
+   "avg_standard": 0.204,
+   "avg_nonstandard": 0.115
+  },
+  {
+   "player": "Clemens, Kody",
+   "stand": "L",
+   "n_standard": 49,
+   "n_nonstandard": 74,
+   "xwoba_standard": 0.267,
+   "xwoba_nonstandard": 0.268,
+   "avg_standard": 0.184,
+   "avg_nonstandard": 0.162
+  },
+  {
+   "player": "García Jr., Luis",
+   "stand": "L",
+   "n_standard": 66,
+   "n_nonstandard": 56,
+   "xwoba_standard": 0.186,
+   "xwoba_nonstandard": 0.207,
+   "avg_standard": 0.167,
+   "avg_nonstandard": 0.089
+  },
+  {
+   "player": "Nimmo, Brandon",
+   "stand": "L",
+   "n_standard": 61,
+   "n_nonstandard": 61,
+   "xwoba_standard": 0.215,
+   "xwoba_nonstandard": 0.221,
+   "avg_standard": 0.148,
+   "avg_nonstandard": 0.23
+  },
+  {
+   "player": "Clement, Ernie",
+   "stand": "R",
+   "n_standard": 96,
+   "n_nonstandard": 25,
+   "xwoba_standard": 0.186,
+   "xwoba_nonstandard": 0.203,
+   "avg_standard": 0.188,
+   "avg_nonstandard": 0.28
+  },
+  {
+   "player": "Wetherholt, JJ",
+   "stand": "L",
+   "n_standard": 58,
+   "n_nonstandard": 62,
+   "xwoba_standard": 0.201,
+   "xwoba_nonstandard": 0.191,
+   "avg_standard": 0.19,
+   "avg_nonstandard": 0.113
+  },
+  {
+   "player": "Duran, Jarren",
+   "stand": "L",
+   "n_standard": 62,
+   "n_nonstandard": 58,
+   "xwoba_standard": 0.257,
+   "xwoba_nonstandard": 0.238,
+   "avg_standard": 0.194,
+   "avg_nonstandard": 0.121
+  },
+  {
+   "player": "Carroll, Corbin",
+   "stand": "L",
+   "n_standard": 46,
+   "n_nonstandard": 74,
+   "xwoba_standard": 0.256,
+   "xwoba_nonstandard": 0.266,
+   "avg_standard": 0.217,
+   "avg_nonstandard": 0.176
+  },
+  {
+   "player": "Hicks, Liam",
+   "stand": "L",
+   "n_standard": 63,
+   "n_nonstandard": 56,
+   "xwoba_standard": 0.193,
+   "xwoba_nonstandard": 0.24,
+   "avg_standard": 0.175,
+   "avg_nonstandard": 0.214
+  },
+  {
+   "player": "Busch, Michael",
+   "stand": "L",
+   "n_standard": 47,
+   "n_nonstandard": 71,
+   "xwoba_standard": 0.219,
+   "xwoba_nonstandard": 0.23,
+   "avg_standard": 0.213,
+   "avg_nonstandard": 0.155
+  }
+ ],
+ "defensive_teams": [
+  {
+   "team": "NYY",
+   "bip": 3875,
+   "nonstandard_share": 0.486,
+   "xwoba_allowed": 0.382,
+   "gb_pull_bip": 1049,
+   "gb_pull_xwoba_allowed": 0.234,
+   "gb_pull_avg_allowed": 0.175
+  },
+  {
+   "team": "LAD",
+   "bip": 4219,
+   "nonstandard_share": 0.462,
+   "xwoba_allowed": 0.382,
+   "gb_pull_bip": 1063,
+   "gb_pull_xwoba_allowed": 0.24,
+   "gb_pull_avg_allowed": 0.195
+  },
+  {
+   "team": "BAL",
+   "bip": 3876,
+   "nonstandard_share": 0.449,
+   "xwoba_allowed": 0.385,
+   "gb_pull_bip": 969,
+   "gb_pull_xwoba_allowed": 0.23,
+   "gb_pull_avg_allowed": 0.171
+  },
+  {
+   "team": "CLE",
+   "bip": 4159,
+   "nonstandard_share": 0.443,
+   "xwoba_allowed": 0.339,
+   "gb_pull_bip": 1088,
+   "gb_pull_xwoba_allowed": 0.209,
+   "gb_pull_avg_allowed": 0.165
+  },
+  {
+   "team": "ATL",
+   "bip": 4191,
+   "nonstandard_share": 0.442,
+   "xwoba_allowed": 0.366,
+   "gb_pull_bip": 1040,
+   "gb_pull_xwoba_allowed": 0.208,
+   "gb_pull_avg_allowed": 0.175
+  },
+  {
+   "team": "MIN",
+   "bip": 4213,
+   "nonstandard_share": 0.426,
+   "xwoba_allowed": 0.352,
+   "gb_pull_bip": 1071,
+   "gb_pull_xwoba_allowed": 0.228,
+   "gb_pull_avg_allowed": 0.196
+  },
+  {
+   "team": "DET",
+   "bip": 4084,
+   "nonstandard_share": 0.422,
+   "xwoba_allowed": 0.37,
+   "gb_pull_bip": 944,
+   "gb_pull_xwoba_allowed": 0.22,
+   "gb_pull_avg_allowed": 0.183
+  },
+  {
+   "team": "CWS",
+   "bip": 3949,
+   "nonstandard_share": 0.399,
+   "xwoba_allowed": 0.373,
+   "gb_pull_bip": 1078,
+   "gb_pull_xwoba_allowed": 0.224,
+   "gb_pull_avg_allowed": 0.181
+  },
+  {
+   "team": "KC",
+   "bip": 4200,
+   "nonstandard_share": 0.397,
+   "xwoba_allowed": 0.359,
+   "gb_pull_bip": 1044,
+   "gb_pull_xwoba_allowed": 0.222,
+   "gb_pull_avg_allowed": 0.2
+  },
+  {
+   "team": "SEA",
+   "bip": 4008,
+   "nonstandard_share": 0.394,
+   "xwoba_allowed": 0.362,
+   "gb_pull_bip": 1044,
+   "gb_pull_xwoba_allowed": 0.222,
+   "gb_pull_avg_allowed": 0.192
+  },
+  {
+   "team": "WSH",
+   "bip": 4173,
+   "nonstandard_share": 0.379,
+   "xwoba_allowed": 0.372,
+   "gb_pull_bip": 1090,
+   "gb_pull_xwoba_allowed": 0.219,
+   "gb_pull_avg_allowed": 0.19
+  },
+  {
+   "team": "NYM",
+   "bip": 4135,
+   "nonstandard_share": 0.372,
+   "xwoba_allowed": 0.374,
+   "gb_pull_bip": 1039,
+   "gb_pull_xwoba_allowed": 0.223,
+   "gb_pull_avg_allowed": 0.193
+  },
+  {
+   "team": "PHI",
+   "bip": 4136,
+   "nonstandard_share": 0.369,
+   "xwoba_allowed": 0.365,
+   "gb_pull_bip": 1072,
+   "gb_pull_xwoba_allowed": 0.231,
+   "gb_pull_avg_allowed": 0.171
+  },
+  {
+   "team": "COL",
+   "bip": 4133,
+   "nonstandard_share": 0.366,
+   "xwoba_allowed": 0.357,
+   "gb_pull_bip": 1052,
+   "gb_pull_xwoba_allowed": 0.225,
+   "gb_pull_avg_allowed": 0.217
+  },
+  {
+   "team": "PIT",
+   "bip": 4060,
+   "nonstandard_share": 0.359,
+   "xwoba_allowed": 0.372,
+   "gb_pull_bip": 1082,
+   "gb_pull_xwoba_allowed": 0.213,
+   "gb_pull_avg_allowed": 0.184
+  },
+  {
+   "team": "TEX",
+   "bip": 3997,
+   "nonstandard_share": 0.349,
+   "xwoba_allowed": 0.356,
+   "gb_pull_bip": 1058,
+   "gb_pull_xwoba_allowed": 0.222,
+   "gb_pull_avg_allowed": 0.208
+  },
+  {
+   "team": "AZ",
+   "bip": 4286,
+   "nonstandard_share": 0.347,
+   "xwoba_allowed": 0.348,
+   "gb_pull_bip": 1089,
+   "gb_pull_xwoba_allowed": 0.218,
+   "gb_pull_avg_allowed": 0.193
+  },
+  {
+   "team": "LAA",
+   "bip": 3883,
+   "nonstandard_share": 0.342,
+   "xwoba_allowed": 0.362,
+   "gb_pull_bip": 981,
+   "gb_pull_xwoba_allowed": 0.219,
+   "gb_pull_avg_allowed": 0.217
+  },
+  {
+   "team": "BOS",
+   "bip": 4115,
+   "nonstandard_share": 0.338,
+   "xwoba_allowed": 0.351,
+   "gb_pull_bip": 1079,
+   "gb_pull_xwoba_allowed": 0.214,
+   "gb_pull_avg_allowed": 0.197
+  },
+  {
+   "team": "ATH",
+   "bip": 4118,
+   "nonstandard_share": 0.337,
+   "xwoba_allowed": 0.357,
+   "gb_pull_bip": 1093,
+   "gb_pull_xwoba_allowed": 0.218,
+   "gb_pull_avg_allowed": 0.202
+  },
+  {
+   "team": "CHC",
+   "bip": 4252,
+   "nonstandard_share": 0.333,
+   "xwoba_allowed": 0.36,
+   "gb_pull_bip": 1031,
+   "gb_pull_xwoba_allowed": 0.231,
+   "gb_pull_avg_allowed": 0.199
+  },
+  {
+   "team": "STL",
+   "bip": 4182,
+   "nonstandard_share": 0.33,
+   "xwoba_allowed": 0.363,
+   "gb_pull_bip": 1092,
+   "gb_pull_xwoba_allowed": 0.217,
+   "gb_pull_avg_allowed": 0.187
+  },
+  {
+   "team": "TB",
+   "bip": 4306,
+   "nonstandard_share": 0.328,
+   "xwoba_allowed": 0.333,
+   "gb_pull_bip": 1045,
+   "gb_pull_xwoba_allowed": 0.209,
+   "gb_pull_avg_allowed": 0.211
+  },
+  {
+   "team": "HOU",
+   "bip": 4138,
+   "nonstandard_share": 0.312,
+   "xwoba_allowed": 0.357,
+   "gb_pull_bip": 1023,
+   "gb_pull_xwoba_allowed": 0.226,
+   "gb_pull_avg_allowed": 0.215
+  },
+  {
+   "team": "CIN",
+   "bip": 3784,
+   "nonstandard_share": 0.308,
+   "xwoba_allowed": 0.378,
+   "gb_pull_bip": 867,
+   "gb_pull_xwoba_allowed": 0.232,
+   "gb_pull_avg_allowed": 0.205
+  },
+  {
+   "team": "MIA",
+   "bip": 4108,
+   "nonstandard_share": 0.308,
+   "xwoba_allowed": 0.348,
+   "gb_pull_bip": 1095,
+   "gb_pull_xwoba_allowed": 0.218,
+   "gb_pull_avg_allowed": 0.232
+  },
+  {
+   "team": "SF",
+   "bip": 4153,
+   "nonstandard_share": 0.305,
+   "xwoba_allowed": 0.36,
+   "gb_pull_bip": 1022,
+   "gb_pull_xwoba_allowed": 0.22,
+   "gb_pull_avg_allowed": 0.191
+  },
+  {
+   "team": "TOR",
+   "bip": 4339,
+   "nonstandard_share": 0.292,
+   "xwoba_allowed": 0.329,
+   "gb_pull_bip": 1071,
+   "gb_pull_xwoba_allowed": 0.215,
+   "gb_pull_avg_allowed": 0.189
+  },
+  {
+   "team": "SD",
+   "bip": 4104,
+   "nonstandard_share": 0.262,
+   "xwoba_allowed": 0.363,
+   "gb_pull_bip": 1071,
+   "gb_pull_xwoba_allowed": 0.207,
+   "gb_pull_avg_allowed": 0.193
+  },
+  {
+   "team": "MIL",
+   "bip": 4145,
+   "nonstandard_share": 0.239,
+   "xwoba_allowed": 0.367,
+   "gb_pull_bip": 1121,
+   "gb_pull_xwoba_allowed": 0.216,
+   "gb_pull_avg_allowed": 0.212
+  }
+ ],
+ "pull_leaders_min250": [
+  {
+   "player": "Schwarber, Kyle",
+   "stand": "L",
+   "bip": 364,
+   "xwoba": 0.477,
+   "avg_bip": 0.365,
+   "ev": 92.2,
+   "pull_rate": 0.602,
+   "gb_rate": 0.316,
+   "hr_per100": 11.81,
+   "mean_pull_angle": 14.5
+  },
+  {
+   "player": "Benintendi, Andrew",
+   "stand": "L",
+   "bip": 311,
+   "xwoba": 0.368,
+   "avg_bip": 0.322,
+   "ev": 89.1,
+   "pull_rate": 0.585,
+   "gb_rate": 0.354,
+   "hr_per100": 4.5,
+   "mean_pull_angle": 14.9
+  },
+  {
+   "player": "Chisholm Jr., Jazz",
+   "stand": "L",
+   "bip": 316,
+   "xwoba": 0.37,
+   "avg_bip": 0.342,
+   "ev": 89.1,
+   "pull_rate": 0.585,
+   "gb_rate": 0.418,
+   "hr_per100": 6.01,
+   "mean_pull_angle": 13.8
+  },
+  {
+   "player": "Peters, Tristan",
+   "stand": "L",
+   "bip": 347,
+   "xwoba": 0.34,
+   "avg_bip": 0.334,
+   "ev": 84.8,
+   "pull_rate": 0.579,
+   "gb_rate": 0.401,
+   "hr_per100": 3.46,
+   "mean_pull_angle": 11.3
+  },
+  {
+   "player": "Muncy, Max",
+   "stand": "L",
+   "bip": 349,
+   "xwoba": 0.421,
+   "avg_bip": 0.352,
+   "ev": 89.9,
+   "pull_rate": 0.576,
+   "gb_rate": 0.375,
+   "hr_per100": 8.31,
+   "mean_pull_angle": 13.4
+  },
+  {
+   "player": "Massey, Michael",
+   "stand": "L",
+   "bip": 353,
+   "xwoba": 0.349,
+   "avg_bip": 0.329,
+   "ev": 88.8,
+   "pull_rate": 0.575,
+   "gb_rate": 0.391,
+   "hr_per100": 3.68,
+   "mean_pull_angle": 14.1
+  },
+  {
+   "player": "Ramírez, José",
+   "stand": "L",
+   "bip": 275,
+   "xwoba": 0.322,
+   "avg_bip": 0.251,
+   "ev": 86.4,
+   "pull_rate": 0.564,
+   "gb_rate": 0.32,
+   "hr_per100": 2.55,
+   "mean_pull_angle": 14.4
+  },
+  {
+   "player": "Happ, Ian",
+   "stand": "L",
+   "bip": 277,
+   "xwoba": 0.402,
+   "avg_bip": 0.357,
+   "ev": 89.7,
+   "pull_rate": 0.556,
+   "gb_rate": 0.408,
+   "hr_per100": 7.22,
+   "mean_pull_angle": 13.3
+  },
+  {
+   "player": "Crow-Armstrong, Pete",
+   "stand": "L",
+   "bip": 441,
+   "xwoba": 0.463,
+   "avg_bip": 0.395,
+   "ev": 89.9,
+   "pull_rate": 0.556,
+   "gb_rate": 0.311,
+   "hr_per100": 9.98,
+   "mean_pull_angle": 13.7
+  },
+  {
+   "player": "Moniak, Mickey",
+   "stand": "L",
+   "bip": 291,
+   "xwoba": 0.358,
+   "avg_bip": 0.33,
+   "ev": 89.7,
+   "pull_rate": 0.553,
+   "gb_rate": 0.34,
+   "hr_per100": 7.9,
+   "mean_pull_angle": 11.4
+  },
+  {
+   "player": "Clemens, Kody",
+   "stand": "L",
+   "bip": 405,
+   "xwoba": 0.398,
+   "avg_bip": 0.311,
+   "ev": 91.7,
+   "pull_rate": 0.551,
+   "gb_rate": 0.385,
+   "hr_per100": 6.67,
+   "mean_pull_angle": 11.4
+  },
+  {
+   "player": "Lowe, Brandon",
+   "stand": "L",
+   "bip": 402,
+   "xwoba": 0.428,
+   "avg_bip": 0.378,
+   "ev": 91.0,
+   "pull_rate": 0.545,
+   "gb_rate": 0.361,
+   "hr_per100": 8.71,
+   "mean_pull_angle": 11.7
+  },
+  {
+   "player": "Stowers, Kyle",
+   "stand": "L",
+   "bip": 288,
+   "xwoba": 0.438,
+   "avg_bip": 0.372,
+   "ev": 92.5,
+   "pull_rate": 0.545,
+   "gb_rate": 0.368,
+   "hr_per100": 7.29,
+   "mean_pull_angle": 12.5
+  },
+  {
+   "player": "Albies, Ozzie",
+   "stand": "L",
+   "bip": 295,
+   "xwoba": 0.279,
+   "avg_bip": 0.258,
+   "ev": 87.4,
+   "pull_rate": 0.542,
+   "gb_rate": 0.339,
+   "hr_per100": 4.75,
+   "mean_pull_angle": 12.0
+  },
+  {
+   "player": "Burleson, Alec",
+   "stand": "L",
+   "bip": 487,
+   "xwoba": 0.428,
+   "avg_bip": 0.347,
+   "ev": 91.9,
+   "pull_rate": 0.542,
+   "gb_rate": 0.446,
+   "hr_per100": 5.34,
+   "mean_pull_angle": 11.5
+  },
+  {
+   "player": "Montgomery, Colson",
+   "stand": "L",
+   "bip": 340,
+   "xwoba": 0.407,
+   "avg_bip": 0.326,
+   "ev": 88.5,
+   "pull_rate": 0.541,
+   "gb_rate": 0.312,
+   "hr_per100": 8.82,
+   "mean_pull_angle": 13.3
+  },
+  {
+   "player": "Fortes, Nick",
+   "stand": "R",
+   "bip": 250,
+   "xwoba": 0.288,
+   "avg_bip": 0.304,
+   "ev": 84.5,
+   "pull_rate": 0.54,
+   "gb_rate": 0.508,
+   "hr_per100": 2.4,
+   "mean_pull_angle": 9.5
+  },
+  {
+   "player": "Okamoto, Kazuma",
+   "stand": "R",
+   "bip": 387,
+   "xwoba": 0.416,
+   "avg_bip": 0.339,
+   "ev": 90.5,
+   "pull_rate": 0.54,
+   "gb_rate": 0.359,
+   "hr_per100": 8.27,
+   "mean_pull_angle": 10.8
+  },
+  {
+   "player": "Arenado, Nolan",
+   "stand": "R",
+   "bip": 415,
+   "xwoba": 0.328,
+   "avg_bip": 0.328,
+   "ev": 85.2,
+   "pull_rate": 0.537,
+   "gb_rate": 0.378,
+   "hr_per100": 7.23,
+   "mean_pull_angle": 12.3
+  },
+  {
+   "player": "Caglianone, Jac",
+   "stand": "L",
+   "bip": 369,
+   "xwoba": 0.462,
+   "avg_bip": 0.401,
+   "ev": 93.3,
+   "pull_rate": 0.537,
+   "gb_rate": 0.458,
+   "hr_per100": 6.23,
+   "mean_pull_angle": 13.1
+  },
+  {
+   "player": "Ohtani, Shohei",
+   "stand": "L",
+   "bip": 372,
+   "xwoba": 0.5,
+   "avg_bip": 0.384,
+   "ev": 93.3,
+   "pull_rate": 0.535,
+   "gb_rate": 0.422,
+   "hr_per100": 8.06,
+   "mean_pull_angle": 11.5
+  },
+  {
+   "player": "Contreras, Willson",
+   "stand": "R",
+   "bip": 313,
+   "xwoba": 0.447,
+   "avg_bip": 0.39,
+   "ev": 89.8,
+   "pull_rate": 0.534,
+   "gb_rate": 0.377,
+   "hr_per100": 8.31,
+   "mean_pull_angle": 8.7
+  },
+  {
+   "player": "Swanson, Dansby",
+   "stand": "R",
+   "bip": 315,
+   "xwoba": 0.346,
+   "avg_bip": 0.286,
+   "ev": 89.2,
+   "pull_rate": 0.533,
+   "gb_rate": 0.425,
+   "hr_per100": 6.03,
+   "mean_pull_angle": 9.4
+  },
+  {
+   "player": "Torkelson, Spencer",
+   "stand": "R",
+   "bip": 335,
+   "xwoba": 0.402,
+   "avg_bip": 0.361,
+   "ev": 89.5,
+   "pull_rate": 0.531,
+   "gb_rate": 0.313,
+   "hr_per100": 7.76,
+   "mean_pull_angle": 8.5
+  },
+  {
+   "player": "Altuve, Jose",
+   "stand": "R",
+   "bip": 410,
+   "xwoba": 0.301,
+   "avg_bip": 0.315,
+   "ev": 84.7,
+   "pull_rate": 0.529,
+   "gb_rate": 0.461,
+   "hr_per100": 3.9,
+   "mean_pull_angle": 10.3
+  },
+  {
+   "player": "Seager, Corey",
+   "stand": "L",
+   "bip": 284,
+   "xwoba": 0.421,
+   "avg_bip": 0.306,
+   "ev": 91.7,
+   "pull_rate": 0.528,
+   "gb_rate": 0.444,
+   "hr_per100": 7.04,
+   "mean_pull_angle": 10.1
+  },
+  {
+   "player": "Bleday, JJ",
+   "stand": "L",
+   "bip": 345,
+   "xwoba": 0.382,
+   "avg_bip": 0.287,
+   "ev": 88.2,
+   "pull_rate": 0.528,
+   "gb_rate": 0.278,
+   "hr_per100": 6.67,
+   "mean_pull_angle": 10.9
+  },
+  {
+   "player": "Lee, Brooks",
+   "stand": "L",
+   "bip": 346,
+   "xwoba": 0.312,
+   "avg_bip": 0.312,
+   "ev": 88.1,
+   "pull_rate": 0.526,
+   "gb_rate": 0.399,
+   "hr_per100": 6.07,
+   "mean_pull_angle": 9.9
+  },
+  {
+   "player": "Schanuel, Nolan",
+   "stand": "L",
+   "bip": 339,
+   "xwoba": 0.34,
+   "avg_bip": 0.319,
+   "ev": 87.3,
+   "pull_rate": 0.525,
+   "gb_rate": 0.434,
+   "hr_per100": 2.06,
+   "mean_pull_angle": 11.6
+  },
+  {
+   "player": "Hernández, Heriberto",
+   "stand": "R",
+   "bip": 315,
+   "xwoba": 0.433,
+   "avg_bip": 0.324,
+   "ev": 91.5,
+   "pull_rate": 0.524,
+   "gb_rate": 0.4,
+   "hr_per100": 7.94,
+   "mean_pull_angle": 9.7
+  }
+ ],
+ "pull_lowest_min250": [
+  {
+   "player": "Díaz, Yandy",
+   "stand": "R",
+   "bip": 517,
+   "xwoba": 0.371,
+   "avg_bip": 0.344,
+   "ev": 90.9,
+   "pull_rate": 0.275,
+   "gb_rate": 0.507,
+   "hr_per100": 4.26,
+   "mean_pull_angle": -4.1
+  },
+  {
+   "player": "Bichette, Bo",
+   "stand": "R",
+   "bip": 517,
+   "xwoba": 0.375,
+   "avg_bip": 0.321,
+   "ev": 89.5,
+   "pull_rate": 0.28,
+   "gb_rate": 0.466,
+   "hr_per100": 3.48,
+   "mean_pull_angle": -6.2
+  },
+  {
+   "player": "Torres, Gleyber",
+   "stand": "R",
+   "bip": 279,
+   "xwoba": 0.343,
+   "avg_bip": 0.333,
+   "ev": 86.2,
+   "pull_rate": 0.287,
+   "gb_rate": 0.452,
+   "hr_per100": 2.87,
+   "mean_pull_angle": -6.0
+  },
+  {
+   "player": "Bohm, Alec",
+   "stand": "R",
+   "bip": 483,
+   "xwoba": 0.344,
+   "avg_bip": 0.292,
+   "ev": 90.6,
+   "pull_rate": 0.333,
+   "gb_rate": 0.472,
+   "hr_per100": 3.11,
+   "mean_pull_angle": -0.9
+  },
+  {
+   "player": "Kwan, Steven",
+   "stand": "L",
+   "bip": 478,
+   "xwoba": 0.303,
+   "avg_bip": 0.318,
+   "ev": 82.7,
+   "pull_rate": 0.333,
+   "gb_rate": 0.41,
+   "hr_per100": 0.63,
+   "mean_pull_angle": -0.7
+  },
+  {
+   "player": "Stewart, Sal",
+   "stand": "R",
+   "bip": 467,
+   "xwoba": 0.409,
+   "avg_bip": 0.351,
+   "ev": 90.5,
+   "pull_rate": 0.34,
+   "gb_rate": 0.437,
+   "hr_per100": 6.85,
+   "mean_pull_angle": 0.4
+  },
+  {
+   "player": "Winn, Masyn",
+   "stand": "R",
+   "bip": 360,
+   "xwoba": 0.331,
+   "avg_bip": 0.303,
+   "ev": 88.0,
+   "pull_rate": 0.347,
+   "gb_rate": 0.439,
+   "hr_per100": 1.39,
+   "mean_pull_angle": -1.8
+  },
+  {
+   "player": "Hoerner, Nico",
+   "stand": "R",
+   "bip": 574,
+   "xwoba": 0.319,
+   "avg_bip": 0.282,
+   "ev": 85.9,
+   "pull_rate": 0.348,
+   "gb_rate": 0.432,
+   "hr_per100": 1.39,
+   "mean_pull_angle": 0.2
+  },
+  {
+   "player": "Simpson, Chandler",
+   "stand": "L",
+   "bip": 524,
+   "xwoba": 0.267,
+   "avg_bip": 0.33,
+   "ev": 81.4,
+   "pull_rate": 0.349,
+   "gb_rate": 0.607,
+   "hr_per100": 0,
+   "mean_pull_angle": 0.9
+  },
+  {
+   "player": "Chourio, Jackson",
+   "stand": "R",
+   "bip": 387,
+   "xwoba": 0.422,
+   "avg_bip": 0.39,
+   "ev": 91.5,
+   "pull_rate": 0.351,
+   "gb_rate": 0.452,
+   "hr_per100": 6.2,
+   "mean_pull_angle": -1.2
+  },
+  {
+   "player": "Dubón, Mauricio",
+   "stand": "R",
+   "bip": 499,
+   "xwoba": 0.317,
+   "avg_bip": 0.315,
+   "ev": 86.4,
+   "pull_rate": 0.351,
+   "gb_rate": 0.397,
+   "hr_per100": 2.4,
+   "mean_pull_angle": -1.6
+  },
+  {
+   "player": "Bolte, Henry",
+   "stand": "R",
+   "bip": 281,
+   "xwoba": 0.394,
+   "avg_bip": 0.406,
+   "ev": 90.7,
+   "pull_rate": 0.352,
+   "gb_rate": 0.616,
+   "hr_per100": 3.91,
+   "mean_pull_angle": -0.5
+  },
+  {
+   "player": "Ortiz, Joey",
+   "stand": "R",
+   "bip": 294,
+   "xwoba": 0.332,
+   "avg_bip": 0.34,
+   "ev": 88.3,
+   "pull_rate": 0.354,
+   "gb_rate": 0.497,
+   "hr_per100": 3.06,
+   "mean_pull_angle": 1.3
+  },
+  {
+   "player": "Arraez, Luis",
+   "stand": "L",
+   "bip": 582,
+   "xwoba": 0.298,
+   "avg_bip": 0.318,
+   "ev": 86.2,
+   "pull_rate": 0.357,
+   "gb_rate": 0.369,
+   "hr_per100": 1.03,
+   "mean_pull_angle": 0.6
+  },
+  {
+   "player": "Crawford, Justin",
+   "stand": "L",
+   "bip": 343,
+   "xwoba": 0.316,
+   "avg_bip": 0.324,
+   "ev": 86.2,
+   "pull_rate": 0.359,
+   "gb_rate": 0.577,
+   "hr_per100": 0.87,
+   "mean_pull_angle": 0.4
+  }
+ ]
+}

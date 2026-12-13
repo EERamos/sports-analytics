@@ -1,0 +1,353 @@
+{
+ "meta": {
+  "source": "nflverse play_by_play (CC-BY 4.0), REG 2021-2026",
+  "license": "CC-BY 4.0 (nflverse).",
+  "pbp_columns": 372,
+  "counts": {
+   "punts": 11998,
+   "sin_kicker_partido": 177
+  },
+  "punts_with_pair": 11821,
+  "pairs": 247,
+  "limit_label": "Continuidad kicker-punter medida en DESPEJES, distinta de 202 (FG%) y 190 (carga). El kicker no participa en el despeje: marcador de continuidad de unidad, no mecanismo. Kicker modal FG/XP del partido; neto proxy sin ajuste de touchback.",
+  "method": "Bruto/neto proxy/inside-20/touchback por despejes previos de la pareja y cambio de kicker, control por yardline_100."
+ },
+ "by_pair_prior": [
+  {
+   "group": "Pareja nueva (0 previos)",
+   "n": 247,
+   "gross_mean": 45.6,
+   "net_proxy_mean": 41.7,
+   "inside20_pct": 0.3684,
+   "touchback_pct": 0.081,
+   "fair_catch_pct": 0.2186,
+   "blocked_pct": 0.004,
+   "yardline100_mean": 64.7
+  },
+  {
+   "group": "1–19 despejes juntos",
+   "n": 3320,
+   "gross_mean": 46.6,
+   "net_proxy_mean": 42.6,
+   "inside20_pct": 0.378,
+   "touchback_pct": 0.0723,
+   "fair_catch_pct": 0.2732,
+   "blocked_pct": 0.006,
+   "yardline100_mean": 65.8
+  },
+  {
+   "group": "20–59 juntos",
+   "n": 3928,
+   "gross_mean": 47.0,
+   "net_proxy_mean": 43.0,
+   "inside20_pct": 0.3837,
+   "touchback_pct": 0.0769,
+   "fair_catch_pct": 0.2775,
+   "blocked_pct": 0.0038,
+   "yardline100_mean": 65.9
+  },
+  {
+   "group": "60+ juntos",
+   "n": 4326,
+   "gross_mean": 47.1,
+   "net_proxy_mean": 43.0,
+   "inside20_pct": 0.3865,
+   "touchback_pct": 0.0705,
+   "fair_catch_pct": 0.2792,
+   "blocked_pct": 0.0042,
+   "yardline100_mean": 66.2
+  }
+ ],
+ "by_kicker_change": [
+  {
+   "group": "Mismo kicker que el despeje anterior",
+   "n": 11518,
+   "gross_mean": 46.9,
+   "net_proxy_mean": 42.9,
+   "inside20_pct": 0.3829,
+   "touchback_pct": 0.0734,
+   "fair_catch_pct": 0.2764,
+   "blocked_pct": 0.0046,
+   "yardline100_mean": 66.0
+  },
+  {
+   "group": "Kicker distinto al despeje anterior",
+   "n": 173,
+   "gross_mean": 46.9,
+   "net_proxy_mean": 42.5,
+   "inside20_pct": 0.3584,
+   "touchback_pct": 0.0578,
+   "fair_catch_pct": 0.2428,
+   "blocked_pct": 0.0058,
+   "yardline100_mean": 65.9
+  }
+ ],
+ "by_field": [
+  {
+   "group": "Campo propio (yardline 61+) · mismo kicker",
+   "field_band": "Campo propio (yardline 61+)",
+   "n": 7474,
+   "gross_mean": 49.8,
+   "net_proxy_mean": 44.3,
+   "inside20_pct": 0.201,
+   "touchback_pct": 0.0293,
+   "fair_catch_pct": 0.2186,
+   "blocked_pct": 0.0051,
+   "yardline100_mean": 74.0
+  },
+  {
+   "group": "Campo propio (yardline 61+) · kicker distinto",
+   "field_band": "Campo propio (yardline 61+)",
+   "n": 118,
+   "gross_mean": 49.7,
+   "net_proxy_mean": 44.2,
+   "inside20_pct": 0.1949,
+   "touchback_pct": 0.0339,
+   "fair_catch_pct": 0.1695,
+   "blocked_pct": 0.0085,
+   "yardline100_mean": 73.1
+  },
+  {
+   "group": "Campo propio (yardline 61+) · pareja 0–19",
+   "field_band": "Campo propio (yardline 61+)",
+   "n": 2265,
+   "gross_mean": 49.4,
+   "net_proxy_mean": 43.9,
+   "inside20_pct": 0.1797,
+   "touchback_pct": 0.0252,
+   "fair_catch_pct": 0.2141,
+   "blocked_pct": 0.0057,
+   "yardline100_mean": 74.1
+  },
+  {
+   "group": "Campo propio (yardline 61+) · pareja 20+",
+   "field_band": "Campo propio (yardline 61+)",
+   "n": 5394,
+   "gross_mean": 49.9,
+   "net_proxy_mean": 44.5,
+   "inside20_pct": 0.2095,
+   "touchback_pct": 0.031,
+   "fair_catch_pct": 0.2197,
+   "blocked_pct": 0.0048,
+   "yardline100_mean": 73.9
+  },
+  {
+   "group": "Medio campo (41–60) · mismo kicker",
+   "field_band": "Medio campo (41–60)",
+   "n": 3830,
+   "gross_mean": 42.2,
+   "net_proxy_mean": 40.7,
+   "inside20_pct": 0.7191,
+   "touchback_pct": 0.1493,
+   "fair_catch_pct": 0.3888,
+   "blocked_pct": 0.0039,
+   "yardline100_mean": 51.9
+  },
+  {
+   "group": "Medio campo (41–60) · kicker distinto",
+   "field_band": "Medio campo (41–60)",
+   "n": 51,
+   "gross_mean": 41.9,
+   "net_proxy_mean": 39.5,
+   "inside20_pct": 0.7059,
+   "touchback_pct": 0.1176,
+   "fair_catch_pct": 0.3725,
+   "blocked_pct": 0,
+   "yardline100_mean": 51.4
+  },
+  {
+   "group": "Medio campo (41–60) · pareja 0–19",
+   "field_band": "Medio campo (41–60)",
+   "n": 1225,
+   "gross_mean": 42.2,
+   "net_proxy_mean": 40.7,
+   "inside20_pct": 0.7241,
+   "touchback_pct": 0.1478,
+   "fair_catch_pct": 0.3706,
+   "blocked_pct": 0.0065,
+   "yardline100_mean": 51.9
+  },
+  {
+   "group": "Medio campo (41–60) · pareja 20+",
+   "field_band": "Medio campo (41–60)",
+   "n": 2713,
+   "gross_mean": 42.2,
+   "net_proxy_mean": 40.7,
+   "inside20_pct": 0.7154,
+   "touchback_pct": 0.1496,
+   "fair_catch_pct": 0.3948,
+   "blocked_pct": 0.0026,
+   "yardline100_mean": 52.0
+  },
+  {
+   "group": "Campo rival (≤40) · mismo kicker",
+   "field_band": "Campo rival (≤40)",
+   "n": 214,
+   "gross_mean": 32.6,
+   "net_proxy_mean": 32.3,
+   "inside20_pct": 0.7196,
+   "touchback_pct": 0.2523,
+   "fair_catch_pct": 0.285,
+   "blocked_pct": 0,
+   "yardline100_mean": 38.8
+  },
+  {
+   "group": "Campo rival (≤40) · kicker distinto",
+   "field_band": "Campo rival (≤40)",
+   "n": 4,
+   "gross_mean": 27.5,
+   "net_proxy_mean": 27.5,
+   "inside20_pct": 0.75,
+   "touchback_pct": 0,
+   "fair_catch_pct": 0.75,
+   "blocked_pct": 0,
+   "yardline100_mean": 38.5
+  },
+  {
+   "group": "Campo rival (≤40) · pareja 0–19",
+   "field_band": "Campo rival (≤40)",
+   "n": 77,
+   "gross_mean": 32.7,
+   "net_proxy_mean": 32.3,
+   "inside20_pct": 0.6753,
+   "touchback_pct": 0.2857,
+   "fair_catch_pct": 0.2857,
+   "blocked_pct": 0,
+   "yardline100_mean": 38.8
+  },
+  {
+   "group": "Campo rival (≤40) · pareja 20+",
+   "field_band": "Campo rival (≤40)",
+   "n": 147,
+   "gross_mean": 32.4,
+   "net_proxy_mean": 32.0,
+   "inside20_pct": 0.7347,
+   "touchback_pct": 0.2313,
+   "fair_catch_pct": 0.2857,
+   "blocked_pct": 0,
+   "yardline100_mean": 38.7
+  }
+ ],
+ "leaders": [
+  {
+   "punter": "M.Dickson",
+   "kicker": "J.Myers",
+   "pair_punts": 384,
+   "gross_mean": 48.4,
+   "net_proxy_mean": 45.1,
+   "inside20_pct": 0.401
+  },
+  {
+   "punter": "A.Cole",
+   "kicker": "D.Carlson",
+   "pair_punts": 314,
+   "gross_mean": 49.0,
+   "net_proxy_mean": 44.2,
+   "inside20_pct": 0.414
+  },
+  {
+   "punter": "J.Scott",
+   "kicker": "C.Dicker",
+   "pair_punts": 300,
+   "gross_mean": 46.2,
+   "net_proxy_mean": 43.0,
+   "inside20_pct": 0.38
+  },
+  {
+   "punter": "B.Mann",
+   "kicker": "J.Elliott",
+   "pair_punts": 230,
+   "gross_mean": 49.3,
+   "net_proxy_mean": 44.5,
+   "inside20_pct": 0.3522
+  },
+  {
+   "punter": "J.Hekker",
+   "kicker": "E.Pineiro",
+   "pair_punts": 225,
+   "gross_mean": 46.9,
+   "net_proxy_mean": 44.2,
+   "inside20_pct": 0.3822
+  },
+  {
+   "punter": "P.Harvin",
+   "kicker": "C.Boswell",
+   "pair_punts": 198,
+   "gross_mean": 43.6,
+   "net_proxy_mean": 40.5,
+   "inside20_pct": 0.3384
+  },
+  {
+   "punter": "C.Johnston",
+   "kicker": "K.Fairbairn",
+   "pair_punts": 189,
+   "gross_mean": 47.2,
+   "net_proxy_mean": 43.1,
+   "inside20_pct": 0.455
+  },
+  {
+   "punter": "B.Pinion",
+   "kicker": "Y.Koo",
+   "pair_punts": 182,
+   "gross_mean": 46.6,
+   "net_proxy_mean": 41.6,
+   "inside20_pct": 0.3571
+  },
+  {
+   "punter": "J.Gillan",
+   "kicker": "G.Gano",
+   "pair_punts": 181,
+   "gross_mean": 45.5,
+   "net_proxy_mean": 42.7,
+   "inside20_pct": 0.3646
+  },
+  {
+   "punter": "J.Stout",
+   "kicker": "J.Tucker",
+   "pair_punts": 179,
+   "gross_mean": 46.5,
+   "net_proxy_mean": 42.4,
+   "inside20_pct": 0.4246
+  },
+  {
+   "punter": "B.Anger",
+   "kicker": "B.Aubrey",
+   "pair_punts": 179,
+   "gross_mean": 48.7,
+   "net_proxy_mean": 43.3,
+   "inside20_pct": 0.3911
+  },
+  {
+   "punter": "T.Way",
+   "kicker": "J.Slye",
+   "pair_punts": 173,
+   "gross_mean": 45.2,
+   "net_proxy_mean": 42.3,
+   "inside20_pct": 0.4277
+  },
+  {
+   "punter": "T.Taylor",
+   "kicker": "C.Santos",
+   "pair_punts": 172,
+   "gross_mean": 47.8,
+   "net_proxy_mean": 43.1,
+   "inside20_pct": 0.4012
+  },
+  {
+   "punter": "L.Cooke",
+   "kicker": "C.Little",
+   "pair_punts": 168,
+   "gross_mean": 48.5,
+   "net_proxy_mean": 44.8,
+   "inside20_pct": 0.4107
+  },
+  {
+   "punter": "C.Bojorquez",
+   "kicker": "D.Hopkins",
+   "pair_punts": 163,
+   "gross_mean": 49.4,
+   "net_proxy_mean": 43.9,
+   "inside20_pct": 0.3558
+  }
+ ]
+}

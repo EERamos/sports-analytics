@@ -1,0 +1,2273 @@
+{
+ "meta": {
+  "source": "Baseball Savant / Statcast 2026, caché BIP (solo contacto)",
+  "bip_with_ev": 123430,
+  "rows_with_spray": 123369,
+  "flies": 33237,
+  "bb_counts": {
+   "ground_ball": 51648,
+   "line_drive": 29375,
+   "fly_ball": 33285,
+   "popup": 9122
+  },
+  "median_date": "2026-06-26",
+  "first_date": "2026-03-25",
+  "last_date": "2026-09-27",
+  "limit_label": "Condicional a contacto (BIP-only, sin ponches/tomados); solo 2026; spray desde hc_x/hc_y aproximación estándar (pieza 51); xwOBA Statcast.",
+  "method": "Fly jalado pull_angle>15°; valor por sector; persistencia temporal/alterna/mensual 40+ flies por mitad; lanzadores 60+."
+ },
+ "by_sector": [
+  {
+   "group": "Fly jalado",
+   "sector": "Jalado",
+   "share_of_flies": 0.2887,
+   "n": 9597,
+   "pulled_share": 1,
+   "xwoba": 0.608,
+   "hr_pct": 0.3669,
+   "ev_mean": 95.1,
+   "la_mean": 35.5
+  },
+  {
+   "group": "Fly centro",
+   "sector": "Centro",
+   "share_of_flies": 0.3508,
+   "n": 11658,
+   "pulled_share": 0,
+   "xwoba": 0.444,
+   "hr_pct": 0.083,
+   "ev_mean": 92.7,
+   "la_mean": 36.2
+  },
+  {
+   "group": "Fly opuesto",
+   "sector": "Opuesto",
+   "share_of_flies": 0.3605,
+   "n": 11982,
+   "pulled_share": 0,
+   "xwoba": 0.215,
+   "hr_pct": 0.049,
+   "ev_mean": 88.6,
+   "la_mean": 40.2
+  }
+ ],
+ "by_stand": [
+  {
+   "group": "Diestro · jalado",
+   "stand": "Diestro",
+   "sector": "Jalado",
+   "share": 0.2836,
+   "n": 4751,
+   "pulled_share": 1,
+   "xwoba": 0.597,
+   "hr_pct": 0.3643,
+   "ev_mean": 94.6
+  },
+  {
+   "group": "Diestro · centro",
+   "stand": "Diestro",
+   "sector": "Centro",
+   "share": 0.3505,
+   "n": 5872,
+   "pulled_share": 0,
+   "xwoba": 0.449,
+   "hr_pct": 0.0875,
+   "ev_mean": 92.5
+  },
+  {
+   "group": "Diestro · opuesto",
+   "stand": "Diestro",
+   "sector": "Opuesto",
+   "share": 0.3659,
+   "n": 6130,
+   "pulled_share": 0,
+   "xwoba": 0.222,
+   "hr_pct": 0.0537,
+   "ev_mean": 88.6
+  },
+  {
+   "group": "Zurdo · jalado",
+   "stand": "Zurdo",
+   "sector": "Jalado",
+   "share": 0.294,
+   "n": 4846,
+   "pulled_share": 1,
+   "xwoba": 0.618,
+   "hr_pct": 0.3694,
+   "ev_mean": 95.4
+  },
+  {
+   "group": "Zurdo · centro",
+   "stand": "Zurdo",
+   "sector": "Centro",
+   "share": 0.351,
+   "n": 5786,
+   "pulled_share": 0,
+   "xwoba": 0.438,
+   "hr_pct": 0.0785,
+   "ev_mean": 93.0
+  },
+  {
+   "group": "Zurdo · opuesto",
+   "stand": "Zurdo",
+   "sector": "Opuesto",
+   "share": 0.355,
+   "n": 5852,
+   "pulled_share": 0,
+   "xwoba": 0.208,
+   "hr_pct": 0.0441,
+   "ev_mean": 88.5
+  }
+ ],
+ "sensitivity": [
+  {
+   "group": "Fly · pull>15° (principal)",
+   "n": 33237,
+   "pulled_share": 0.2887
+  },
+  {
+   "group": "Fly · pull>0°",
+   "n": 33237,
+   "pulled_share": 0.4596
+  },
+  {
+   "group": "Fly+línea · pull>15°",
+   "n": 62606,
+   "pulled_share": 0.3468
+  }
+ ],
+ "temporal": {
+  "batters": 135,
+  "metrics": {
+   "pulled_share": {
+    "r": 0.611,
+    "slope": 0.607
+   },
+   "xwoba": {
+    "r": 0.66,
+    "slope": 0.664
+   },
+   "ev_mean": {
+    "r": 0.722,
+    "slope": 0.797
+   },
+   "hr_pct": {
+    "r": 0.471,
+    "slope": 0.493
+   }
+  }
+ },
+ "alternating": {
+  "batters": 135,
+  "metrics": {
+   "pulled_share": {
+    "r": 0.615,
+    "slope": 0.655
+   },
+   "xwoba": {
+    "r": 0.772,
+    "slope": 0.777
+   },
+   "ev_mean": {
+    "r": 0.777,
+    "slope": 0.781
+   }
+  }
+ },
+ "reference": {
+  "fly_share_bip": {
+   "r": 0.559,
+   "slope": 0.582
+  },
+  "ev_bip": {
+   "r": 0.769,
+   "slope": 0.783
+  },
+  "batters": 135
+ },
+ "quintiles": [
+  {
+   "group": "Q1 jalado mitad 1",
+   "n": 27,
+   "pulled_h1": 0.1615,
+   "pulled_h2": 0.2216,
+   "xwoba_h2": 0.401
+  },
+  {
+   "group": "Q2 jalado mitad 1",
+   "n": 27,
+   "pulled_h1": 0.2413,
+   "pulled_h2": 0.2587,
+   "xwoba_h2": 0.457
+  },
+  {
+   "group": "Q3 jalado mitad 1",
+   "n": 27,
+   "pulled_h1": 0.2882,
+   "pulled_h2": 0.2929,
+   "xwoba_h2": 0.436
+  },
+  {
+   "group": "Q4 jalado mitad 1",
+   "n": 27,
+   "pulled_h1": 0.3441,
+   "pulled_h2": 0.3158,
+   "xwoba_h2": 0.379
+  },
+  {
+   "group": "Q5 jalado mitad 1",
+   "n": 27,
+   "pulled_h1": 0.4371,
+   "pulled_h2": 0.398,
+   "xwoba_h2": 0.417
+  }
+ ],
+ "monthly": {
+  "pairs": 212,
+  "pulled_share": {
+   "r": 0.438,
+   "slope": 0.42
+  }
+ },
+ "pitchers_persistence": {
+  "pitchers": 30,
+  "pulled_share": {
+   "r": 0.06,
+   "slope": 0.06
+  }
+ },
+ "pitchers": [
+  {
+   "pitcher": "Merrill Kelly",
+   "team": "AZ",
+   "flies_h1": 73,
+   "flies_h2": 65,
+   "pulled_allowed_h1": 0.3288,
+   "pulled_allowed_h2": 0.3846,
+   "xwoba_h2": 0.458
+  },
+  {
+   "pitcher": "Aaron Nola",
+   "team": "PHI",
+   "flies_h1": 68,
+   "flies_h2": 73,
+   "pulled_allowed_h1": 0.2794,
+   "pulled_allowed_h2": 0.3562,
+   "xwoba_h2": 0.473
+  },
+  {
+   "pitcher": "George Kirby",
+   "team": "SEA",
+   "flies_h1": 72,
+   "flies_h2": 60,
+   "pulled_allowed_h1": 0.1667,
+   "pulled_allowed_h2": 0.35,
+   "xwoba_h2": 0.477
+  },
+  {
+   "pitcher": "Seth Lugo",
+   "team": "KC",
+   "flies_h1": 90,
+   "flies_h2": 73,
+   "pulled_allowed_h1": 0.2444,
+   "pulled_allowed_h2": 0.3288,
+   "xwoba_h2": 0.372
+  },
+  {
+   "pitcher": "Nick Martinez",
+   "team": "TB",
+   "flies_h1": 87,
+   "flies_h2": 85,
+   "pulled_allowed_h1": 0.3103,
+   "pulled_allowed_h2": 0.3176,
+   "xwoba_h2": 0.304
+  },
+  {
+   "pitcher": "Luis Castillo",
+   "team": "CWS",
+   "flies_h1": 65,
+   "flies_h2": 63,
+   "pulled_allowed_h1": 0.2769,
+   "pulled_allowed_h2": 0.3175,
+   "xwoba_h2": 0.447
+  },
+  {
+   "pitcher": "Freddy Peralta",
+   "team": "TB",
+   "flies_h1": 66,
+   "flies_h2": 76,
+   "pulled_allowed_h1": 0.2576,
+   "pulled_allowed_h2": 0.3158,
+   "xwoba_h2": 0.3
+  },
+  {
+   "pitcher": "Tomoyuki Sugano",
+   "team": "COL",
+   "flies_h1": 93,
+   "flies_h2": 70,
+   "pulled_allowed_h1": 0.2796,
+   "pulled_allowed_h2": 0.3143,
+   "xwoba_h2": 0.426
+  },
+  {
+   "pitcher": "Matthew Liberatore",
+   "team": "STL",
+   "flies_h1": 71,
+   "flies_h2": 61,
+   "pulled_allowed_h1": 0.3521,
+   "pulled_allowed_h2": 0.3115,
+   "xwoba_h2": 0.421
+  },
+  {
+   "pitcher": "Noah Cameron",
+   "team": "KC",
+   "flies_h1": 61,
+   "flies_h2": 85,
+   "pulled_allowed_h1": 0.2951,
+   "pulled_allowed_h2": 0.3059,
+   "xwoba_h2": 0.315
+  },
+  {
+   "pitcher": "Erick Fedde",
+   "team": "CWS",
+   "flies_h1": 67,
+   "flies_h2": 67,
+   "pulled_allowed_h1": 0.3582,
+   "pulled_allowed_h2": 0.2985,
+   "xwoba_h2": 0.459
+  },
+  {
+   "pitcher": "Andrew Abbott",
+   "team": "CIN",
+   "flies_h1": 72,
+   "flies_h2": 75,
+   "pulled_allowed_h1": 0.1944,
+   "pulled_allowed_h2": 0.2933,
+   "xwoba_h2": 0.372
+  },
+  {
+   "pitcher": "Bailey Ober",
+   "team": "MIN",
+   "flies_h1": 67,
+   "flies_h2": 72,
+   "pulled_allowed_h1": 0.2985,
+   "pulled_allowed_h2": 0.2917,
+   "xwoba_h2": 0.417
+  },
+  {
+   "pitcher": "Logan Gilbert",
+   "team": "SEA",
+   "flies_h1": 73,
+   "flies_h2": 64,
+   "pulled_allowed_h1": 0.3425,
+   "pulled_allowed_h2": 0.2812,
+   "xwoba_h2": 0.381
+  },
+  {
+   "pitcher": "Reid Detmers",
+   "team": "LAA",
+   "flies_h1": 69,
+   "flies_h2": 72,
+   "pulled_allowed_h1": 0.2754,
+   "pulled_allowed_h2": 0.2778,
+   "xwoba_h2": 0.464
+  },
+  {
+   "pitcher": "Sean Burke",
+   "team": "CWS",
+   "flies_h1": 74,
+   "flies_h2": 66,
+   "pulled_allowed_h1": 0.3243,
+   "pulled_allowed_h2": 0.2727,
+   "xwoba_h2": 0.313
+  },
+  {
+   "pitcher": "Tanner Bibee",
+   "team": "CLE",
+   "flies_h1": 78,
+   "flies_h2": 85,
+   "pulled_allowed_h1": 0.3718,
+   "pulled_allowed_h2": 0.2706,
+   "xwoba_h2": 0.353
+  },
+  {
+   "pitcher": "Michael Wacha",
+   "team": "KC",
+   "flies_h1": 77,
+   "flies_h2": 98,
+   "pulled_allowed_h1": 0.3117,
+   "pulled_allowed_h2": 0.2653,
+   "xwoba_h2": 0.362
+  },
+  {
+   "pitcher": "Taj Bradley",
+   "team": "MIN",
+   "flies_h1": 73,
+   "flies_h2": 62,
+   "pulled_allowed_h1": 0.274,
+   "pulled_allowed_h2": 0.2581,
+   "xwoba_h2": 0.417
+  },
+  {
+   "pitcher": "Brady Singer",
+   "team": "CIN",
+   "flies_h1": 69,
+   "flies_h2": 71,
+   "pulled_allowed_h1": 0.3043,
+   "pulled_allowed_h2": 0.2535,
+   "xwoba_h2": 0.495
+  },
+  {
+   "pitcher": "Peter Lambert",
+   "team": "HOU",
+   "flies_h1": 62,
+   "flies_h2": 79,
+   "pulled_allowed_h1": 0.2419,
+   "pulled_allowed_h2": 0.2532,
+   "xwoba_h2": 0.384
+  },
+  {
+   "pitcher": "Sandy Alcantara",
+   "team": "MIA",
+   "flies_h1": 83,
+   "flies_h2": 84,
+   "pulled_allowed_h1": 0.3494,
+   "pulled_allowed_h2": 0.25,
+   "xwoba_h2": 0.34
+  },
+  {
+   "pitcher": "Shane Baz",
+   "team": "BAL",
+   "flies_h1": 74,
+   "flies_h2": 73,
+   "pulled_allowed_h1": 0.1892,
+   "pulled_allowed_h2": 0.2466,
+   "xwoba_h2": 0.297
+  },
+  {
+   "pitcher": "Eduardo Rodriguez",
+   "team": "AZ",
+   "flies_h1": 75,
+   "flies_h2": 94,
+   "pulled_allowed_h1": 0.2667,
+   "pulled_allowed_h2": 0.2447,
+   "xwoba_h2": 0.365
+  },
+  {
+   "pitcher": "Michael McGreevy",
+   "team": "STL",
+   "flies_h1": 72,
+   "flies_h2": 75,
+   "pulled_allowed_h1": 0.2361,
+   "pulled_allowed_h2": 0.24,
+   "xwoba_h2": 0.397
+  },
+  {
+   "pitcher": "Shota Imanaga",
+   "team": "CHC",
+   "flies_h1": 87,
+   "flies_h2": 71,
+   "pulled_allowed_h1": 0.2989,
+   "pulled_allowed_h2": 0.2394,
+   "xwoba_h2": 0.376
+  },
+  {
+   "pitcher": "MacKenzie Gore",
+   "team": "TEX",
+   "flies_h1": 66,
+   "flies_h2": 68,
+   "pulled_allowed_h1": 0.3182,
+   "pulled_allowed_h2": 0.2353,
+   "xwoba_h2": 0.364
+  },
+  {
+   "pitcher": "Bubba Chandler",
+   "team": "PIT",
+   "flies_h1": 67,
+   "flies_h2": 61,
+   "pulled_allowed_h1": 0.1791,
+   "pulled_allowed_h2": 0.2295,
+   "xwoba_h2": 0.38
+  },
+  {
+   "pitcher": "Trevor Rogers",
+   "team": "BAL",
+   "flies_h1": 63,
+   "flies_h2": 62,
+   "pulled_allowed_h1": 0.254,
+   "pulled_allowed_h2": 0.1935,
+   "xwoba_h2": 0.393
+  },
+  {
+   "pitcher": "Robbie Ray",
+   "team": "SD",
+   "flies_h1": 91,
+   "flies_h2": 69,
+   "pulled_allowed_h1": 0.2857,
+   "pulled_allowed_h2": 0.1014,
+   "xwoba_h2": 0.29
+  }
+ ],
+ "batters": [
+  {
+   "batter": "Paredes, Isaac",
+   "stand": "R",
+   "flies": 147,
+   "pulled_share": 0.5306,
+   "pulled_hr": 25,
+   "pulled_xwoba": 0.379,
+   "pulled_h1": 0.5571,
+   "pulled_h2": 0.5065
+  },
+  {
+   "batter": "Arenado, Nolan",
+   "stand": "R",
+   "flies": 114,
+   "pulled_share": 0.5,
+   "pulled_hr": 27,
+   "pulled_xwoba": 0.582,
+   "pulled_h1": 0.3585,
+   "pulled_h2": 0.623
+  },
+  {
+   "batter": "Schwarber, Kyle",
+   "stand": "L",
+   "flies": 114,
+   "pulled_share": 0.4737,
+   "pulled_hr": 30,
+   "pulled_xwoba": 0.977,
+   "pulled_h1": 0.5161,
+   "pulled_h2": 0.4231
+  },
+  {
+   "batter": "Ruiz, Keibert",
+   "stand": "L",
+   "flies": 86,
+   "pulled_share": 0.4651,
+   "pulled_hr": 10,
+   "pulled_xwoba": 0.399,
+   "pulled_h1": 0.5111,
+   "pulled_h2": 0.4146
+  },
+  {
+   "batter": "Raleigh, Cal",
+   "stand": "L",
+   "flies": 126,
+   "pulled_share": 0.4603,
+   "pulled_hr": 20,
+   "pulled_xwoba": 0.634,
+   "pulled_h1": 0.4483,
+   "pulled_h2": 0.4706
+  },
+  {
+   "batter": "Caminero, Junior",
+   "stand": "R",
+   "flies": 109,
+   "pulled_share": 0.4587,
+   "pulled_hr": 22,
+   "pulled_xwoba": 0.776,
+   "pulled_h1": 0.4706,
+   "pulled_h2": 0.4483
+  },
+  {
+   "batter": "Ramírez, José",
+   "stand": "L",
+   "flies": 110,
+   "pulled_share": 0.4455,
+   "pulled_hr": 10,
+   "pulled_xwoba": 0.415,
+   "pulled_h1": 0.4348,
+   "pulled_h2": 0.4634
+  },
+  {
+   "batter": "Bleday, JJ",
+   "stand": "L",
+   "flies": 117,
+   "pulled_share": 0.4444,
+   "pulled_hr": 22,
+   "pulled_xwoba": 0.561,
+   "pulled_h1": 0.4444,
+   "pulled_h2": 0.4444
+  },
+  {
+   "batter": "Crow-Armstrong, Pete",
+   "stand": "L",
+   "flies": 148,
+   "pulled_share": 0.4392,
+   "pulled_hr": 34,
+   "pulled_xwoba": 0.784,
+   "pulled_h1": 0.3784,
+   "pulled_h2": 0.5
+  },
+  {
+   "batter": "Lowe, Brandon",
+   "stand": "L",
+   "flies": 135,
+   "pulled_share": 0.437,
+   "pulled_hr": 30,
+   "pulled_xwoba": 0.772,
+   "pulled_h1": 0.4156,
+   "pulled_h2": 0.4655
+  },
+  {
+   "batter": "Mullins, Cedric",
+   "stand": "L",
+   "flies": 112,
+   "pulled_share": 0.4286,
+   "pulled_hr": 12,
+   "pulled_xwoba": 0.359,
+   "pulled_h1": 0.4167,
+   "pulled_h2": 0.4423
+  },
+  {
+   "batter": "Sanoja, Javier",
+   "stand": "R",
+   "flies": 82,
+   "pulled_share": 0.4268,
+   "pulled_hr": 8,
+   "pulled_xwoba": 0.307,
+   "pulled_h1": 0.4615,
+   "pulled_h2": 0.4107
+  },
+  {
+   "batter": "Abrams, CJ",
+   "stand": "L",
+   "flies": 122,
+   "pulled_share": 0.4262,
+   "pulled_hr": 25,
+   "pulled_xwoba": 0.678,
+   "pulled_h1": 0.4219,
+   "pulled_h2": 0.431
+  },
+  {
+   "batter": "Benintendi, Andrew",
+   "stand": "L",
+   "flies": 102,
+   "pulled_share": 0.4216,
+   "pulled_hr": 14,
+   "pulled_xwoba": 0.551,
+   "pulled_h1": 0.4808,
+   "pulled_h2": 0.36
+  },
+  {
+   "batter": "Goodman, Hunter",
+   "stand": "R",
+   "flies": 121,
+   "pulled_share": 0.4215,
+   "pulled_hr": 28,
+   "pulled_xwoba": 0.721,
+   "pulled_h1": 0.4032,
+   "pulled_h2": 0.4407
+  },
+  {
+   "batter": "Henderson, Gunnar",
+   "stand": "L",
+   "flies": 122,
+   "pulled_share": 0.418,
+   "pulled_hr": 21,
+   "pulled_xwoba": 0.623,
+   "pulled_h1": 0.4848,
+   "pulled_h2": 0.3393
+  },
+  {
+   "batter": "Contreras, Willson",
+   "stand": "R",
+   "flies": 89,
+   "pulled_share": 0.4157,
+   "pulled_hr": 21,
+   "pulled_xwoba": 0.965,
+   "pulled_h1": 0.38,
+   "pulled_h2": 0.4615
+  },
+  {
+   "batter": "Happ, Ian",
+   "stand": "R",
+   "flies": 112,
+   "pulled_share": 0.4107,
+   "pulled_hr": 17,
+   "pulled_xwoba": 0.687,
+   "pulled_h1": 0.3881,
+   "pulled_h2": 0.4444
+  },
+  {
+   "batter": "Mayo, Coby",
+   "stand": "R",
+   "flies": 95,
+   "pulled_share": 0.4105,
+   "pulled_hr": 17,
+   "pulled_xwoba": 0.853,
+   "pulled_h1": 0.4634,
+   "pulled_h2": 0.3704
+  },
+  {
+   "batter": "Herrera, Iván",
+   "stand": "R",
+   "flies": 95,
+   "pulled_share": 0.4105,
+   "pulled_hr": 16,
+   "pulled_xwoba": 0.691,
+   "pulled_h1": 0.3556,
+   "pulled_h2": 0.46
+  },
+  {
+   "batter": "Peters, Tristan",
+   "stand": "L",
+   "flies": 100,
+   "pulled_share": 0.41,
+   "pulled_hr": 10,
+   "pulled_xwoba": 0.496,
+   "pulled_h1": 0.425,
+   "pulled_h2": 0.4
+  },
+  {
+   "batter": "Neto, Zach",
+   "stand": "R",
+   "flies": 144,
+   "pulled_share": 0.4028,
+   "pulled_hr": 20,
+   "pulled_xwoba": 0.675,
+   "pulled_h1": 0.4156,
+   "pulled_h2": 0.3881
+  },
+  {
+   "batter": "Moniak, Mickey",
+   "stand": "L",
+   "flies": 107,
+   "pulled_share": 0.4019,
+   "pulled_hr": 20,
+   "pulled_xwoba": 0.681,
+   "pulled_h1": 0.5417,
+   "pulled_h2": 0.2881
+  },
+  {
+   "batter": "Bregman, Alex",
+   "stand": "R",
+   "flies": 142,
+   "pulled_share": 0.3944,
+   "pulled_hr": 22,
+   "pulled_xwoba": 0.467,
+   "pulled_h1": 0.4138,
+   "pulled_h2": 0.381
+  },
+  {
+   "batter": "Montgomery, Colson",
+   "stand": "L",
+   "flies": 117,
+   "pulled_share": 0.3932,
+   "pulled_hr": 20,
+   "pulled_xwoba": 0.664,
+   "pulled_h1": 0.4062,
+   "pulled_h2": 0.3774
+  },
+  {
+   "batter": "Grisham, Trent",
+   "stand": "L",
+   "flies": 100,
+   "pulled_share": 0.39,
+   "pulled_hr": 15,
+   "pulled_xwoba": 0.578,
+   "pulled_h1": 0.3393,
+   "pulled_h2": 0.4545
+  },
+  {
+   "batter": "Altuve, Jose",
+   "stand": "R",
+   "flies": 90,
+   "pulled_share": 0.3889,
+   "pulled_hr": 16,
+   "pulled_xwoba": 0.439,
+   "pulled_h1": 0.4706,
+   "pulled_h2": 0.3393
+  },
+  {
+   "batter": "Torkelson, Spencer",
+   "stand": "R",
+   "flies": 121,
+   "pulled_share": 0.3884,
+   "pulled_hr": 19,
+   "pulled_xwoba": 0.645,
+   "pulled_h1": 0.3934,
+   "pulled_h2": 0.3833
+  },
+  {
+   "batter": "Durbin, Caleb",
+   "stand": "R",
+   "flies": 85,
+   "pulled_share": 0.3882,
+   "pulled_hr": 12,
+   "pulled_xwoba": 0.412,
+   "pulled_h1": 0.4242,
+   "pulled_h2": 0.3654
+  },
+  {
+   "batter": "Lewis, Royce",
+   "stand": "R",
+   "flies": 99,
+   "pulled_share": 0.3838,
+   "pulled_hr": 11,
+   "pulled_xwoba": 0.508,
+   "pulled_h1": 0.4054,
+   "pulled_h2": 0.371
+  },
+  {
+   "batter": "Lindor, Francisco",
+   "stand": "L",
+   "flies": 110,
+   "pulled_share": 0.3818,
+   "pulled_hr": 18,
+   "pulled_xwoba": 0.705,
+   "pulled_h1": 0.2174,
+   "pulled_h2": 0.4253
+  },
+  {
+   "batter": "Muncy, Max",
+   "stand": "R",
+   "flies": 152,
+   "pulled_share": 0.3816,
+   "pulled_hr": 24,
+   "pulled_xwoba": 0.758,
+   "pulled_h1": 0.4,
+   "pulled_h2": 0.3611
+  },
+  {
+   "batter": "Hernández, Heriberto",
+   "stand": "R",
+   "flies": 100,
+   "pulled_share": 0.38,
+   "pulled_hr": 16,
+   "pulled_xwoba": 0.746,
+   "pulled_h1": 0.3714,
+   "pulled_h2": 0.3846
+  },
+  {
+   "batter": "Langford, Wyatt",
+   "stand": "R",
+   "flies": 93,
+   "pulled_share": 0.3763,
+   "pulled_hr": 15,
+   "pulled_xwoba": 0.65,
+   "pulled_h1": 0.3056,
+   "pulled_h2": 0.4211
+  },
+  {
+   "batter": "Pasquantino, Vinnie",
+   "stand": "L",
+   "flies": 111,
+   "pulled_share": 0.3694,
+   "pulled_hr": 14,
+   "pulled_xwoba": 0.578,
+   "pulled_h1": 0.3571,
+   "pulled_h2": 0.3818
+  },
+  {
+   "batter": "Okamoto, Kazuma",
+   "stand": "R",
+   "flies": 130,
+   "pulled_share": 0.3692,
+   "pulled_hr": 17,
+   "pulled_xwoba": 0.697,
+   "pulled_h1": 0.322,
+   "pulled_h2": 0.4085
+  },
+  {
+   "batter": "Buxton, Byron",
+   "stand": "R",
+   "flies": 90,
+   "pulled_share": 0.3667,
+   "pulled_hr": 16,
+   "pulled_xwoba": 0.762,
+   "pulled_h1": 0.3924,
+   "pulled_h2": 0.1818
+  },
+  {
+   "batter": "Young, Cole",
+   "stand": "L",
+   "flies": 124,
+   "pulled_share": 0.3629,
+   "pulled_hr": 12,
+   "pulled_xwoba": 0.485,
+   "pulled_h1": 0.4286,
+   "pulled_h2": 0.2951
+  },
+  {
+   "batter": "Pederson, Joc",
+   "stand": "L",
+   "flies": 86,
+   "pulled_share": 0.3605,
+   "pulled_hr": 17,
+   "pulled_xwoba": 0.8,
+   "pulled_h1": 0.3111,
+   "pulled_h2": 0.4146
+  },
+  {
+   "batter": "Rocchio, Brayan",
+   "stand": "L",
+   "flies": 117,
+   "pulled_share": 0.359,
+   "pulled_hr": 15,
+   "pulled_xwoba": 0.397,
+   "pulled_h1": 0.3333,
+   "pulled_h2": 0.3788
+  },
+  {
+   "batter": "Chisholm Jr., Jazz",
+   "stand": "L",
+   "flies": 92,
+   "pulled_share": 0.3587,
+   "pulled_hr": 16,
+   "pulled_xwoba": 0.694,
+   "pulled_h1": 0.3818,
+   "pulled_h2": 0.3243
+  },
+  {
+   "batter": "Hicks, Liam",
+   "stand": "L",
+   "flies": 106,
+   "pulled_share": 0.3585,
+   "pulled_hr": 15,
+   "pulled_xwoba": 0.49,
+   "pulled_h1": 0.3571,
+   "pulled_h2": 0.36
+  },
+  {
+   "batter": "Adames, Willy",
+   "stand": "R",
+   "flies": 109,
+   "pulled_share": 0.3578,
+   "pulled_hr": 14,
+   "pulled_xwoba": 0.6,
+   "pulled_h1": 0.3462,
+   "pulled_h2": 0.3871
+  },
+  {
+   "batter": "Schmitt, Casey",
+   "stand": "R",
+   "flies": 107,
+   "pulled_share": 0.3551,
+   "pulled_hr": 18,
+   "pulled_xwoba": 0.68,
+   "pulled_h1": 0.3797,
+   "pulled_h2": 0.2857
+  },
+  {
+   "batter": "Bellinger, Cody",
+   "stand": "L",
+   "flies": 124,
+   "pulled_share": 0.3548,
+   "pulled_hr": 14,
+   "pulled_xwoba": 0.447,
+   "pulled_h1": 0.3205,
+   "pulled_h2": 0.413
+  },
+  {
+   "batter": "Semien, Marcus",
+   "stand": "R",
+   "flies": 130,
+   "pulled_share": 0.3538,
+   "pulled_hr": 13,
+   "pulled_xwoba": 0.428,
+   "pulled_h1": 0.3788,
+   "pulled_h2": 0.3281
+  },
+  {
+   "batter": "Murakami, Munetaka",
+   "stand": "L",
+   "flies": 100,
+   "pulled_share": 0.35,
+   "pulled_hr": 14,
+   "pulled_xwoba": 0.689,
+   "pulled_h1": 0.36,
+   "pulled_h2": 0.34
+  },
+  {
+   "batter": "Norby, Connor",
+   "stand": "R",
+   "flies": 83,
+   "pulled_share": 0.3494,
+   "pulled_hr": 5,
+   "pulled_xwoba": 0.497,
+   "pulled_h1": 0.3061,
+   "pulled_h2": 0.4118
+  },
+  {
+   "batter": "Vargas, Miguel",
+   "stand": "R",
+   "flies": 166,
+   "pulled_share": 0.3494,
+   "pulled_hr": 27,
+   "pulled_xwoba": 0.746,
+   "pulled_h1": 0.3253,
+   "pulled_h2": 0.3735
+  },
+  {
+   "batter": "Massey, Michael",
+   "stand": "L",
+   "flies": 106,
+   "pulled_share": 0.3491,
+   "pulled_hr": 12,
+   "pulled_xwoba": 0.449,
+   "pulled_h1": 0.3,
+   "pulled_h2": 0.413
+  },
+  {
+   "batter": "Swanson, Dansby",
+   "stand": "R",
+   "flies": 95,
+   "pulled_share": 0.3474,
+   "pulled_hr": 12,
+   "pulled_xwoba": 0.533,
+   "pulled_h1": 0.3125,
+   "pulled_h2": 0.4194
+  },
+  {
+   "batter": "Lee, Brooks",
+   "stand": "L",
+   "flies": 148,
+   "pulled_share": 0.3446,
+   "pulled_hr": 20,
+   "pulled_xwoba": 0.46,
+   "pulled_h1": 0.3824,
+   "pulled_h2": 0.3125
+  },
+  {
+   "batter": "Albies, Ozzie",
+   "stand": "R",
+   "flies": 172,
+   "pulled_share": 0.343,
+   "pulled_hr": 16,
+   "pulled_xwoba": 0.36,
+   "pulled_h1": 0.2841,
+   "pulled_h2": 0.4048
+  },
+  {
+   "batter": "Clement, Ernie",
+   "stand": "R",
+   "flies": 152,
+   "pulled_share": 0.3421,
+   "pulled_hr": 9,
+   "pulled_xwoba": 0.232,
+   "pulled_h1": 0.3562,
+   "pulled_h2": 0.3291
+  },
+  {
+   "batter": "Burger, Jake",
+   "stand": "R",
+   "flies": 115,
+   "pulled_share": 0.3391,
+   "pulled_hr": 11,
+   "pulled_xwoba": 0.553,
+   "pulled_h1": 0.3333,
+   "pulled_h2": 0.3443
+  },
+  {
+   "batter": "Clemens, Kody",
+   "stand": "L",
+   "flies": 134,
+   "pulled_share": 0.3358,
+   "pulled_hr": 22,
+   "pulled_xwoba": 0.779,
+   "pulled_h1": 0.3051,
+   "pulled_h2": 0.36
+  },
+  {
+   "batter": "Jensen, Carter",
+   "stand": "L",
+   "flies": 141,
+   "pulled_share": 0.3333,
+   "pulled_hr": 20,
+   "pulled_xwoba": 0.788,
+   "pulled_h1": 0.2698,
+   "pulled_h2": 0.3846
+  },
+  {
+   "batter": "Stowers, Kyle",
+   "stand": "L",
+   "flies": 96,
+   "pulled_share": 0.3333,
+   "pulled_hr": 14,
+   "pulled_xwoba": 0.831,
+   "pulled_h1": 0.2564,
+   "pulled_h2": 0.386
+  },
+  {
+   "batter": "Burleson, Alec",
+   "stand": "L",
+   "flies": 130,
+   "pulled_share": 0.3308,
+   "pulled_hr": 20,
+   "pulled_xwoba": 0.981,
+   "pulled_h1": 0.28,
+   "pulled_h2": 0.4
+  },
+  {
+   "batter": "Marte, Ketel",
+   "stand": "L",
+   "flies": 132,
+   "pulled_share": 0.3258,
+   "pulled_hr": 14,
+   "pulled_xwoba": 0.63,
+   "pulled_h1": 0.3438,
+   "pulled_h2": 0.3088
+  },
+  {
+   "batter": "Soderstrom, Tyler",
+   "stand": "L",
+   "flies": 83,
+   "pulled_share": 0.3253,
+   "pulled_hr": 8,
+   "pulled_xwoba": 0.435,
+   "pulled_h1": 0.2812,
+   "pulled_h2": 0.4737
+  },
+  {
+   "batter": "McCarthy, Jake",
+   "stand": "L",
+   "flies": 96,
+   "pulled_share": 0.3229,
+   "pulled_hr": 11,
+   "pulled_xwoba": 0.601,
+   "pulled_h1": 0.3158,
+   "pulled_h2": 0.3276
+  },
+  {
+   "batter": "Carroll, Corbin",
+   "stand": "L",
+   "flies": 127,
+   "pulled_share": 0.3228,
+   "pulled_hr": 12,
+   "pulled_xwoba": 0.704,
+   "pulled_h1": 0.381,
+   "pulled_h2": 0.2656
+  },
+  {
+   "batter": "Caglianone, Jac",
+   "stand": "L",
+   "flies": 84,
+   "pulled_share": 0.3214,
+   "pulled_hr": 15,
+   "pulled_xwoba": 0.945,
+   "pulled_h1": 0.2955,
+   "pulled_h2": 0.35
+  },
+  {
+   "batter": "Tucker, Kyle",
+   "stand": "L",
+   "flies": 153,
+   "pulled_share": 0.3203,
+   "pulled_hr": 15,
+   "pulled_xwoba": 0.534,
+   "pulled_h1": 0.3333,
+   "pulled_h2": 0.3103
+  },
+  {
+   "batter": "Meidroth, Chase",
+   "stand": "R",
+   "flies": 94,
+   "pulled_share": 0.3191,
+   "pulled_hr": 11,
+   "pulled_xwoba": 0.506,
+   "pulled_h1": 0.2955,
+   "pulled_h2": 0.34
+  },
+  {
+   "batter": "Pages, Andy",
+   "stand": "R",
+   "flies": 110,
+   "pulled_share": 0.3182,
+   "pulled_hr": 18,
+   "pulled_xwoba": 0.714,
+   "pulled_h1": 0.2985,
+   "pulled_h2": 0.3488
+  },
+  {
+   "batter": "Castro, Willi",
+   "stand": "L",
+   "flies": 92,
+   "pulled_share": 0.3152,
+   "pulled_hr": 11,
+   "pulled_xwoba": 0.728,
+   "pulled_h1": 0.2909,
+   "pulled_h2": 0.3514
+  },
+  {
+   "batter": "Harris II, Michael",
+   "stand": "L",
+   "flies": 108,
+   "pulled_share": 0.3148,
+   "pulled_hr": 12,
+   "pulled_xwoba": 0.5,
+   "pulled_h1": 0.3,
+   "pulled_h2": 0.3276
+  },
+  {
+   "batter": "Naylor, Josh",
+   "stand": "L",
+   "flies": 108,
+   "pulled_share": 0.3148,
+   "pulled_hr": 7,
+   "pulled_xwoba": 0.496,
+   "pulled_h1": 0.3729,
+   "pulled_h2": 0.2449
+  },
+  {
+   "batter": "Loftin, Nick",
+   "stand": "R",
+   "flies": 89,
+   "pulled_share": 0.3146,
+   "pulled_hr": 8,
+   "pulled_xwoba": 0.434,
+   "pulled_h1": 0.3333,
+   "pulled_h2": 0.3036
+  },
+  {
+   "batter": "Wells, Austin",
+   "stand": "L",
+   "flies": 80,
+   "pulled_share": 0.3125,
+   "pulled_hr": 11,
+   "pulled_xwoba": 0.566,
+   "pulled_h1": 0.3429,
+   "pulled_h2": 0.2889
+  },
+  {
+   "batter": "Horwitz, Spencer",
+   "stand": "L",
+   "flies": 88,
+   "pulled_share": 0.3068,
+   "pulled_hr": 9,
+   "pulled_xwoba": 0.54,
+   "pulled_h1": 0.3276,
+   "pulled_h2": 0.2667
+  },
+  {
+   "batter": "Rutschman, Adley",
+   "stand": "L",
+   "flies": 92,
+   "pulled_share": 0.3043,
+   "pulled_hr": 9,
+   "pulled_xwoba": 0.527,
+   "pulled_h1": 0.2549,
+   "pulled_h2": 0.3659
+  },
+  {
+   "batter": "Varsho, Daulton",
+   "stand": "L",
+   "flies": 109,
+   "pulled_share": 0.3028,
+   "pulled_hr": 8,
+   "pulled_xwoba": 0.61,
+   "pulled_h1": 0.3415,
+   "pulled_h2": 0.2794
+  },
+  {
+   "batter": "Olson, Matt",
+   "stand": "L",
+   "flies": 162,
+   "pulled_share": 0.3025,
+   "pulled_hr": 19,
+   "pulled_xwoba": 0.735,
+   "pulled_h1": 0.3333,
+   "pulled_h2": 0.2738
+  },
+  {
+   "batter": "France, Ty",
+   "stand": "R",
+   "flies": 86,
+   "pulled_share": 0.3023,
+   "pulled_hr": 12,
+   "pulled_xwoba": 0.729,
+   "pulled_h1": 0.3077,
+   "pulled_h2": 0.3
+  },
+  {
+   "batter": "Marsh, Brandon",
+   "stand": "L",
+   "flies": 106,
+   "pulled_share": 0.3019,
+   "pulled_hr": 11,
+   "pulled_xwoba": 0.566,
+   "pulled_h1": 0.3396,
+   "pulled_h2": 0.2642
+  },
+  {
+   "batter": "Marsee, Jakob",
+   "stand": "L",
+   "flies": 90,
+   "pulled_share": 0.3,
+   "pulled_hr": 8,
+   "pulled_xwoba": 0.422,
+   "pulled_h1": 0.2553,
+   "pulled_h2": 0.3488
+  },
+  {
+   "batter": "Dingler, Dillon",
+   "stand": "R",
+   "flies": 121,
+   "pulled_share": 0.2975,
+   "pulled_hr": 16,
+   "pulled_xwoba": 0.669,
+   "pulled_h1": 0.3231,
+   "pulled_h2": 0.2679
+  },
+  {
+   "batter": "Arozarena, Randy",
+   "stand": "R",
+   "flies": 102,
+   "pulled_share": 0.2941,
+   "pulled_hr": 14,
+   "pulled_xwoba": 0.632,
+   "pulled_h1": 0.25,
+   "pulled_h2": 0.3226
+  },
+  {
+   "batter": "Walker, Christian",
+   "stand": "R",
+   "flies": 120,
+   "pulled_share": 0.2917,
+   "pulled_hr": 14,
+   "pulled_xwoba": 0.701,
+   "pulled_h1": 0.3529,
+   "pulled_h2": 0.2115
+  },
+  {
+   "batter": "Bogaerts, Xander",
+   "stand": "R",
+   "flies": 96,
+   "pulled_share": 0.2917,
+   "pulled_hr": 11,
+   "pulled_xwoba": 0.65,
+   "pulled_h1": 0.3725,
+   "pulled_h2": 0.2
+  },
+  {
+   "batter": "Reynolds, Bryan",
+   "stand": "R",
+   "flies": 117,
+   "pulled_share": 0.2906,
+   "pulled_hr": 11,
+   "pulled_xwoba": 0.842,
+   "pulled_h1": 0.2909,
+   "pulled_h2": 0.2903
+  },
+  {
+   "batter": "Rumfield, TJ",
+   "stand": "L",
+   "flies": 131,
+   "pulled_share": 0.2901,
+   "pulled_hr": 12,
+   "pulled_xwoba": 0.473,
+   "pulled_h1": 0.2985,
+   "pulled_h2": 0.2812
+  },
+  {
+   "batter": "Alvarez, Yordan",
+   "stand": "L",
+   "flies": 169,
+   "pulled_share": 0.2899,
+   "pulled_hr": 26,
+   "pulled_xwoba": 0.9,
+   "pulled_h1": 0.2747,
+   "pulled_h2": 0.3077
+  },
+  {
+   "batter": "Duran, Jarren",
+   "stand": "L",
+   "flies": 90,
+   "pulled_share": 0.2889,
+   "pulled_hr": 13,
+   "pulled_xwoba": 0.856,
+   "pulled_h1": 0.3171,
+   "pulled_h2": 0.2653
+  },
+  {
+   "batter": "Bauers, Jake",
+   "stand": "L",
+   "flies": 97,
+   "pulled_share": 0.2887,
+   "pulled_hr": 14,
+   "pulled_xwoba": 0.991,
+   "pulled_h1": 0.3191,
+   "pulled_h2": 0.26
+  },
+  {
+   "batter": "Soto, Juan",
+   "stand": "L",
+   "flies": 111,
+   "pulled_share": 0.2883,
+   "pulled_hr": 15,
+   "pulled_xwoba": 0.819,
+   "pulled_h1": 0.2879,
+   "pulled_h2": 0.2889
+  },
+  {
+   "batter": "Seager, Corey",
+   "stand": "L",
+   "flies": 87,
+   "pulled_share": 0.2874,
+   "pulled_hr": 14,
+   "pulled_xwoba": 0.815,
+   "pulled_h1": 0.2703,
+   "pulled_h2": 0.3
+  },
+  {
+   "batter": "Devers, Rafael",
+   "stand": "L",
+   "flies": 140,
+   "pulled_share": 0.2857,
+   "pulled_hr": 15,
+   "pulled_xwoba": 0.855,
+   "pulled_h1": 0.2571,
+   "pulled_h2": 0.3143
+  },
+  {
+   "batter": "Tovar, Ezequiel",
+   "stand": "R",
+   "flies": 109,
+   "pulled_share": 0.2844,
+   "pulled_hr": 8,
+   "pulled_xwoba": 0.508,
+   "pulled_h1": 0.2656,
+   "pulled_h2": 0.3111
+  },
+  {
+   "batter": "Giménez, Andrés",
+   "stand": "L",
+   "flies": 88,
+   "pulled_share": 0.2841,
+   "pulled_hr": 8,
+   "pulled_xwoba": 0.448,
+   "pulled_h1": 0.2826,
+   "pulled_h2": 0.2857
+  },
+  {
+   "batter": "Springer, George",
+   "stand": "R",
+   "flies": 96,
+   "pulled_share": 0.2812,
+   "pulled_hr": 10,
+   "pulled_xwoba": 0.444,
+   "pulled_h1": 0.36,
+   "pulled_h2": 0.1957
+  },
+  {
+   "batter": "Smith, Cam",
+   "stand": "R",
+   "flies": 96,
+   "pulled_share": 0.2812,
+   "pulled_hr": 11,
+   "pulled_xwoba": 0.697,
+   "pulled_h1": 0.22,
+   "pulled_h2": 0.3478
+  },
+  {
+   "batter": "Gelof, Zack",
+   "stand": "R",
+   "flies": 89,
+   "pulled_share": 0.2809,
+   "pulled_hr": 13,
+   "pulled_xwoba": 0.68,
+   "pulled_h1": 0.3023,
+   "pulled_h2": 0.2609
+  },
+  {
+   "batter": "McLain, Matt",
+   "stand": "R",
+   "flies": 107,
+   "pulled_share": 0.2804,
+   "pulled_hr": 6,
+   "pulled_xwoba": 0.428,
+   "pulled_h1": 0.25,
+   "pulled_h2": 0.3191
+  },
+  {
+   "batter": "Alonso, Pete",
+   "stand": "R",
+   "flies": 137,
+   "pulled_share": 0.2774,
+   "pulled_hr": 19,
+   "pulled_xwoba": 1.001,
+   "pulled_h1": 0.2319,
+   "pulled_h2": 0.3235
+  },
+  {
+   "batter": "Church, Nathan",
+   "stand": "L",
+   "flies": 83,
+   "pulled_share": 0.2771,
+   "pulled_hr": 8,
+   "pulled_xwoba": 0.517,
+   "pulled_h1": 0.1852,
+   "pulled_h2": 0.3214
+  },
+  {
+   "batter": "Arraez, Luis",
+   "stand": "L",
+   "flies": 181,
+   "pulled_share": 0.2762,
+   "pulled_hr": 6,
+   "pulled_xwoba": 0.259,
+   "pulled_h1": 0.3483,
+   "pulled_h2": 0.2065
+  },
+  {
+   "batter": "Bell, Josh",
+   "stand": "L",
+   "flies": 120,
+   "pulled_share": 0.275,
+   "pulled_hr": 12,
+   "pulled_xwoba": 0.663,
+   "pulled_h1": 0.3273,
+   "pulled_h2": 0.2308
+  },
+  {
+   "batter": "Witt Jr., Bobby",
+   "stand": "R",
+   "flies": 120,
+   "pulled_share": 0.275,
+   "pulled_hr": 10,
+   "pulled_xwoba": 0.555,
+   "pulled_h1": 0.1818,
+   "pulled_h2": 0.3889
+  },
+  {
+   "batter": "Suzuki, Seiya",
+   "stand": "R",
+   "flies": 121,
+   "pulled_share": 0.2727,
+   "pulled_hr": 13,
+   "pulled_xwoba": 0.651,
+   "pulled_h1": 0.3721,
+   "pulled_h2": 0.2179
+  },
+  {
+   "batter": "Perdomo, Geraldo",
+   "stand": "L",
+   "flies": 125,
+   "pulled_share": 0.272,
+   "pulled_hr": 8,
+   "pulled_xwoba": 0.365,
+   "pulled_h1": 0.25,
+   "pulled_h2": 0.2877
+  },
+  {
+   "batter": "Lile, Daylen",
+   "stand": "L",
+   "flies": 184,
+   "pulled_share": 0.2717,
+   "pulled_hr": 14,
+   "pulled_xwoba": 0.551,
+   "pulled_h1": 0.2111,
+   "pulled_h2": 0.3298
+  },
+  {
+   "batter": "Rice, Ben",
+   "stand": "L",
+   "flies": 133,
+   "pulled_share": 0.2707,
+   "pulled_hr": 23,
+   "pulled_xwoba": 0.911,
+   "pulled_h1": 0.2931,
+   "pulled_h2": 0.2533
+  },
+  {
+   "batter": "Vargas, Ildemaro",
+   "stand": "R",
+   "flies": 85,
+   "pulled_share": 0.2706,
+   "pulled_hr": 6,
+   "pulled_xwoba": 0.427,
+   "pulled_h1": 0.2791,
+   "pulled_h2": 0.2619
+  },
+  {
+   "batter": "Bazzana, Travis",
+   "stand": "L",
+   "flies": 100,
+   "pulled_share": 0.27,
+   "pulled_hr": 11,
+   "pulled_xwoba": 0.611,
+   "pulled_h1": 0.3111,
+   "pulled_h2": 0.2364
+  },
+  {
+   "batter": "Peña, Jeremy",
+   "stand": "R",
+   "flies": 86,
+   "pulled_share": 0.2674,
+   "pulled_hr": 11,
+   "pulled_xwoba": 0.664,
+   "pulled_h1": 0.2,
+   "pulled_h2": 0.3261
+  },
+  {
+   "batter": "Suárez, Eugenio",
+   "stand": "R",
+   "flies": 87,
+   "pulled_share": 0.2644,
+   "pulled_hr": 15,
+   "pulled_xwoba": 0.872,
+   "pulled_h1": 0.25,
+   "pulled_h2": 0.2727
+  },
+  {
+   "batter": "Benge, Carson",
+   "stand": "L",
+   "flies": 125,
+   "pulled_share": 0.264,
+   "pulled_hr": 12,
+   "pulled_xwoba": 0.588,
+   "pulled_h1": 0.1935,
+   "pulled_h2": 0.3333
+  },
+  {
+   "batter": "Stott, Bryson",
+   "stand": "L",
+   "flies": 118,
+   "pulled_share": 0.2627,
+   "pulled_hr": 6,
+   "pulled_xwoba": 0.363,
+   "pulled_h1": 0.3333,
+   "pulled_h2": 0.1897
+  },
+  {
+   "batter": "Greene, Riley",
+   "stand": "L",
+   "flies": 122,
+   "pulled_share": 0.2623,
+   "pulled_hr": 12,
+   "pulled_xwoba": 0.912,
+   "pulled_h1": 0.2424,
+   "pulled_h2": 0.2857
+  },
+  {
+   "batter": "Dubón, Mauricio",
+   "stand": "R",
+   "flies": 130,
+   "pulled_share": 0.2615,
+   "pulled_hr": 10,
+   "pulled_xwoba": 0.448,
+   "pulled_h1": 0.2131,
+   "pulled_h2": 0.3043
+  },
+  {
+   "batter": "McGonigle, Kevin",
+   "stand": "L",
+   "flies": 180,
+   "pulled_share": 0.2611,
+   "pulled_hr": 10,
+   "pulled_xwoba": 0.588,
+   "pulled_h1": 0.2593,
+   "pulled_h2": 0.2626
+  },
+  {
+   "batter": "Turner, Trea",
+   "stand": "R",
+   "flies": 127,
+   "pulled_share": 0.2598,
+   "pulled_hr": 12,
+   "pulled_xwoba": 0.478,
+   "pulled_h1": 0.2239,
+   "pulled_h2": 0.3
+  },
+  {
+   "batter": "DeLauter, Chase",
+   "stand": "L",
+   "flies": 81,
+   "pulled_share": 0.2593,
+   "pulled_hr": 12,
+   "pulled_xwoba": 0.988,
+   "pulled_h1": 0.2564,
+   "pulled_h2": 0.2619
+  },
+  {
+   "batter": "Taveras, Leody",
+   "stand": "L",
+   "flies": 81,
+   "pulled_share": 0.2593,
+   "pulled_hr": 5,
+   "pulled_xwoba": 0.54,
+   "pulled_h1": 0.2162,
+   "pulled_h2": 0.2955
+  },
+  {
+   "batter": "Acuña Jr., Ronald",
+   "stand": "R",
+   "flies": 86,
+   "pulled_share": 0.2558,
+   "pulled_hr": 13,
+   "pulled_xwoba": 1.119,
+   "pulled_h1": 0.2558,
+   "pulled_h2": 0.2558
+  },
+  {
+   "batter": "Grissom, Vaughn",
+   "stand": "R",
+   "flies": 86,
+   "pulled_share": 0.2558,
+   "pulled_hr": 8,
+   "pulled_xwoba": 0.622,
+   "pulled_h1": 0.225,
+   "pulled_h2": 0.2826
+  },
+  {
+   "batter": "Machado, Manny",
+   "stand": "R",
+   "flies": 130,
+   "pulled_share": 0.2538,
+   "pulled_hr": 11,
+   "pulled_xwoba": 0.549,
+   "pulled_h1": 0.3148,
+   "pulled_h2": 0.2105
+  },
+  {
+   "batter": "Betts, Mookie",
+   "stand": "R",
+   "flies": 138,
+   "pulled_share": 0.2536,
+   "pulled_hr": 16,
+   "pulled_xwoba": 0.525,
+   "pulled_h1": 0.2459,
+   "pulled_h2": 0.2597
+  },
+  {
+   "batter": "García Jr., Luis",
+   "stand": "L",
+   "flies": 99,
+   "pulled_share": 0.2525,
+   "pulled_hr": 16,
+   "pulled_xwoba": 0.909,
+   "pulled_h1": 0.2381,
+   "pulled_h2": 0.2632
+  },
+  {
+   "batter": "Riley, Austin",
+   "stand": "R",
+   "flies": 111,
+   "pulled_share": 0.2523,
+   "pulled_hr": 12,
+   "pulled_xwoba": 0.834,
+   "pulled_h1": 0.2419,
+   "pulled_h2": 0.2653
+  },
+  {
+   "batter": "Adell, Jo",
+   "stand": "R",
+   "flies": 120,
+   "pulled_share": 0.25,
+   "pulled_hr": 12,
+   "pulled_xwoba": 0.86,
+   "pulled_h1": 0.2222,
+   "pulled_h2": 0.2807
+  },
+  {
+   "batter": "Collins, Isaac",
+   "stand": "L",
+   "flies": 84,
+   "pulled_share": 0.25,
+   "pulled_hr": 3,
+   "pulled_xwoba": 0.298,
+   "pulled_h1": 0.3043,
+   "pulled_h2": 0.1842
+  },
+  {
+   "batter": "McNeil, Jeff",
+   "stand": "L",
+   "flies": 93,
+   "pulled_share": 0.2473,
+   "pulled_hr": 9,
+   "pulled_xwoba": 0.444,
+   "pulled_h1": 0.2973,
+   "pulled_h2": 0.2143
+  },
+  {
+   "batter": "Carter, Evan",
+   "stand": "L",
+   "flies": 86,
+   "pulled_share": 0.2442,
+   "pulled_hr": 8,
+   "pulled_xwoba": 0.433,
+   "pulled_h1": 0.28,
+   "pulled_h2": 0.1944
+  },
+  {
+   "batter": "Crews, Dylan",
+   "stand": "R",
+   "flies": 82,
+   "pulled_share": 0.2439,
+   "pulled_hr": 8,
+   "pulled_xwoba": 0.772,
+   "pulled_h1": 0.2308,
+   "pulled_h2": 0.25
+  },
+  {
+   "batter": "Merrill, Jackson",
+   "stand": "L",
+   "flies": 136,
+   "pulled_share": 0.2426,
+   "pulled_hr": 11,
+   "pulled_xwoba": 0.687,
+   "pulled_h1": 0.2586,
+   "pulled_h2": 0.2308
+  },
+  {
+   "batter": "O'Hearn, Ryan",
+   "stand": "L",
+   "flies": 88,
+   "pulled_share": 0.2386,
+   "pulled_hr": 11,
+   "pulled_xwoba": 0.561,
+   "pulled_h1": 0.2037,
+   "pulled_h2": 0.2941
+  },
+  {
+   "batter": "Duran, Ezequiel",
+   "stand": "R",
+   "flies": 93,
+   "pulled_share": 0.2366,
+   "pulled_hr": 11,
+   "pulled_xwoba": 0.661,
+   "pulled_h1": 0.2368,
+   "pulled_h2": 0.2364
+  },
+  {
+   "batter": "Lee, Jung Hoo",
+   "stand": "L",
+   "flies": 110,
+   "pulled_share": 0.2364,
+   "pulled_hr": 8,
+   "pulled_xwoba": 0.538,
+   "pulled_h1": 0.1786,
+   "pulled_h2": 0.2963
+  },
+  {
+   "batter": "Hoerner, Nico",
+   "stand": "R",
+   "flies": 119,
+   "pulled_share": 0.2353,
+   "pulled_hr": 7,
+   "pulled_xwoba": 0.247,
+   "pulled_h1": 0.2069,
+   "pulled_h2": 0.2623
+  },
+  {
+   "batter": "Abreu, Wilyer",
+   "stand": "L",
+   "flies": 166,
+   "pulled_share": 0.2349,
+   "pulled_hr": 15,
+   "pulled_xwoba": 0.8,
+   "pulled_h1": 0.2442,
+   "pulled_h2": 0.225
+  },
+  {
+   "batter": "Perez, Salvador",
+   "stand": "R",
+   "flies": 141,
+   "pulled_share": 0.234,
+   "pulled_hr": 10,
+   "pulled_xwoba": 0.559,
+   "pulled_h1": 0.2571,
+   "pulled_h2": 0.2113
+  },
+  {
+   "batter": "Canzone, Dominic",
+   "stand": "L",
+   "flies": 103,
+   "pulled_share": 0.233,
+   "pulled_hr": 16,
+   "pulled_xwoba": 0.925,
+   "pulled_h1": 0.2683,
+   "pulled_h2": 0.2097
+  },
+  {
+   "batter": "Busch, Michael",
+   "stand": "L",
+   "flies": 151,
+   "pulled_share": 0.2318,
+   "pulled_hr": 11,
+   "pulled_xwoba": 0.714,
+   "pulled_h1": 0.1948,
+   "pulled_h2": 0.2703
+  },
+  {
+   "batter": "Ohtani, Shohei",
+   "stand": "L",
+   "flies": 114,
+   "pulled_share": 0.2281,
+   "pulled_hr": 9,
+   "pulled_xwoba": 0.827,
+   "pulled_h1": 0.2656,
+   "pulled_h2": 0.18
+  },
+  {
+   "batter": "Harper, Bryce",
+   "stand": "L",
+   "flies": 114,
+   "pulled_share": 0.2281,
+   "pulled_hr": 10,
+   "pulled_xwoba": 0.741,
+   "pulled_h1": 0.2333,
+   "pulled_h2": 0.2222
+  },
+  {
+   "batter": "Trout, Mike",
+   "stand": "R",
+   "flies": 110,
+   "pulled_share": 0.2273,
+   "pulled_hr": 11,
+   "pulled_xwoba": 0.847,
+   "pulled_h1": 0.2615,
+   "pulled_h2": 0.1778
+  },
+  {
+   "batter": "Moreno, Gabriel",
+   "stand": "R",
+   "flies": 102,
+   "pulled_share": 0.2255,
+   "pulled_hr": 7,
+   "pulled_xwoba": 0.558,
+   "pulled_h1": 0.2326,
+   "pulled_h2": 0.2203
+  },
+  {
+   "batter": "Rafaela, Ceddanne",
+   "stand": "R",
+   "flies": 111,
+   "pulled_share": 0.2252,
+   "pulled_hr": 12,
+   "pulled_xwoba": 0.578,
+   "pulled_h1": 0.2593,
+   "pulled_h2": 0.193
+  },
+  {
+   "batter": "Hernández, Teoscar",
+   "stand": "R",
+   "flies": 89,
+   "pulled_share": 0.2247,
+   "pulled_hr": 9,
+   "pulled_xwoba": 0.881,
+   "pulled_h1": 0.2286,
+   "pulled_h2": 0.2222
+  },
+  {
+   "batter": "Rodríguez, Julio",
+   "stand": "R",
+   "flies": 116,
+   "pulled_share": 0.2241,
+   "pulled_hr": 10,
+   "pulled_xwoba": 0.801,
+   "pulled_h1": 0.1875,
+   "pulled_h2": 0.2692
+  },
+  {
+   "batter": "Bichette, Bo",
+   "stand": "R",
+   "flies": 123,
+   "pulled_share": 0.2195,
+   "pulled_hr": 10,
+   "pulled_xwoba": 0.584,
+   "pulled_h1": 0.2206,
+   "pulled_h2": 0.2182
+  },
+  {
+   "batter": "Young, Jacob",
+   "stand": "R",
+   "flies": 98,
+   "pulled_share": 0.2143,
+   "pulled_hr": 8,
+   "pulled_xwoba": 0.579,
+   "pulled_h1": 0.2692,
+   "pulled_h2": 0.1522
+  },
+  {
+   "batter": "Stephenson, Tyler",
+   "stand": "R",
+   "flies": 94,
+   "pulled_share": 0.2128,
+   "pulled_hr": 9,
+   "pulled_xwoba": 0.73,
+   "pulled_h1": 0.1915,
+   "pulled_h2": 0.234
+  },
+  {
+   "batter": "Langeliers, Shea",
+   "stand": "R",
+   "flies": 94,
+   "pulled_share": 0.2128,
+   "pulled_hr": 9,
+   "pulled_xwoba": 0.831,
+   "pulled_h1": 0.2179,
+   "pulled_h2": 0.1875
+  },
+  {
+   "batter": "Antonacci, Sam",
+   "stand": "L",
+   "flies": 87,
+   "pulled_share": 0.2069,
+   "pulled_hr": 7,
+   "pulled_xwoba": 0.484,
+   "pulled_h1": 0.2,
+   "pulled_h2": 0.2115
+  },
+  {
+   "batter": "Stewart, Sal",
+   "stand": "R",
+   "flies": 133,
+   "pulled_share": 0.203,
+   "pulled_hr": 8,
+   "pulled_xwoba": 0.609,
+   "pulled_h1": 0.2381,
+   "pulled_h2": 0.1714
+  },
+  {
+   "batter": "Realmuto, J.T.",
+   "stand": "R",
+   "flies": 86,
+   "pulled_share": 0.1977,
+   "pulled_hr": 6,
+   "pulled_xwoba": 0.586,
+   "pulled_h1": 0.2,
+   "pulled_h2": 0.1951
+  },
+  {
+   "batter": "Walker, Jordan",
+   "stand": "R",
+   "flies": 107,
+   "pulled_share": 0.1963,
+   "pulled_hr": 10,
+   "pulled_xwoba": 0.992,
+   "pulled_h1": 0.1754,
+   "pulled_h2": 0.22
+  },
+  {
+   "batter": "Aranda, Jonathan",
+   "stand": "L",
+   "flies": 133,
+   "pulled_share": 0.1955,
+   "pulled_hr": 14,
+   "pulled_xwoba": 0.906,
+   "pulled_h1": 0.2188,
+   "pulled_h2": 0.1739
+  },
+  {
+   "batter": "Keaschall, Luke",
+   "stand": "R",
+   "flies": 134,
+   "pulled_share": 0.194,
+   "pulled_hr": 6,
+   "pulled_xwoba": 0.434,
+   "pulled_h1": 0.1333,
+   "pulled_h2": 0.2432
+  },
+  {
+   "batter": "Wetherholt, JJ",
+   "stand": "L",
+   "flies": 126,
+   "pulled_share": 0.1905,
+   "pulled_hr": 9,
+   "pulled_xwoba": 0.751,
+   "pulled_h1": 0.25,
+   "pulled_h2": 0.1111
+  },
+  {
+   "batter": "Baty, Brett",
+   "stand": "L",
+   "flies": 86,
+   "pulled_share": 0.186,
+   "pulled_hr": 6,
+   "pulled_xwoba": 0.78,
+   "pulled_h1": 0.125,
+   "pulled_h2": 0.2391
+  },
+  {
+   "batter": "Guerrero Jr., Vladimir",
+   "stand": "R",
+   "flies": 90,
+   "pulled_share": 0.1778,
+   "pulled_hr": 4,
+   "pulled_xwoba": 0.413,
+   "pulled_h1": 0.1489,
+   "pulled_h2": 0.2093
+  },
+  {
+   "batter": "Lopez, Otto",
+   "stand": "R",
+   "flies": 124,
+   "pulled_share": 0.1774,
+   "pulled_hr": 5,
+   "pulled_xwoba": 0.545,
+   "pulled_h1": 0.1613,
+   "pulled_h2": 0.1935
+  },
+  {
+   "batter": "McKinstry, Zach",
+   "stand": "L",
+   "flies": 86,
+   "pulled_share": 0.1744,
+   "pulled_hr": 4,
+   "pulled_xwoba": 0.287,
+   "pulled_h1": 0.1892,
+   "pulled_h2": 0.1633
+  },
+  {
+   "batter": "Gonzales, Nick",
+   "stand": "R",
+   "flies": 98,
+   "pulled_share": 0.1735,
+   "pulled_hr": 3,
+   "pulled_xwoba": 0.551,
+   "pulled_h1": 0.2391,
+   "pulled_h2": 0.1154
+  },
+  {
+   "batter": "Baldwin, Drake",
+   "stand": "L",
+   "flies": 110,
+   "pulled_share": 0.1727,
+   "pulled_hr": 9,
+   "pulled_xwoba": 0.762,
+   "pulled_h1": 0.2162,
+   "pulled_h2": 0.1507
+  },
+  {
+   "batter": "Contreras, William",
+   "stand": "R",
+   "flies": 123,
+   "pulled_share": 0.1707,
+   "pulled_hr": 11,
+   "pulled_xwoba": 0.918,
+   "pulled_h1": 0.1538,
+   "pulled_h2": 0.1897
+  },
+  {
+   "batter": "Tatis Jr., Fernando",
+   "stand": "R",
+   "flies": 106,
+   "pulled_share": 0.1698,
+   "pulled_hr": 11,
+   "pulled_xwoba": 1.292,
+   "pulled_h1": 0.1064,
+   "pulled_h2": 0.2203
+  },
+  {
+   "batter": "Kwan, Steven",
+   "stand": "L",
+   "flies": 108,
+   "pulled_share": 0.1667,
+   "pulled_hr": 3,
+   "pulled_xwoba": 0.302,
+   "pulled_h1": 0.1273,
+   "pulled_h2": 0.2075
+  },
+  {
+   "batter": "Eldridge, Bryce",
+   "stand": "L",
+   "flies": 81,
+   "pulled_share": 0.1605,
+   "pulled_hr": 8,
+   "pulled_xwoba": 0.98,
+   "pulled_h1": 0.1613,
+   "pulled_h2": 0.16
+  },
+  {
+   "batter": "Wood, James",
+   "stand": "L",
+   "flies": 82,
+   "pulled_share": 0.1585,
+   "pulled_hr": 11,
+   "pulled_xwoba": 1.425,
+   "pulled_h1": 0.15,
+   "pulled_h2": 0.1818
+  },
+  {
+   "batter": "Freeman, Freddie",
+   "stand": "L",
+   "flies": 122,
+   "pulled_share": 0.1557,
+   "pulled_hr": 7,
+   "pulled_xwoba": 0.76,
+   "pulled_h1": 0.1507,
+   "pulled_h2": 0.1633
+  },
+  {
+   "batter": "Bohm, Alec",
+   "stand": "R",
+   "flies": 112,
+   "pulled_share": 0.1518,
+   "pulled_hr": 5,
+   "pulled_xwoba": 0.458,
+   "pulled_h1": 0.1636,
+   "pulled_h2": 0.1404
+  },
+  {
+   "batter": "Nimmo, Brandon",
+   "stand": "L",
+   "flies": 119,
+   "pulled_share": 0.1513,
+   "pulled_hr": 6,
+   "pulled_xwoba": 0.62,
+   "pulled_h1": 0.1507,
+   "pulled_h2": 0.1522
+  },
+  {
+   "batter": "Ward, Taylor",
+   "stand": "R",
+   "flies": 99,
+   "pulled_share": 0.1414,
+   "pulled_hr": 4,
+   "pulled_xwoba": 0.553,
+   "pulled_h1": 0.129,
+   "pulled_h2": 0.1622
+  },
+  {
+   "batter": "De La Cruz, Elly",
+   "stand": "L",
+   "flies": 101,
+   "pulled_share": 0.1386,
+   "pulled_hr": 7,
+   "pulled_xwoba": 1.113,
+   "pulled_h1": 0.1132,
+   "pulled_h2": 0.1667
+  },
+  {
+   "batter": "Díaz, Yandy",
+   "stand": "R",
+   "flies": 102,
+   "pulled_share": 0.1373,
+   "pulled_hr": 6,
+   "pulled_xwoba": 0.738,
+   "pulled_h1": 0.1667,
+   "pulled_h2": 0.1042
+  },
+  {
+   "batter": "Chourio, Jackson",
+   "stand": "R",
+   "flies": 120,
+   "pulled_share": 0.1333,
+   "pulled_hr": 5,
+   "pulled_xwoba": 0.629,
+   "pulled_h1": 0.0889,
+   "pulled_h2": 0.16
+  },
+  {
+   "batter": "Edwards, Xavier",
+   "stand": "L",
+   "flies": 101,
+   "pulled_share": 0.1287,
+   "pulled_hr": 6,
+   "pulled_xwoba": 0.67,
+   "pulled_h1": 0.2143,
+   "pulled_h2": 0.0222
+  },
+  {
+   "batter": "Turang, Brice",
+   "stand": "L",
+   "flies": 94,
+   "pulled_share": 0.0851,
+   "pulled_hr": 4,
+   "pulled_xwoba": 0.935,
+   "pulled_h1": 0.0222,
+   "pulled_h2": 0.1429
+  }
+ ]
+}

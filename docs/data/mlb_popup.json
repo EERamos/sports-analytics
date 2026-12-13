@@ -1,0 +1,3530 @@
+{
+ "meta": {
+  "source": "Baseball Savant / Statcast, caché BIP 2026",
+  "bip": 123929,
+  "popups": 9129,
+  "batters_300": 178,
+  "pitchers_300": 135,
+  "limit_label": "Condicional a contacto, solo 2026: popup% sobre BIP, no sobre PA (sin ponches). bb_type popup de Savant como proxy de infield fly; sin etiqueta oficial en la caché.",
+  "method": "Popup% por bateador/lanzador 300+ BIP; split-half BIP alternos; correlaciones entre perfiles; tipo de lanzamiento/conteo/mano/ángulo."
+ },
+ "by_bb_type": [
+  {
+   "group": "Popup",
+   "n": 9129,
+   "popup_rate": 1.0,
+   "xwoba": 0.031,
+   "hr_pct": 0.0,
+   "gb_rate": 0.0,
+   "hit_pct": 0.0168,
+   "ev_mean": 76.6,
+   "la_mean": 65.9,
+   "dist_mean": 122.3
+  },
+  {
+   "group": "Rodado",
+   "n": 52115,
+   "popup_rate": 0.0,
+   "xwoba": 0.23,
+   "hr_pct": 0.0,
+   "gb_rate": 1.0,
+   "hit_pct": 0.2489,
+   "ev_mean": 85.1,
+   "la_mean": -12.5,
+   "dist_mean": 33.2
+  },
+  {
+   "group": "Línea",
+   "n": 29386,
+   "popup_rate": 0.0,
+   "xwoba": 0.64,
+   "hr_pct": 0.0153,
+   "gb_rate": 0.0,
+   "hit_pct": 0.624,
+   "ev_mean": 93.6,
+   "la_mean": 16.4,
+   "dist_mean": 249.2
+  },
+  {
+   "group": "Elevado (fly)",
+   "n": 33299,
+   "popup_rate": 0.0,
+   "xwoba": 0.411,
+   "hr_pct": 0.1539,
+   "gb_rate": 0.0,
+   "hit_pct": 0.2519,
+   "ev_mean": 91.9,
+   "la_mean": 37.5,
+   "dist_mean": 313.8
+  }
+ ],
+ "popup_detail": {
+  "n": 9129,
+  "popup_rate": 1.0,
+  "xwoba": 0.031,
+  "hr_pct": 0.0,
+  "gb_rate": 0.0,
+  "hit_pct": 0.0168,
+  "ev_mean": 76.6,
+  "la_mean": 65.9,
+  "dist_mean": 122.3
+ },
+ "rest_detail": {
+  "n": 114800,
+  "popup_rate": 0.0,
+  "xwoba": 0.388,
+  "hr_pct": 0.0486,
+  "gb_rate": 0.454,
+  "hit_pct": 0.3458,
+  "ev_mean": 89.3,
+  "la_mean": 9.5,
+  "dist_mean": 170.3
+ },
+ "batters": [
+  {
+   "player": "Cedric Mullins",
+   "team": "",
+   "n": 346,
+   "popup_rate": 0.1705,
+   "xwoba": 0.274,
+   "hr_pct": 0.0434,
+   "gb_rate": 0.3179,
+   "hit_pct": 0.2601
+  },
+  {
+   "player": "Isaac Paredes",
+   "team": "",
+   "n": 481,
+   "popup_rate": 0.1435,
+   "xwoba": 0.311,
+   "hr_pct": 0.052,
+   "gb_rate": 0.2723,
+   "hit_pct": 0.3056
+  },
+  {
+   "player": "Colson Montgomery",
+   "team": "",
+   "n": 343,
+   "popup_rate": 0.1429,
+   "xwoba": 0.412,
+   "hr_pct": 0.0904,
+   "gb_rate": 0.312,
+   "hit_pct": 0.3265
+  },
+  {
+   "player": "Royce Lewis",
+   "team": "",
+   "n": 338,
+   "popup_rate": 0.1391,
+   "xwoba": 0.377,
+   "hr_pct": 0.0444,
+   "gb_rate": 0.3254,
+   "hit_pct": 0.3107
+  },
+  {
+   "player": "Nolan Arenado",
+   "team": "",
+   "n": 416,
+   "popup_rate": 0.1346,
+   "xwoba": 0.328,
+   "hr_pct": 0.0721,
+   "gb_rate": 0.3774,
+   "hit_pct": 0.3269
+  },
+  {
+   "player": "Wyatt Langford",
+   "team": "",
+   "n": 305,
+   "popup_rate": 0.1311,
+   "xwoba": 0.358,
+   "hr_pct": 0.0557,
+   "gb_rate": 0.3311,
+   "hit_pct": 0.3213
+  },
+  {
+   "player": "Willy Adames",
+   "team": "",
+   "n": 327,
+   "popup_rate": 0.1254,
+   "xwoba": 0.374,
+   "hr_pct": 0.0642,
+   "gb_rate": 0.3333,
+   "hit_pct": 0.3272
+  },
+  {
+   "player": "José Ramírez",
+   "team": "",
+   "n": 411,
+   "popup_rate": 0.1217,
+   "xwoba": 0.329,
+   "hr_pct": 0.0292,
+   "gb_rate": 0.3382,
+   "hit_pct": 0.2701
+  },
+  {
+   "player": "José Caballero",
+   "team": "",
+   "n": 305,
+   "popup_rate": 0.118,
+   "xwoba": 0.33,
+   "hr_pct": 0.0459,
+   "gb_rate": 0.4557,
+   "hit_pct": 0.3115
+  },
+  {
+   "player": "Jakob Marsee",
+   "team": "",
+   "n": 391,
+   "popup_rate": 0.1176,
+   "xwoba": 0.323,
+   "hr_pct": 0.0281,
+   "gb_rate": 0.3606,
+   "hit_pct": 0.3043
+  },
+  {
+   "player": "Pete Crow-Armstrong",
+   "team": "",
+   "n": 443,
+   "popup_rate": 0.1174,
+   "xwoba": 0.467,
+   "hr_pct": 0.1016,
+   "gb_rate": 0.3115,
+   "hit_pct": 0.395
+  },
+  {
+   "player": "CJ Abrams",
+   "team": "",
+   "n": 427,
+   "popup_rate": 0.1171,
+   "xwoba": 0.4,
+   "hr_pct": 0.0773,
+   "gb_rate": 0.3653,
+   "hit_pct": 0.3536
+  },
+  {
+   "player": "Vinnie Pasquantino",
+   "team": "",
+   "n": 350,
+   "popup_rate": 0.1171,
+   "xwoba": 0.358,
+   "hr_pct": 0.0486,
+   "gb_rate": 0.3086,
+   "hit_pct": 0.3
+  },
+  {
+   "player": "Alex Bregman",
+   "team": "",
+   "n": 512,
+   "popup_rate": 0.1152,
+   "xwoba": 0.329,
+   "hr_pct": 0.0547,
+   "gb_rate": 0.375,
+   "hit_pct": 0.3145
+  },
+  {
+   "player": "Willson Contreras",
+   "team": "",
+   "n": 316,
+   "popup_rate": 0.1108,
+   "xwoba": 0.452,
+   "hr_pct": 0.0854,
+   "gb_rate": 0.3797,
+   "hit_pct": 0.3892
+  },
+  {
+   "player": "Caleb Durbin",
+   "team": "",
+   "n": 433,
+   "popup_rate": 0.1085,
+   "xwoba": 0.282,
+   "hr_pct": 0.03,
+   "gb_rate": 0.4781,
+   "hit_pct": 0.291
+  },
+  {
+   "player": "Miguel Vargas",
+   "team": "",
+   "n": 469,
+   "popup_rate": 0.1066,
+   "xwoba": 0.41,
+   "hr_pct": 0.0704,
+   "gb_rate": 0.3006,
+   "hit_pct": 0.3134
+  },
+  {
+   "player": "Casey Schmitt",
+   "team": "",
+   "n": 310,
+   "popup_rate": 0.1065,
+   "xwoba": 0.428,
+   "hr_pct": 0.0677,
+   "gb_rate": 0.2968,
+   "hit_pct": 0.3387
+  },
+  {
+   "player": "JJ Bleday",
+   "team": "",
+   "n": 348,
+   "popup_rate": 0.1063,
+   "xwoba": 0.382,
+   "hr_pct": 0.069,
+   "gb_rate": 0.2816,
+   "hit_pct": 0.2902
+  },
+  {
+   "player": "Isaac Collins",
+   "team": "",
+   "n": 325,
+   "popup_rate": 0.1046,
+   "xwoba": 0.315,
+   "hr_pct": 0.0185,
+   "gb_rate": 0.4062,
+   "hit_pct": 0.2892
+  },
+  {
+   "player": "Jarren Duran",
+   "team": "",
+   "n": 393,
+   "popup_rate": 0.1043,
+   "xwoba": 0.383,
+   "hr_pct": 0.0509,
+   "gb_rate": 0.4529,
+   "hit_pct": 0.2901
+  },
+  {
+   "player": "Ernie Clement",
+   "team": "",
+   "n": 539,
+   "popup_rate": 0.1039,
+   "xwoba": 0.266,
+   "hr_pct": 0.0167,
+   "gb_rate": 0.3822,
+   "hit_pct": 0.2839
+  },
+  {
+   "player": "Zach Neto",
+   "team": "",
+   "n": 405,
+   "popup_rate": 0.1037,
+   "xwoba": 0.407,
+   "hr_pct": 0.0667,
+   "gb_rate": 0.3062,
+   "hit_pct": 0.3654
+  },
+  {
+   "player": "Kyle Schwarber",
+   "team": "",
+   "n": 367,
+   "popup_rate": 0.1035,
+   "xwoba": 0.486,
+   "hr_pct": 0.1226,
+   "gb_rate": 0.3134,
+   "hit_pct": 0.3678
+  },
+  {
+   "player": "Travis Bazzana",
+   "team": "",
+   "n": 347,
+   "popup_rate": 0.1009,
+   "xwoba": 0.319,
+   "hr_pct": 0.0432,
+   "gb_rate": 0.4063,
+   "hit_pct": 0.317
+  },
+  {
+   "player": "Nathan Church",
+   "team": "",
+   "n": 359,
+   "popup_rate": 0.1003,
+   "xwoba": 0.314,
+   "hr_pct": 0.0279,
+   "gb_rate": 0.4513,
+   "hit_pct": 0.2981
+  },
+  {
+   "player": "Javier Sanoja",
+   "team": "",
+   "n": 423,
+   "popup_rate": 0.0993,
+   "xwoba": 0.298,
+   "hr_pct": 0.026,
+   "gb_rate": 0.4303,
+   "hit_pct": 0.3215
+  },
+  {
+   "player": "Daulton Varsho",
+   "team": "",
+   "n": 378,
+   "popup_rate": 0.0979,
+   "xwoba": 0.32,
+   "hr_pct": 0.0317,
+   "gb_rate": 0.3942,
+   "hit_pct": 0.2831
+  },
+  {
+   "player": "Kazuma Okamoto",
+   "team": "",
+   "n": 388,
+   "popup_rate": 0.0979,
+   "xwoba": 0.42,
+   "hr_pct": 0.0851,
+   "gb_rate": 0.3582,
+   "hit_pct": 0.3402
+  },
+  {
+   "player": "Liam Hicks",
+   "team": "",
+   "n": 431,
+   "popup_rate": 0.0951,
+   "xwoba": 0.303,
+   "hr_pct": 0.0418,
+   "gb_rate": 0.4316,
+   "hit_pct": 0.3155
+  },
+  {
+   "player": "Chase DeLauter",
+   "team": "",
+   "n": 416,
+   "popup_rate": 0.0938,
+   "xwoba": 0.362,
+   "hr_pct": 0.0385,
+   "gb_rate": 0.4375,
+   "hit_pct": 0.3413
+  },
+  {
+   "player": "Matt McLain",
+   "team": "",
+   "n": 300,
+   "popup_rate": 0.0933,
+   "xwoba": 0.357,
+   "hr_pct": 0.05,
+   "gb_rate": 0.35,
+   "hit_pct": 0.27
+  },
+  {
+   "player": "Trent Grisham",
+   "team": "",
+   "n": 333,
+   "popup_rate": 0.0931,
+   "xwoba": 0.361,
+   "hr_pct": 0.0541,
+   "gb_rate": 0.3814,
+   "hit_pct": 0.2643
+  },
+  {
+   "player": "Jo Adell",
+   "team": "",
+   "n": 451,
+   "popup_rate": 0.0931,
+   "xwoba": 0.401,
+   "hr_pct": 0.051,
+   "gb_rate": 0.408,
+   "hit_pct": 0.3215
+  },
+  {
+   "player": "Andrés Giménez",
+   "team": "",
+   "n": 379,
+   "popup_rate": 0.0923,
+   "xwoba": 0.309,
+   "hr_pct": 0.0237,
+   "gb_rate": 0.4512,
+   "hit_pct": 0.3008
+  },
+  {
+   "player": "Austin Riley",
+   "team": "",
+   "n": 370,
+   "popup_rate": 0.0919,
+   "xwoba": 0.398,
+   "hr_pct": 0.0514,
+   "gb_rate": 0.3676,
+   "hit_pct": 0.3351
+  },
+  {
+   "player": "Shea Langeliers",
+   "team": "",
+   "n": 316,
+   "popup_rate": 0.0918,
+   "xwoba": 0.43,
+   "hr_pct": 0.0728,
+   "gb_rate": 0.3576,
+   "hit_pct": 0.3513
+  },
+  {
+   "player": "Spencer Horwitz",
+   "team": "",
+   "n": 317,
+   "popup_rate": 0.0915,
+   "xwoba": 0.306,
+   "hr_pct": 0.0315,
+   "gb_rate": 0.4101,
+   "hit_pct": 0.2965
+  },
+  {
+   "player": "J.P. Crawford",
+   "team": "",
+   "n": 318,
+   "popup_rate": 0.0912,
+   "xwoba": 0.33,
+   "hr_pct": 0.044,
+   "gb_rate": 0.4717,
+   "hit_pct": 0.2862
+  },
+  {
+   "player": "Corbin Carroll",
+   "team": "",
+   "n": 439,
+   "popup_rate": 0.0911,
+   "xwoba": 0.395,
+   "hr_pct": 0.0501,
+   "gb_rate": 0.4055,
+   "hit_pct": 0.3166
+  },
+  {
+   "player": "Dillon Dingler",
+   "team": "",
+   "n": 417,
+   "popup_rate": 0.0911,
+   "xwoba": 0.415,
+   "hr_pct": 0.0647,
+   "gb_rate": 0.3717,
+   "hit_pct": 0.3213
+  },
+  {
+   "player": "Ildemaro Vargas",
+   "team": "",
+   "n": 406,
+   "popup_rate": 0.0911,
+   "xwoba": 0.305,
+   "hr_pct": 0.0222,
+   "gb_rate": 0.436,
+   "hit_pct": 0.2833
+  },
+  {
+   "player": "Carter Jensen",
+   "team": "",
+   "n": 364,
+   "popup_rate": 0.0907,
+   "xwoba": 0.395,
+   "hr_pct": 0.0742,
+   "gb_rate": 0.3269,
+   "hit_pct": 0.3462
+  },
+  {
+   "player": "Bobby Witt Jr.",
+   "team": "",
+   "n": 453,
+   "popup_rate": 0.0905,
+   "xwoba": 0.428,
+   "hr_pct": 0.0397,
+   "gb_rate": 0.3598,
+   "hit_pct": 0.3466
+  },
+  {
+   "player": "Josh Naylor",
+   "team": "",
+   "n": 520,
+   "popup_rate": 0.0904,
+   "xwoba": 0.322,
+   "hr_pct": 0.0192,
+   "gb_rate": 0.4538,
+   "hit_pct": 0.3
+  },
+  {
+   "player": "Cole Young",
+   "team": "",
+   "n": 471,
+   "popup_rate": 0.0892,
+   "xwoba": 0.343,
+   "hr_pct": 0.0361,
+   "gb_rate": 0.4268,
+   "hit_pct": 0.3015
+  },
+  {
+   "player": "Luke Keaschall",
+   "team": "",
+   "n": 449,
+   "popup_rate": 0.0891,
+   "xwoba": 0.315,
+   "hr_pct": 0.0223,
+   "gb_rate": 0.3675,
+   "hit_pct": 0.3318
+  },
+  {
+   "player": "Hunter Goodman",
+   "team": "",
+   "n": 348,
+   "popup_rate": 0.0891,
+   "xwoba": 0.432,
+   "hr_pct": 0.1178,
+   "gb_rate": 0.3448,
+   "hit_pct": 0.3649
+  },
+  {
+   "player": "Trevor Larnach",
+   "team": "",
+   "n": 304,
+   "popup_rate": 0.0888,
+   "xwoba": 0.353,
+   "hr_pct": 0.0428,
+   "gb_rate": 0.3882,
+   "hit_pct": 0.3388
+  },
+  {
+   "player": "Sal Frelick",
+   "team": "",
+   "n": 305,
+   "popup_rate": 0.0885,
+   "xwoba": 0.272,
+   "hr_pct": 0.0131,
+   "gb_rate": 0.5049,
+   "hit_pct": 0.2557
+  },
+  {
+   "player": "Jazz Chisholm Jr.",
+   "team": "",
+   "n": 318,
+   "popup_rate": 0.0881,
+   "xwoba": 0.37,
+   "hr_pct": 0.0597,
+   "gb_rate": 0.4214,
+   "hit_pct": 0.3428
+  },
+  {
+   "player": "Junior Caminero",
+   "team": "",
+   "n": 490,
+   "popup_rate": 0.0878,
+   "xwoba": 0.411,
+   "hr_pct": 0.0857,
+   "gb_rate": 0.4878,
+   "hit_pct": 0.3469
+  },
+  {
+   "player": "William Contreras",
+   "team": "",
+   "n": 481,
+   "popup_rate": 0.0873,
+   "xwoba": 0.355,
+   "hr_pct": 0.0374,
+   "gb_rate": 0.4054,
+   "hit_pct": 0.3181
+  },
+  {
+   "player": "Ezequiel Tovar",
+   "team": "",
+   "n": 344,
+   "popup_rate": 0.0872,
+   "xwoba": 0.348,
+   "hr_pct": 0.0378,
+   "gb_rate": 0.375,
+   "hit_pct": 0.2965
+  },
+  {
+   "player": "Cody Bellinger",
+   "team": "",
+   "n": 414,
+   "popup_rate": 0.087,
+   "xwoba": 0.356,
+   "hr_pct": 0.0411,
+   "gb_rate": 0.3623,
+   "hit_pct": 0.3164
+  },
+  {
+   "player": "Iván Herrera",
+   "team": "",
+   "n": 472,
+   "popup_rate": 0.0869,
+   "xwoba": 0.353,
+   "hr_pct": 0.0403,
+   "gb_rate": 0.4852,
+   "hit_pct": 0.3093
+  },
+  {
+   "player": "Wilyer Abreu",
+   "team": "",
+   "n": 463,
+   "popup_rate": 0.0864,
+   "xwoba": 0.398,
+   "hr_pct": 0.0518,
+   "gb_rate": 0.3305,
+   "hit_pct": 0.3197
+  },
+  {
+   "player": "Juan Soto",
+   "team": "",
+   "n": 337,
+   "popup_rate": 0.0861,
+   "xwoba": 0.436,
+   "hr_pct": 0.0801,
+   "gb_rate": 0.3917,
+   "hit_pct": 0.3264
+  },
+  {
+   "player": "Leody Taveras",
+   "team": "",
+   "n": 307,
+   "popup_rate": 0.0847,
+   "xwoba": 0.325,
+   "hr_pct": 0.0261,
+   "gb_rate": 0.4104,
+   "hit_pct": 0.3062
+  },
+  {
+   "player": "Jake Burger",
+   "team": "",
+   "n": 393,
+   "popup_rate": 0.084,
+   "xwoba": 0.389,
+   "hr_pct": 0.0712,
+   "gb_rate": 0.4351,
+   "hit_pct": 0.3232
+  },
+  {
+   "player": "Ozzie Albies",
+   "team": "",
+   "n": 524,
+   "popup_rate": 0.084,
+   "xwoba": 0.284,
+   "hr_pct": 0.042,
+   "gb_rate": 0.355,
+   "hit_pct": 0.2786
+  },
+  {
+   "player": "Seiya Suzuki",
+   "team": "",
+   "n": 393,
+   "popup_rate": 0.084,
+   "xwoba": 0.398,
+   "hr_pct": 0.0662,
+   "gb_rate": 0.3588,
+   "hit_pct": 0.374
+  },
+  {
+   "player": "Masyn Winn",
+   "team": "",
+   "n": 361,
+   "popup_rate": 0.0831,
+   "xwoba": 0.331,
+   "hr_pct": 0.0139,
+   "gb_rate": 0.4404,
+   "hit_pct": 0.3019
+  },
+  {
+   "player": "Tristan Peters",
+   "team": "",
+   "n": 349,
+   "popup_rate": 0.0831,
+   "xwoba": 0.34,
+   "hr_pct": 0.0344,
+   "gb_rate": 0.4011,
+   "hit_pct": 0.3324
+  },
+  {
+   "player": "Colt Keith",
+   "team": "",
+   "n": 302,
+   "popup_rate": 0.0828,
+   "xwoba": 0.381,
+   "hr_pct": 0.0331,
+   "gb_rate": 0.3974,
+   "hit_pct": 0.3278
+  },
+  {
+   "player": "Jordan Walker",
+   "team": "",
+   "n": 439,
+   "popup_rate": 0.082,
+   "xwoba": 0.431,
+   "hr_pct": 0.0661,
+   "gb_rate": 0.4282,
+   "hit_pct": 0.3736
+  },
+  {
+   "player": "Andy Pages",
+   "team": "",
+   "n": 404,
+   "popup_rate": 0.0817,
+   "xwoba": 0.389,
+   "hr_pct": 0.0569,
+   "gb_rate": 0.3762,
+   "hit_pct": 0.3465
+  },
+  {
+   "player": "Mauricio Dubón",
+   "team": "",
+   "n": 502,
+   "popup_rate": 0.0817,
+   "xwoba": 0.317,
+   "hr_pct": 0.0239,
+   "gb_rate": 0.4004,
+   "hit_pct": 0.3147
+  },
+  {
+   "player": "Manny Machado",
+   "team": "",
+   "n": 455,
+   "popup_rate": 0.0813,
+   "xwoba": 0.371,
+   "hr_pct": 0.0659,
+   "gb_rate": 0.3912,
+   "hit_pct": 0.2813
+  },
+  {
+   "player": "Marcus Semien",
+   "team": "",
+   "n": 395,
+   "popup_rate": 0.081,
+   "xwoba": 0.331,
+   "hr_pct": 0.038,
+   "gb_rate": 0.3671,
+   "hit_pct": 0.2684
+  },
+  {
+   "player": "Francisco Lindor",
+   "team": "",
+   "n": 323,
+   "popup_rate": 0.0805,
+   "xwoba": 0.37,
+   "hr_pct": 0.065,
+   "gb_rate": 0.3498,
+   "hit_pct": 0.291
+  },
+  {
+   "player": "Josh Bell",
+   "team": "",
+   "n": 450,
+   "popup_rate": 0.08,
+   "xwoba": 0.382,
+   "hr_pct": 0.0467,
+   "gb_rate": 0.42,
+   "hit_pct": 0.3222
+  },
+  {
+   "player": "Trea Turner",
+   "team": "",
+   "n": 501,
+   "popup_rate": 0.0798,
+   "xwoba": 0.338,
+   "hr_pct": 0.0379,
+   "gb_rate": 0.4531,
+   "hit_pct": 0.3114
+  },
+  {
+   "player": "Jose Altuve",
+   "team": "",
+   "n": 414,
+   "popup_rate": 0.0797,
+   "xwoba": 0.301,
+   "hr_pct": 0.0386,
+   "gb_rate": 0.4662,
+   "hit_pct": 0.3164
+  },
+  {
+   "player": "Kevin McGonigle",
+   "team": "",
+   "n": 509,
+   "popup_rate": 0.0786,
+   "xwoba": 0.36,
+   "hr_pct": 0.0354,
+   "gb_rate": 0.3379,
+   "hit_pct": 0.3301
+  },
+  {
+   "player": "Ronald Acuña Jr.",
+   "team": "",
+   "n": 308,
+   "popup_rate": 0.0779,
+   "xwoba": 0.428,
+   "hr_pct": 0.0649,
+   "gb_rate": 0.4123,
+   "hit_pct": 0.3377
+  },
+  {
+   "player": "Carson Kelly",
+   "team": "",
+   "n": 310,
+   "popup_rate": 0.0774,
+   "xwoba": 0.324,
+   "hr_pct": 0.0323,
+   "gb_rate": 0.4613,
+   "hit_pct": 0.3161
+  },
+  {
+   "player": "Christian Walker",
+   "team": "",
+   "n": 427,
+   "popup_rate": 0.0773,
+   "xwoba": 0.355,
+   "hr_pct": 0.0679,
+   "gb_rate": 0.4286,
+   "hit_pct": 0.3021
+  },
+  {
+   "player": "Heriberto Hernández",
+   "team": "",
+   "n": 315,
+   "popup_rate": 0.0762,
+   "xwoba": 0.433,
+   "hr_pct": 0.0794,
+   "gb_rate": 0.4,
+   "hit_pct": 0.3238
+  },
+  {
+   "player": "Nico Hoerner",
+   "team": "",
+   "n": 578,
+   "popup_rate": 0.0761,
+   "xwoba": 0.319,
+   "hr_pct": 0.0138,
+   "gb_rate": 0.4343,
+   "hit_pct": 0.2855
+  },
+  {
+   "player": "Matt Olson",
+   "team": "",
+   "n": 460,
+   "popup_rate": 0.0761,
+   "xwoba": 0.435,
+   "hr_pct": 0.0891,
+   "gb_rate": 0.3696,
+   "hit_pct": 0.3413
+  },
+  {
+   "player": "Taylor Ward",
+   "team": "",
+   "n": 371,
+   "popup_rate": 0.0755,
+   "xwoba": 0.348,
+   "hr_pct": 0.0189,
+   "gb_rate": 0.3881,
+   "hit_pct": 0.3019
+  },
+  {
+   "player": "Brayan Rocchio",
+   "team": "",
+   "n": 453,
+   "popup_rate": 0.0751,
+   "xwoba": 0.305,
+   "hr_pct": 0.0331,
+   "gb_rate": 0.4084,
+   "hit_pct": 0.298
+  },
+  {
+   "player": "Ketel Marte",
+   "team": "",
+   "n": 481,
+   "popup_rate": 0.0748,
+   "xwoba": 0.373,
+   "hr_pct": 0.0457,
+   "gb_rate": 0.4137,
+   "hit_pct": 0.2911
+  },
+  {
+   "player": "Brooks Lee",
+   "team": "",
+   "n": 487,
+   "popup_rate": 0.0739,
+   "xwoba": 0.305,
+   "hr_pct": 0.0493,
+   "gb_rate": 0.3901,
+   "hit_pct": 0.3039
+  },
+  {
+   "player": "Luis García Jr.",
+   "team": "",
+   "n": 421,
+   "popup_rate": 0.0736,
+   "xwoba": 0.398,
+   "hr_pct": 0.0713,
+   "gb_rate": 0.4371,
+   "hit_pct": 0.3397
+  },
+  {
+   "player": "Cam Smith",
+   "team": "",
+   "n": 368,
+   "popup_rate": 0.0734,
+   "xwoba": 0.391,
+   "hr_pct": 0.0571,
+   "gb_rate": 0.4484,
+   "hit_pct": 0.2908
+  },
+  {
+   "player": "Dansby Swanson",
+   "team": "",
+   "n": 317,
+   "popup_rate": 0.0726,
+   "xwoba": 0.346,
+   "hr_pct": 0.0599,
+   "gb_rate": 0.429,
+   "hit_pct": 0.2871
+  },
+  {
+   "player": "Julio Rodríguez",
+   "team": "",
+   "n": 455,
+   "popup_rate": 0.0725,
+   "xwoba": 0.399,
+   "hr_pct": 0.0484,
+   "gb_rate": 0.4264,
+   "hit_pct": 0.3231
+  },
+  {
+   "player": "Tyler Soderstrom",
+   "team": "",
+   "n": 306,
+   "popup_rate": 0.0719,
+   "xwoba": 0.363,
+   "hr_pct": 0.0621,
+   "gb_rate": 0.4641,
+   "hit_pct": 0.317
+  },
+  {
+   "player": "Max Muncy",
+   "team": "",
+   "n": 349,
+   "popup_rate": 0.0716,
+   "xwoba": 0.421,
+   "hr_pct": 0.0831,
+   "gb_rate": 0.3754,
+   "hit_pct": 0.3524
+  },
+  {
+   "player": "Spencer Torkelson",
+   "team": "",
+   "n": 336,
+   "popup_rate": 0.0714,
+   "xwoba": 0.402,
+   "hr_pct": 0.0774,
+   "gb_rate": 0.3155,
+   "hit_pct": 0.3601
+  },
+  {
+   "player": "Mike Trout",
+   "team": "",
+   "n": 350,
+   "popup_rate": 0.0714,
+   "xwoba": 0.462,
+   "hr_pct": 0.0629,
+   "gb_rate": 0.3629,
+   "hit_pct": 0.3543
+  },
+  {
+   "player": "Jeff McNeil",
+   "team": "",
+   "n": 423,
+   "popup_rate": 0.0709,
+   "xwoba": 0.308,
+   "hr_pct": 0.0213,
+   "gb_rate": 0.4161,
+   "hit_pct": 0.2979
+  },
+  {
+   "player": "Ty France",
+   "team": "",
+   "n": 340,
+   "popup_rate": 0.0706,
+   "xwoba": 0.375,
+   "hr_pct": 0.0618,
+   "gb_rate": 0.4176,
+   "hit_pct": 0.3824
+  },
+  {
+   "player": "Brandon Lowe",
+   "team": "",
+   "n": 402,
+   "popup_rate": 0.0697,
+   "xwoba": 0.428,
+   "hr_pct": 0.0871,
+   "gb_rate": 0.3607,
+   "hit_pct": 0.3781
+  },
+  {
+   "player": "Ezequiel Duran",
+   "team": "",
+   "n": 404,
+   "popup_rate": 0.0693,
+   "xwoba": 0.354,
+   "hr_pct": 0.0421,
+   "gb_rate": 0.4678,
+   "hit_pct": 0.3465
+  },
+  {
+   "player": "Jeremy Peña",
+   "team": "",
+   "n": 334,
+   "popup_rate": 0.0689,
+   "xwoba": 0.402,
+   "hr_pct": 0.0659,
+   "gb_rate": 0.4341,
+   "hit_pct": 0.3713
+  },
+  {
+   "player": "Vladimir Guerrero Jr.",
+   "team": "",
+   "n": 467,
+   "popup_rate": 0.0685,
+   "xwoba": 0.344,
+   "hr_pct": 0.0193,
+   "gb_rate": 0.4861,
+   "hit_pct": 0.3019
+  },
+  {
+   "player": "Kyle Tucker",
+   "team": "",
+   "n": 441,
+   "popup_rate": 0.068,
+   "xwoba": 0.343,
+   "hr_pct": 0.0385,
+   "gb_rate": 0.3651,
+   "hit_pct": 0.2857
+  },
+  {
+   "player": "George Springer",
+   "team": "",
+   "n": 369,
+   "popup_rate": 0.0678,
+   "xwoba": 0.332,
+   "hr_pct": 0.0407,
+   "gb_rate": 0.4499,
+   "hit_pct": 0.3117
+  },
+  {
+   "player": "Teoscar Hernández",
+   "team": "",
+   "n": 310,
+   "popup_rate": 0.0677,
+   "xwoba": 0.425,
+   "hr_pct": 0.0516,
+   "gb_rate": 0.4419,
+   "hit_pct": 0.3806
+  },
+  {
+   "player": "Andrew Benintendi",
+   "team": "",
+   "n": 315,
+   "popup_rate": 0.0667,
+   "xwoba": 0.368,
+   "hr_pct": 0.0476,
+   "gb_rate": 0.3587,
+   "hit_pct": 0.3206
+  },
+  {
+   "player": "Mookie Betts",
+   "team": "",
+   "n": 421,
+   "popup_rate": 0.0665,
+   "xwoba": 0.347,
+   "hr_pct": 0.0546,
+   "gb_rate": 0.3278,
+   "hit_pct": 0.2922
+  },
+  {
+   "player": "Willi Castro",
+   "team": "",
+   "n": 301,
+   "popup_rate": 0.0664,
+   "xwoba": 0.38,
+   "hr_pct": 0.0498,
+   "gb_rate": 0.3887,
+   "hit_pct": 0.3688
+  },
+  {
+   "player": "Gunnar Henderson",
+   "team": "",
+   "n": 469,
+   "popup_rate": 0.0661,
+   "xwoba": 0.369,
+   "hr_pct": 0.0512,
+   "gb_rate": 0.4414,
+   "hit_pct": 0.2985
+  },
+  {
+   "player": "Daylen Lile",
+   "team": "",
+   "n": 482,
+   "popup_rate": 0.0643,
+   "xwoba": 0.375,
+   "hr_pct": 0.0456,
+   "gb_rate": 0.3237,
+   "hit_pct": 0.3071
+  },
+  {
+   "player": "Ian Happ",
+   "team": "",
+   "n": 358,
+   "popup_rate": 0.0642,
+   "xwoba": 0.387,
+   "hr_pct": 0.067,
+   "gb_rate": 0.4134,
+   "hit_pct": 0.3324
+  },
+  {
+   "player": "Gabriel Moreno",
+   "team": "",
+   "n": 403,
+   "popup_rate": 0.062,
+   "xwoba": 0.38,
+   "hr_pct": 0.0397,
+   "gb_rate": 0.4194,
+   "hit_pct": 0.3648
+  },
+  {
+   "player": "Salvador Perez",
+   "team": "",
+   "n": 468,
+   "popup_rate": 0.062,
+   "xwoba": 0.367,
+   "hr_pct": 0.0449,
+   "gb_rate": 0.3846,
+   "hit_pct": 0.2842
+  },
+  {
+   "player": "Alec Burleson",
+   "team": "",
+   "n": 488,
+   "popup_rate": 0.0615,
+   "xwoba": 0.428,
+   "hr_pct": 0.0533,
+   "gb_rate": 0.4467,
+   "hit_pct": 0.3463
+  },
+  {
+   "player": "Bryson Stott",
+   "team": "",
+   "n": 439,
+   "popup_rate": 0.0615,
+   "xwoba": 0.351,
+   "hr_pct": 0.0228,
+   "gb_rate": 0.4169,
+   "hit_pct": 0.3121
+  },
+  {
+   "player": "Kody Clemens",
+   "team": "",
+   "n": 407,
+   "popup_rate": 0.0614,
+   "xwoba": 0.398,
+   "hr_pct": 0.0663,
+   "gb_rate": 0.3882,
+   "hit_pct": 0.312
+  },
+  {
+   "player": "TJ Rumfield",
+   "team": "",
+   "n": 463,
+   "popup_rate": 0.0605,
+   "xwoba": 0.329,
+   "hr_pct": 0.0346,
+   "gb_rate": 0.3952,
+   "hit_pct": 0.3542
+  },
+  {
+   "player": "Rafael Devers",
+   "team": "",
+   "n": 401,
+   "popup_rate": 0.0599,
+   "xwoba": 0.422,
+   "hr_pct": 0.0923,
+   "gb_rate": 0.4065,
+   "hit_pct": 0.3591
+  },
+  {
+   "player": "Nick Loftin",
+   "team": "",
+   "n": 302,
+   "popup_rate": 0.0596,
+   "xwoba": 0.3,
+   "hr_pct": 0.0265,
+   "gb_rate": 0.404,
+   "hit_pct": 0.2947
+  },
+  {
+   "player": "Michael Harris II",
+   "team": "",
+   "n": 475,
+   "popup_rate": 0.0589,
+   "xwoba": 0.41,
+   "hr_pct": 0.0547,
+   "gb_rate": 0.4463,
+   "hit_pct": 0.3663
+  },
+  {
+   "player": "Vaughn Grissom",
+   "team": "",
+   "n": 342,
+   "popup_rate": 0.0585,
+   "xwoba": 0.337,
+   "hr_pct": 0.038,
+   "gb_rate": 0.4444,
+   "hit_pct": 0.2982
+  },
+  {
+   "player": "Kyle Karros",
+   "team": "",
+   "n": 314,
+   "popup_rate": 0.0573,
+   "xwoba": 0.371,
+   "hr_pct": 0.0414,
+   "gb_rate": 0.4299,
+   "hit_pct": 0.3312
+  },
+  {
+   "player": "Jake McCarthy",
+   "team": "",
+   "n": 457,
+   "popup_rate": 0.0569,
+   "xwoba": 0.356,
+   "hr_pct": 0.0328,
+   "gb_rate": 0.4551,
+   "hit_pct": 0.3479
+  },
+  {
+   "player": "Zach McKinstry",
+   "team": "",
+   "n": 304,
+   "popup_rate": 0.0559,
+   "xwoba": 0.286,
+   "hr_pct": 0.0132,
+   "gb_rate": 0.3947,
+   "hit_pct": 0.2434
+  },
+  {
+   "player": "Yandy Díaz",
+   "team": "",
+   "n": 522,
+   "popup_rate": 0.0556,
+   "xwoba": 0.371,
+   "hr_pct": 0.0421,
+   "gb_rate": 0.5077,
+   "hit_pct": 0.3448
+  },
+  {
+   "player": "Jacob Young",
+   "team": "",
+   "n": 346,
+   "popup_rate": 0.0549,
+   "xwoba": 0.337,
+   "hr_pct": 0.0289,
+   "gb_rate": 0.3873,
+   "hit_pct": 0.3064
+  },
+  {
+   "player": "Jackson Merrill",
+   "team": "",
+   "n": 456,
+   "popup_rate": 0.0548,
+   "xwoba": 0.438,
+   "hr_pct": 0.057,
+   "gb_rate": 0.364,
+   "hit_pct": 0.3421
+  },
+  {
+   "player": "Ryan O'Hearn",
+   "team": "",
+   "n": 311,
+   "popup_rate": 0.0547,
+   "xwoba": 0.363,
+   "hr_pct": 0.0579,
+   "gb_rate": 0.4244,
+   "hit_pct": 0.3473
+  },
+  {
+   "player": "Dominic Canzone",
+   "team": "",
+   "n": 370,
+   "popup_rate": 0.0541,
+   "xwoba": 0.417,
+   "hr_pct": 0.0622,
+   "gb_rate": 0.4432,
+   "hit_pct": 0.3405
+  },
+  {
+   "player": "Nasim Nuñez",
+   "team": "",
+   "n": 334,
+   "popup_rate": 0.0539,
+   "xwoba": 0.281,
+   "hr_pct": 0.003,
+   "gb_rate": 0.518,
+   "hit_pct": 0.2695
+  },
+  {
+   "player": "Yordan Alvarez",
+   "team": "",
+   "n": 452,
+   "popup_rate": 0.0531,
+   "xwoba": 0.508,
+   "hr_pct": 0.0929,
+   "gb_rate": 0.3031,
+   "hit_pct": 0.396
+  },
+  {
+   "player": "Ceddanne Rafaela",
+   "team": "",
+   "n": 427,
+   "popup_rate": 0.0515,
+   "xwoba": 0.335,
+   "hr_pct": 0.0375,
+   "gb_rate": 0.4356,
+   "hit_pct": 0.3607
+  },
+  {
+   "player": "Lawrence Butler",
+   "team": "",
+   "n": 336,
+   "popup_rate": 0.0506,
+   "xwoba": 0.393,
+   "hr_pct": 0.0506,
+   "gb_rate": 0.5149,
+   "hit_pct": 0.3333
+  },
+  {
+   "player": "Nolan Schanuel",
+   "team": "",
+   "n": 339,
+   "popup_rate": 0.0501,
+   "xwoba": 0.34,
+   "hr_pct": 0.0206,
+   "gb_rate": 0.4336,
+   "hit_pct": 0.3186
+  },
+  {
+   "player": "Steven Kwan",
+   "team": "",
+   "n": 480,
+   "popup_rate": 0.05,
+   "xwoba": 0.303,
+   "hr_pct": 0.0063,
+   "gb_rate": 0.4125,
+   "hit_pct": 0.3167
+  },
+  {
+   "player": "Brett Baty",
+   "team": "",
+   "n": 300,
+   "popup_rate": 0.05,
+   "xwoba": 0.395,
+   "hr_pct": 0.0367,
+   "gb_rate": 0.4,
+   "hit_pct": 0.3333
+  },
+  {
+   "player": "Luis Arraez",
+   "team": "",
+   "n": 582,
+   "popup_rate": 0.0481,
+   "xwoba": 0.298,
+   "hr_pct": 0.0103,
+   "gb_rate": 0.3694,
+   "hit_pct": 0.3179
+  },
+  {
+   "player": "Pete Alonso",
+   "team": "",
+   "n": 438,
+   "popup_rate": 0.0479,
+   "xwoba": 0.496,
+   "hr_pct": 0.0982,
+   "gb_rate": 0.4155,
+   "hit_pct": 0.3676
+  },
+  {
+   "player": "Drake Baldwin",
+   "team": "",
+   "n": 419,
+   "popup_rate": 0.0477,
+   "xwoba": 0.437,
+   "hr_pct": 0.0597,
+   "gb_rate": 0.4415,
+   "hit_pct": 0.3723
+  },
+  {
+   "player": "Alec Bohm",
+   "team": "",
+   "n": 484,
+   "popup_rate": 0.0475,
+   "xwoba": 0.344,
+   "hr_pct": 0.031,
+   "gb_rate": 0.4731,
+   "hit_pct": 0.2913
+  },
+  {
+   "player": "Geraldo Perdomo",
+   "team": "",
+   "n": 484,
+   "popup_rate": 0.0475,
+   "xwoba": 0.315,
+   "hr_pct": 0.0186,
+   "gb_rate": 0.405,
+   "hit_pct": 0.3037
+  },
+  {
+   "player": "Jung Hoo Lee",
+   "team": "",
+   "n": 486,
+   "popup_rate": 0.0473,
+   "xwoba": 0.324,
+   "hr_pct": 0.0206,
+   "gb_rate": 0.4362,
+   "hit_pct": 0.3066
+  },
+  {
+   "player": "J.T. Realmuto",
+   "team": "",
+   "n": 320,
+   "popup_rate": 0.0469,
+   "xwoba": 0.359,
+   "hr_pct": 0.0344,
+   "gb_rate": 0.425,
+   "hit_pct": 0.2656
+  },
+  {
+   "player": "Adley Rutschman",
+   "team": "",
+   "n": 301,
+   "popup_rate": 0.0465,
+   "xwoba": 0.35,
+   "hr_pct": 0.0432,
+   "gb_rate": 0.3987,
+   "hit_pct": 0.2924
+  },
+  {
+   "player": "Nathan Lukes",
+   "team": "",
+   "n": 347,
+   "popup_rate": 0.0461,
+   "xwoba": 0.309,
+   "hr_pct": 0.0288,
+   "gb_rate": 0.5303,
+   "hit_pct": 0.3256
+  },
+  {
+   "player": "Bryce Harper",
+   "team": "",
+   "n": 437,
+   "popup_rate": 0.0458,
+   "xwoba": 0.431,
+   "hr_pct": 0.0664,
+   "gb_rate": 0.4348,
+   "hit_pct": 0.3547
+  },
+  {
+   "player": "Michael Busch",
+   "team": "",
+   "n": 440,
+   "popup_rate": 0.0455,
+   "xwoba": 0.369,
+   "hr_pct": 0.0455,
+   "gb_rate": 0.3977,
+   "hit_pct": 0.3295
+  },
+  {
+   "player": "Michael Massey",
+   "team": "",
+   "n": 353,
+   "popup_rate": 0.0453,
+   "xwoba": 0.349,
+   "hr_pct": 0.0368,
+   "gb_rate": 0.3909,
+   "hit_pct": 0.3286
+  },
+  {
+   "player": "Riley Greene",
+   "team": "",
+   "n": 359,
+   "popup_rate": 0.0446,
+   "xwoba": 0.465,
+   "hr_pct": 0.0585,
+   "gb_rate": 0.3565,
+   "hit_pct": 0.3983
+  },
+  {
+   "player": "Chase Meidroth",
+   "team": "",
+   "n": 429,
+   "popup_rate": 0.0443,
+   "xwoba": 0.337,
+   "hr_pct": 0.0373,
+   "gb_rate": 0.4895,
+   "hit_pct": 0.3636
+  },
+  {
+   "player": "Randy Arozarena",
+   "team": "",
+   "n": 431,
+   "popup_rate": 0.0441,
+   "xwoba": 0.388,
+   "hr_pct": 0.0603,
+   "gb_rate": 0.4849,
+   "hit_pct": 0.3735
+  },
+  {
+   "player": "Sal Stewart",
+   "team": "",
+   "n": 478,
+   "popup_rate": 0.0439,
+   "xwoba": 0.409,
+   "hr_pct": 0.0669,
+   "gb_rate": 0.4498,
+   "hit_pct": 0.3431
+  },
+  {
+   "player": "Jake Mangum",
+   "team": "",
+   "n": 344,
+   "popup_rate": 0.0436,
+   "xwoba": 0.317,
+   "hr_pct": 0.0145,
+   "gb_rate": 0.5756,
+   "hit_pct": 0.3488
+  },
+  {
+   "player": "Jackson Chourio",
+   "team": "",
+   "n": 390,
+   "popup_rate": 0.0436,
+   "xwoba": 0.423,
+   "hr_pct": 0.0641,
+   "gb_rate": 0.4513,
+   "hit_pct": 0.3897
+  },
+  {
+   "player": "Xavier Edwards",
+   "team": "",
+   "n": 441,
+   "popup_rate": 0.0431,
+   "xwoba": 0.312,
+   "hr_pct": 0.0136,
+   "gb_rate": 0.4785,
+   "hit_pct": 0.3288
+  },
+  {
+   "player": "Otto Lopez",
+   "team": "",
+   "n": 549,
+   "popup_rate": 0.0419,
+   "xwoba": 0.347,
+   "hr_pct": 0.02,
+   "gb_rate": 0.5137,
+   "hit_pct": 0.3479
+  },
+  {
+   "player": "Fernando Tatis Jr.",
+   "team": "",
+   "n": 502,
+   "popup_rate": 0.0418,
+   "xwoba": 0.435,
+   "hr_pct": 0.0498,
+   "gb_rate": 0.512,
+   "hit_pct": 0.3606
+  },
+  {
+   "player": "Brandon Marsh",
+   "team": "",
+   "n": 387,
+   "popup_rate": 0.0413,
+   "xwoba": 0.379,
+   "hr_pct": 0.0465,
+   "gb_rate": 0.416,
+   "hit_pct": 0.3514
+  },
+  {
+   "player": "A.J. Ewing",
+   "team": "",
+   "n": 315,
+   "popup_rate": 0.0413,
+   "xwoba": 0.391,
+   "hr_pct": 0.0349,
+   "gb_rate": 0.454,
+   "hit_pct": 0.3492
+  },
+  {
+   "player": "Ben Rice",
+   "team": "",
+   "n": 414,
+   "popup_rate": 0.0411,
+   "xwoba": 0.458,
+   "hr_pct": 0.099,
+   "gb_rate": 0.4034,
+   "hit_pct": 0.3647
+  },
+  {
+   "player": "Xander Bogaerts",
+   "team": "",
+   "n": 416,
+   "popup_rate": 0.0409,
+   "xwoba": 0.339,
+   "hr_pct": 0.0312,
+   "gb_rate": 0.5216,
+   "hit_pct": 0.2885
+  },
+  {
+   "player": "Jonathan Aranda",
+   "team": "",
+   "n": 425,
+   "popup_rate": 0.04,
+   "xwoba": 0.407,
+   "hr_pct": 0.0518,
+   "gb_rate": 0.3718,
+   "hit_pct": 0.3741
+  },
+  {
+   "player": "Justin Crawford",
+   "team": "",
+   "n": 347,
+   "popup_rate": 0.0375,
+   "xwoba": 0.316,
+   "hr_pct": 0.0086,
+   "gb_rate": 0.5821,
+   "hit_pct": 0.3228
+  },
+  {
+   "player": "Brandon Nimmo",
+   "team": "",
+   "n": 448,
+   "popup_rate": 0.0357,
+   "xwoba": 0.406,
+   "hr_pct": 0.0312,
+   "gb_rate": 0.4196,
+   "hit_pct": 0.3438
+  },
+  {
+   "player": "JJ Wetherholt",
+   "team": "",
+   "n": 435,
+   "popup_rate": 0.0345,
+   "xwoba": 0.366,
+   "hr_pct": 0.0391,
+   "gb_rate": 0.4529,
+   "hit_pct": 0.2989
+  },
+  {
+   "player": "Troy Johnston",
+   "team": "",
+   "n": 319,
+   "popup_rate": 0.0345,
+   "xwoba": 0.352,
+   "hr_pct": 0.0125,
+   "gb_rate": 0.4044,
+   "hit_pct": 0.3448
+  },
+  {
+   "player": "Josh Jung",
+   "team": "",
+   "n": 321,
+   "popup_rate": 0.0343,
+   "xwoba": 0.387,
+   "hr_pct": 0.0374,
+   "gb_rate": 0.4237,
+   "hit_pct": 0.3707
+  },
+  {
+   "player": "Jake Bauers",
+   "team": "",
+   "n": 324,
+   "popup_rate": 0.034,
+   "xwoba": 0.454,
+   "hr_pct": 0.0802,
+   "gb_rate": 0.4105,
+   "hit_pct": 0.392
+  },
+  {
+   "player": "Sam Antonacci",
+   "team": "",
+   "n": 400,
+   "popup_rate": 0.0325,
+   "xwoba": 0.354,
+   "hr_pct": 0.02,
+   "gb_rate": 0.4925,
+   "hit_pct": 0.3325
+  },
+  {
+   "player": "Freddie Freeman",
+   "team": "",
+   "n": 470,
+   "popup_rate": 0.0319,
+   "xwoba": 0.404,
+   "hr_pct": 0.034,
+   "gb_rate": 0.4319,
+   "hit_pct": 0.3553
+  },
+  {
+   "player": "Shohei Ohtani",
+   "team": "",
+   "n": 376,
+   "popup_rate": 0.0319,
+   "xwoba": 0.5,
+   "hr_pct": 0.0798,
+   "gb_rate": 0.4282,
+   "hit_pct": 0.383
+  },
+  {
+   "player": "Carson Benge",
+   "team": "",
+   "n": 454,
+   "popup_rate": 0.0308,
+   "xwoba": 0.403,
+   "hr_pct": 0.0441,
+   "gb_rate": 0.4273,
+   "hit_pct": 0.37
+  },
+  {
+   "player": "Bryan Reynolds",
+   "team": "",
+   "n": 436,
+   "popup_rate": 0.0298,
+   "xwoba": 0.409,
+   "hr_pct": 0.039,
+   "gb_rate": 0.4587,
+   "hit_pct": 0.3555
+  },
+  {
+   "player": "Nick Gonzales",
+   "team": "",
+   "n": 453,
+   "popup_rate": 0.0287,
+   "xwoba": 0.351,
+   "hr_pct": 0.0132,
+   "gb_rate": 0.5166,
+   "hit_pct": 0.3687
+  },
+  {
+   "player": "Chandler Simpson",
+   "team": "",
+   "n": 529,
+   "popup_rate": 0.0284,
+   "xwoba": 0.267,
+   "hr_pct": 0.0,
+   "gb_rate": 0.6087,
+   "hit_pct": 0.3308
+  },
+  {
+   "player": "Jac Caglianone",
+   "team": "",
+   "n": 369,
+   "popup_rate": 0.0271,
+   "xwoba": 0.462,
+   "hr_pct": 0.0623,
+   "gb_rate": 0.458,
+   "hit_pct": 0.4011
+  },
+  {
+   "player": "Christian Yelich",
+   "team": "",
+   "n": 311,
+   "popup_rate": 0.0257,
+   "xwoba": 0.38,
+   "hr_pct": 0.0386,
+   "gb_rate": 0.5531,
+   "hit_pct": 0.3344
+  },
+  {
+   "player": "Bo Bichette",
+   "team": "",
+   "n": 518,
+   "popup_rate": 0.0251,
+   "xwoba": 0.375,
+   "hr_pct": 0.0347,
+   "gb_rate": 0.4672,
+   "hit_pct": 0.3205
+  },
+  {
+   "player": "Elly De La Cruz",
+   "team": "",
+   "n": 387,
+   "popup_rate": 0.0207,
+   "xwoba": 0.489,
+   "hr_pct": 0.0775,
+   "gb_rate": 0.4729,
+   "hit_pct": 0.4083
+  },
+  {
+   "player": "Brice Turang",
+   "team": "",
+   "n": 413,
+   "popup_rate": 0.0194,
+   "xwoba": 0.411,
+   "hr_pct": 0.0508,
+   "gb_rate": 0.4625,
+   "hit_pct": 0.3777
+  },
+  {
+   "player": "James Wood",
+   "team": "",
+   "n": 338,
+   "popup_rate": 0.0178,
+   "xwoba": 0.533,
+   "hr_pct": 0.0888,
+   "gb_rate": 0.4763,
+   "hit_pct": 0.4024
+  }
+ ],
+ "pitchers": [
+  {
+   "player": "Jacob Lopez",
+   "team": "ATH",
+   "n": 374,
+   "popup_rate": 0.1444,
+   "xwoba": 0.316,
+   "hr_pct": 0.0615,
+   "gb_rate": 0.3182,
+   "hit_pct": 0.3369
+  },
+  {
+   "player": "Janson Junk",
+   "team": "MIA",
+   "n": 395,
+   "popup_rate": 0.1241,
+   "xwoba": 0.349,
+   "hr_pct": 0.038,
+   "gb_rate": 0.4354,
+   "hit_pct": 0.3215
+  },
+  {
+   "player": "Payton Tolle",
+   "team": "BOS",
+   "n": 385,
+   "popup_rate": 0.1221,
+   "xwoba": 0.316,
+   "hr_pct": 0.039,
+   "gb_rate": 0.3792,
+   "hit_pct": 0.3195
+  },
+  {
+   "player": "Keider Montero",
+   "team": "DET",
+   "n": 471,
+   "popup_rate": 0.121,
+   "xwoba": 0.32,
+   "hr_pct": 0.0361,
+   "gb_rate": 0.397,
+   "hit_pct": 0.2633
+  },
+  {
+   "player": "Bailey Ober",
+   "team": "MIN",
+   "n": 424,
+   "popup_rate": 0.1203,
+   "xwoba": 0.371,
+   "hr_pct": 0.0495,
+   "gb_rate": 0.3467,
+   "hit_pct": 0.3137
+  },
+  {
+   "player": "Robert Gasser",
+   "team": "MIL",
+   "n": 313,
+   "popup_rate": 0.115,
+   "xwoba": 0.367,
+   "hr_pct": 0.0479,
+   "gb_rate": 0.3323,
+   "hit_pct": 0.3035
+  },
+  {
+   "player": "Eury Pérez",
+   "team": "MIA",
+   "n": 412,
+   "popup_rate": 0.1141,
+   "xwoba": 0.364,
+   "hr_pct": 0.0485,
+   "gb_rate": 0.3932,
+   "hit_pct": 0.301
+  },
+  {
+   "player": "Trevor Rogers",
+   "team": "BAL",
+   "n": 500,
+   "popup_rate": 0.114,
+   "xwoba": 0.352,
+   "hr_pct": 0.038,
+   "gb_rate": 0.394,
+   "hit_pct": 0.324
+  },
+  {
+   "player": "Ian Seymour",
+   "team": "TB",
+   "n": 349,
+   "popup_rate": 0.1117,
+   "xwoba": 0.38,
+   "hr_pct": 0.0716,
+   "gb_rate": 0.3467,
+   "hit_pct": 0.3266
+  },
+  {
+   "player": "Parker Messick",
+   "team": "CLE",
+   "n": 498,
+   "popup_rate": 0.1104,
+   "xwoba": 0.337,
+   "hr_pct": 0.0341,
+   "gb_rate": 0.4478,
+   "hit_pct": 0.2992
+  },
+  {
+   "player": "Dylan Cease",
+   "team": "TOR",
+   "n": 364,
+   "popup_rate": 0.1099,
+   "xwoba": 0.343,
+   "hr_pct": 0.0302,
+   "gb_rate": 0.4231,
+   "hit_pct": 0.2967
+  },
+  {
+   "player": "Gerrit Cole",
+   "team": "NYY",
+   "n": 359,
+   "popup_rate": 0.1058,
+   "xwoba": 0.379,
+   "hr_pct": 0.0613,
+   "gb_rate": 0.3426,
+   "hit_pct": 0.3203
+  },
+  {
+   "player": "Paul Skenes",
+   "team": "PIT",
+   "n": 448,
+   "popup_rate": 0.1027,
+   "xwoba": 0.349,
+   "hr_pct": 0.0446,
+   "gb_rate": 0.4174,
+   "hit_pct": 0.3259
+  },
+  {
+   "player": "Casey Mize",
+   "team": "SD",
+   "n": 395,
+   "popup_rate": 0.1013,
+   "xwoba": 0.346,
+   "hr_pct": 0.0456,
+   "gb_rate": 0.3316,
+   "hit_pct": 0.3114
+  },
+  {
+   "player": "Aaron Civale",
+   "team": "CHC",
+   "n": 359,
+   "popup_rate": 0.1003,
+   "xwoba": 0.36,
+   "hr_pct": 0.0501,
+   "gb_rate": 0.312,
+   "hit_pct": 0.3482
+  },
+  {
+   "player": "Joe Ryan",
+   "team": "MIN",
+   "n": 411,
+   "popup_rate": 0.0998,
+   "xwoba": 0.369,
+   "hr_pct": 0.0511,
+   "gb_rate": 0.3723,
+   "hit_pct": 0.3333
+  },
+  {
+   "player": "Bryan Woo",
+   "team": "SEA",
+   "n": 488,
+   "popup_rate": 0.0984,
+   "xwoba": 0.364,
+   "hr_pct": 0.0369,
+   "gb_rate": 0.3832,
+   "hit_pct": 0.3115
+  },
+  {
+   "player": "Michael Wacha",
+   "team": "KC",
+   "n": 591,
+   "popup_rate": 0.0981,
+   "xwoba": 0.35,
+   "hr_pct": 0.0508,
+   "gb_rate": 0.3621,
+   "hit_pct": 0.2843
+  },
+  {
+   "player": "Nick Martinez",
+   "team": "TB",
+   "n": 581,
+   "popup_rate": 0.0981,
+   "xwoba": 0.345,
+   "hr_pct": 0.0379,
+   "gb_rate": 0.3614,
+   "hit_pct": 0.2943
+  },
+  {
+   "player": "Eric Lauer",
+   "team": "LAD",
+   "n": 350,
+   "popup_rate": 0.0971,
+   "xwoba": 0.371,
+   "hr_pct": 0.0743,
+   "gb_rate": 0.3114,
+   "hit_pct": 0.3057
+  },
+  {
+   "player": "Jake Irvin",
+   "team": "WSH",
+   "n": 303,
+   "popup_rate": 0.0957,
+   "xwoba": 0.412,
+   "hr_pct": 0.066,
+   "gb_rate": 0.3795,
+   "hit_pct": 0.3333
+  },
+  {
+   "player": "Chase Burns",
+   "team": "CIN",
+   "n": 387,
+   "popup_rate": 0.0956,
+   "xwoba": 0.352,
+   "hr_pct": 0.0439,
+   "gb_rate": 0.3798,
+   "hit_pct": 0.3204
+  },
+  {
+   "player": "Matthew Boyd",
+   "team": "CHC",
+   "n": 377,
+   "popup_rate": 0.0955,
+   "xwoba": 0.368,
+   "hr_pct": 0.0398,
+   "gb_rate": 0.4297,
+   "hit_pct": 0.3024
+  },
+  {
+   "player": "Tanner Bibee",
+   "team": "CLE",
+   "n": 569,
+   "popup_rate": 0.0949,
+   "xwoba": 0.361,
+   "hr_pct": 0.051,
+   "gb_rate": 0.3761,
+   "hit_pct": 0.3076
+  },
+  {
+   "player": "Andrew Painter",
+   "team": "PHI",
+   "n": 381,
+   "popup_rate": 0.0945,
+   "xwoba": 0.368,
+   "hr_pct": 0.0551,
+   "gb_rate": 0.4304,
+   "hit_pct": 0.3465
+  },
+  {
+   "player": "Michael Soroka",
+   "team": "AZ",
+   "n": 321,
+   "popup_rate": 0.0935,
+   "xwoba": 0.379,
+   "hr_pct": 0.0312,
+   "gb_rate": 0.3614,
+   "hit_pct": 0.3022
+  },
+  {
+   "player": "Sandy Alcantara",
+   "team": "MIA",
+   "n": 671,
+   "popup_rate": 0.0924,
+   "xwoba": 0.329,
+   "hr_pct": 0.0358,
+   "gb_rate": 0.4218,
+   "hit_pct": 0.304
+  },
+  {
+   "player": "Bubba Chandler",
+   "team": "PIT",
+   "n": 445,
+   "popup_rate": 0.0921,
+   "xwoba": 0.344,
+   "hr_pct": 0.0337,
+   "gb_rate": 0.3933,
+   "hit_pct": 0.3056
+  },
+  {
+   "player": "Sean Burke",
+   "team": "CWS",
+   "n": 457,
+   "popup_rate": 0.0919,
+   "xwoba": 0.36,
+   "hr_pct": 0.0416,
+   "gb_rate": 0.3567,
+   "hit_pct": 0.3151
+  },
+  {
+   "player": "Brandon Pfaadt",
+   "team": "AZ",
+   "n": 429,
+   "popup_rate": 0.0909,
+   "xwoba": 0.337,
+   "hr_pct": 0.0326,
+   "gb_rate": 0.4522,
+   "hit_pct": 0.3007
+  },
+  {
+   "player": "Zack Wheeler",
+   "team": "PHI",
+   "n": 401,
+   "popup_rate": 0.0898,
+   "xwoba": 0.334,
+   "hr_pct": 0.0524,
+   "gb_rate": 0.4364,
+   "hit_pct": 0.3067
+  },
+  {
+   "player": "Jacob Misiorowski",
+   "team": "MIL",
+   "n": 359,
+   "popup_rate": 0.0891,
+   "xwoba": 0.314,
+   "hr_pct": 0.039,
+   "gb_rate": 0.4401,
+   "hit_pct": 0.2674
+  },
+  {
+   "player": "Andrew Abbott",
+   "team": "CIN",
+   "n": 519,
+   "popup_rate": 0.0886,
+   "xwoba": 0.371,
+   "hr_pct": 0.0501,
+   "gb_rate": 0.3969,
+   "hit_pct": 0.3179
+  },
+  {
+   "player": "Shota Imanaga",
+   "team": "CHC",
+   "n": 487,
+   "popup_rate": 0.0883,
+   "xwoba": 0.372,
+   "hr_pct": 0.0719,
+   "gb_rate": 0.3758,
+   "hit_pct": 0.3162
+  },
+  {
+   "player": "Troy Melton",
+   "team": "DET",
+   "n": 331,
+   "popup_rate": 0.0876,
+   "xwoba": 0.335,
+   "hr_pct": 0.0393,
+   "gb_rate": 0.432,
+   "hit_pct": 0.2779
+  },
+  {
+   "player": "Jacob deGrom",
+   "team": "TEX",
+   "n": 416,
+   "popup_rate": 0.0865,
+   "xwoba": 0.383,
+   "hr_pct": 0.0481,
+   "gb_rate": 0.3606,
+   "hit_pct": 0.3341
+  },
+  {
+   "player": "Kevin Gausman",
+   "team": "CHC",
+   "n": 512,
+   "popup_rate": 0.0859,
+   "xwoba": 0.384,
+   "hr_pct": 0.0508,
+   "gb_rate": 0.4102,
+   "hit_pct": 0.3496
+  },
+  {
+   "player": "Cal Quantrill",
+   "team": "TEX",
+   "n": 330,
+   "popup_rate": 0.0848,
+   "xwoba": 0.341,
+   "hr_pct": 0.0394,
+   "gb_rate": 0.4,
+   "hit_pct": 0.2697
+  },
+  {
+   "player": "Cam Schlittler",
+   "team": "NYY",
+   "n": 461,
+   "popup_rate": 0.0846,
+   "xwoba": 0.345,
+   "hr_pct": 0.0347,
+   "gb_rate": 0.4382,
+   "hit_pct": 0.2798
+  },
+  {
+   "player": "Brandon Young",
+   "team": "BAL",
+   "n": 467,
+   "popup_rate": 0.0835,
+   "xwoba": 0.357,
+   "hr_pct": 0.0471,
+   "gb_rate": 0.4261,
+   "hit_pct": 0.3212
+  },
+  {
+   "player": "Anthony Kay",
+   "team": "CWS",
+   "n": 492,
+   "popup_rate": 0.0833,
+   "xwoba": 0.372,
+   "hr_pct": 0.0427,
+   "gb_rate": 0.4289,
+   "hit_pct": 0.3272
+  },
+  {
+   "player": "Jake Bennett",
+   "team": "BOS",
+   "n": 336,
+   "popup_rate": 0.0833,
+   "xwoba": 0.336,
+   "hr_pct": 0.0357,
+   "gb_rate": 0.4315,
+   "hit_pct": 0.3095
+  },
+  {
+   "player": "Reid Detmers",
+   "team": "LAA",
+   "n": 473,
+   "popup_rate": 0.0825,
+   "xwoba": 0.359,
+   "hr_pct": 0.0402,
+   "gb_rate": 0.3827,
+   "hit_pct": 0.3044
+  },
+  {
+   "player": "Spencer Arrighetti",
+   "team": "TOR",
+   "n": 304,
+   "popup_rate": 0.0822,
+   "xwoba": 0.378,
+   "hr_pct": 0.0592,
+   "gb_rate": 0.3618,
+   "hit_pct": 0.2928
+  },
+  {
+   "player": "Ryan Johnson",
+   "team": "LAA",
+   "n": 308,
+   "popup_rate": 0.0812,
+   "xwoba": 0.365,
+   "hr_pct": 0.0584,
+   "gb_rate": 0.3474,
+   "hit_pct": 0.3117
+  },
+  {
+   "player": "Mike Burrows",
+   "team": "HOU",
+   "n": 309,
+   "popup_rate": 0.0809,
+   "xwoba": 0.372,
+   "hr_pct": 0.068,
+   "gb_rate": 0.3786,
+   "hit_pct": 0.3625
+  },
+  {
+   "player": "Logan Gilbert",
+   "team": "SEA",
+   "n": 484,
+   "popup_rate": 0.0806,
+   "xwoba": 0.373,
+   "hr_pct": 0.0599,
+   "gb_rate": 0.3905,
+   "hit_pct": 0.3161
+  },
+  {
+   "player": "Peter Lambert",
+   "team": "HOU",
+   "n": 435,
+   "popup_rate": 0.0805,
+   "xwoba": 0.336,
+   "hr_pct": 0.0391,
+   "gb_rate": 0.3701,
+   "hit_pct": 0.3126
+  },
+  {
+   "player": "Taj Bradley",
+   "team": "MIN",
+   "n": 461,
+   "popup_rate": 0.0781,
+   "xwoba": 0.376,
+   "hr_pct": 0.0499,
+   "gb_rate": 0.3536,
+   "hit_pct": 0.308
+  },
+  {
+   "player": "George Kirby",
+   "team": "SEA",
+   "n": 542,
+   "popup_rate": 0.0775,
+   "xwoba": 0.366,
+   "hr_pct": 0.0406,
+   "gb_rate": 0.441,
+   "hit_pct": 0.3635
+  },
+  {
+   "player": "Freddy Peralta",
+   "team": "TB",
+   "n": 499,
+   "popup_rate": 0.0762,
+   "xwoba": 0.339,
+   "hr_pct": 0.0461,
+   "gb_rate": 0.3988,
+   "hit_pct": 0.3226
+  },
+  {
+   "player": "Michael King",
+   "team": "SD",
+   "n": 512,
+   "popup_rate": 0.0762,
+   "xwoba": 0.36,
+   "hr_pct": 0.0391,
+   "gb_rate": 0.4492,
+   "hit_pct": 0.2891
+  },
+  {
+   "player": "Luis Castillo",
+   "team": "CWS",
+   "n": 424,
+   "popup_rate": 0.0755,
+   "xwoba": 0.39,
+   "hr_pct": 0.059,
+   "gb_rate": 0.3585,
+   "hit_pct": 0.3561
+  },
+  {
+   "player": "Zack Littell",
+   "team": "AZ",
+   "n": 424,
+   "popup_rate": 0.0755,
+   "xwoba": 0.419,
+   "hr_pct": 0.0708,
+   "gb_rate": 0.3491,
+   "hit_pct": 0.3208
+  },
+  {
+   "player": "Dustin May",
+   "team": "MIL",
+   "n": 414,
+   "popup_rate": 0.0749,
+   "xwoba": 0.379,
+   "hr_pct": 0.0338,
+   "gb_rate": 0.4179,
+   "hit_pct": 0.343
+  },
+  {
+   "player": "Matthew Liberatore",
+   "team": "STL",
+   "n": 459,
+   "popup_rate": 0.0741,
+   "xwoba": 0.408,
+   "hr_pct": 0.061,
+   "gb_rate": 0.3791,
+   "hit_pct": 0.3769
+  },
+  {
+   "player": "Bryce Miller",
+   "team": "SEA",
+   "n": 325,
+   "popup_rate": 0.0738,
+   "xwoba": 0.358,
+   "hr_pct": 0.0646,
+   "gb_rate": 0.3754,
+   "hit_pct": 0.3077
+  },
+  {
+   "player": "Erick Fedde",
+   "team": "CWS",
+   "n": 449,
+   "popup_rate": 0.0735,
+   "xwoba": 0.364,
+   "hr_pct": 0.0512,
+   "gb_rate": 0.3786,
+   "hit_pct": 0.3096
+  },
+  {
+   "player": "Roki Sasaki",
+   "team": "LAD",
+   "n": 345,
+   "popup_rate": 0.0725,
+   "xwoba": 0.373,
+   "hr_pct": 0.0638,
+   "gb_rate": 0.429,
+   "hit_pct": 0.3275
+  },
+  {
+   "player": "Walker Buehler",
+   "team": "SD",
+   "n": 455,
+   "popup_rate": 0.0725,
+   "xwoba": 0.357,
+   "hr_pct": 0.0484,
+   "gb_rate": 0.4725,
+   "hit_pct": 0.3297
+  },
+  {
+   "player": "Kumar Rocker",
+   "team": "TEX",
+   "n": 442,
+   "popup_rate": 0.0724,
+   "xwoba": 0.371,
+   "hr_pct": 0.0452,
+   "gb_rate": 0.4276,
+   "hit_pct": 0.3326
+  },
+  {
+   "player": "Emerson Hancock",
+   "team": "SEA",
+   "n": 401,
+   "popup_rate": 0.0723,
+   "xwoba": 0.368,
+   "hr_pct": 0.0499,
+   "gb_rate": 0.4389,
+   "hit_pct": 0.3142
+  },
+  {
+   "player": "Ranger Suarez",
+   "team": "BOS",
+   "n": 418,
+   "popup_rate": 0.0718,
+   "xwoba": 0.34,
+   "hr_pct": 0.0239,
+   "gb_rate": 0.433,
+   "hit_pct": 0.311
+  },
+  {
+   "player": "Yoshinobu Yamamoto",
+   "team": "LAD",
+   "n": 477,
+   "popup_rate": 0.0713,
+   "xwoba": 0.324,
+   "hr_pct": 0.0419,
+   "gb_rate": 0.4864,
+   "hit_pct": 0.2495
+  },
+  {
+   "player": "Eduardo Rodriguez",
+   "team": "AZ",
+   "n": 578,
+   "popup_rate": 0.0709,
+   "xwoba": 0.355,
+   "hr_pct": 0.0329,
+   "gb_rate": 0.3962,
+   "hit_pct": 0.2993
+  },
+  {
+   "player": "Kyle Bradish",
+   "team": "BAL",
+   "n": 454,
+   "popup_rate": 0.0705,
+   "xwoba": 0.366,
+   "hr_pct": 0.0441,
+   "gb_rate": 0.4604,
+   "hit_pct": 0.3436
+  },
+  {
+   "player": "Joey Cantillo",
+   "team": "CLE",
+   "n": 427,
+   "popup_rate": 0.0703,
+   "xwoba": 0.35,
+   "hr_pct": 0.0398,
+   "gb_rate": 0.4473,
+   "hit_pct": 0.3396
+  },
+  {
+   "player": "Drew Rasmussen",
+   "team": "TB",
+   "n": 456,
+   "popup_rate": 0.0702,
+   "xwoba": 0.337,
+   "hr_pct": 0.0307,
+   "gb_rate": 0.4496,
+   "hit_pct": 0.2741
+  },
+  {
+   "player": "Randy Vásquez",
+   "team": "SD",
+   "n": 457,
+   "popup_rate": 0.07,
+   "xwoba": 0.393,
+   "hr_pct": 0.035,
+   "gb_rate": 0.3939,
+   "hit_pct": 0.3085
+  },
+  {
+   "player": "Tyler Mahle",
+   "team": "ATL",
+   "n": 425,
+   "popup_rate": 0.0682,
+   "xwoba": 0.358,
+   "hr_pct": 0.0471,
+   "gb_rate": 0.44,
+   "hit_pct": 0.3247
+  },
+  {
+   "player": "Gavin Williams",
+   "team": "CLE",
+   "n": 427,
+   "popup_rate": 0.0679,
+   "xwoba": 0.413,
+   "hr_pct": 0.0656,
+   "gb_rate": 0.4403,
+   "hit_pct": 0.3372
+  },
+  {
+   "player": "Robbie Ray",
+   "team": "SD",
+   "n": 473,
+   "popup_rate": 0.0677,
+   "xwoba": 0.368,
+   "hr_pct": 0.0465,
+   "gb_rate": 0.3594,
+   "hit_pct": 0.296
+  },
+  {
+   "player": "Ryan Feltner",
+   "team": "COL",
+   "n": 400,
+   "popup_rate": 0.0675,
+   "xwoba": 0.365,
+   "hr_pct": 0.05,
+   "gb_rate": 0.4275,
+   "hit_pct": 0.3325
+  },
+  {
+   "player": "Braxton Ashcraft",
+   "team": "PIT",
+   "n": 450,
+   "popup_rate": 0.0667,
+   "xwoba": 0.358,
+   "hr_pct": 0.0489,
+   "gb_rate": 0.4622,
+   "hit_pct": 0.3222
+  },
+  {
+   "player": "Carmen Mlodzinski",
+   "team": "PIT",
+   "n": 391,
+   "popup_rate": 0.0665,
+   "xwoba": 0.377,
+   "hr_pct": 0.0256,
+   "gb_rate": 0.4322,
+   "hit_pct": 0.3197
+  },
+  {
+   "player": "MacKenzie Gore",
+   "team": "TEX",
+   "n": 496,
+   "popup_rate": 0.0665,
+   "xwoba": 0.364,
+   "hr_pct": 0.0383,
+   "gb_rate": 0.3992,
+   "hit_pct": 0.3226
+  },
+  {
+   "player": "Tarik Skubal",
+   "team": "LAD",
+   "n": 396,
+   "popup_rate": 0.0657,
+   "xwoba": 0.356,
+   "hr_pct": 0.0354,
+   "gb_rate": 0.4419,
+   "hit_pct": 0.3182
+  },
+  {
+   "player": "Aaron Nola",
+   "team": "PHI",
+   "n": 504,
+   "popup_rate": 0.0655,
+   "xwoba": 0.38,
+   "hr_pct": 0.0734,
+   "gb_rate": 0.4087,
+   "hit_pct": 0.3512
+  },
+  {
+   "player": "Will Warren",
+   "team": "NYY",
+   "n": 458,
+   "popup_rate": 0.0655,
+   "xwoba": 0.383,
+   "hr_pct": 0.0459,
+   "gb_rate": 0.4541,
+   "hit_pct": 0.3472
+  },
+  {
+   "player": "Noah Cameron",
+   "team": "KC",
+   "n": 521,
+   "popup_rate": 0.0653,
+   "xwoba": 0.361,
+   "hr_pct": 0.0403,
+   "gb_rate": 0.3954,
+   "hit_pct": 0.3071
+  },
+  {
+   "player": "Sean Manaea",
+   "team": "NYM",
+   "n": 445,
+   "popup_rate": 0.0652,
+   "xwoba": 0.39,
+   "hr_pct": 0.0562,
+   "gb_rate": 0.3955,
+   "hit_pct": 0.3416
+  },
+  {
+   "player": "Adrian Houser",
+   "team": "SF",
+   "n": 354,
+   "popup_rate": 0.065,
+   "xwoba": 0.372,
+   "hr_pct": 0.0424,
+   "gb_rate": 0.4435,
+   "hit_pct": 0.3079
+  },
+  {
+   "player": "Chris Bassitt",
+   "team": "BAL",
+   "n": 339,
+   "popup_rate": 0.0649,
+   "xwoba": 0.362,
+   "hr_pct": 0.0295,
+   "gb_rate": 0.4543,
+   "hit_pct": 0.354
+  },
+  {
+   "player": "Nolan McLean",
+   "team": "NYM",
+   "n": 463,
+   "popup_rate": 0.0648,
+   "xwoba": 0.342,
+   "hr_pct": 0.0367,
+   "gb_rate": 0.4536,
+   "hit_pct": 0.3024
+  },
+  {
+   "player": "J.T. Ginn",
+   "team": "ATH",
+   "n": 391,
+   "popup_rate": 0.0639,
+   "xwoba": 0.344,
+   "hr_pct": 0.0435,
+   "gb_rate": 0.4604,
+   "hit_pct": 0.2916
+  },
+  {
+   "player": "Jeffrey Springs",
+   "team": "ATH",
+   "n": 456,
+   "popup_rate": 0.0636,
+   "xwoba": 0.373,
+   "hr_pct": 0.0768,
+   "gb_rate": 0.3465,
+   "hit_pct": 0.3333
+  },
+  {
+   "player": "Mitch Keller",
+   "team": "PIT",
+   "n": 364,
+   "popup_rate": 0.0632,
+   "xwoba": 0.394,
+   "hr_pct": 0.0412,
+   "gb_rate": 0.3791,
+   "hit_pct": 0.3214
+  },
+  {
+   "player": "Shane Baz",
+   "team": "BAL",
+   "n": 544,
+   "popup_rate": 0.0625,
+   "xwoba": 0.361,
+   "hr_pct": 0.0276,
+   "gb_rate": 0.3879,
+   "hit_pct": 0.329
+  },
+  {
+   "player": "Kyle Harrison",
+   "team": "MIL",
+   "n": 320,
+   "popup_rate": 0.0625,
+   "xwoba": 0.392,
+   "hr_pct": 0.0625,
+   "gb_rate": 0.3719,
+   "hit_pct": 0.375
+  },
+  {
+   "player": "Davis Martin",
+   "team": "CWS",
+   "n": 438,
+   "popup_rate": 0.0616,
+   "xwoba": 0.374,
+   "hr_pct": 0.032,
+   "gb_rate": 0.4315,
+   "hit_pct": 0.3333
+  },
+  {
+   "player": "Martín Pérez",
+   "team": "ATL",
+   "n": 427,
+   "popup_rate": 0.0609,
+   "xwoba": 0.347,
+   "hr_pct": 0.0328,
+   "gb_rate": 0.4731,
+   "hit_pct": 0.2787
+  },
+  {
+   "player": "Chris Sale",
+   "team": "ATL",
+   "n": 401,
+   "popup_rate": 0.0599,
+   "xwoba": 0.349,
+   "hr_pct": 0.0249,
+   "gb_rate": 0.4439,
+   "hit_pct": 0.3217
+  },
+  {
+   "player": "Zebby Matthews",
+   "team": "MIN",
+   "n": 386,
+   "popup_rate": 0.0596,
+   "xwoba": 0.375,
+   "hr_pct": 0.0622,
+   "gb_rate": 0.4326,
+   "hit_pct": 0.3238
+  },
+  {
+   "player": "Bryce Elder",
+   "team": "ATL",
+   "n": 455,
+   "popup_rate": 0.0593,
+   "xwoba": 0.352,
+   "hr_pct": 0.0527,
+   "gb_rate": 0.4374,
+   "hit_pct": 0.3077
+  },
+  {
+   "player": "Miles Mikolas",
+   "team": "WSH",
+   "n": 415,
+   "popup_rate": 0.0578,
+   "xwoba": 0.383,
+   "hr_pct": 0.0651,
+   "gb_rate": 0.453,
+   "hit_pct": 0.3301
+  },
+  {
+   "player": "Shane Drohan",
+   "team": "MIL",
+   "n": 353,
+   "popup_rate": 0.0567,
+   "xwoba": 0.353,
+   "hr_pct": 0.0397,
+   "gb_rate": 0.4108,
+   "hit_pct": 0.3428
+  },
+  {
+   "player": "Jesús Luzardo",
+   "team": "PHI",
+   "n": 442,
+   "popup_rate": 0.0566,
+   "xwoba": 0.329,
+   "hr_pct": 0.0339,
+   "gb_rate": 0.4977,
+   "hit_pct": 0.319
+  },
+  {
+   "player": "Jack Perkins",
+   "team": "ATH",
+   "n": 339,
+   "popup_rate": 0.056,
+   "xwoba": 0.374,
+   "hr_pct": 0.0678,
+   "gb_rate": 0.3717,
+   "hit_pct": 0.3687
+  },
+  {
+   "player": "Foster Griffin",
+   "team": "CLE",
+   "n": 506,
+   "popup_rate": 0.0553,
+   "xwoba": 0.378,
+   "hr_pct": 0.0455,
+   "gb_rate": 0.4526,
+   "hit_pct": 0.3241
+  },
+  {
+   "player": "Rhett Lowder",
+   "team": "CIN",
+   "n": 435,
+   "popup_rate": 0.0552,
+   "xwoba": 0.39,
+   "hr_pct": 0.0414,
+   "gb_rate": 0.4138,
+   "hit_pct": 0.3379
+  },
+  {
+   "player": "Grayson Rodriguez",
+   "team": "LAA",
+   "n": 309,
+   "popup_rate": 0.055,
+   "xwoba": 0.406,
+   "hr_pct": 0.0518,
+   "gb_rate": 0.3981,
+   "hit_pct": 0.3592
+  },
+  {
+   "player": "Nathan Eovaldi",
+   "team": "TEX",
+   "n": 422,
+   "popup_rate": 0.0545,
+   "xwoba": 0.386,
+   "hr_pct": 0.0569,
+   "gb_rate": 0.4787,
+   "hit_pct": 0.3365
+  },
+  {
+   "player": "Slade Cecconi",
+   "team": "CLE",
+   "n": 386,
+   "popup_rate": 0.0544,
+   "xwoba": 0.38,
+   "hr_pct": 0.0492,
+   "gb_rate": 0.4378,
+   "hit_pct": 0.3472
+  },
+  {
+   "player": "Griffin Jax",
+   "team": "TB",
+   "n": 302,
+   "popup_rate": 0.053,
+   "xwoba": 0.394,
+   "hr_pct": 0.0497,
+   "gb_rate": 0.4636,
+   "hit_pct": 0.3212
+  },
+  {
+   "player": "Merrill Kelly",
+   "team": "AZ",
+   "n": 513,
+   "popup_rate": 0.0526,
+   "xwoba": 0.415,
+   "hr_pct": 0.0546,
+   "gb_rate": 0.4113,
+   "hit_pct": 0.3236
+  },
+  {
+   "player": "Andrew Alvarez",
+   "team": "WSH",
+   "n": 304,
+   "popup_rate": 0.0526,
+   "xwoba": 0.365,
+   "hr_pct": 0.023,
+   "gb_rate": 0.4967,
+   "hit_pct": 0.3125
+  },
+  {
+   "player": "Grant Holmes",
+   "team": "ATL",
+   "n": 461,
+   "popup_rate": 0.0521,
+   "xwoba": 0.378,
+   "hr_pct": 0.0477,
+   "gb_rate": 0.436,
+   "hit_pct": 0.295
+  },
+  {
+   "player": "Colin Rea",
+   "team": "CHC",
+   "n": 429,
+   "popup_rate": 0.0513,
+   "xwoba": 0.389,
+   "hr_pct": 0.049,
+   "gb_rate": 0.4359,
+   "hit_pct": 0.3147
+  },
+  {
+   "player": "Connor Prielipp",
+   "team": "MIN",
+   "n": 352,
+   "popup_rate": 0.0511,
+   "xwoba": 0.36,
+   "hr_pct": 0.0398,
+   "gb_rate": 0.429,
+   "hit_pct": 0.3352
+  },
+  {
+   "player": "Landen Roupp",
+   "team": "SF",
+   "n": 432,
+   "popup_rate": 0.0509,
+   "xwoba": 0.329,
+   "hr_pct": 0.0255,
+   "gb_rate": 0.5046,
+   "hit_pct": 0.2917
+  },
+  {
+   "player": "Michael Lorenzen",
+   "team": "TOR",
+   "n": 468,
+   "popup_rate": 0.0491,
+   "xwoba": 0.402,
+   "hr_pct": 0.0491,
+   "gb_rate": 0.4359,
+   "hit_pct": 0.3974
+  },
+  {
+   "player": "Tanner Gordon",
+   "team": "COL",
+   "n": 359,
+   "popup_rate": 0.0474,
+   "xwoba": 0.403,
+   "hr_pct": 0.0585,
+   "gb_rate": 0.3259,
+   "hit_pct": 0.4123
+  },
+  {
+   "player": "Ryan Weathers",
+   "team": "NYY",
+   "n": 383,
+   "popup_rate": 0.047,
+   "xwoba": 0.398,
+   "hr_pct": 0.047,
+   "gb_rate": 0.4935,
+   "hit_pct": 0.3394
+  },
+  {
+   "player": "Kyle Freeland",
+   "team": "COL",
+   "n": 469,
+   "popup_rate": 0.0469,
+   "xwoba": 0.412,
+   "hr_pct": 0.0618,
+   "gb_rate": 0.4051,
+   "hit_pct": 0.3774
+  },
+  {
+   "player": "Tomoyuki Sugano",
+   "team": "COL",
+   "n": 519,
+   "popup_rate": 0.0462,
+   "xwoba": 0.424,
+   "hr_pct": 0.0636,
+   "gb_rate": 0.3757,
+   "hit_pct": 0.3218
+  },
+  {
+   "player": "Logan Webb",
+   "team": "SF",
+   "n": 479,
+   "popup_rate": 0.0459,
+   "xwoba": 0.355,
+   "hr_pct": 0.0271,
+   "gb_rate": 0.5157,
+   "hit_pct": 0.3069
+  },
+  {
+   "player": "Seth Lugo",
+   "team": "KC",
+   "n": 551,
+   "popup_rate": 0.0454,
+   "xwoba": 0.386,
+   "hr_pct": 0.0417,
+   "gb_rate": 0.4083,
+   "hit_pct": 0.363
+  },
+  {
+   "player": "Shane McClanahan",
+   "team": "TB",
+   "n": 335,
+   "popup_rate": 0.0448,
+   "xwoba": 0.37,
+   "hr_pct": 0.0299,
+   "gb_rate": 0.4657,
+   "hit_pct": 0.2776
+  },
+  {
+   "player": "Nick Lodolo",
+   "team": "CIN",
+   "n": 338,
+   "popup_rate": 0.0444,
+   "xwoba": 0.413,
+   "hr_pct": 0.0592,
+   "gb_rate": 0.4142,
+   "hit_pct": 0.3402
+  },
+  {
+   "player": "Kyle Leahy",
+   "team": "STL",
+   "n": 415,
+   "popup_rate": 0.0434,
+   "xwoba": 0.403,
+   "hr_pct": 0.0361,
+   "gb_rate": 0.4554,
+   "hit_pct": 0.3542
+  },
+  {
+   "player": "Sonny Gray",
+   "team": "BOS",
+   "n": 481,
+   "popup_rate": 0.0416,
+   "xwoba": 0.355,
+   "hr_pct": 0.0333,
+   "gb_rate": 0.4615,
+   "hit_pct": 0.3077
+  },
+  {
+   "player": "Andre Pallante",
+   "team": "STL",
+   "n": 510,
+   "popup_rate": 0.0412,
+   "xwoba": 0.338,
+   "hr_pct": 0.0235,
+   "gb_rate": 0.5608,
+   "hit_pct": 0.3059
+  },
+  {
+   "player": "Framber Valdez",
+   "team": "DET",
+   "n": 540,
+   "popup_rate": 0.0407,
+   "xwoba": 0.344,
+   "hr_pct": 0.0296,
+   "gb_rate": 0.5611,
+   "hit_pct": 0.3148
+  },
+  {
+   "player": "David Peterson",
+   "team": "CHC",
+   "n": 455,
+   "popup_rate": 0.0396,
+   "xwoba": 0.377,
+   "hr_pct": 0.033,
+   "gb_rate": 0.5055,
+   "hit_pct": 0.3451
+  },
+  {
+   "player": "Zach Agnos",
+   "team": "COL",
+   "n": 308,
+   "popup_rate": 0.039,
+   "xwoba": 0.373,
+   "hr_pct": 0.0325,
+   "gb_rate": 0.3831,
+   "hit_pct": 0.3312
+  },
+  {
+   "player": "Brady Singer",
+   "team": "CIN",
+   "n": 518,
+   "popup_rate": 0.0386,
+   "xwoba": 0.408,
+   "hr_pct": 0.0618,
+   "gb_rate": 0.4151,
+   "hit_pct": 0.3629
+  },
+  {
+   "player": "Cade Cavalli",
+   "team": "WSH",
+   "n": 441,
+   "popup_rate": 0.0385,
+   "xwoba": 0.371,
+   "hr_pct": 0.0408,
+   "gb_rate": 0.5057,
+   "hit_pct": 0.3356
+  },
+  {
+   "player": "Justin Wrobleski",
+   "team": "LAD",
+   "n": 422,
+   "popup_rate": 0.0379,
+   "xwoba": 0.385,
+   "hr_pct": 0.0498,
+   "gb_rate": 0.4194,
+   "hit_pct": 0.3057
+  },
+  {
+   "player": "Michael McGreevy",
+   "team": "STL",
+   "n": 538,
+   "popup_rate": 0.0372,
+   "xwoba": 0.395,
+   "hr_pct": 0.039,
+   "gb_rate": 0.4442,
+   "hit_pct": 0.3123
+  },
+  {
+   "player": "Zac Gallen",
+   "team": "AZ",
+   "n": 368,
+   "popup_rate": 0.0353,
+   "xwoba": 0.417,
+   "hr_pct": 0.0516,
+   "gb_rate": 0.4375,
+   "hit_pct": 0.3478
+  },
+  {
+   "player": "Cristopher Sánchez",
+   "team": "PHI",
+   "n": 570,
+   "popup_rate": 0.0351,
+   "xwoba": 0.364,
+   "hr_pct": 0.0333,
+   "gb_rate": 0.5772,
+   "hit_pct": 0.3579
+  },
+  {
+   "player": "Walbert Ureña",
+   "team": "LAA",
+   "n": 405,
+   "popup_rate": 0.0346,
+   "xwoba": 0.302,
+   "hr_pct": 0.0247,
+   "gb_rate": 0.558,
+   "hit_pct": 0.2815
+  },
+  {
+   "player": "José Soriano",
+   "team": "TOR",
+   "n": 491,
+   "popup_rate": 0.0326,
+   "xwoba": 0.372,
+   "hr_pct": 0.0367,
+   "gb_rate": 0.5356,
+   "hit_pct": 0.3157
+  },
+  {
+   "player": "Brayan Bello",
+   "team": "BOS",
+   "n": 367,
+   "popup_rate": 0.03,
+   "xwoba": 0.381,
+   "hr_pct": 0.0327,
+   "gb_rate": 0.5341,
+   "hit_pct": 0.3351
+  },
+  {
+   "player": "Tyler Phillips",
+   "team": "MIA",
+   "n": 376,
+   "popup_rate": 0.0239,
+   "xwoba": 0.363,
+   "hr_pct": 0.0452,
+   "gb_rate": 0.4761,
+   "hit_pct": 0.2979
+  }
+ ],
+ "persistence_batter": {
+  "popup_rate": {
+   "r": 0.631,
+   "players": 178
+  },
+  "xwoba": {
+   "r": 0.693,
+   "players": 178
+  },
+  "hr_pct": {
+   "r": 0.641,
+   "players": 178
+  },
+  "gb_rate": {
+   "r": 0.744,
+   "players": 178
+  }
+ },
+ "persistence_pitcher": {
+  "popup_rate": {
+   "r": 0.532,
+   "players": 135
+  },
+  "xwoba": {
+   "r": 0.279,
+   "players": 135
+  },
+  "hr_pct": {
+   "r": 0.18,
+   "players": 135
+  },
+  "gb_rate": {
+   "r": 0.66,
+   "players": 135
+  }
+ },
+ "correlations": {
+  "batter_popup_vs_xwoba": -0.217,
+  "batter_popup_vs_hr": 0.172,
+  "batter_popup_vs_gb": -0.558,
+  "pitcher_popup_vs_xwoba": -0.377,
+  "pitcher_popup_vs_hr": 0.139,
+  "pitcher_popup_vs_gb": -0.582
+ },
+ "by_pitch_type": [
+  {
+   "group": "Sweeper",
+   "n": 9047,
+   "popup_rate": 0.1061,
+   "xwoba": 0.341,
+   "hr_pct": 0.0504,
+   "gb_rate": 0.3428,
+   "hit_pct": 0.3067
+  },
+  {
+   "group": "Cutter",
+   "n": 10434,
+   "popup_rate": 0.0947,
+   "xwoba": 0.368,
+   "hr_pct": 0.0509,
+   "gb_rate": 0.3801,
+   "hit_pct": 0.3253
+  },
+  {
+   "group": "4-Seam Fastball",
+   "n": 35736,
+   "popup_rate": 0.0941,
+   "xwoba": 0.384,
+   "hr_pct": 0.0541,
+   "gb_rate": 0.3193,
+   "hit_pct": 0.3319
+  },
+  {
+   "group": "Slider",
+   "n": 15289,
+   "popup_rate": 0.074,
+   "xwoba": 0.362,
+   "hr_pct": 0.051,
+   "gb_rate": 0.4137,
+   "hit_pct": 0.3201
+  },
+  {
+   "group": "Split-Finger",
+   "n": 4050,
+   "popup_rate": 0.0575,
+   "xwoba": 0.336,
+   "hr_pct": 0.0365,
+   "gb_rate": 0.5158,
+   "hit_pct": 0.2951
+  },
+  {
+   "group": "Changeup",
+   "n": 14995,
+   "popup_rate": 0.0568,
+   "xwoba": 0.334,
+   "hr_pct": 0.0337,
+   "gb_rate": 0.4984,
+   "hit_pct": 0.2981
+  },
+  {
+   "group": "Curveball",
+   "n": 6312,
+   "popup_rate": 0.0515,
+   "xwoba": 0.356,
+   "hr_pct": 0.0461,
+   "gb_rate": 0.4623,
+   "hit_pct": 0.3208
+  },
+  {
+   "group": "Knuckle Curve",
+   "n": 1789,
+   "popup_rate": 0.047,
+   "xwoba": 0.38,
+   "hr_pct": 0.0458,
+   "gb_rate": 0.5053,
+   "hit_pct": 0.3561
+  },
+  {
+   "group": "Sinker",
+   "n": 24990,
+   "popup_rate": 0.0447,
+   "xwoba": 0.355,
+   "hr_pct": 0.0309,
+   "gb_rate": 0.538,
+   "hit_pct": 0.3252
+  }
+ ],
+ "by_count": [
+  {
+   "group": "0-0",
+   "n": 20548,
+   "popup_rate": 0.0778,
+   "xwoba": 0.372,
+   "hr_pct": 0.0502,
+   "gb_rate": 0.4096,
+   "hit_pct": 0.3321
+  },
+  {
+   "group": "0-1",
+   "n": 15885,
+   "popup_rate": 0.0662,
+   "xwoba": 0.354,
+   "hr_pct": 0.0393,
+   "gb_rate": 0.4441,
+   "hit_pct": 0.3197
+  },
+  {
+   "group": "0-2",
+   "n": 8512,
+   "popup_rate": 0.0734,
+   "xwoba": 0.325,
+   "hr_pct": 0.027,
+   "gb_rate": 0.4485,
+   "hit_pct": 0.3052
+  },
+  {
+   "group": "1-0",
+   "n": 11227,
+   "popup_rate": 0.0778,
+   "xwoba": 0.384,
+   "hr_pct": 0.0562,
+   "gb_rate": 0.3857,
+   "hit_pct": 0.3274
+  },
+  {
+   "group": "1-1",
+   "n": 14019,
+   "popup_rate": 0.0764,
+   "xwoba": 0.366,
+   "hr_pct": 0.047,
+   "gb_rate": 0.4179,
+   "hit_pct": 0.3196
+  },
+  {
+   "group": "1-2",
+   "n": 14085,
+   "popup_rate": 0.0698,
+   "xwoba": 0.333,
+   "hr_pct": 0.0309,
+   "gb_rate": 0.4486,
+   "hit_pct": 0.3059
+  },
+  {
+   "group": "2-0",
+   "n": 3636,
+   "popup_rate": 0.0839,
+   "xwoba": 0.395,
+   "hr_pct": 0.0726,
+   "gb_rate": 0.368,
+   "hit_pct": 0.3287
+  },
+  {
+   "group": "2-1",
+   "n": 8112,
+   "popup_rate": 0.0725,
+   "xwoba": 0.383,
+   "hr_pct": 0.0523,
+   "gb_rate": 0.4061,
+   "hit_pct": 0.3307
+  },
+  {
+   "group": "2-2",
+   "n": 14111,
+   "popup_rate": 0.0684,
+   "xwoba": 0.349,
+   "hr_pct": 0.0388,
+   "gb_rate": 0.4382,
+   "hit_pct": 0.3219
+  },
+  {
+   "group": "3-0",
+   "n": 245,
+   "popup_rate": 0.0857,
+   "xwoba": 0.463,
+   "hr_pct": 0.1224,
+   "gb_rate": 0.2857,
+   "hit_pct": 0.3469
+  },
+  {
+   "group": "3-1",
+   "n": 3263,
+   "popup_rate": 0.0797,
+   "xwoba": 0.407,
+   "hr_pct": 0.0699,
+   "gb_rate": 0.3668,
+   "hit_pct": 0.3402
+  },
+  {
+   "group": "3-2",
+   "n": 10286,
+   "popup_rate": 0.0767,
+   "xwoba": 0.364,
+   "hr_pct": 0.0457,
+   "gb_rate": 0.4117,
+   "hit_pct": 0.3177
+  }
+ ],
+ "by_hand": [
+  {
+   "group": "L vs L",
+   "n": 12537,
+   "popup_rate": 0.0694,
+   "xwoba": 0.346,
+   "hr_pct": 0.0355,
+   "gb_rate": 0.4612,
+   "hit_pct": 0.3186
+  },
+  {
+   "group": "L vs R",
+   "n": 47579,
+   "popup_rate": 0.0675,
+   "xwoba": 0.372,
+   "hr_pct": 0.0481,
+   "gb_rate": 0.4052,
+   "hit_pct": 0.3242
+  },
+  {
+   "group": "R vs L",
+   "n": 24435,
+   "popup_rate": 0.0752,
+   "xwoba": 0.363,
+   "hr_pct": 0.0453,
+   "gb_rate": 0.4078,
+   "hit_pct": 0.3245
+  },
+  {
+   "group": "R vs R",
+   "n": 39378,
+   "popup_rate": 0.0815,
+   "xwoba": 0.354,
+   "hr_pct": 0.0441,
+   "gb_rate": 0.434,
+   "hit_pct": 0.3175
+  }
+ ],
+ "by_angle": [
+  {
+   "group": "Ángulo ≥40°",
+   "n": 21465,
+   "popup_rate": 0.4136,
+   "xwoba": 0.043,
+   "hr_pct": 0.0076,
+   "gb_rate": 0.0026,
+   "hit_pct": 0.0363
+  },
+  {
+   "group": "Ángulo ≥50°",
+   "n": 13223,
+   "popup_rate": 0.6346,
+   "xwoba": 0.017,
+   "hr_pct": 0.0,
+   "gb_rate": 0.0019,
+   "hit_pct": 0.0169
+  },
+  {
+   "group": "Ángulo ≥60°",
+   "n": 7624,
+   "popup_rate": 0.9234,
+   "xwoba": 0.008,
+   "hr_pct": 0.0,
+   "gb_rate": 0.0017,
+   "hit_pct": 0.0085
+  },
+  {
+   "group": "Ángulo ≥70°",
+   "n": 3567,
+   "popup_rate": 0.9964,
+   "xwoba": 0.005,
+   "hr_pct": 0.0,
+   "gb_rate": 0.0014,
+   "hit_pct": 0.0048
+  }
+ ]
+}

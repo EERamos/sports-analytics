@@ -1,0 +1,917 @@
+{
+ "meta": {
+  "plays": 192048,
+  "seasons": "2021-2026 (2026 en curso, semanas 1-14)",
+  "date_range": [
+   "2021-09-09",
+   "2026-12-10"
+  ],
+  "source": "nflverse pbp (CC-BY 4.0); EPA/WP de nflfastR",
+  "limit_label": "WP es modelo de nflfastR; preventivas/suplentes no observados; selección: perder feo correlaciona con ser peor equipo."
+ },
+ "by_wp": [
+  {
+   "n": 10511,
+   "share": 0.0547,
+   "epa_per": -0.076,
+   "pass_rate": 0.7636,
+   "yards_per": 5.15,
+   "td_rate": 0.0357,
+   "int_rate_pass": 0.0287,
+   "success_rate": 0.4355,
+   "group": "WP <2%"
+  },
+  {
+   "n": 4714,
+   "share": 0.0245,
+   "epa_per": -0.011,
+   "pass_rate": 0.7915,
+   "yards_per": 5.79,
+   "td_rate": 0.0352,
+   "int_rate_pass": 0.0281,
+   "success_rate": 0.4478,
+   "group": "2–5%"
+  },
+  {
+   "n": 7169,
+   "share": 0.0373,
+   "epa_per": -0.015,
+   "pass_rate": 0.7173,
+   "yards_per": 5.56,
+   "td_rate": 0.0315,
+   "int_rate_pass": 0.0268,
+   "success_rate": 0.4418,
+   "group": "5–10%"
+  },
+  {
+   "n": 14203,
+   "share": 0.074,
+   "epa_per": 0.001,
+   "pass_rate": 0.657,
+   "yards_per": 5.69,
+   "td_rate": 0.0332,
+   "int_rate_pass": 0.0273,
+   "success_rate": 0.4454,
+   "group": "10–20%"
+  },
+  {
+   "n": 119653,
+   "share": 0.623,
+   "epa_per": 0.016,
+   "pass_rate": 0.5706,
+   "yards_per": 5.5,
+   "td_rate": 0.0382,
+   "int_rate_pass": 0.0198,
+   "success_rate": 0.4508,
+   "group": "20–80% neutral"
+  },
+  {
+   "n": 14533,
+   "share": 0.0757,
+   "epa_per": 0.032,
+   "pass_rate": 0.5183,
+   "yards_per": 5.33,
+   "td_rate": 0.0566,
+   "int_rate_pass": 0.0166,
+   "success_rate": 0.446,
+   "group": "80–90%"
+  },
+  {
+   "n": 7513,
+   "share": 0.0391,
+   "epa_per": 0.009,
+   "pass_rate": 0.4954,
+   "yards_per": 5.23,
+   "td_rate": 0.052,
+   "int_rate_pass": 0.0193,
+   "success_rate": 0.4395,
+   "group": "90–95%"
+  },
+  {
+   "n": 5052,
+   "share": 0.0263,
+   "epa_per": 0.006,
+   "pass_rate": 0.4329,
+   "yards_per": 5.11,
+   "td_rate": 0.0509,
+   "int_rate_pass": 0.0123,
+   "success_rate": 0.427,
+   "group": "95–98%"
+  },
+  {
+   "n": 8700,
+   "share": 0.0453,
+   "epa_per": -0.01,
+   "pass_rate": 0.3051,
+   "yards_per": 4.88,
+   "td_rate": 0.048,
+   "int_rate_pass": 0.0166,
+   "success_rate": 0.4046,
+   "group": "WP >98%"
+  }
+ ],
+ "summary": {
+  "neutral": {
+   "n": 119653,
+   "share": null,
+   "epa_per": 0.016,
+   "pass_rate": 0.5706,
+   "yards_per": 5.5,
+   "td_rate": 0.0382,
+   "int_rate_pass": 0.0198,
+   "success_rate": 0.4508,
+   "group": "Neutral 20–80%"
+  },
+  "losing_big": {
+   "n": 15225,
+   "share": null,
+   "epa_per": -0.056,
+   "pass_rate": 0.7722,
+   "yards_per": 5.35,
+   "td_rate": 0.0355,
+   "int_rate_pass": 0.0285,
+   "success_rate": 0.4393,
+   "group": "Perdiendo feo WP≤5%"
+  },
+  "winning_big": {
+   "n": 13752,
+   "share": null,
+   "epa_per": -0.004,
+   "pass_rate": 0.352,
+   "yards_per": 4.96,
+   "td_rate": 0.0491,
+   "int_rate_pass": 0.0147,
+   "success_rate": 0.4128,
+   "group": "Ganando feo WP≥95%"
+  },
+  "garbage_share_plays": 0.1509,
+  "garbage_share_yards": 0.1433,
+  "garbage_q4_share_plays": 0.1105,
+  "losing_q4": {
+   "n": 11781,
+   "share": null,
+   "epa_per": -0.06,
+   "pass_rate": 0.7987,
+   "yards_per": 5.37,
+   "td_rate": 0.0378,
+   "int_rate_pass": 0.0292,
+   "success_rate": 0.4412,
+   "group": "Perdiendo feo, Q4"
+  }
+ },
+ "qb_context": {
+  "neutral": {
+   "dropbacks": 68269,
+   "epa_per": 0.021,
+   "comp_pct": 0.6087,
+   "yards_per_att": 6.24,
+   "td_rate": 0.0418
+  },
+  "losing_big": {
+   "dropbacks": 11757,
+   "epa_per": -0.084,
+   "comp_pct": 0.5718,
+   "yards_per_att": 5.5,
+   "td_rate": 0.0365
+  },
+  "winning_big": {
+   "dropbacks": 4841,
+   "epa_per": 0.086,
+   "comp_pct": 0.6166,
+   "yards_per_att": 6.55,
+   "td_rate": 0.0661
+  }
+ },
+ "qbs": [
+  {
+   "qb": "T.DeVito",
+   "dropbacks": 393,
+   "epa_per": -0.15,
+   "garbage_att_share": 0.3053,
+   "garbage_yards_share": 0.3333,
+   "epa_neutral": -0.124,
+   "epa_losing_big": -0.091,
+   "losing_big_db": 113
+  },
+  {
+   "qb": "T.Siemian",
+   "dropbacks": 390,
+   "epa_per": -0.156,
+   "garbage_att_share": 0.3179,
+   "garbage_yards_share": 0.3251,
+   "epa_neutral": -0.17,
+   "epa_losing_big": -0.06,
+   "losing_big_db": 109
+  },
+  {
+   "qb": "D.Mills",
+   "dropbacks": 1186,
+   "epa_per": -0.105,
+   "garbage_att_share": 0.2546,
+   "garbage_yards_share": 0.2392,
+   "epa_neutral": -0.066,
+   "epa_losing_big": -0.152,
+   "losing_big_db": 285
+  },
+  {
+   "qb": "T.Taylor",
+   "dropbacks": 495,
+   "epa_per": -0.096,
+   "garbage_att_share": 0.2444,
+   "garbage_yards_share": 0.2391,
+   "epa_neutral": -0.213,
+   "epa_losing_big": 0.207,
+   "losing_big_db": 101
+  },
+  {
+   "qb": "M.White",
+   "dropbacks": 338,
+   "epa_per": -0.086,
+   "garbage_att_share": 0.2751,
+   "garbage_yards_share": 0.2383,
+   "epa_neutral": -0.055,
+   "epa_losing_big": -0.298,
+   "losing_big_db": 83
+  },
+  {
+   "qb": "J.Browning",
+   "dropbacks": 402,
+   "epa_per": -0.058,
+   "garbage_att_share": 0.2264,
+   "garbage_yards_share": 0.2347,
+   "epa_neutral": 0.058,
+   "epa_losing_big": 0.001,
+   "losing_big_db": 75
+  },
+  {
+   "qb": "T.Bridgewater",
+   "dropbacks": 564,
+   "epa_per": 0.05,
+   "garbage_att_share": 0.2163,
+   "garbage_yards_share": 0.2291,
+   "epa_neutral": -0.011,
+   "epa_losing_big": -0.015,
+   "losing_big_db": 95
+  },
+  {
+   "qb": "M.Mariota",
+   "dropbacks": 725,
+   "epa_per": 0.015,
+   "garbage_att_share": 0.2055,
+   "garbage_yards_share": 0.2279,
+   "epa_neutral": -0.012,
+   "epa_losing_big": 0.053,
+   "losing_big_db": 105
+  },
+  {
+   "qb": "B.Roethlisberger",
+   "dropbacks": 646,
+   "epa_per": -0.071,
+   "garbage_att_share": 0.2198,
+   "garbage_yards_share": 0.2225,
+   "epa_neutral": -0.048,
+   "epa_losing_big": -0.059,
+   "losing_big_db": 138
+  },
+  {
+   "qb": "C.Ward",
+   "dropbacks": 993,
+   "epa_per": -0.113,
+   "garbage_att_share": 0.2508,
+   "garbage_yards_share": 0.2133,
+   "epa_neutral": -0.104,
+   "epa_losing_big": -0.167,
+   "losing_big_db": 245
+  },
+  {
+   "qb": "C.Wentz",
+   "dropbacks": 1175,
+   "epa_per": -0.027,
+   "garbage_att_share": 0.2094,
+   "garbage_yards_share": 0.2111,
+   "epa_neutral": -0.064,
+   "epa_losing_big": -0.048,
+   "losing_big_db": 191
+  },
+  {
+   "qb": "C.Rush",
+   "dropbacks": 661,
+   "epa_per": -0.122,
+   "garbage_att_share": 0.2587,
+   "garbage_yards_share": 0.2106,
+   "epa_neutral": -0.054,
+   "epa_losing_big": -0.334,
+   "losing_big_db": 120
+  },
+  {
+   "qb": "M.Rudolph",
+   "dropbacks": 477,
+   "epa_per": 0.01,
+   "garbage_att_share": 0.2348,
+   "garbage_yards_share": 0.2029,
+   "epa_neutral": 0.049,
+   "epa_losing_big": -0.112,
+   "losing_big_db": 82
+  },
+  {
+   "qb": "B.Zappe",
+   "dropbacks": 366,
+   "epa_per": -0.213,
+   "garbage_att_share": 0.2213,
+   "garbage_yards_share": 0.2028,
+   "epa_neutral": -0.21,
+   "epa_losing_big": -0.402,
+   "losing_big_db": 63
+  },
+  {
+   "qb": "J.Brissett",
+   "dropbacks": 1806,
+   "epa_per": -0.026,
+   "garbage_att_share": 0.191,
+   "garbage_yards_share": 0.1985,
+   "epa_neutral": -0.016,
+   "epa_losing_big": 0.049,
+   "losing_big_db": 331
+  },
+  {
+   "qb": "A.O'Connell",
+   "dropbacks": 644,
+   "epa_per": -0.019,
+   "garbage_att_share": 0.2112,
+   "garbage_yards_share": 0.1969,
+   "epa_neutral": -0.12,
+   "epa_losing_big": 0.068,
+   "losing_big_db": 91
+  },
+  {
+   "qb": "P.Walker",
+   "dropbacks": 307,
+   "epa_per": -0.197,
+   "garbage_att_share": 0.2638,
+   "garbage_yards_share": 0.1904,
+   "epa_neutral": -0.185,
+   "epa_losing_big": -0.483,
+   "losing_big_db": 66
+  },
+  {
+   "qb": "J.Dobbs",
+   "dropbacks": 583,
+   "epa_per": -0.123,
+   "garbage_att_share": 0.1955,
+   "garbage_yards_share": 0.1899,
+   "epa_neutral": -0.132,
+   "epa_losing_big": -0.165,
+   "losing_big_db": 91
+  },
+  {
+   "qb": "W.Levis",
+   "dropbacks": 626,
+   "epa_per": -0.109,
+   "garbage_att_share": 0.1581,
+   "garbage_yards_share": 0.1894,
+   "epa_neutral": -0.14,
+   "epa_losing_big": 0.081,
+   "losing_big_db": 99
+  },
+  {
+   "qb": "M.Penix",
+   "dropbacks": 681,
+   "epa_per": -0.027,
+   "garbage_att_share": 0.1527,
+   "garbage_yards_share": 0.1835,
+   "epa_neutral": 0.005,
+   "epa_losing_big": -0.175,
+   "losing_big_db": 87
+  },
+  {
+   "qb": "A.Dalton",
+   "dropbacks": 975,
+   "epa_per": -0.047,
+   "garbage_att_share": 0.1928,
+   "garbage_yards_share": 0.1831,
+   "epa_neutral": 0.003,
+   "epa_losing_big": -0.097,
+   "losing_big_db": 139
+  },
+  {
+   "qb": "M.Trubisky",
+   "dropbacks": 376,
+   "epa_per": 0.026,
+   "garbage_att_share": 0.1729,
+   "garbage_yards_share": 0.178,
+   "epa_neutral": -0.008,
+   "epa_losing_big": -0.32,
+   "losing_big_db": 40
+  },
+  {
+   "qb": "M.Willis",
+   "dropbacks": 413,
+   "epa_per": -0.051,
+   "garbage_att_share": 0.1792,
+   "garbage_yards_share": 0.1765,
+   "epa_neutral": -0.022,
+   "epa_losing_big": -0.059,
+   "losing_big_db": 62
+  },
+  {
+   "qb": "D.Maye",
+   "dropbacks": 1211,
+   "epa_per": 0.109,
+   "garbage_att_share": 0.1751,
+   "garbage_yards_share": 0.175,
+   "epa_neutral": 0.109,
+   "epa_losing_big": -0.038,
+   "losing_big_db": 133
+  },
+  {
+   "qb": "J.Goff",
+   "dropbacks": 3378,
+   "epa_per": 0.129,
+   "garbage_att_share": 0.1758,
+   "garbage_yards_share": 0.1746,
+   "epa_neutral": 0.124,
+   "epa_losing_big": 0.077,
+   "losing_big_db": 380
+  },
+  {
+   "qb": "J.Dart",
+   "dropbacks": 411,
+   "epa_per": 0.039,
+   "garbage_att_share": 0.1557,
+   "garbage_yards_share": 0.17,
+   "epa_neutral": 0.003,
+   "epa_losing_big": 0.053,
+   "losing_big_db": 47
+  },
+  {
+   "qb": "J.Winston",
+   "dropbacks": 926,
+   "epa_per": -0.025,
+   "garbage_att_share": 0.162,
+   "garbage_yards_share": 0.1698,
+   "epa_neutral": 0.014,
+   "epa_losing_big": 0.032,
+   "losing_big_db": 138
+  },
+  {
+   "qb": "S.Rattler",
+   "dropbacks": 551,
+   "epa_per": -0.174,
+   "garbage_att_share": 0.1996,
+   "garbage_yards_share": 0.1675,
+   "epa_neutral": -0.174,
+   "epa_losing_big": -0.307,
+   "losing_big_db": 108
+  },
+  {
+   "qb": "B.Young",
+   "dropbacks": 1983,
+   "epa_per": -0.077,
+   "garbage_att_share": 0.1876,
+   "garbage_yards_share": 0.1666,
+   "epa_neutral": -0.083,
+   "epa_losing_big": -0.079,
+   "losing_big_db": 349
+  },
+  {
+   "qb": "T.Shough",
+   "dropbacks": 810,
+   "epa_per": -0.015,
+   "garbage_att_share": 0.1728,
+   "garbage_yards_share": 0.1602,
+   "epa_neutral": -0.011,
+   "epa_losing_big": -0.059,
+   "losing_big_db": 124
+  },
+  {
+   "qb": "S.Howell",
+   "dropbacks": 722,
+   "epa_per": -0.159,
+   "garbage_att_share": 0.1634,
+   "garbage_yards_share": 0.1598,
+   "epa_neutral": -0.098,
+   "epa_losing_big": -0.365,
+   "losing_big_db": 113
+  },
+  {
+   "qb": "D.Watson",
+   "dropbacks": 991,
+   "epa_per": -0.098,
+   "garbage_att_share": 0.1372,
+   "garbage_yards_share": 0.1593,
+   "epa_neutral": -0.106,
+   "epa_losing_big": -0.014,
+   "losing_big_db": 116
+  },
+  {
+   "qb": "J.Love",
+   "dropbacks": 2055,
+   "epa_per": 0.116,
+   "garbage_att_share": 0.1547,
+   "garbage_yards_share": 0.1551,
+   "epa_neutral": 0.145,
+   "epa_losing_big": 0.154,
+   "losing_big_db": 180
+  },
+  {
+   "qb": "Z.Wilson",
+   "dropbacks": 1118,
+   "epa_per": -0.184,
+   "garbage_att_share": 0.144,
+   "garbage_yards_share": 0.1536,
+   "epa_neutral": -0.174,
+   "epa_losing_big": -0.245,
+   "losing_big_db": 155
+  },
+  {
+   "qb": "T.Lawrence",
+   "dropbacks": 3153,
+   "epa_per": 0.021,
+   "garbage_att_share": 0.1668,
+   "garbage_yards_share": 0.1515,
+   "epa_neutral": 0.049,
+   "epa_losing_big": -0.044,
+   "losing_big_db": 353
+  },
+  {
+   "qb": "D.Prescott",
+   "dropbacks": 3111,
+   "epa_per": 0.117,
+   "garbage_att_share": 0.1614,
+   "garbage_yards_share": 0.1509,
+   "epa_neutral": 0.144,
+   "epa_losing_big": -0.068,
+   "losing_big_db": 261
+  },
+  {
+   "qb": "B.Nix",
+   "dropbacks": 1638,
+   "epa_per": 0.046,
+   "garbage_att_share": 0.1392,
+   "garbage_yards_share": 0.1481,
+   "epa_neutral": 0.032,
+   "epa_losing_big": -0.08,
+   "losing_big_db": 119
+  },
+  {
+   "qb": "J.Flacco",
+   "dropbacks": 1158,
+   "epa_per": -0.053,
+   "garbage_att_share": 0.1451,
+   "garbage_yards_share": 0.1477,
+   "epa_neutral": -0.045,
+   "epa_losing_big": -0.013,
+   "losing_big_db": 141
+  },
+  {
+   "qb": "B.Mayfield",
+   "dropbacks": 2915,
+   "epa_per": 0.009,
+   "garbage_att_share": 0.14,
+   "garbage_yards_share": 0.1449,
+   "epa_neutral": -0.012,
+   "epa_losing_big": 0.102,
+   "losing_big_db": 281
+  },
+  {
+   "qb": "D.Lock",
+   "dropbacks": 496,
+   "epa_per": -0.027,
+   "garbage_att_share": 0.1492,
+   "garbage_yards_share": 0.1445,
+   "epa_neutral": -0.016,
+   "epa_losing_big": -0.059,
+   "losing_big_db": 63
+  },
+  {
+   "qb": "J.Fields",
+   "dropbacks": 1508,
+   "epa_per": -0.122,
+   "garbage_att_share": 0.1545,
+   "garbage_yards_share": 0.1373,
+   "epa_neutral": -0.078,
+   "epa_losing_big": -0.205,
+   "losing_big_db": 194
+  },
+  {
+   "qb": "K.Murray",
+   "dropbacks": 2138,
+   "epa_per": 0.025,
+   "garbage_att_share": 0.1239,
+   "garbage_yards_share": 0.1333,
+   "epa_neutral": -0.002,
+   "epa_losing_big": 0.059,
+   "losing_big_db": 187
+  },
+  {
+   "qb": "S.Darnold",
+   "dropbacks": 2013,
+   "epa_per": 0.01,
+   "garbage_att_share": 0.1426,
+   "garbage_yards_share": 0.1329,
+   "epa_neutral": 0.023,
+   "epa_losing_big": -0.288,
+   "losing_big_db": 124
+  },
+  {
+   "qb": "T.Brady",
+   "dropbacks": 1498,
+   "epa_per": 0.1,
+   "garbage_att_share": 0.1415,
+   "garbage_yards_share": 0.1319,
+   "epa_neutral": 0.088,
+   "epa_losing_big": 0.089,
+   "losing_big_db": 124
+  },
+  {
+   "qb": "G.Minshew",
+   "dropbacks": 1074,
+   "epa_per": -0.025,
+   "garbage_att_share": 0.1341,
+   "garbage_yards_share": 0.1308,
+   "epa_neutral": -0.014,
+   "epa_losing_big": -0.109,
+   "losing_big_db": 124
+  },
+  {
+   "qb": "J.Daniels",
+   "dropbacks": 1034,
+   "epa_per": 0.04,
+   "garbage_att_share": 0.1151,
+   "garbage_yards_share": 0.1279,
+   "epa_neutral": -0.051,
+   "epa_losing_big": 0.304,
+   "losing_big_db": 70
+  },
+  {
+   "qb": "T.Huntley",
+   "dropbacks": 708,
+   "epa_per": -0.081,
+   "garbage_att_share": 0.1186,
+   "garbage_yards_share": 0.1269,
+   "epa_neutral": -0.076,
+   "epa_losing_big": -0.1,
+   "losing_big_db": 65
+  },
+  {
+   "qb": "K.Pickett",
+   "dropbacks": 867,
+   "epa_per": -0.08,
+   "garbage_att_share": 0.1361,
+   "garbage_yards_share": 0.1258,
+   "epa_neutral": -0.071,
+   "epa_losing_big": -0.155,
+   "losing_big_db": 108
+  },
+  {
+   "qb": "D.Jones",
+   "dropbacks": 2245,
+   "epa_per": -0.056,
+   "garbage_att_share": 0.1465,
+   "garbage_yards_share": 0.1249,
+   "epa_neutral": -0.005,
+   "epa_losing_big": -0.173,
+   "losing_big_db": 280
+  },
+  {
+   "qb": "T.Tagovailoa",
+   "dropbacks": 2258,
+   "epa_per": 0.115,
+   "garbage_att_share": 0.1395,
+   "garbage_yards_share": 0.1212,
+   "epa_neutral": 0.136,
+   "epa_losing_big": -0.013,
+   "losing_big_db": 170
+  },
+  {
+   "qb": "B.Purdy",
+   "dropbacks": 1771,
+   "epa_per": 0.207,
+   "garbage_att_share": 0.1355,
+   "garbage_yards_share": 0.1209,
+   "epa_neutral": 0.176,
+   "epa_losing_big": -0.169,
+   "losing_big_db": 67
+  },
+  {
+   "qb": "M.Jones",
+   "dropbacks": 2016,
+   "epa_per": -0.021,
+   "garbage_att_share": 0.1295,
+   "garbage_yards_share": 0.1184,
+   "epa_neutral": -0.031,
+   "epa_losing_big": -0.179,
+   "losing_big_db": 182
+  },
+  {
+   "qb": "J.Allen",
+   "dropbacks": 3220,
+   "epa_per": 0.12,
+   "garbage_att_share": 0.1006,
+   "garbage_yards_share": 0.1183,
+   "epa_neutral": 0.097,
+   "epa_losing_big": 0.394,
+   "losing_big_db": 84
+  },
+  {
+   "qb": "J.Garoppolo",
+   "dropbacks": 1023,
+   "epa_per": 0.102,
+   "garbage_att_share": 0.129,
+   "garbage_yards_share": 0.1172,
+   "epa_neutral": 0.105,
+   "epa_losing_big": -0.151,
+   "losing_big_db": 80
+  },
+  {
+   "qb": "K.Cousins",
+   "dropbacks": 2876,
+   "epa_per": 0.056,
+   "garbage_att_share": 0.121,
+   "garbage_yards_share": 0.1145,
+   "epa_neutral": 0.072,
+   "epa_losing_big": 0.016,
+   "losing_big_db": 262
+  },
+  {
+   "qb": "R.Wilson",
+   "dropbacks": 1961,
+   "epa_per": -0.04,
+   "garbage_att_share": 0.1158,
+   "garbage_yards_share": 0.1143,
+   "epa_neutral": -0.065,
+   "epa_losing_big": -0.073,
+   "losing_big_db": 185
+  },
+  {
+   "qb": "G.Smith",
+   "dropbacks": 2755,
+   "epa_per": 0.006,
+   "garbage_att_share": 0.1132,
+   "garbage_yards_share": 0.1114,
+   "epa_neutral": -0.006,
+   "epa_losing_big": 0.057,
+   "losing_big_db": 244
+  },
+  {
+   "qb": "M.Ryan",
+   "dropbacks": 1103,
+   "epa_per": -0.044,
+   "garbage_att_share": 0.1269,
+   "garbage_yards_share": 0.1098,
+   "epa_neutral": 0.014,
+   "epa_losing_big": -0.424,
+   "losing_big_db": 117
+  },
+  {
+   "qb": "M.Stafford",
+   "dropbacks": 3114,
+   "epa_per": 0.1,
+   "garbage_att_share": 0.1166,
+   "garbage_yards_share": 0.1096,
+   "epa_neutral": 0.101,
+   "epa_losing_big": 0.054,
+   "losing_big_db": 191
+  },
+  {
+   "qb": "C.Williams",
+   "dropbacks": 1547,
+   "epa_per": 0.021,
+   "garbage_att_share": 0.117,
+   "garbage_yards_share": 0.1071,
+   "epa_neutral": -0.002,
+   "epa_losing_big": 0.051,
+   "losing_big_db": 117
+  },
+  {
+   "qb": "J.McCarthy",
+   "dropbacks": 483,
+   "epa_per": -0.057,
+   "garbage_att_share": 0.1056,
+   "garbage_yards_share": 0.1028,
+   "epa_neutral": -0.002,
+   "epa_losing_big": -0.164,
+   "losing_big_db": 34
+  },
+  {
+   "qb": "A.Richardson",
+   "dropbacks": 402,
+   "epa_per": -0.098,
+   "garbage_att_share": 0.1144,
+   "garbage_yards_share": 0.1026,
+   "epa_neutral": -0.159,
+   "epa_losing_big": -0.139,
+   "losing_big_db": 40
+  },
+  {
+   "qb": "L.Jackson",
+   "dropbacks": 2201,
+   "epa_per": 0.107,
+   "garbage_att_share": 0.0841,
+   "garbage_yards_share": 0.1014,
+   "epa_neutral": 0.096,
+   "epa_losing_big": 0.191,
+   "losing_big_db": 47
+  },
+  {
+   "qb": "J.Hurts",
+   "dropbacks": 2585,
+   "epa_per": 0.051,
+   "garbage_att_share": 0.1052,
+   "garbage_yards_share": 0.1014,
+   "epa_neutral": 0.083,
+   "epa_losing_big": 0.044,
+   "losing_big_db": 133
+  },
+  {
+   "qb": "A.Rodgers",
+   "dropbacks": 2407,
+   "epa_per": 0.019,
+   "garbage_att_share": 0.0968,
+   "garbage_yards_share": 0.1002,
+   "epa_neutral": 0.006,
+   "epa_losing_big": 0.003,
+   "losing_big_db": 142
+  },
+  {
+   "qb": "P.Mahomes",
+   "dropbacks": 3564,
+   "epa_per": 0.129,
+   "garbage_att_share": 0.0954,
+   "garbage_yards_share": 0.0981,
+   "epa_neutral": 0.146,
+   "epa_losing_big": 0.139,
+   "losing_big_db": 81
+  },
+  {
+   "qb": "J.Burrow",
+   "dropbacks": 3059,
+   "epa_per": 0.113,
+   "garbage_att_share": 0.101,
+   "garbage_yards_share": 0.0969,
+   "epa_neutral": 0.131,
+   "epa_losing_big": -0.039,
+   "losing_big_db": 119
+  },
+  {
+   "qb": "J.Herbert",
+   "dropbacks": 3384,
+   "epa_per": 0.04,
+   "garbage_att_share": 0.1008,
+   "garbage_yards_share": 0.0958,
+   "epa_neutral": 0.042,
+   "epa_losing_big": 0.035,
+   "losing_big_db": 218
+  },
+  {
+   "qb": "C.Stroud",
+   "dropbacks": 2015,
+   "epa_per": 0.059,
+   "garbage_att_share": 0.1077,
+   "garbage_yards_share": 0.0953,
+   "epa_neutral": 0.105,
+   "epa_losing_big": -0.096,
+   "losing_big_db": 126
+  },
+  {
+   "qb": "R.Tannehill",
+   "dropbacks": 1196,
+   "epa_per": 0.0,
+   "garbage_att_share": 0.1154,
+   "garbage_yards_share": 0.0856,
+   "epa_neutral": 0.05,
+   "epa_losing_big": -0.273,
+   "losing_big_db": 90
+  },
+  {
+   "qb": "D.Ridder",
+   "dropbacks": 638,
+   "epa_per": -0.086,
+   "garbage_att_share": 0.1097,
+   "garbage_yards_share": 0.083,
+   "epa_neutral": -0.073,
+   "epa_losing_big": -0.181,
+   "losing_big_db": 65
+  },
+  {
+   "qb": "D.Carr",
+   "dropbacks": 2069,
+   "epa_per": 0.047,
+   "garbage_att_share": 0.0996,
+   "garbage_yards_share": 0.0785,
+   "epa_neutral": 0.063,
+   "epa_losing_big": -0.078,
+   "losing_big_db": 129
+  },
+  {
+   "qb": "T.Heinicke",
+   "dropbacks": 958,
+   "epa_per": -0.062,
+   "garbage_att_share": 0.0981,
+   "garbage_yards_share": 0.0673,
+   "epa_neutral": -0.022,
+   "epa_losing_big": -0.302,
+   "losing_big_db": 80
+  }
+ ]
+}
