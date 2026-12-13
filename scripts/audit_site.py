@@ -3,7 +3,7 @@
 Auditoría estática del sitio (enlaces + accesibilidad básica), sin red.
 
 Estructura de URLs (wave 95): páginas canónicas en docs/index.html (raíz)
-y docs/<deporte>/*.html (futbol/nfl/mlb/tenis/f1/nba, con index.html de
+y docs/<deporte>/*.html (futbol/nfl/mlb/tenis/f1/nba/ufc, con index.html de
 sección); las URLs planas viejas docs/*.html quedan como stubs de
 redirección (meta refresh + canonical + enlace) a su canónica.
 
@@ -32,7 +32,7 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
 DOCS = REPO / "docs"
-SPORTS = ("futbol", "nfl", "mlb", "tenis", "f1", "nba")
+SPORTS = ("futbol", "nfl", "mlb", "tenis", "f1", "nba", "ufc")
 
 
 class Page(HTMLParser):
