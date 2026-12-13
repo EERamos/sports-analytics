@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conversor de ritmo · Herramientas · Sports Analytics</title>
+<meta name="description" content="Convierte ritmo (min/km), velocidad (km/h) y tiempos para 5k, 10k, 21k y 42k, con parciales por kilómetro. Educación, no apuestas.">
+<meta name="theme-color" content="#f4efe3">
+<meta property="og:title" content="Conversor de ritmo"><meta property="og:type" content="website">
+<meta property="og:description" content="5:00 por kilómetro son 12 km/h y un maratón de 3:30:59. Convierte ritmo, velocidad y tiempos.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="herramientas.css">
+</head><body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="masthead">
+<div class="mast-row"><p class="mast-name">Sports&nbsp;Analytics</p><p class="mast-meta">Eduardo Ramos, CFA · Datos reproducibles</p></div>
+<div class="rule-double" aria-hidden="true"></div>
+<p class="dateline">Herramientas · Carrera · ritmo y velocidad</p>
+<nav class="tools-nav" aria-label="Herramientas"><a href="../index.html">★ Inicio</a><a href="index.html">Todas</a><a href="elo-probabilidad.html">Elo → probabilidad</a><a href="xg-simulador.html">Simulador xG</a><a href="kelly-deportivo.html">Kelly deportivo</a><a href="conversor-momios.html">Momios</a><a href="escenarios-clasificacion.html">Clasificación</a><a href="comparador-jugadores.html">Radar</a><a href="conversor-ritmo.html" aria-current="page">Ritmo</a><a href="tabla-posiciones.html">Tabla</a></nav>
+</header>
+<main id="contenido">
+<h1 class="tool-h1">¿A qué ritmo es <em>eso</em>?</h1>
+<p class="def"><strong>En simple:</strong> el ritmo dice cuánto tardas en recorrer un kilómetro (5:00 min/km, por ejemplo) y la velocidad dice cuántos kilómetros recorres en una hora (12 km/h). Son la misma cosa dada vuelta: si tardas 5 minutos por kilómetro, en una hora caben 12 kilómetros. Con el ritmo en la mano, el tiempo de cualquier distancia es una multiplicación.</p>
+<p class="note">Ejemplo: a <strong>5:00/km</strong> corres el 10k en 50:00, el medio maratón (21,0975 km) en 1:45:29 y el maratón (42,195 km) en 3:30:59. Edita ritmo, velocidad o tiempo objetivo; el enlace guarda tu escenario.</p>
+
+<div class="grid">
+<section class="card" aria-label="Ritmo y velocidad">
+<h2>1 · Ritmo ⇄ velocidad</h2>
+<div class="row2">
+<div><label for="ritmo">Ritmo (min:seg por km)</label><input type="text" id="ritmo" value="5:00" inputmode="numeric"></div>
+<div><label for="velocidad">Velocidad (km/h)</label><input type="number" id="velocidad" value="12" step="0.1" min="1"></div>
+</div>
+<label for="ritmoSlider">O mueve el ritmo: <span id="ritmoSliderVal"></span></label>
+<input type="range" id="ritmoSlider" min="150" max="600" step="1" value="300">
+<h2 style="margin-top:26px">O parte de una meta</h2>
+<div class="row2">
+<div><label for="distanciaMeta">Distancia</label>
+<select id="distanciaMeta">
+<option value="5">5k</option><option value="10" selected>10k</option>
+<option value="21.0975">21k (medio maratón)</option><option value="42.195">42k (maratón)</option>
+</select></div>
+<div><label for="tiempoMeta">Tiempo objetivo (h:mm:ss)</label><input type="text" id="tiempoMeta" value="50:00" inputmode="numeric"></div>
+</div>
+<div class="presets">
+<button type="button" data-preset="300">5:00/km (ejemplo)</button>
+<button type="button" data-preset="270">4:30/km</button>
+<button type="button" data-preset="360">6:00/km</button>
+<button type="button" id="copy">Copiar enlace</button>
+</div>
+<p class="note" id="copied" role="status"></p>
+<p class="note" id="error" role="alert"></p>
+</section>
+
+<section aria-label="Tiempos por distancia">
+<h2 style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);margin:0">2 · A ese ritmo, ¿en cuánto llegas?</h2>
+<p class="big" id="bigRitmo">—</p>
+<p class="note" id="lectura"></p>
+<table><thead><tr><th>Distancia</th><th>Tiempo</th><th>Velocidad</th></tr></thead><tbody id="tablaDistancias"></tbody></table>
+<p class="formula">velocidad (km/h) = 3600 / ritmo (segundos por km)</p>
+<p class="note">El 21k y el 42k usan las distancias oficiales: 21,0975 km y 42,195 km. Por eso el maratón a 5:00/km no da 3:30:00 exactos, sino 3:30:59.</p>
+</section>
+</div>
+
+<section class="sec"><h2>3 · Parciales kilómetro a kilómetro</h2>
+<label for="distanciaParciales" style="max-width:320px">Distancia de los parciales</label>
+<select id="distanciaParciales" style="max-width:320px">
+<option value="5">5k</option><option value="10" selected>10k</option>
+<option value="21.0975">21k (medio maratón)</option><option value="42.195">42k (maratón)</option>
+</select>
+<div class="tabla-scroll"><table><thead><tr><th>Kilómetro</th><th>Reloj acumulado</th><th>Ese kilómetro</th></tr></thead>
+<tbody id="parciales"></tbody></table></div>
+<p class="note">Parciales parejos: el mismo ritmo de principio a fin. En la práctica casi nadie corre así, pero es la referencia contra la que se mide si vas rápido o lento en cada kilómetro.</p>
+</section>
+
+<div class="disclaimer"><strong>Aviso:</strong> herramienta de educación y simulación, no consejo de apuestas ni plan de entrenamiento. Un ritmo sostenible depende de tu condición; consúltalo con un profesional si vas a competir.</div>
+</main>
+<footer><p class="mast-meta">Sports Analytics · Herramientas · <a href="index.html">Todas las herramientas</a></p></footer>
+<script src="herramientas.js"></script>
+<script>
+const $=id=>document.getElementById(id), H=window.Herramientas;
+let segPorKm=300;
+const DISTANCIAS=[[5,'5k'],[10,'10k'],[21.0975,'21k · medio maratón'],[42.195,'42k · maratón']];
+function mostrar(desde){
+  const vel=H.ritmoAVelocidad(segPorKm);
+  if(vel===null){$('error').textContent='Escribe el ritmo como 5:00 (minutos:segundos por kilómetro).';return;}
+  $('error').textContent='';
+  if(desde!=='ritmo')$('ritmo').value=H.formatearTiempo(segPorKm);
+  if(desde!=='velocidad')$('velocidad').value=vel.toFixed(2).replace(/\.?0+$/,'');
+  $('ritmoSlider').value=Math.max(150,Math.min(600,Math.round(segPorKm)));
+  $('ritmoSliderVal').textContent=H.formatearTiempo(segPorKm)+' /km';
+  $('bigRitmo').textContent=H.formatearTiempo(segPorKm)+'/km';
+  $('lectura').textContent='Correr a '+H.formatearTiempo(segPorKm)+' por kilómetro es ir a '+vel.toFixed(1).replace('.',',')+' km/h. El 10k sale en '+H.formatearTiempo(H.tiempoParaDistancia(segPorKm,10))+'.';
+  $('tablaDistancias').innerHTML=DISTANCIAS.map(([km,nombre])=>
+    `<tr${km===parseFloat($('distanciaMeta').value)?' class="hl"':''}><td>${nombre}</td><td>${H.formatearTiempo(H.tiempoParaDistancia(segPorKm,km))}</td><td>${vel.toFixed(1).replace('.',',')} km/h</td></tr>`).join('');
+  const dist=parseFloat($('distanciaParciales').value);
+  $('parciales').innerHTML=H.parciales(segPorKm,dist).map((p,i,arr)=>{
+    const anterior=i===0?0:arr[i-1].segundos;
+    const etiqueta=Number.isInteger(p.km)?'Km '+p.km:'Meta ('+String(p.km).replace('.',',')+' km)';
+    return `<tr${i===arr.length-1?' class="hl"':''}><td>${etiqueta}</td><td>${H.formatearTiempo(p.segundos)}</td><td>${H.formatearTiempo(p.segundos-anterior)}</td></tr>`;
+  }).join('');
+  const q=new URLSearchParams({ritmo:Math.round(segPorKm),dist:$('distanciaParciales').value,meta:$('distanciaMeta').value});
+  history.replaceState(null,'','?'+q);
+}
+$('ritmo').addEventListener('input',()=>{const s=H.parsearTiempo($('ritmo').value);
+  if(s&&s>=60&&s<=1800){segPorKm=s;mostrar('ritmo');}});
+$('velocidad').addEventListener('input',()=>{const r=H.velocidadARitmo(parseFloat(String($('velocidad').value).replace(',','.')));
+  if(r!==null){segPorKm=r;mostrar('velocidad');}});
+$('ritmoSlider').addEventListener('input',e=>{segPorKm=parseFloat(e.target.value);mostrar();});
+function desdeMeta(){const total=H.parsearTiempo($('tiempoMeta').value);
+  const r=total?H.ritmoParaTiempo(total,parseFloat($('distanciaMeta').value)):null;
+  if(r!==null){segPorKm=r;mostrar();}}
+$('tiempoMeta').addEventListener('input',desdeMeta);
+$('distanciaMeta').addEventListener('change',()=>{
+  $('tiempoMeta').value=H.formatearTiempo(H.tiempoParaDistancia(segPorKm,parseFloat($('distanciaMeta').value)));
+  mostrar();});
+$('distanciaParciales').addEventListener('change',()=>mostrar());
+document.querySelectorAll('[data-preset]').forEach(b=>b.addEventListener('click',()=>{
+  segPorKm=parseFloat(b.dataset.preset);mostrar();}));
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);$('copied').textContent='Enlace copiado: quien lo abra verá este ritmo.';}catch(e){$('copied').textContent='Copia el enlace de la barra de direcciones: ya lleva tus números.';}});
+(function leerURL(){const q=new URLSearchParams(location.search);
+  if(q.has('ritmo')&&parseFloat(q.get('ritmo'))>0)segPorKm=parseFloat(q.get('ritmo'));
+  if(q.has('dist'))$('distanciaParciales').value=q.get('dist');
+  if(q.has('meta'))$('distanciaMeta').value=q.get('meta');
+  $('tiempoMeta').value=H.formatearTiempo(H.tiempoParaDistancia(segPorKm,parseFloat($('distanciaMeta').value)));
+  mostrar();})();
+</script></body></html>

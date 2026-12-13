@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escenarios de clasificación · Herramientas · Sports Analytics</title>
+<meta name="description" content="Cuántos puntos necesita tu equipo para clasificar o salvarse, qué caminos le quedan y qué pasa si gana, empata o pierde el próximo. Educación, no apuestas.">
+<meta name="theme-color" content="#f4efe3">
+<meta property="og:title" content="Escenarios de clasificación"><meta property="og:type" content="website">
+<meta property="og:description" content="Puntos actuales, partidos restantes y la meta: los caminos exactos para clasificar o salvarse.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="herramientas.css">
+</head><body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="masthead">
+<div class="mast-row"><p class="mast-name">Sports&nbsp;Analytics</p><p class="mast-meta">Eduardo Ramos, CFA · Datos reproducibles</p></div>
+<div class="rule-double" aria-hidden="true"></div>
+<p class="dateline">Herramientas · Clasificación · escenarios</p>
+<nav class="tools-nav" aria-label="Herramientas"><a href="../index.html">★ Inicio</a><a href="index.html">Todas</a><a href="elo-probabilidad.html">Elo → probabilidad</a><a href="xg-simulador.html">Simulador xG</a><a href="kelly-deportivo.html">Kelly deportivo</a><a href="conversor-momios.html">Momios</a><a href="escenarios-clasificacion.html" aria-current="page">Clasificación</a><a href="comparador-jugadores.html">Radar</a><a href="conversor-ritmo.html">Ritmo</a><a href="tabla-posiciones.html">Tabla</a></nav>
+</header>
+<main id="contenido">
+<h1 class="tool-h1">¿Qué necesita para <em>clasificar</em>?</h1>
+<p class="def"><strong>En simple:</strong> clasificar (o salvarse del descenso) es llegar a una cantidad de puntos antes de que se acaben los partidos. Ganar suma 3, empatar suma 1 y perder suma 0. Si sabes cuántos puntos tienes, cuántos partidos quedan y cuál es la meta, la aritmética dice exactamente qué caminos te quedan: cuántas victorias, cuántos empates y qué pasa el próximo fin de semana.</p>
+<p class="note">Ejemplo: un equipo con <strong>38 puntos y 6 partidos por jugar</strong>, que clasifica con 52 y se salva con 42. Necesita 14 puntos para clasificar (casi todo) y solo 4 para salvarse. Cambia los números por los de tu equipo: todo es editable y el enlace guarda el escenario.</p>
+
+<div class="grid">
+<section class="card" aria-label="Datos del equipo">
+<h2>1 · Tu equipo y las metas</h2>
+<label for="equipo">Equipo</label><input type="text" id="equipo" value="Mi equipo (ejemplo)">
+<div class="row2">
+<div><label for="puntos">Puntos actuales</label><input type="number" id="puntos" value="38" min="0" step="1"></div>
+<div><label for="restantes">Partidos restantes</label><input type="number" id="restantes" value="6" min="0" step="1"></div>
+<div><label for="metaClasificar">Meta: clasificar con…</label><input type="number" id="metaClasificar" value="52" min="0" step="1"></div>
+<div><label for="metaSalvarse">Meta: salvarse con…</label><input type="number" id="metaSalvarse" value="42" min="0" step="1"></div>
+</div>
+<div class="presets">
+<button type="button" data-preset="ejemplo">Ejemplo: 38 pts, quedan 6</button>
+<button type="button" data-preset="ultima">Última jornada, a 2 pts</button>
+<button type="button" data-preset="comodo">Cómodo: ya clasificado</button>
+<button type="button" id="copy">Copiar enlace</button>
+</div>
+<p class="note" id="copied" role="status"></p>
+<p class="note">La meta es el corte que tú supones (los puntos del último clasificado, por ejemplo). La herramienta no adivina resultados ajenos: hace la cuenta con tu meta.</p>
+</section>
+
+<section aria-label="Resultado">
+<h2 style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);margin:0">2 · Lo que necesita <span id="resEquipo"></span></h2>
+<div class="kpis">
+<div class="kpi"><b id="kMax">—</b><span>Máximo alcanzable</span></div>
+<div class="kpi"><b id="kClasificar">—</b><span>Puntos para clasificar</span></div>
+<div class="kpi"><b id="kSalvarse">—</b><span>Puntos para salvarse</span></div>
+</div>
+<p class="note" id="lectura"></p>
+<p class="formula">máximo = puntos + 3 × partidos restantes</p>
+</section>
+</div>
+
+<section class="sec"><h2>3 · Los caminos, sin rodeos</h2>
+<div class="grid">
+<div>
+<h3>Para clasificar</h3>
+<p class="estado" id="estadoClasificar"></p>
+<table><thead><tr><th>Camino corto</th><th>Puntos que suma</th></tr></thead><tbody id="caminosClasificar"></tbody></table>
+</div>
+<div>
+<h3>Para salvarse</h3>
+<p class="estado" id="estadoSalvarse"></p>
+<table><thead><tr><th>Camino corto</th><th>Puntos que suma</th></tr></thead><tbody id="caminosSalvarse"></tbody></table>
+</div>
+</div>
+<p class="note">Cada camino es una combinación mínima de victorias y empates que alcanza la meta; el resto de partidos se puede perder. “4 victorias y 2 empates” en 6 partidos significa que no hay margen para perder ninguno.</p>
+</section>
+
+<section class="sec"><h2>4 · El próximo partido lo cambia todo</h2>
+<table><thead><tr><th>Si el próximo…</th><th>Queda con</th><th>Le faltan p/ clasificar</th><th>Le faltan p/ salvarse</th><th>Estado</th></tr></thead>
+<tbody id="proximo"></tbody></table>
+<p class="note">La misma cuenta, un partido después. Úsalo para leer la jornada: qué resultado deja al equipo vivo, asegurado o eliminado contra cada meta.</p>
+</section>
+
+<div class="disclaimer"><strong>Aviso:</strong> herramienta de educación y simulación, no consejo de apuestas. La meta la pones tú; si el corte real se mueve por resultados ajenos, la cuenta se mueve con él.</div>
+</main>
+<footer><p class="mast-meta">Sports Analytics · Herramientas · <a href="tabla-posiciones.html">Tabla de posiciones interactiva</a></p></footer>
+<script src="herramientas.js"></script>
+<script>
+const $=id=>document.getElementById(id), H=window.Herramientas;
+const textoEstado={asegurado:'✓ Ya asegurado',vivo:'● Todavía vivo',imposible:'✕ Ya no alcanza'};
+function caminoTexto(c){
+  if(c.ganados===0&&c.empatados===0)return 'Nada: ya está';
+  const partes=[];
+  if(c.ganados)partes.push(c.ganados+(c.ganados===1?' victoria':' victorias'));
+  if(c.empatados)partes.push(c.empatados+(c.empatados===1?' empate':' empates'));
+  return partes.join(' y ');
+}
+function pintarCaminos(tbodyId,estadoId,puntos,restantes,meta){
+  const estado=H.estadoMeta(puntos,restantes,meta), nec=H.puntosNecesarios(puntos,meta);
+  const el=$(estadoId);el.textContent=textoEstado[estado]+(estado==='vivo'?' · necesita '+nec+' pts en '+restantes+' partidos':'');
+  el.className='estado estado-'+estado;
+  if(estado==='imposible'){$(''+tbodyId).innerHTML='<tr><td>Ni ganando todo llega: máximo '+H.puntosMaximos(puntos,restantes)+' de '+meta+'</td><td>—</td></tr>';return;}
+  const caminos=H.combinacionesParaMeta(nec,restantes).slice(0,6);
+  $(tbodyId).innerHTML=caminos.map(c=>`<tr><td>${caminoTexto(c)}</td><td>+${c.puntos}</td></tr>`).join('');
+}
+function actualizar(){
+  const puntos=Math.max(0,parseInt($('puntos').value)||0);
+  const restantes=Math.max(0,parseInt($('restantes').value)||0);
+  const metaC=Math.max(0,parseInt($('metaClasificar').value)||0);
+  const metaS=Math.max(0,parseInt($('metaSalvarse').value)||0);
+  $('resEquipo').textContent=$('equipo').value||'tu equipo';
+  $('kMax').textContent=H.puntosMaximos(puntos,restantes);
+  $('kClasificar').textContent=H.puntosNecesarios(puntos,metaC);
+  $('kSalvarse').textContent=H.puntosNecesarios(puntos,metaS);
+  const ritmo=restantes>0?(H.puntosNecesarios(puntos,metaC)/restantes):0;
+  $('lectura').textContent='Con '+puntos+' puntos y '+restantes+' partidos por jugar, el techo es '+H.puntosMaximos(puntos,restantes)+' puntos.'+
+    (H.estadoMeta(puntos,restantes,metaC)==='vivo'?' Para clasificar necesita promediar '+ritmo.toFixed(2).replace('.',',')+' puntos por partido (ganar suma 3, empatar 1).':'');
+  pintarCaminos('caminosClasificar','estadoClasificar',puntos,restantes,metaC);
+  pintarCaminos('caminosSalvarse','estadoSalvarse',puntos,restantes,metaS);
+  $('proximo').innerHTML=[['gana','Gana (+3)'],['empata','Empata (+1)'],['pierde','Pierde (+0)']].map(([r,etiqueta])=>{
+    const c=H.escenarioProximoPartido(puntos,restantes,metaC,r);
+    const s=H.escenarioProximoPartido(puntos,restantes,metaS,r);
+    return `<tr><td>${etiqueta}</td><td>${c.puntos} pts</td><td>${c.necesarios} en ${c.restantes}</td><td>${s.necesarios} en ${s.restantes}</td><td class="estado estado-${c.estado}">${textoEstado[c.estado]}</td></tr>`;
+  }).join('');
+  const q=new URLSearchParams({equipo:$('equipo').value,puntos,restantes,metaClasificar:metaC,metaSalvarse:metaS});
+  history.replaceState(null,'','?'+q);
+}
+for(const k of['equipo','puntos','restantes','metaClasificar','metaSalvarse'])$(k).addEventListener('input',actualizar);
+document.querySelectorAll('[data-preset]').forEach(b=>b.addEventListener('click',()=>{
+  const p=b.dataset.preset;
+  if(p==='ejemplo'){$('equipo').value='Mi equipo (ejemplo)';$('puntos').value=38;$('restantes').value=6;$('metaClasificar').value=52;$('metaSalvarse').value=42;}
+  if(p==='ultima'){$('equipo').value='Mi equipo (ejemplo)';$('puntos').value=50;$('restantes').value=1;$('metaClasificar').value=52;$('metaSalvarse').value=42;}
+  if(p==='comodo'){$('equipo').value='Mi equipo (ejemplo)';$('puntos').value=55;$('restantes').value=4;$('metaClasificar').value=52;$('metaSalvarse').value=42;}
+  actualizar();}));
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);$('copied').textContent='Enlace copiado: quien lo abra verá este escenario.';}catch(e){$('copied').textContent='Copia el enlace de la barra de direcciones: ya lleva tus números.';}});
+(function leerURL(){const q=new URLSearchParams(location.search);
+  for(const k of['equipo','puntos','restantes','metaClasificar','metaSalvarse'])if(q.has(k))$(k).value=q.get(k);
+  actualizar();})();
+</script></body></html>

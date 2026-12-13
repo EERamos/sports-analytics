@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tabla de posiciones interactiva · Herramientas · Sports Analytics</title>
+<meta name="description" content="Edita equipos y resultados y mira cómo se reordena la tabla: puntos, diferencia de goles y goles a favor. Equipos de ejemplo. Educación, no apuestas.">
+<meta name="theme-color" content="#f4efe3">
+<meta property="og:title" content="Tabla de posiciones interactiva"><meta property="og:type" content="website">
+<meta property="og:description" content="Suma un resultado y la tabla se reordena sola. ¿Qué pasa si gana el de abajo?">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="herramientas.css">
+</head><body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="masthead">
+<div class="mast-row"><p class="mast-name">Sports&nbsp;Analytics</p><p class="mast-meta">Eduardo Ramos, CFA · Datos reproducibles</p></div>
+<div class="rule-double" aria-hidden="true"></div>
+<p class="dateline">Herramientas · Liga · tabla de posiciones</p>
+<nav class="tools-nav" aria-label="Herramientas"><a href="../index.html">★ Inicio</a><a href="index.html">Todas</a><a href="elo-probabilidad.html">Elo → probabilidad</a><a href="xg-simulador.html">Simulador xG</a><a href="kelly-deportivo.html">Kelly deportivo</a><a href="conversor-momios.html">Momios</a><a href="escenarios-clasificacion.html">Clasificación</a><a href="comparador-jugadores.html">Radar</a><a href="conversor-ritmo.html">Ritmo</a><a href="tabla-posiciones.html" aria-current="page">Tabla</a></nav>
+</header>
+<main id="contenido">
+<h1 class="tool-h1">La tabla se <em>reordena sola</em>.</h1>
+<p class="def"><strong>En simple:</strong> una tabla de posiciones ordena a los equipos por puntos: 3 por victoria y 1 por empate. Si dos empatan en puntos, manda la diferencia de goles (los que metiste menos los que te metieron) y luego los goles a favor. Con esa regla, cualquier resultado nuevo reacomoda la tabla al instante.</p>
+<p class="note">Ejemplo con seis equipos inventados a mitad de torneo. Edita nombres y números, o suma un resultado abajo y mira quién sube y quién baja. El enlace guarda tu tabla para compartirla.</p>
+
+<section class="sec"><h2>1 · La tabla, ya ordenada</h2>
+<div class="tabla-scroll"><table>
+<thead><tr><th>#</th><th>Equipo</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th><th>Pts</th></tr></thead>
+<tbody id="tablaOrdenada"></tbody></table></div>
+<p class="note" id="lectura"></p>
+<p class="formula">puntos = 3 × ganados + empatados · desempate: DG, luego GF</p>
+</section>
+
+<section class="sec"><h2>2 · Suma un resultado</h2>
+<div class="card">
+<div class="row3">
+<div><label for="local">Local</label><select id="local"></select></div>
+<div><label for="golesLocal">Goles local</label><input type="number" id="golesLocal" value="2" min="0" step="1"></div>
+<div><label for="golesVisitante">Goles visitante</label><input type="number" id="golesVisitante" value="1" min="0" step="1"></div>
+</div>
+<div class="row2" style="margin-top:6px">
+<div><label for="visitante">Visitante</label><select id="visitante"></select></div>
+<div><label>&nbsp;</label><button type="button" id="aplicar" style="width:100%;padding:12px">Aplicar resultado y reordenar</button></div>
+</div>
+<p class="note" id="ultimoResultado" role="status"></p>
+</div>
+</section>
+
+<section class="sec"><h2>3 · Edita los equipos</h2>
+<div class="tabla-scroll"><table class="edit-table">
+<thead><tr><th>Equipo</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th></th></tr></thead>
+<tbody id="editor"></tbody></table></div>
+<div class="presets">
+<button type="button" id="agregar">+ Agregar equipo</button>
+<button type="button" id="restablecer">Volver al ejemplo</button>
+<button type="button" id="copy">Copiar enlace con esta tabla</button>
+</div>
+<p class="note" id="copied" role="status"></p>
+<p class="note">PJ (partidos jugados) y Pts se calculan solos: PJ = G + E + P. Si tu liga desempata distinto (duelo directo, por ejemplo), la tabla puede diferir en empates muy cerrados.</p>
+</section>
+
+<div class="disclaimer"><strong>Aviso:</strong> herramienta de educación y simulación, no consejo de apuestas. Los equipos del ejemplo son inventados; la tabla real depende de los datos que pongas.</div>
+</main>
+<footer><p class="mast-meta">Sports Analytics · Herramientas · <a href="escenarios-clasificacion.html">Escenarios de clasificación</a></p></footer>
+<script src="herramientas.js"></script>
+<script>
+const $=id=>document.getElementById(id), H=window.Herramientas;
+const EJEMPLO=[
+  {nombre:'Águilas (ejemplo)',ganados:8,empatados:3,perdidos:2,golesFavor:24,golesContra:13},
+  {nombre:'Tigres (ejemplo)',ganados:8,empatados:2,perdidos:3,golesFavor:21,golesContra:14},
+  {nombre:'Rayados (ejemplo)',ganados:7,empatados:4,perdidos:2,golesFavor:19,golesContra:12},
+  {nombre:'Pumas (ejemplo)',ganados:6,empatados:3,perdidos:4,golesFavor:17,golesContra:16},
+  {nombre:'Diablos (ejemplo)',ganados:4,empatados:4,perdidos:5,golesFavor:14,golesContra:18},
+  {nombre:'Gallos (ejemplo)',ganados:2,empatados:3,perdidos:8,golesFavor:9,golesContra:25}
+];
+let equipos=JSON.parse(JSON.stringify(EJEMPLO));
+function escapar(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function pintarTabla(){
+  const ordenada=H.ordenarTabla(equipos);
+  $('tablaOrdenada').innerHTML=ordenada.map(f=>`<tr${f.posicion===1?' class="hl"':''}>
+    <td>${f.posicion}</td><td>${escapar(f.nombre)}</td><td>${f.jugados}</td><td>${f.ganados}</td>
+    <td>${f.empatados}</td><td>${f.perdidos}</td><td>${f.golesFavor}</td><td>${f.golesContra}</td>
+    <td>${f.diferencia>0?'+':''}${f.diferencia}</td><td><strong>${f.puntos}</strong></td></tr>`).join('');
+  if(ordenada.length>=2){
+    const [primero,segundo]=ordenada;
+    $('lectura').textContent='Líder: '+primero.nombre+' con '+primero.puntos+' puntos, '+
+      (primero.puntos-segundo.puntos===0?'empatado en puntos con '+segundo.nombre+' y arriba por desempate.'
+        :(primero.puntos-segundo.puntos)+' arriba de '+segundo.nombre+'.');
+  }
+  const opciones=equipos.map((e,i)=>`<option value="${i}">${escapar(e.nombre)}</option>`).join('');
+  const loc=$('local').value,vis=$('visitante').value;
+  $('local').innerHTML=opciones;$('visitante').innerHTML=opciones;
+  if(loc!==''&&+loc<equipos.length)$('local').value=loc;
+  $('visitante').value=(vis!==''&&+vis<equipos.length&&vis!==$('local').value)?vis:(equipos.length>1?1:0);
+  actualizarURL();
+}
+function pintarEditor(){
+  $('editor').innerHTML=equipos.map((e,i)=>`<tr>
+    <td><input type="text" data-i="${i}" data-k="nombre" value="${escapar(e.nombre)}" aria-label="Nombre del equipo ${i+1}"></td>
+    ${['ganados','empatados','perdidos','golesFavor','golesContra'].map(k=>
+      `<td><input type="number" min="0" step="1" data-i="${i}" data-k="${k}" value="${e[k]}" aria-label="${k} de ${escapar(e.nombre)}"></td>`).join('')}
+    <td><button type="button" data-borrar="${i}" aria-label="Quitar ${escapar(e.nombre)}">✕</button></td></tr>`).join('');
+  $('editor').querySelectorAll('input').forEach(inp=>inp.addEventListener('input',()=>{
+    const i=+inp.dataset.i,k=inp.dataset.k;
+    equipos[i][k]=k==='nombre'?inp.value:Math.max(0,parseInt(inp.value)||0);
+    pintarTabla();
+  }));
+  $('editor').querySelectorAll('[data-borrar]').forEach(btn=>btn.addEventListener('click',()=>{
+    if(equipos.length<=2)return;
+    equipos.splice(+btn.dataset.borrar,1);pintarEditor();pintarTabla();
+  }));
+}
+function actualizarURL(){
+  const valor=equipos.map(e=>[encodeURIComponent(e.nombre),e.ganados,e.empatados,e.perdidos,e.golesFavor,e.golesContra].join(',')).join(';');
+  history.replaceState(null,'','?equipos='+valor);
+}
+$('aplicar').addEventListener('click',()=>{
+  const li=+$('local').value,vi=+$('visitante').value;
+  if(li===vi){$('ultimoResultado').textContent='Elige dos equipos distintos.';return;}
+  const gl=Math.max(0,parseInt($('golesLocal').value)||0),gv=Math.max(0,parseInt($('golesVisitante').value)||0);
+  const antes=H.ordenarTabla(equipos).map(f=>f.nombre);
+  equipos=H.aplicarResultado(equipos,li,vi,gl,gv);
+  pintarEditor();pintarTabla();
+  const despues=H.ordenarTabla(equipos).map(f=>f.nombre);
+  $('ultimoResultado').textContent='Sumado: '+equipos[li].nombre+' '+gl+'–'+gv+' '+equipos[vi].nombre+'.'+
+    (antes.join()!==despues.join()?' La tabla cambió de orden.':' El orden no cambió.');
+});
+$('agregar').addEventListener('click',()=>{
+  equipos.push({nombre:'Equipo nuevo (ejemplo)',ganados:0,empatados:0,perdidos:0,golesFavor:0,golesContra:0});
+  pintarEditor();pintarTabla();});
+$('restablecer').addEventListener('click',()=>{
+  equipos=JSON.parse(JSON.stringify(EJEMPLO));pintarEditor();pintarTabla();
+  $('ultimoResultado').textContent='Tabla de ejemplo restablecida.';});
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);$('copied').textContent='Enlace copiado: quien lo abra verá esta tabla.';}catch(e){$('copied').textContent='Copia el enlace de la barra de direcciones: ya lleva tu tabla.';}});
+(function leerURL(){const q=new URLSearchParams(location.search);
+  if(q.has('equipos')){
+    const lista=q.get('equipos').split(';').map(parte=>{
+      const [nombre,g,e,p,gf,gc]=parte.split(',');
+      return {nombre:decodeURIComponent(nombre||'Equipo'),ganados:+g||0,empatados:+e||0,perdidos:+p||0,golesFavor:+gf||0,golesContra:+gc||0};
+    }).filter(e=>e.nombre);
+    if(lista.length>=2)equipos=lista;
+  }
+  pintarEditor();pintarTabla();})();
+</script></body></html>

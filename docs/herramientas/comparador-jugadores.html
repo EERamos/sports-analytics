@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparador de jugadores (radar) · Herramientas · Sports Analytics</title>
+<meta name="description" content="Compara dos jugadores en seis métricas de 0 a 100 con un radar editable y enlace compartible. Presets de ejemplo. Educación, no apuestas.">
+<meta name="theme-color" content="#f4efe3">
+<meta property="og:title" content="Comparador de jugadores (radar)"><meta property="og:type" content="website">
+<meta property="og:description" content="Dos jugadores, seis métricas, un radar: quién gana en qué, de un vistazo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="herramientas.css">
+</head><body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="masthead">
+<div class="mast-row"><p class="mast-name">Sports&nbsp;Analytics</p><p class="mast-meta">Eduardo Ramos, CFA · Datos reproducibles</p></div>
+<div class="rule-double" aria-hidden="true"></div>
+<p class="dateline">Herramientas · Jugadores · radar</p>
+<nav class="tools-nav" aria-label="Herramientas"><a href="../index.html">★ Inicio</a><a href="index.html">Todas</a><a href="elo-probabilidad.html">Elo → probabilidad</a><a href="xg-simulador.html">Simulador xG</a><a href="kelly-deportivo.html">Kelly deportivo</a><a href="conversor-momios.html">Momios</a><a href="escenarios-clasificacion.html">Clasificación</a><a href="comparador-jugadores.html" aria-current="page">Radar</a><a href="conversor-ritmo.html">Ritmo</a><a href="tabla-posiciones.html">Tabla</a></nav>
+</header>
+<main id="contenido">
+<h1 class="tool-h1">Dos jugadores, <em>una telaraña</em>.</h1>
+<p class="def"><strong>En simple:</strong> un radar pone varias cualidades en una sola figura. Cada punta es una métrica calificada de 0 a 100: mientras más lejos del centro, mejor. Al dibujar dos jugadores encima, se ve de inmediato en qué gana cada uno, sin leer una tabla de números.</p>
+<p class="note">Ejemplo (datos inventados, solo para ver la forma): un <strong>delantero</strong> que remata mucho pero defiende poco, contra un <strong>mediocampista</strong> parejo en todo. Cambia nombres, métricas y valores; el enlace guarda tu comparación.</p>
+
+<div class="grid">
+<section class="card" aria-label="Datos de los jugadores">
+<h2>1 · Nombres y métricas (0–100)</h2>
+<div class="row2">
+<div><label for="nombreA">Jugador A (terracota)</label><input type="text" id="nombreA" value="Delantero (ejemplo)"></div>
+<div><label for="nombreB">Jugador B (azul)</label><input type="text" id="nombreB" value="Mediocampista (ejemplo)"></div>
+</div>
+<p class="note" style="margin:14px 0 4px">Cada fila: métrica · deslizador y valor de A · deslizador y valor de B.</p>
+<div id="metricas"></div>
+<div class="presets">
+<button type="button" data-preset="delantero">Ejemplo: delantero vs mediocampista</button>
+<button type="button" data-preset="portero">Ejemplo: portero vs defensa</button>
+<button type="button" data-preset="parejos">Ejemplo: dos parejos</button>
+<button type="button" id="copy">Copiar enlace</button>
+</div>
+<p class="note" id="copied" role="status"></p>
+</section>
+
+<section aria-label="Radar">
+<h2 style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);margin:0">2 · El radar</h2>
+<div class="radar-wrap"><svg id="radar" viewBox="0 0 560 500" role="img" aria-label="Gráfico radar de los dos jugadores"></svg></div>
+<div class="legend"><span id="legA"></span><span id="legB"></span></div>
+<p class="note" id="lectura"></p>
+<table><thead><tr><th>Métrica</th><th id="thA">A</th><th id="thB">B</th><th>Gana</th></tr></thead><tbody id="tablaRadar"></tbody></table>
+<p class="note">Ojo con la trampa del radar: el área de la figura depende del orden de las métricas, así que “se ve más grande” no siempre significa “es mejor”. Compara punta por punta, como en la tabla.</p>
+</section>
+</div>
+
+<div class="disclaimer"><strong>Aviso:</strong> herramienta de educación y visualización, no consejo de apuestas ni de fichajes. Los presets son ejemplos inventados; los números que importan son los que tú pongas.</div>
+</main>
+<footer><p class="mast-meta">Sports Analytics · Herramientas · <a href="xg-simulador.html">Simulador xG</a></p></footer>
+<script src="herramientas.js"></script>
+<script>
+const $=id=>document.getElementById(id), H=window.Herramientas;
+const PRESETS={
+  delantero:{a:'Delantero (ejemplo)',b:'Mediocampista (ejemplo)',
+    metricas:['Remate','Velocidad','Pase','Regate','Defensa','Físico'],
+    va:[88,82,64,79,32,71],vb:[58,66,87,72,68,74]},
+  portero:{a:'Portero (ejemplo)',b:'Defensa (ejemplo)',
+    metricas:['Reflejos','Salida','Juego aéreo','Pase','Posición','Físico'],
+    va:[90,62,78,58,84,76],vb:[55,70,85,74,88,89]},
+  parejos:{a:'Jugador A (ejemplo)',b:'Jugador B (ejemplo)',
+    metricas:['Remate','Velocidad','Pase','Regate','Defensa','Físico'],
+    va:[70,72,68,71,69,70],vb:[69,70,72,68,71,69]}
+};
+let estado=JSON.parse(JSON.stringify(PRESETS.delantero));
+function construirFilas(){
+  $('metricas').innerHTML=estado.metricas.map((m,i)=>`
+  <div class="metric-row">
+    <input type="text" id="met${i}" value="${m.replace(/"/g,'&quot;')}" aria-label="Nombre de la métrica ${i+1}">
+    <input type="range" id="ra${i}" min="0" max="100" step="1" value="${estado.va[i]}" aria-label="${m}, jugador A">
+    <input type="number" id="na${i}" min="0" max="100" step="1" value="${estado.va[i]}" aria-label="${m}, valor A">
+    <input type="range" id="rb${i}" min="0" max="100" step="1" value="${estado.vb[i]}" aria-label="${m}, jugador B">
+    <input type="number" id="nb${i}" min="0" max="100" step="1" value="${estado.vb[i]}" aria-label="${m}, valor B">
+  </div>`).join('');
+  estado.metricas.forEach((_,i)=>{
+    $('met'+i).addEventListener('input',e=>{estado.metricas[i]=e.target.value;actualizar();});
+    for(const lado of['a','b']){
+      $('r'+lado+i).addEventListener('input',e=>{fijar(lado,i,e.target.value);});
+      $('n'+lado+i).addEventListener('input',e=>{fijar(lado,i,e.target.value);});
+    }
+  });
+}
+function fijar(lado,i,valor){
+  const v=H.limitar0100(parseFloat(valor));
+  estado[lado==='a'?'va':'vb'][i]=v;
+  $('r'+lado+i).value=v;$('n'+lado+i).value=v;
+  actualizar();
+}
+function escapar(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function dibujar(){
+  const cx=280,cy=250,radio=165,n=estado.metricas.length;
+  let svg='';
+  for(const nivel of[25,50,75,100]){
+    const pts=H.poligonoRadar(cx,cy,radio,Array(n).fill(nivel));
+    svg+=`<polygon points="${pts}" fill="none" stroke="#c9bfa5" stroke-width="1"/>`;
+    svg+=`<text x="${cx+4}" y="${cy-radio*nivel/100+12}" font-family="IBM Plex Mono" font-size="11" fill="#4a4335">${nivel}</text>`;
+  }
+  estado.metricas.forEach((m,i)=>{
+    const borde=H.puntoRadar(cx,cy,radio,100,i,n);
+    const etiqueta=H.puntoRadar(cx,cy,radio+38,100,i,n);
+    const ancla=etiqueta.x<cx-12?'end':etiqueta.x>cx+12?'start':'middle';
+    svg+=`<line x1="${cx}" y1="${cy}" x2="${borde.x}" y2="${borde.y}" stroke="#c9bfa5"/>`;
+    svg+=`<text x="${etiqueta.x}" y="${etiqueta.y}" text-anchor="${ancla}" font-family="IBM Plex Mono" font-size="14" fill="#1a1712">${escapar(m)}</text>`;
+  });
+  svg+=`<polygon points="${H.poligonoRadar(cx,cy,radio,estado.vb)}" fill="rgba(61,126,166,.28)" stroke="#3d7ea6" stroke-width="2.5"/>`;
+  svg+=`<polygon points="${H.poligonoRadar(cx,cy,radio,estado.va)}" fill="rgba(181,80,42,.30)" stroke="#b5502a" stroke-width="2.5"/>`;
+  estado.va.forEach((v,i)=>{const p=H.puntoRadar(cx,cy,radio,v,i,n);svg+=`<circle cx="${p.x}" cy="${p.y}" r="4.5" fill="#b5502a"/>`;});
+  estado.vb.forEach((v,i)=>{const p=H.puntoRadar(cx,cy,radio,v,i,n);svg+=`<circle cx="${p.x}" cy="${p.y}" r="4.5" fill="#3d7ea6"/>`;});
+  $('radar').innerHTML=svg;
+}
+function actualizar(){
+  estado.a=$('nombreA').value;estado.b=$('nombreB').value;
+  dibujar();
+  const promA=H.promedio(estado.va),promB=H.promedio(estado.vb);
+  const ganadores=H.ganadoresPorMetrica(estado.va,estado.vb);
+  const ganaA=ganadores.filter(g=>g==='A').length,ganaB=ganadores.filter(g=>g==='B').length;
+  $('legA').innerHTML='<span style="color:#b5502a">■</span> '+escapar(estado.a)+' · promedio '+promA.toFixed(1).replace('.',',');
+  $('legB').innerHTML='<span style="color:#3d7ea6">■</span> '+escapar(estado.b)+' · promedio '+promB.toFixed(1).replace('.',',');
+  $('thA').textContent=estado.a;$('thB').textContent=estado.b;
+  $('lectura').textContent=estado.a+' gana en '+ganaA+' de 6 métricas y '+estado.b+' en '+ganaB+
+    '. En promedio: '+promA.toFixed(1).replace('.',',')+' contra '+promB.toFixed(1).replace('.',',')+'.';
+  $('tablaRadar').innerHTML=estado.metricas.map((m,i)=>`<tr><td>${escapar(m)}</td><td>${estado.va[i]}</td><td>${estado.vb[i]}</td><td>${ganadores[i]==='empate'?'Empate':escapar(ganadores[i]==='A'?estado.a:estado.b)}</td></tr>`).join('');
+  const q=new URLSearchParams({a:estado.a,b:estado.b,m:estado.metricas.join('|'),va:estado.va.join(','),vb:estado.vb.join(',')});
+  history.replaceState(null,'','?'+q);
+}
+$('nombreA').addEventListener('input',actualizar);
+$('nombreB').addEventListener('input',actualizar);
+document.querySelectorAll('[data-preset]').forEach(btn=>btn.addEventListener('click',()=>{
+  estado=JSON.parse(JSON.stringify(PRESETS[btn.dataset.preset]));
+  $('nombreA').value=estado.a;$('nombreB').value=estado.b;
+  construirFilas();actualizar();}));
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);$('copied').textContent='Enlace copiado: quien lo abra verá esta comparación.';}catch(e){$('copied').textContent='Copia el enlace de la barra de direcciones: ya lleva tus números.';}});
+(function leerURL(){const q=new URLSearchParams(location.search);
+  if(q.has('a'))estado.a=q.get('a');if(q.has('b'))estado.b=q.get('b');
+  if(q.has('m')){const m=q.get('m').split('|');if(m.length===6)estado.metricas=m;}
+  for(const k of['va','vb'])if(q.has(k)){const v=q.get(k).split(',').map(Number);
+    if(v.length===6&&v.every(isFinite))estado[k]=v.map(H.limitar0100);}
+  $('nombreA').value=estado.a;$('nombreB').value=estado.b;
+  construirFilas();actualizar();})();
+</script></body></html>

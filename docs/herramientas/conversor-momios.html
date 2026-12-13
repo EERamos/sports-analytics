@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conversor de momios · Herramientas · Sports Analytics</title>
+<meta name="description" content="Convierte momios americanos, decimales y fraccionales, mira la probabilidad implícita y el margen (overround) de un 1X2. Educación, no apuestas.">
+<meta name="theme-color" content="#f4efe3">
+<meta property="og:title" content="Conversor de momios"><meta property="og:type" content="website">
+<meta property="og:description" content="+150, 2.50 y 3/2 dicen lo mismo: 40% implícito. Convierte y descubre el margen de la casa.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="herramientas.css">
+</head><body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="masthead">
+<div class="mast-row"><p class="mast-name">Sports&nbsp;Analytics</p><p class="mast-meta">Eduardo Ramos, CFA · Datos reproducibles</p></div>
+<div class="rule-double" aria-hidden="true"></div>
+<p class="dateline">Herramientas · Momios · probabilidad implícita</p>
+<nav class="tools-nav" aria-label="Herramientas"><a href="../index.html">★ Inicio</a><a href="index.html">Todas</a><a href="elo-probabilidad.html">Elo → probabilidad</a><a href="xg-simulador.html">Simulador xG</a><a href="kelly-deportivo.html">Kelly deportivo</a><a href="conversor-momios.html" aria-current="page">Momios</a><a href="escenarios-clasificacion.html">Clasificación</a><a href="comparador-jugadores.html">Radar</a><a href="conversor-ritmo.html">Ritmo</a><a href="tabla-posiciones.html">Tabla</a></nav>
+</header>
+<main id="contenido">
+<h1 class="tool-h1">El mismo momio, <em>tres idiomas</em>.</h1>
+<p class="def"><strong>En simple:</strong> un momio es un precio. Dice cuánto te pagan si aciertas y, de paso, qué probabilidad está suponiendo quien lo pone. El americano (+150), el decimal (2.50) y el fraccional (3/2) pueden decir exactamente lo mismo: si apuestas 100 y ganas, te devuelven 250 en total. Ese precio supone que el evento pasa unas 40 de cada 100 veces.</p>
+<p class="note">Ejemplo: <strong>+150 = 2.50 = 3/2 → 40% de probabilidad implícita</strong>. Edita cualquiera de los tres formatos y los demás se mueven solos. El enlace guarda tus números para compartirlos.</p>
+
+<div class="grid">
+<section class="card" aria-label="Conversor de un momio">
+<h2>1 · Un momio, tres formatos</h2>
+<div class="row3">
+<div><label for="americano">Americano</label><input type="number" id="americano" value="150" step="5"></div>
+<div><label for="decimal">Decimal</label><input type="number" id="decimal" value="2.50" step="0.01" min="1.01"></div>
+<div><label for="fraccional">Fraccional</label><input type="text" id="fraccional" value="3/2" inputmode="text"></div>
+</div>
+<label for="apuesta">Apuesta de ejemplo ($)</label>
+<input type="number" id="apuesta" value="100" step="10" min="0">
+<div class="presets">
+<button type="button" data-preset="150">+150 (ejemplo)</button>
+<button type="button" data-preset="-110">−110 (el clásico)</button>
+<button type="button" data-preset="100">+100 (volado)</button>
+<button type="button" data-preset="-200">−200 (favorito)</button>
+<button type="button" id="copy">Copiar enlace</button>
+</div>
+<p class="note" id="copied" role="status"></p>
+<p class="note" id="error" role="alert"></p>
+</section>
+
+<section aria-label="Lectura del momio">
+<h2 style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);margin:0">2 · Lo que el precio supone</h2>
+<p class="big" id="prob">—</p>
+<p class="note" id="lectura"></p>
+<div class="kpis">
+<div class="kpi"><b id="kTotal">—</b><span>Te devuelven en total</span></div>
+<div class="kpi"><b id="kGanancia">—</b><span>Ganancia neta si aciertas</span></div>
+<div class="kpi"><b id="kVeces">—</b><span>Veces de 100 que debe pasar para empatar</span></div>
+</div>
+<p class="formula">probabilidad implícita = 1 / momio decimal</p>
+<p class="note">Con signo + el número americano es la ganancia por cada 100 apostados; con signo − es cuánto debes apostar para ganar 100. El decimal incluye tu dinero de vuelta; el fraccional es solo la ganancia contra lo apostado.</p>
+</section>
+</div>
+
+<section class="sec"><h2>3 · El margen escondido: overround 1X2</h2>
+<p class="note">En un partido hay tres precios: gana el local (1), empate (X) y gana el visitante (2). Si sumas sus probabilidades implícitas, casi nunca da 100%: da más. Ese exceso es el <strong>overround</strong>, el margen de la casa. Ejemplo editable: 2.10 / 3.30 / 3.40.</p>
+<div class="grid">
+<section class="card" aria-label="Momios 1X2">
+<div class="row3">
+<div><label for="o1">1 · Local (decimal)</label><input type="number" id="o1" value="2.10" step="0.01" min="1.01"></div>
+<div><label for="ox">X · Empate</label><input type="number" id="ox" value="3.30" step="0.01" min="1.01"></div>
+<div><label for="o2">2 · Visitante</label><input type="number" id="o2" value="3.40" step="0.01" min="1.01"></div>
+</div>
+<div class="presets"><button type="button" id="presetJusto">Precios justos (sin margen)</button><button type="button" id="presetEjemplo">Volver al ejemplo</button></div>
+</section>
+<section aria-label="Overround">
+<p class="big" id="over">—</p>
+<div class="bar" aria-hidden="true"><i id="bar1"></i><i id="barX"></i><i id="bar2"></i></div>
+<div class="legend"><span id="leg1"></span><span id="legX"></span><span id="leg2"></span></div>
+<p class="note" id="lecturaOver"></p>
+<table><thead><tr><th>Resultado</th><th>Momio</th><th>Implícita</th><th>Justa (sin margen)</th></tr></thead><tbody id="tabla1x2"></tbody></table>
+<p class="note">La probabilidad “justa” reparte el margen proporcionalmente: es la mejor estimación de lo que la casa realmente cree, antes de cobrar su comisión.</p>
+</section>
+</div>
+</section>
+
+<div class="disclaimer"><strong>Aviso:</strong> herramienta de educación y simulación, no consejo de apuestas. Entender el precio no lo vuelve bueno: con margen en contra, apostar al azar pierde dinero en promedio.</div>
+</main>
+<footer><p class="mast-meta">Sports Analytics · Herramientas · <a href="kelly-deportivo.html">Kelly deportivo: cuánto apostar sin quebrarte</a></p></footer>
+<script src="herramientas.js"></script>
+<script>
+const $=id=>document.getElementById(id), H=window.Herramientas;
+const pct=p=>(p*100).toFixed(1).replace('.',',')+'%';
+const dinero=v=>'$'+v.toFixed(2).replace('.',',');
+let decimalActual=2.5;
+function mostrar(desde){
+  const d=decimalActual, p=H.probabilidadImplicita(d);
+  if(p===null){$('error').textContent='Ese momio no es válido: el decimal debe ser mayor que 1 y el americano, de ±100 en adelante.';return;}
+  $('error').textContent='';
+  if(desde!=='americano')$('americano').value=H.decimalAAmericano(d);
+  if(desde!=='decimal')$('decimal').value=d.toFixed(2);
+  if(desde!=='fraccional'){const f=H.decimalAFraccional(d);$('fraccional').value=f.num+'/'+f.den;}
+  const apuesta=parseFloat($('apuesta').value)||0, pago=H.pago(d,apuesta);
+  $('prob').textContent=pct(p);
+  $('lectura').textContent='Este precio supone que el evento ocurre unas '+Math.round(p*100)+' de cada 100 veces. Si tú crees que ocurre más seguido que eso, el precio te conviene; si menos, no.';
+  $('kTotal').textContent=dinero(pago.total);$('kGanancia').textContent=dinero(pago.ganancia);
+  $('kVeces').textContent=Math.round(p*100)+' de 100';
+  actualizarURL();
+}
+function desdeAmericano(){const d=H.americanoADecimal(parseFloat($('americano').value));if(d!==null){decimalActual=d;mostrar('americano');}else mostrar('americano');}
+function desdeDecimal(){const d=parseFloat($('decimal').value);if(H.probabilidadImplicita(d)!==null){decimalActual=d;mostrar('decimal');}}
+function desdeFraccional(){const m=$('fraccional').value.trim().match(/^(\d+(?:[.,]\d+)?)\s*\/\s*(\d+(?:[.,]\d+)?)$/);
+  if(!m){$('error').textContent='Escribe la fracción como 3/2.';return;}
+  const d=H.fraccionalADecimal(parseFloat(m[1].replace(',','.')),parseFloat(m[2].replace(',','.')));
+  if(d!==null){decimalActual=d;mostrar('fraccional');}}
+function mostrar1X2(){
+  const ds=[$('o1'),$('ox'),$('o2')].map(i=>parseFloat(i.value));
+  const over=H.overround(ds), justas=H.probabilidadesJustas(ds);
+  if(over===null||justas===null){$('over').textContent='—';$('lecturaOver').textContent='Revisa los tres momios: cada decimal debe ser mayor que 1.';return;}
+  $('over').textContent='+'+pct(over);
+  const nombres=['1 · Local','X · Empate','2 · Visitante'], barras=[$('bar1'),$('barX'),$('bar2')], legs=[$('leg1'),$('legX'),$('leg2')];
+  ds.forEach((d,i)=>{barras[i].style.width=(justas[i]*100)+'%';legs[i].textContent=nombres[i]+' '+pct(justas[i]);});
+  $('lecturaOver').textContent='Las tres probabilidades implícitas suman '+pct(1+over)+': sobran '+pct(over)+' puntos. Ese exceso es el margen de la casa; la barra muestra las probabilidades ya sin margen.';
+  $('tabla1x2').innerHTML=ds.map((d,i)=>`<tr><td>${nombres[i]}</td><td>${d.toFixed(2)}</td><td>${pct(H.probabilidadImplicita(d))}</td><td>${pct(justas[i])}</td></tr>`).join('');
+  actualizarURL();
+}
+function actualizarURL(){
+  const q=new URLSearchParams({dec:decimalActual.toFixed(4),apuesta:$('apuesta').value,o1:$('o1').value,ox:$('ox').value,o2:$('o2').value});
+  history.replaceState(null,'','?'+q);
+}
+$('americano').addEventListener('input',desdeAmericano);
+$('decimal').addEventListener('input',desdeDecimal);
+$('fraccional').addEventListener('input',desdeFraccional);
+$('apuesta').addEventListener('input',()=>mostrar());
+['o1','ox','o2'].forEach(id=>$(id).addEventListener('input',mostrar1X2));
+document.querySelectorAll('[data-preset]').forEach(b=>b.addEventListener('click',()=>{
+  $('americano').value=b.dataset.preset;desdeAmericano();}));
+$('presetJusto').addEventListener('click',()=>{$('o1').value='2.00';$('ox').value='4.00';$('o2').value='4.00';mostrar1X2();});
+$('presetEjemplo').addEventListener('click',()=>{$('o1').value='2.10';$('ox').value='3.30';$('o2').value='3.40';mostrar1X2();});
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);$('copied').textContent='Enlace copiado: quien lo abra verá estos mismos momios.';}catch(e){$('copied').textContent='Copia el enlace de la barra de direcciones: ya lleva tus números.';}});
+(function leerURL(){const q=new URLSearchParams(location.search);
+  if(q.has('dec')&&H.probabilidadImplicita(parseFloat(q.get('dec')))!==null)decimalActual=parseFloat(q.get('dec'));
+  for(const k of['apuesta','o1','ox','o2'])if(q.has(k))$(k).value=q.get(k);
+  mostrar();mostrar1X2();})();
+</script></body></html>
