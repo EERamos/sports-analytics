@@ -13,8 +13,8 @@ function sortable(tableSel,rows,render,defaultKey){let key=defaultKey,dir=-1;
   if(key===th.dataset.key)dir*=-1;else{key=th.dataset.key;dir=-1;}draw();});});draw();}
 const pct=(v,d=1)=>(100*v).toFixed(d)+"%";
 const num=v=>Math.round(v).toLocaleString("es");
-const fx=(v,d=3)=>v==null?"—":v.toFixed(d);
-const sg=(v,d=2)=>v==null?"—":(v>0?"+":"")+v.toFixed(d);
+const fx=(v,d=3)=>v==null?"-":v.toFixed(d);
+const sg=(v,d=2)=>v==null?"-":(v>0?"+":"")+v.toFixed(d);
 let DATA=null;
 function render(){const v=document.querySelector('input[name="heca-view"]:checked').value;
  const cfg={cells:[DATA.cells,"hold_pct",x=>pct(x,1)],gap:[DATA.contrasts,"hold_gap_96_128_pp",x=>sg(x,2)+" pp"],pair:[DATA.pair_cells,"hold_pct",x=>pct(x,1)],own:[DATA.draw_cohort_cells,"hold_pct",x=>pct(x,1)],corr:[DATA.correlations,"r",x=>"r="+x.toFixed(3)]}[v];
