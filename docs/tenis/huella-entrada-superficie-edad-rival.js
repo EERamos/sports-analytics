@@ -13,7 +13,7 @@ function sortable(tableSel,rows,render,defaultKey){let key=defaultKey,dir=-1;
   if(key===th.dataset.key)dir*=-1;else{key=th.dataset.key;dir=-1;}draw();});});draw();}
 const pct=(v,d=1)=>(100*v).toFixed(d)+"%";
 const num=v=>Math.round(v).toLocaleString("es");
-const fx=(v,d=3)=>v==null?"—":v.toFixed(d);
+const fx=(v,d=3)=>v==null?"-":v.toFixed(d);
 const sg=(v,d=2)=>(v>0?"+":"")+v.toFixed(d);
 let DATA=null;
 function render(){const v=document.querySelector('input[name="hese-view"]:checked').value;
