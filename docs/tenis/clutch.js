@@ -73,7 +73,7 @@ const RANKS = {
     note: "Set decisivo % (mín. 40): Alcaraz 72.4% (71/98). Persistencia: r = 0.34, la mayor de las tres."},
   bp_save: {rows: () => DATA.bp_save_ranking_min300.slice(0, 15), key: "bp_save_pct",
     fmt: (v) => (100 * v).toFixed(1) + "%", sub: (r) => `delta ${r.bp_delta >= 0 ? "+" : ""}${(100 * r.bp_delta).toFixed(1)} pts`,
-    note: "BP salvados % (mín. 300): Karlovic 73.5% con delta +0.0 — es el saque, no el momento."},
+    note: "BP salvados % (mín. 300): Karlovic 73.5% con delta +0.0, es el saque, no el momento."},
   bp_delta: {rows: () => DATA.bp_delta_ranking_min500.slice(0, 15), key: "bp_delta",
     fmt: (v) => (v >= 0 ? "+" : "") + (100 * v).toFixed(1) + " pts",
     sub: (r) => `salva ${(100 * r.bp_save_pct).toFixed(1)}% · saque ${(100 * r.serve_pct).toFixed(1)}%`,
@@ -99,7 +99,7 @@ function renderTable() {
   document.querySelector("#clutch-table tbody").innerHTML = rows.map((r) => `<tr>
     <td class="player">${r.player}</td><td class="num">${r.matches}</td>
     <td class="num">${(100 * r.tb_pct).toFixed(1)}%</td><td class="num">${r.tb_w}/${r.tb}</td>
-    <td class="num">${r.dec_pct !== null ? (100 * r.dec_pct).toFixed(1) + "%" : "—"}</td>
+    <td class="num">${r.dec_pct !== null ? (100 * r.dec_pct).toFixed(1) + "%" : "-"}</td>
     <td class="num">${(100 * r.bp_save_pct).toFixed(1)}%</td>
     <td class="num">${r.bp_delta >= 0 ? "+" : ""}${(100 * r.bp_delta).toFixed(1)}</td>
     <td class="num">${(100 * r.serve_pct).toFixed(1)}%</td></tr>`).join("");

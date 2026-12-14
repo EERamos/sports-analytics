@@ -24,7 +24,7 @@ function render(){const v=document.querySelector('input[name="tp-view"]:checked'
 function renderTable(rows){document.querySelector("#tp-table tbody").innerHTML=rows.map(r=>`<tr>
  <td class="player">${r.qb}</td><td class="num">${r.year}</td><td class="num">${r.att}</td>
  <td class="num">${pct(r.deep_share)}</td><td class="num">${r.adot.toFixed(2)}</td>
- <td class="num">${r.epa.toFixed(3)}</td><td class="num">${r.deep_epa==null?"—":r.deep_epa.toFixed(3)}</td></tr>`).join("");}
+ <td class="num">${r.epa.toFixed(3)}</td><td class="num">${r.deep_epa==null?"-":r.deep_epa.toFixed(3)}</td></tr>`).join("");}
 fetch("../data/nfl_deep.json").then(r=>r.json()).then(d=>{DATA=d;render();
  sortable("#tp-table",d.qb_seasons,renderTable,"deep_share");
  document.querySelectorAll('input[name="tp-view"]').forEach(el=>el.addEventListener("change",render));

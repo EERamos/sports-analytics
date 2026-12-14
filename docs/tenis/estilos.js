@@ -27,7 +27,7 @@ function render(){const v=document.querySelector('input[name="es-view"]:checked'
 function renderTable(rows){document.querySelector("#es-table tbody").innerHTML=rows.slice(0,25).map(r=>`<tr>
  <td class="player">${r.player}</td><td class="team-cell">${r.archetype}</td>
  <td class="num">${pct(r.ace_pct,2)}</td><td class="num">${pct(r.serve_won_pct)}</td>
- <td class="num">${pct(r.return_won_pct)}</td><td class="num">${r.height_cm??"—"}</td></tr>`).join("");}
+ <td class="num">${pct(r.return_won_pct)}</td><td class="num">${r.height_cm??"-"}</td></tr>`).join("");}
 fetch("../data/atp_matchup_styles.json").then(r=>r.json()).then(d=>{DATA=d;render();
  sortable("#es-table",d.players,renderTable,"return_won_pct");
  document.querySelectorAll('input[name="es-view"]').forEach(el=>el.addEventListener("change",render));

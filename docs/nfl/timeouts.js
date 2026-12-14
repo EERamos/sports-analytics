@@ -13,7 +13,7 @@ function sortable(tableSel,rows,render,defaultKey){let key=defaultKey,dir=-1;
   if(key===th.dataset.key)dir*=-1;else{key=th.dataset.key;dir=-1;}draw();});});draw();}
 const pct=(v,d=1)=>(100*v).toFixed(d)+"%";
 const num=v=>Math.round(v).toLocaleString("es");
-const sgn=(v,d=3)=>(v==null?"—":(v>=0?"+":"")+v.toFixed(d));
+const sgn=(v,d=3)=>(v==null?"-":(v>=0?"+":"")+v.toFixed(d));
 let DATA=null;
 function render(){const v=document.querySelector('input[name="to-view"]:checked').value;
  if(v==="reloj"){bars("#to-bars",DATA.by_clock,"next_resid_signed",x=>sgn(x),r=>r.group,r=>"n="+num(r.n)+" · WP del que pide "+pct(r.caller_wp));}

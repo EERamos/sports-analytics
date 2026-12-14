@@ -16,7 +16,7 @@ const num=v=>Math.round(v).toLocaleString("es");
 let DATA=null;
 
 function render(){const v=document.querySelector('input[name="tc-view"]:checked').value;
- const sub=r=>"n="+num(r.n)+" · "+r.total_points_mean.toFixed(1)+" pts · pase "+r.pass_epa_pp.toFixed(3)+" · total_line "+(r.total_line_mean==null?"—":r.total_line_mean.toFixed(1));
+ const sub=r=>"n="+num(r.n)+" · "+r.total_points_mean.toFixed(1)+" pts · pase "+r.pass_epa_pp.toFixed(3)+" · total_line "+(r.total_line_mean==null?"-":r.total_line_mean.toFixed(1));
  if(v==="viento"){bars("#tc-bars",DATA.by_wind,"epa_per_play",x=>x.toFixed(3),r=>r.group,sub);}
  else if(v==="temp"){bars("#tc-bars",DATA.by_temp,"epa_per_play",x=>x.toFixed(3),r=>r.group,sub);}
  else if(v==="superficie"){bars("#tc-bars",DATA.by_surface,"epa_per_play",x=>x.toFixed(3),r=>r.group,sub);}
