@@ -2,7 +2,7 @@
 """
 F1: ritmo de carrera corregido (corrected race pace) con FastF1.
 
-Método (documentado, pendiente de datos — ver f1/README.md):
+Método (documentado, pendiente de datos, ver f1/README.md):
   1. Vueltas "limpias": IsAccurate, sin pit in/out, bandera verde
      (TrackStatus == "1"), sin la primera vuelta.
   2. Corrección de combustible: el coche pierde ~0.03 s/vuelta por cada

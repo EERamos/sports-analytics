@@ -26,7 +26,7 @@ function render(){const v=document.querySelector('input[name="hs-view"]:checked'
   league:"Hold 86.31% (1–4) contra 78.17% sin siembra; no todo es monótono: ace 9–16 (10.05%) supera a 5–8 (9.79%).",
   gaps:"La brecha mayor es hold (+8.14 pp) y BP salvados (+5.22 pp); doble falta −0.39 pp.",
   surface:"En hierba el hold 1–4 llega a 88.85% contra 81.32% sin siembra; en tierra 80.81% contra 74.45%."}[v];}
-function renderTable(rows){document.querySelector("#hs-table tbody").innerHTML=rows.map(r=>`<tr><td class="player">${r.name}</td><td class="num">${num(r.matches)}</td><td class="num">${pct(r.seeded_share,1)}</td><td class="num">${r.seed_median==null?"—":r.seed_median}</td><td class="num">${pct(r.hold_pct,2)}</td><td class="num">${pct(r.return_won_pct,2)}</td></tr>`).join("");}
+function renderTable(rows){document.querySelector("#hs-table tbody").innerHTML=rows.map(r=>`<tr><td class="player">${r.name}</td><td class="num">${num(r.matches)}</td><td class="num">${pct(r.seeded_share,1)}</td><td class="num">${r.seed_median==null?"-":r.seed_median}</td><td class="num">${pct(r.hold_pct,2)}</td><td class="num">${pct(r.return_won_pct,2)}</td></tr>`).join("");}
 fetch("../data/atp_style_seed_cohorts.json").then(r=>r.json()).then(d=>{DATA=d;render();
  sortable("#hs-table",DATA.players_seeded,renderTable,"return_won_pct");
  document.querySelectorAll('input[name="hs-view"]').forEach(el=>el.addEventListener("change",render));

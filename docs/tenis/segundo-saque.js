@@ -43,12 +43,12 @@ function renderBars(){const v=VIEWS[document.querySelector('input[name="ss-rank"
  bars("#ss-bars",rows,v[1],x=>(100*x).toFixed(1)+"%",r=>r.player,r=>`${r[v[2]].toLocaleString("es")} puntos`);
  document.querySelector("#ss-note").textContent=v[3];}
 function renderTable(rows){document.querySelector("#ss-table tbody").innerHTML=rows.slice(0,40).map(r=>`<tr>
- <td class="player">${r.player}</td><td class="num">${r.return_vs_second_pct!=null?(100*r.return_vs_second_pct).toFixed(1)+"%":"—"}</td>
+ <td class="player">${r.player}</td><td class="num">${r.return_vs_second_pct!=null?(100*r.return_vs_second_pct).toFixed(1)+"%":"-"}</td>
  <td class="num">${r.opp_second_pts.toLocaleString("es")}</td>
- <td class="num">${r.second_won_pct!=null?(100*r.second_won_pct).toFixed(1)+"%":"—"}</td>
+ <td class="num">${r.second_won_pct!=null?(100*r.second_won_pct).toFixed(1)+"%":"-"}</td>
  <td class="num">${r.second_pts.toLocaleString("es")}</td>
- <td class="num">${r.df_pct_of_second!=null?(100*r.df_pct_of_second).toFixed(1)+"%":"—"}</td>
- <td class="num">${r.first_won_pct!=null?(100*r.first_won_pct).toFixed(1)+"%":"—"}</td></tr>`).join("");}
+ <td class="num">${r.df_pct_of_second!=null?(100*r.df_pct_of_second).toFixed(1)+"%":"-"}</td>
+ <td class="num">${r.first_won_pct!=null?(100*r.first_won_pct).toFixed(1)+"%":"-"}</td></tr>`).join("");}
 fetch("../data/atp_second_serve.json").then(r=>r.json()).then(d=>{DATA=d;renderBars();
  const both=d.attack_career_min1500.filter(r=>r.second_pts>=1500);
  scatter("#ss-scatter","#ss-tooltip",both,r=>100*r.df_pct_of_second,r=>100*r.second_won_pct,{

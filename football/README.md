@@ -1,4 +1,4 @@
-# Fútbol — sub-proyecto del monorepo Sports Analytics
+# Fútbol, sub-proyecto del monorepo Sports Analytics
 
 - **Código:** `football/src/` (un script por pieza, solo biblioteca estándar).
 - **Datos:** StatsBomb open data, Mundial 2022 (no comercial, con atribución);

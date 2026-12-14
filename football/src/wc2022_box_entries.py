@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entradas al área por tipo de pase y zonas de cutback — WC2022.
+Entradas al área por tipo de pase y zonas de cutback, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: pase clave (pieza 76) condicionó a que hubiera tiro
 (1,430 tiros); toques en el área (100) midió recepción. Esta mide TODOS los

@@ -1,4 +1,4 @@
-# F1 — Temporada 2026 (Jolpica) + ritmo corregido (FastF1)
+# F1, Temporada 2026 (Jolpica) + ritmo corregido (FastF1)
 
 **Estado: publicado.** `docs/f1/index.html` trae la temporada 2026 completa
 con Jolpica-F1 (CC BY-NC-SA 4.0, sin credenciales): Antonelli campeón

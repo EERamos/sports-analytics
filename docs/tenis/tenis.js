@@ -83,7 +83,7 @@ function renderTable() {
     <td class="player">${r.name}</td><td class="team-cell">${r.ioc}</td>
     <td class="num">${Math.round(r.elo)}</td><td class="num">${Math.round(r.elo_hard)}</td>
     <td class="num">${Math.round(r.elo_clay)}</td><td class="num">${Math.round(r.elo_grass)}</td>
-    <td class="num">${r.serve_pct ?? "—"}</td><td class="num">${r.return_pct ?? "—"}</td>
+    <td class="num">${r.serve_pct ?? "-"}</td><td class="num">${r.return_pct ?? "-"}</td>
     <td class="num">${r.recent_w}–${r.recent_l}</td></tr>`).join("");
 }
 

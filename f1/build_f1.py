@@ -1,6 +1,6 @@
 """F1 2026 con Jolpica-F1 (sucesor de Ergast), sin credenciales.
 
-Fuente: https://api.jolpi.ca/ergast/f1/ — libre para uso no comercial,
+Fuente: https://api.jolpi.ca/ergast/f1/, libre para uso no comercial,
 datos CC BY-NC-SA 4.0, atribución requerida, User-Agent propio,
 límite 4 req/s y 500/hora. OpenF1 (api.openf1.org, histórico desde 2023,
 CC BY-NC-SA, uso educativo/no comercial) queda documentado como ruta de

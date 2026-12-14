@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Pase hacia atrás, denominador completo — Mundial 2022.
+Pase hacia atrás, denominador completo, Mundial 2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: pases progresivos (104) solo pases COMPLETOS de juego
 abierto y el hacia atrás (dx<0) fue una fila de contraste; diagonal (172)

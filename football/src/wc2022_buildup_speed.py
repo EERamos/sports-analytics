@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Velocidad de construcción y directness — Mundial 2022 (64 partidos).
+Velocidad de construcción y directness, Mundial 2022 (64 partidos).
 
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5
 (tanda) excluido.
