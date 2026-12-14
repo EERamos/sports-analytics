@@ -1,6 +1,6 @@
 {
  "meta": {
-  "source": "StatsBomb open data — https://github.com/statsbomb/open-data",
+  "source": "StatsBomb open data, https://github.com/statsbomb/open-data",
   "license": "uso no comercial con atribución. Data: StatsBomb open data.",
   "competition": "FIFA World Cup 2022 (43/106), 64 partidos",
   "ppda_definition": "pases rivales iniciados en su 60% defensivo (x<=72) / acciones defensivas propias en esa zona (x>=48): entradas + intercepciones + faltas + bloqueos. PPDA bajo = más presión.",

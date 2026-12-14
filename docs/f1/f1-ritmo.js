@@ -43,7 +43,7 @@ function render() {
   const pad = (y1 - y0) * 0.15 || 1; y0 -= pad; y1 += pad;
   const X = (lap) => m.l + ((lap - 2) / Math.max(1, v.total - 2)) * (W - m.l - m.r);
   const Y = (t) => H - m.b - ((t - y0) / (y1 - y0)) * (H - m.t - m.b);
-  let html = `<text x="${m.l}" y="30" font-family="IBM Plex Mono,monospace" font-size="18" fill="#c8102e">ILUSTRATIVO — sin datos de F1</text>
+  let html = `<text x="${m.l}" y="30" font-family="IBM Plex Mono,monospace" font-size="18" fill="#c8102e">ILUSTRATIVO, sin datos de F1</text>
     <text x="${W - m.r}" y="${H - 22}" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="17">vuelta →</text>
     <polyline fill="none" stroke="#20365e" stroke-width="3.5" points="${pts.map((p) => `${X(p.lap)},${Y(p.obs)}`).join(" ")}"/>
     <polyline fill="none" stroke="#c8102e" stroke-width="3.5" stroke-dasharray="9 6" points="${pts.map((p) => `${X(p.lap)},${Y(p.corr)}`).join(" ")}"/>

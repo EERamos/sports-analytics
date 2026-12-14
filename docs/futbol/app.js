@@ -49,7 +49,7 @@ function renderTotals() {
   if (f.goalsOnly) parts.push("solo goles");
   if (!f.penalties) parts.push("sin penales");
   $("#filter-note").textContent = parts.length
-    ? "Filtro activo: " + parts.join(" · ") + " — los totales de arriba reflejan el filtro."
+    ? "Filtro activo: " + parts.join(" · ") + ", los totales de arriba reflejan el filtro."
     : "Totales del partido completo (periodos 1–4; la tanda va aparte).";
 }
 

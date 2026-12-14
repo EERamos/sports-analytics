@@ -3,7 +3,7 @@
   "piece": 32,
   "sport": "football",
   "competition": "FIFA World Cup 2022",
-  "source": "StatsBomb open data — https://github.com/statsbomb/open-data",
+  "source": "StatsBomb open data, https://github.com/statsbomb/open-data",
   "source_url": "https://github.com/statsbomb/open-data",
   "license": "uso no comercial, con atribución. Data: StatsBomb open data.",
   "matches": 64,

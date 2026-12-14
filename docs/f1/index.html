@@ -523,7 +523,7 @@ document.getElementById('standings').innerHTML='<table><thead><tr><th>#</th><th>
  D.standings.slice(0,10).map(s=>`<tr><td>${s.pos}</td><td>${s.name}</td><td>${s.team}</td><td>${s.points}</td><td>${s.wins}</td></tr>`).join('')+'</tbody></table>'+
  '<p class="chart-note">Constructores: '+D.constructors.slice(0,5).map(c=>`${c.name} ${c.points}`).join(' · ')+'.</p>';
 document.getElementById('h2h').innerHTML='<table><thead><tr><th>Equipo</th><th>Duelo de clasificación</th></tr></thead><tbody>'+
- D.quali_h2h.map(t=>`<tr><td>${t.team}</td><td>${t.drivers.filter(d=>d[1]>0).map(d=>`${d[0]} <strong>${d[1]}</strong>`).join(' — ')}</td></tr>`).join('')+'</tbody></table>';
+ D.quali_h2h.map(t=>`<tr><td>${t.team}</td><td>${t.drivers.filter(d=>d[1]>0).map(d=>`${d[0]} <strong>${d[1]}</strong>`).join(', ')}</td></tr>`).join('')+'</tbody></table>';
 const maxPit=Math.max(...D.pit_by_team.map(t=>t.median));
 document.getElementById('pit').innerHTML=D.pit_by_team.map(t=>
  `<div class="bar-row"><span class="bar-name">${t.team}</span><span class="bar-track"><span class="bar-fill" style="width:${t.median/maxPit*100}%"></span></span><span class="bar-val">${t.median}s · n=${t.n}</span></div>`).join('');
