@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-Carga del QB (dropbacks) y partido siguiente — NFL 2021-2026.
+Carga del QB (dropbacks) y partido siguiente, NFL 2021-2026.
 Datos: nflverse (CC-BY 4.0): play_by_play + players.
 Verificación/pivote: carga RB (158) fue touches y carga WR (162)
 targets; edad QB (13) y presión QB (54) no miraron volumen. Esta
 pregunta si un partido de 45+ dropbacks se paga en el siguiente:
 dropbacks, EPA/dropback, sacks y scrambles. Dropback = qb_dropback
 (pase, sack o scramble; el scramble trae rusher_player_id, el resto
-passer_player_id — verificado: 116,291 dropbacks REG, 5,696 scrambles).
+passer_player_id, verificado: 116,291 dropbacks REG, 5,696 scrambles).
 Solo position_group QB. game_date completo (verificado en 158):
 descanso observable. Sin lesiones/snap counts: EPA/dropback es proxy;
 quien no juega el siguiente con 15+ dropbacks no aparece

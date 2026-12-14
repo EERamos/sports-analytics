@@ -4,7 +4,7 @@ NFL: modelo de decisión en 4º down (ir por él / gol de campo / despeje).
 
 Datos: nflverse open data (play-by-play de nflfastR), temporadas
 2021-2026 (2026 en curso al corte). Releases públicos `pbp` de
-https://github.com/nflverse/nflverse-data — descarga directa
+https://github.com/nflverse/nflverse-data, descarga directa
 equivalente a nflreadpy, sin depender de esa librería.
 
 Modelo (propio, en puntos esperados; EP de nflfastR como función de

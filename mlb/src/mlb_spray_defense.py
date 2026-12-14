@@ -7,7 +7,7 @@ Datos: Baseball Savant / Statcast, caché de bolas en juego 2026.
 
 Verificación de campos (declarada): la caché trae hc_x/hc_y (punto de
 contacto en el gráfico Statcast), stand, bb_type, xwOBA de contacto y
-—sorpresa útil— if_fielding_alignment (Standard / Infield shade /
+-sorpresa útil- if_fielding_alignment (Standard / Infield shade /
 Strategic) y of_fielding_alignment. NO trae temporadas anteriores a
 2026: no hay comparación pre/post prohibición del shift (2023) en la
 caché, y no se afirma ninguna. NO trae ponches/bases/tomados: todo es

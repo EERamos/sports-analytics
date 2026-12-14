@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Carga del WR (targets) y partido siguiente — NFL 2021-2026.
+Carga del WR (targets) y partido siguiente, NFL 2021-2026.
 Datos: nflverse (CC-BY 4.0): play_by_play + players.
 Verificación/pivote: carga RB (158) fue touches de corredor; targets WR
 (20) fue cuota de targets. Esta pregunta si un partido de 14+ targets

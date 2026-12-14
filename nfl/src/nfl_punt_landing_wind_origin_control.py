@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Caída del despeje: VIENTO × ORIGEN con control bajo techo — NFL 2021-2026.
+Caída del despeje: VIENTO × ORIGEN con control bajo techo, NFL 2021-2026.
 Datos: nflverse (CC-BY 4.0) play_by_play, REG.
 Verificación/pivote: wind/temp/roof/weather existen (372 columnas); 222 ya
 hizo bandas marginales de viento (0-5/6-10/11-15/16+) y techo/frío. Aquí el

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Persistencia de aces e índice de dominio al saque — ATP.
+Persistencia de aces e índice de dominio al saque, ATP.
 
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo con
 corte 2026-05-25. Solo agregados por partido, sin fecha exacta.

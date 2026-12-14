@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía por lanzador según el conteo, al contacto (BIP) — MLB 2026.
+Entropía por lanzador según el conteo, al contacto (BIP), MLB 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026 + leaderboard arsenal.
 Verificación/pivote: entropía lanzador (191) global, bateador por conteo
 (199) espejo, mezcla por conteo (187) liga por estado exacto. Aquí entropía

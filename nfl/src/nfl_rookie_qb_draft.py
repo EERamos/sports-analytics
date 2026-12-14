@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-QB novato, capital de draft y EPA temprano — NFL 2021-2026.
+QB novato, capital de draft y EPA temprano, NFL 2021-2026.
 
 Datos: nflverse pbp + players (CC-BY 4.0). EPA es modelo nflfastR.
 2026 en curso.

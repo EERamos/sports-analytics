@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Timeouts NFL: uso y valor proxy de la jugada siguiente — 2021-2026.
+Timeouts NFL: uso y valor proxy de la jugada siguiente, 2021-2026.
 
 Datos: nflverse/nflfastR pbp (CC-BY 4.0), REG; 2026 en curso.
 
@@ -12,7 +12,7 @@ cuenta aparte. home_wp permite WP del que pide; la jugada siguiente
 da posteam/EPA/down/distancia/zona. NO hay contrafactual: nadie
 observa el mismo reloj sin timeout.
 
-Método (propio, declarado) — proxy, no valor causal
+Método (propio, declarado), proxy, no valor causal
 ---------------------------------------------------
 - Uso: cuarto, reloj de mitad (<=2:00, 2-5, 5+), marcador del que
   pide (desde la jugada previa), rol en la jugada siguiente

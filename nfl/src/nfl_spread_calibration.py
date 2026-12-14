@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Calibración del spread (línea de cierre proxy) — NFL 2021-2026.
+Calibración del spread (línea de cierre proxy), NFL 2021-2026.
 Datos: nflverse pbp (CC-BY 4.0). WP vs Vegas WP ya en pieza 126: esta
 audita la línea de puntos, no la probabilidad.
 Verificación: spread_line/total_line/result/home_team/away_team verificados

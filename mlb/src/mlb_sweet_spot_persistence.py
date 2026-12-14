@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Persistencia del sweet spot: ¿rasgo del bateador o racha? — MLB 2026.
+Persistencia del sweet spot: ¿rasgo del bateador o racha?, MLB 2026.
 
 Datos: Baseball Savant / Statcast, caché BIP 2026 (solo contacto).
 

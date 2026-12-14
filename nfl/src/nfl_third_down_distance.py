@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Tercer down por distancia: curva de conversión y residuos — NFL.
+Tercer down por distancia: curva de conversión y residuos, NFL.
 
 Datos: nflverse pbp (CC-BY 4.0), EPA modelo nflfastR. 2026 en curso
 (semanas 1-14 en caché).

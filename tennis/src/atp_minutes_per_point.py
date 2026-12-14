@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Ritmo del partido: minutos por punto (proxy de tolerancia) — ATP.
+Ritmo del partido: minutos por punto (proxy de tolerancia), ATP.
 
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo con
 corte 2026-05-25. Solo agregados por partido, sin fecha exacta.

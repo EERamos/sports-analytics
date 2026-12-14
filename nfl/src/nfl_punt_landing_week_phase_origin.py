@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Caída del despeje: FASE DE TEMPORADA (semana) x ORIGEN — NFL 2021-2026.
+Caída del despeje: FASE DE TEMPORADA (semana) x ORIGEN, NFL 2021-2026.
 Datos: nflverse (CC-BY 4.0) play_by_play, REG.
 Verificación/pivote: `week` presente en las 372 columnas del pbp (semanas
 1-18 REG); 234 curva de origen, 242/246/250/254/258/262/266 origen x

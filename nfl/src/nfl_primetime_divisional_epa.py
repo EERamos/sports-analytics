@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Primetime y divisional: diferencial EPA — NFL 2021-2026.
+Primetime y divisional: diferencial EPA, NFL 2021-2026.
 Datos: nflverse pbp (CC-BY 4.0). Calibración spread/total ya en pieza
 130: esta compara el juego, no la línea.
 Verificación: start_time (M/D/YY, HH:MM:SS), game_date, div_game, epa,

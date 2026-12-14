@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Carga del gunner / cobertura: tackles en equipos especiales (proxy) — NFL 2021-2026.
+Carga del gunner / cobertura: tackles en equipos especiales (proxy), NFL 2021-2026.
 Datos: nflverse (CC-BY 4.0) play_by_play, REG.
 Verificación/pivote: equipos especiales (190) fue kicker/punter, retornador
 (194) retornos, defensiva (174) tackles totales. Aquí el proxy de gunner/

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Hold rate por altura x superficie — ATP.
+Hold rate por altura x superficie, ATP.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte
 2026-05-25. Solo agregados por partido; sin velocidad ni punto a punto.
 Verificación/pivote: altura-resto (121) midió la frontera saque/resto

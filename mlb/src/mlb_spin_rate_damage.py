@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Spin rate y daño al contacto por tipo de lanzamiento — MLB 2026.
+Spin rate y daño al contacto por tipo de lanzamiento, MLB 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026 (solo bolas en
 juego; 124,611 filas, release_spin_rate presente en 124,356).
 Verificación/pivote: velocidad (75/151), extensión/ángulo (159) y punto

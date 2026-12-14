@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Caída del despeje: PRIMETIME (proxy) x ORIGEN — NFL REG 2021-2025.
+Caída del despeje: PRIMETIME (proxy) x ORIGEN, NFL REG 2021-2025.
 Datos: nflverse (CC-BY 4.0) play_by_play.
 Verificación de campo/pivote: NO hay columna primetime/weekday/gametime en
 las 372 columnas; start_time ("M/D/YY, HH:MM:SS", hora del Este) está

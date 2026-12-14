@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Continuidad de la unidad y YARDAS DE RETORNO en despejes — NFL 2021-2026.
+Continuidad de la unidad y YARDAS DE RETORNO en despejes, NFL 2021-2026.
 Datos: nflverse (CC-BY 4.0) play_by_play, REG.
 Verificación/pivote: continuidad kicker-punter (206) midió bruto/neto proxy
 del despeje; despejes (50) decisión, carga retornador (194) y gunner (198)

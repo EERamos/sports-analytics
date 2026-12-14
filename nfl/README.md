@@ -1,4 +1,4 @@
-# NFL — sub-proyecto del monorepo Sports Analytics
+# NFL, sub-proyecto del monorepo Sports Analytics
 
 - **Código:** `nfl/src/` (un script por pieza, solo biblioteca estándar).
 - **Datos:** nflverse play_by_play (CC-BY 4.0); caché local en `nfl/cache/`,

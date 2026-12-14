@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Concentración de targets en zona roja y TE contra WR — NFL 2021-2026.
+Concentración de targets en zona roja y TE contra WR, NFL 2021-2026.
 Datos: nflverse (CC-BY 4.0), play_by_play + players, caché nfl/cache/.
 Verificación: yardline_100, pass_attempt, receiver_player_id/name, epa,
 complete_pass, pass_touchdown, air_yards presentes; posición vía

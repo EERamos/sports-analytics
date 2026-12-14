@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía de la mezcla: ENTRADA x OUTS, BIP — 2026.
+Entropía de la mezcla: ENTRADA x OUTS, BIP, 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026.
 Verificación/pivote: entrada x conteo/marcador/bases (315/255/271) y outs x
 conteo/bases/marcador/mes/día (243/…/287/295) ya existen; entrada x outs

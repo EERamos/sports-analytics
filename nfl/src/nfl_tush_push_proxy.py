@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Tush push (proxy) y carrera de corto yardaje — NFL 2022-2026.
+Tush push (proxy) y carrera de corto yardaje, NFL 2022-2026.
 Datos: nflverse pbp (CC-BY 4.0) + FTN charting 2022-2026. EPA nflfastR.
 Verificación: FTN trae is_qb_sneak, qb_location (U/S/P), n_offense_backfield
 y n_defense_box; pbp trae down, ydstogo, yardline_100, goal_to_go, epa,

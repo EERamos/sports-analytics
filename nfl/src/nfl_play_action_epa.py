@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Play-action y EPA — NFL 2022-2026 (FTN charting vía nflverse + pbp).
+Play-action y EPA, NFL 2022-2026 (FTN charting vía nflverse + pbp).
 
 Datos: nflverse open data. El play-by-play estándar NO trae play-action
 (verificado: sin columna en 2021-2026); el charting FTN que nflverse

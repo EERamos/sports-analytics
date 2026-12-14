@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Carga de la secundaria (targets faced: proxy) y partido siguiente — NFL.
+Carga de la secundaria (targets faced: proxy) y partido siguiente, NFL.
 Datos: nflverse (CC-BY 4.0) play_by_play + players, REG 2021-2026.
 Verificación de campos: pbp 372 columnas sin defensor asignado al target
 (receiver_player_id sí; ningún *defender*/*coverage* de jugada) y FTN 29

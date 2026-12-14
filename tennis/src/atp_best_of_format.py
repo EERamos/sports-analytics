@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Formato al mejor de 5 vs al mejor de 3: ¿protege al favorito? — ATP.
+Formato al mejor de 5 vs al mejor de 3: ¿protege al favorito?, ATP.
 
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo con
 corte 2026-05-25. Solo agregados.

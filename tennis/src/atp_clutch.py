@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Tenis ATP: clutch — tiebreaks, break points y sets decisivos.
+Tenis ATP: clutch, tiebreaks, break points y sets decisivos.
 
 Datos: Jeff Sackmann / Tennis Abstract, dataset ATP, CC BY-NC-SA 4.0
 (atribución, no comercial, compartir igual). Mismo origen y caché que
@@ -21,7 +21,7 @@ Método (propio, declarado)
 - Set decisivo: partido que llega al último set posible (3º en best-of-3,
   5º en best-of-5); % ganado, mínimo 40.
 - Shrinkage: cada % lleva también estimación encogida hacia la media de
-  la liga con prior de 50 observaciones (tiebreak/decisivo) — el ranking
+  la liga con prior de 50 observaciones (tiebreak/decisivo), el ranking
   principal ordena por el % bruto con mínimo, y se muestra el encogido.
 - Split-half: correlación entre la primera y la segunda mitad de la
   ventana (por fecha) del % de tiebreak y del delta de break points,

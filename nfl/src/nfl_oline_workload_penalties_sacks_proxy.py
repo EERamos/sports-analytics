@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Carga de la línea ofensiva (proxy) y partido siguiente — NFL 2021-2026.
+Carga de la línea ofensiva (proxy) y partido siguiente, NFL 2021-2026.
 Datos: nflverse (CC-BY 4.0) play_by_play + players, REG.
 Verificación de campos: pbp 372 columnas. penalty_player_id + position_group
 OL en players identifica castigos de linieros; sack_player_id/half_sack_* son

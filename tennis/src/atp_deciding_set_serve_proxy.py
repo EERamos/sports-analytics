@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Saque en partidos que llegan al set decisivo (proxy agregado) — ATP.
+Saque en partidos que llegan al set decisivo (proxy agregado), ATP.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte
 2026-05-25. Solo agregados por partido.
 Verificación/pivote: el marcador permite saber si hubo set decisivo

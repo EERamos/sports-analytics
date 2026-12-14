@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Goal-line (dentro de la 3): carrera vs pase — NFL 2021-2026.
+Goal-line (dentro de la 3): carrera vs pase, NFL 2021-2026.
 
 Datos: nflverse pbp (CC-BY 4.0) + FTN charting 2022-2026. EPA es
 modelo nflfastR. 2026 en curso (semanas 1-14 en caché).

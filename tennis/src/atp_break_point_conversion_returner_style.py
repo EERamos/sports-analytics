@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Conversión de break point por estilo de restador (agregado) — ATP 2016-2026.
+Conversión de break point por estilo de restador (agregado), ATP 2016-2026.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte
 2026-05-25, solo agregados de partido.
 Verificación/pivote: break points (41) midió salvados contra el nivel de

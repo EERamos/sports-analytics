@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Caída del despeje por BANDA DE POSICIÓN DE CAMPO (origen) — NFL 2021-2026.
+Caída del despeje por BANDA DE POSICIÓN DE CAMPO (origen), NFL 2021-2026.
 Datos: nflverse (CC-BY 4.0) play_by_play, REG.
 Verificación/pivote: 214 cruzó origen grueso (3 bandas) x caída y validó el
 proxy; 218/222/226/230 usaron el origen solo como esperado/residuo (bandas

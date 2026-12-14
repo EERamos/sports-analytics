@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Caída del despeje: TEMPERATURA x ORIGEN con control bajo techo — NFL 2021-2026.
+Caída del despeje: TEMPERATURA x ORIGEN con control bajo techo, NFL 2021-2026.
 Datos: nflverse (CC-BY 4.0) play_by_play, REG. temp en °F.
 Verificación/pivote: 222 bandas marginales de clima/frío y 242 viento x
 origen; aquí interacción temperatura (<=32/33-49/50-69/70+ °F, aire libre)

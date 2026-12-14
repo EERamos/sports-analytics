@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """
-Motion pre-snap y EPA — NFL 2022-2026 (FTN charting vía nflverse + pbp).
+Motion pre-snap y EPA, NFL 2022-2026 (FTN charting vía nflverse + pbp).
 
 Verificación de campos: el charting FTN (release ftn_charting, desde
 2022) trae is_motion e is_no_huddle, qb_location y n_defense_box.
 NO trae campo de shift (verificado en cabecera 2022-2026): esta pieza
-es motion, no shift — rotulado. Se une al pbp por
+es motion, no shift, rotulado. Se une al pbp por
 (nflverse_game_id, nflverse_play_id) = (game_id, play_id).
 EPA es modelo de nflfastR. nflverse CC-BY 4.0. 2026 en curso.
 

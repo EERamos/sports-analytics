@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Carga defensiva (tackles, proxy) y partido siguiente — NFL 2021-2026.
+Carga defensiva (tackles, proxy) y partido siguiente, NFL 2021-2026.
 Datos: nflverse (CC-BY 4.0): play_by_play + players.
 Verificación de campos: el pbp en caché tiene 372 columnas y NINGÚN
 campo de snap counts defensivos (sin columna *snap* de conteo; solo

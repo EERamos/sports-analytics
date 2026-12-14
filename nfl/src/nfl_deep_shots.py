@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Tiro profundo y agresividad del QB: air yards contra EPA — NFL.
+Tiro profundo y agresividad del QB: air yards contra EPA, NFL.
 
 Datos: nflverse pbp (CC-BY 4.0). EPA es modelo nflfastR. 2026 en
 curso (semanas 1-14 en caché).

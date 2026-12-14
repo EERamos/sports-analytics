@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Consistencia del punto de suelta (tunneling no observable) — MLB 2026.
+Consistencia del punto de suelta (tunneling no observable), MLB 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026 (solo bolas en juego).
 Verificación de campos: release_pos_x/y/z presentes en 124,551/124,611
 filas, release_extension 124,464, arm_angle 124,193, vx0/vy0/vz0 y

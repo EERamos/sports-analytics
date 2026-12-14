@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Garbage time / inflación EPA por estado — NFL 2021-2026 (nflverse CC-BY).
+Garbage time / inflación EPA por estado, NFL 2021-2026 (nflverse CC-BY).
 
 Verificación de campos: pbp trae wp (prob. de victoria del equipo en
 posesión, modelo nflfastR), epa, play_type, qtr, passer/rusher,

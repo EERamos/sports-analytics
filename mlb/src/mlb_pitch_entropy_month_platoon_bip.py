@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía de la mezcla: MES x PLATOON, BIP — 2026.
+Entropía de la mezcla: MES x PLATOON, BIP, 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026.
 Verificación/pivote: día x platoon era la 399 y mes x entrada/conteo/
 outs/bases/marcador ya existían; aquí mes (game_date, marzo-septiembre en

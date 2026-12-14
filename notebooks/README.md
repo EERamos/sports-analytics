@@ -1,4 +1,4 @@
-# Notebooks — índice
+# Notebooks, índice
 
 Notebooks de lectura (sin red) sobre los JSON ya generados en
 `docs/data/`. La fuente de verdad es el script de cada pieza; el

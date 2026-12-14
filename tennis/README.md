@@ -1,4 +1,4 @@
-# Tenis — sub-proyecto del monorepo Sports Analytics
+# Tenis, sub-proyecto del monorepo Sports Analytics
 
 - **Código:** `tennis/src/` (un script por pieza, solo biblioteca estándar).
 - **Datos:** Jeff Sackmann / Tennis Abstract, ATP (CC BY-NC-SA 4.0), espejo

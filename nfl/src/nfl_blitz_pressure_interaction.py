@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Blitz x presión: la interacción — NFL 2022-2026 (nflverse CC-BY + FTN).
+Blitz x presión: la interacción, NFL 2022-2026 (nflverse CC-BY + FTN).
 Verificación de campos: FTN charting trae 29 columnas (n_blitzers,
 n_pass_rushers, is_throw_away, is_interception_worthy, is_qb_out_of_pocket,
 is_contested_ball, read_thrown, is_qb_fault_sack) pero NINGÚN campo de

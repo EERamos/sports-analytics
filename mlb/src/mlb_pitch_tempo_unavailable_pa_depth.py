@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Tempo entre pitcheos: verificación de campos, no disponible; pivote a
-profundidad del turno (pitch_number) — MLB 2026.
+profundidad del turno (pitch_number), MLB 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026 (124,611 filas, 119 cols).
 Verificación: sin timestamp por pitcheo (tfs_deprecated/tfs_zulu_deprecated/
 sv_id vacíos en las 124,611 filas; solo game_date): el tiempo entre pitcheos

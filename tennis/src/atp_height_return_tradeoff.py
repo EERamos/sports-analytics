@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Altura contra resto: el trade-off saque/resto — ATP.
+Altura contra resto: el trade-off saque/resto, ATP.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte
 2026-05-25. Solo agregados por partido.
 Verificación: winner_ht/loser_ht (cm, redondeados con picos en 183/188/193),

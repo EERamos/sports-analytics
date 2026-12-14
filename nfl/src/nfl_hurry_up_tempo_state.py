@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Hurry-up medido: tempo real por estado del partido — NFL 2021-2026.
+Hurry-up medido: tempo real por estado del partido, NFL 2021-2026.
 Datos: nflverse play-by-play (CC-BY 4.0); EPA de nflfastR.
 Verificación: end_clock_time (hora real de fin de jugada) existe 2022-2026
 (0 en 2021) y play_clock viene en 0 siempre: el tempo real entre jugadas se

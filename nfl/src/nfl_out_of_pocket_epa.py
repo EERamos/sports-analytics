@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Fuera de la bolsa / bootleg proxy y EPA — NFL 2022-2026 (FTN + pbp).
+Fuera de la bolsa / bootleg proxy y EPA, NFL 2022-2026 (FTN + pbp).
 Datos: nflverse open data (CC-BY). EPA/CPOE son modelos nflfastR.
 Verificación/pivote: FTN charting no trae is_bootleg; sí is_qb_out_of_pocket
 e is_play_action (verificado 2022-2026). Proxy declarado: bootleg ≈

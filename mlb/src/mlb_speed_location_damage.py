@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-EV/daño por velocidad del lanzamiento x ubicación (middle-middle) — MLB 2026.
+EV/daño por velocidad del lanzamiento x ubicación (middle-middle), MLB 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026 (solo bolas en juego).
 Verificación/pivote: velocidad y EV (pieza 75) y zonas del plato (147)
 fueron marginales; plate_x/plate_z/release_speed existen en la caché BIP.

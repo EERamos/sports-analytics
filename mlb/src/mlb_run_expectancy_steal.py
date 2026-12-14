@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Run expectancy y break-even del robo — MLB 2026, caché Statcast (BIP).
+Run expectancy y break-even del robo, MLB 2026, caché Statcast (BIP).
 
 BLOQUEO ROTULADO (verificado en la caché de la pieza 5): las 124,611
 filas son TODAS bolas en juego (description=hit_into_play); hay 0

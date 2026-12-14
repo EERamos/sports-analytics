@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía de la mezcla: ENTRADA EXACTA x POOL DE MARCADOR, BIP — 2026.
+Entropía de la mezcla: ENTRADA EXACTA x POOL DE MARCADOR, BIP, 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026.
 Verificación/pivote: 255 ya fue fase de entrada (1-3/4-6/7-9/10+) x marcador
 y 323/327 entrada exacta x bases/outs; entrada exacta 1-9 x pool de marcador

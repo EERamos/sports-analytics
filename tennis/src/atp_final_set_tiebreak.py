@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Tiebreak del set final: la moneda más cara del tenis — ATP.
+Tiebreak del set final: la moneda más cara del tenis, ATP.
 
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo con
 corte 2026-05-25. Solo agregados.

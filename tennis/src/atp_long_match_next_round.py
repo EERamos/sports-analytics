@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Ritmo en minutos por superficie/nivel y efecto proxy del partido largo en la
-ronda siguiente — ATP 2015-2026.
+ronda siguiente, ATP 2015-2026.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte
 2026-05-25, solo agregados.
 Verificación: minutes, surface, tourney_level, score, round, match_num y

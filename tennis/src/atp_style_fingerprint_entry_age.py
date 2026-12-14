@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Huella de estilo ATP: ENTRADA x COHORTE DE EDAD — 2016-2026.
+Huella de estilo ATP: ENTRADA x COHORTE DE EDAD, 2016-2026.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte 2026-05-25.
 Verificación/pivote: huella por edad marginal en dura (cohortes
 <21/21-24/25-28/29-32/33+); 237/241/245/249/253 entrada x superficie/

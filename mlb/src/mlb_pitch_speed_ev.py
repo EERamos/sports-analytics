@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Exit velocity por velocidad del lanzamiento — MLB 2026 (Statcast BIP).
+Exit velocity por velocidad del lanzamiento, MLB 2026 (Statcast BIP).
 
 Verificación de campos: la caché BIP trae release_speed (mph del
 lanzamiento que se puso en juego), launch_speed (EV), launch_angle,

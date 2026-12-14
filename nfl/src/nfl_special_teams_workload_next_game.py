@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Carga de equipos especiales (kicker/punter) y partido siguiente — NFL 2021-2026.
+Carga de equipos especiales (kicker/punter) y partido siguiente, NFL 2021-2026.
 Datos: nflverse (CC-BY 4.0) play_by_play, REG.
 Verificación/pivote: pateadores (42) fue modelo logístico FG; despejes (50)
 decisiones/posición. Aquí CARGA: intentos FG+XP+kickoff del kicker y despejes

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Zona de caída del despeje por CUARTO Y RELOJ — NFL 2021-2026.
+Zona de caída del despeje por CUARTO Y RELOJ, NFL 2021-2026.
 Datos: nflverse (CC-BY 4.0) play_by_play, REG.
 Verificación/pivote: 214 caída proxy agregada, 218 persistencia por punter,
 222 techo/clima, 226 marcador (con cruce Q4/prórroga grueso); reloj fue tempo/

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Huella de estilo ATP por cohorte de edad — dura 2016-2026.
+Huella de estilo ATP por cohorte de edad, dura 2016-2026.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte 2026-05-25.
 Verificación/pivote: huella 177 entre superficies, 181 split-half, 185 eras;
 edad saque (113)/resto (117)/superficie (149) fueron picos univariados. Aquí

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Caída del despeje: DIVISIONAL x ORIGEN — NFL 2021-2026 (pivote de altitud).
+Caída del despeje: DIVISIONAL x ORIGEN, NFL 2021-2026 (pivote de altitud).
 Datos: nflverse (CC-BY 4.0) play_by_play, REG.
 Verificación de campo (altitud): en las 372 columnas del pbp NO hay ninguna
 columna de altitud/elevación/latitud/longitud/coordenadas (búsqueda por
@@ -130,7 +130,7 @@ def main():
       "div_game_field_present":"div_game" in columns,
       "div_counts":dict(div_counts.most_common()),"counts":dict(counts),
       "punts_analyzed":len(punts),"absent_cells":absent,
-      "limit_label":"PIVOTE DECLARADO: altitud del estadio NO soportada — cero columnas de altitud/elevación/latitud/longitud/coordenadas en las 372 del pbp y sin tabla externa en la fuente; no se inventa. Aquí divisional (div_game) x origen (pin/medio/bombazo), distinto de primetime/divisional EPA y de 234/258. Divisional mezcla familiaridad y calendario. Sin hang time.",
+      "limit_label":"PIVOTE DECLARADO: altitud del estadio NO soportada, cero columnas de altitud/elevación/latitud/longitud/coordenadas en las 372 del pbp y sin tabla externa en la fuente; no se inventa. Aquí divisional (div_game) x origen (pin/medio/bombazo), distinto de primetime/divisional EPA y de 234/258. Divisional mezcla familiaridad y calendario. Sin hang time.",
       "method":"Caída proxy=yardline_100-kick_distance; esperado de liga por origen de 5 yd; contraste divisional menos no divisional por estrato de origen e interacción bombazo menos pin; sensibilidades techo y temporada; celdas <100 marcadas chicas."},
       "cells":cells,"by_div":by_div,"by_origin":by_origin,
       "contrasts":contrasts,"interaction":interaction,

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Profundidad del target x proxy de cobertura — NFL 2022-2026.
+Profundidad del target x proxy de cobertura, NFL 2022-2026.
 Datos: nflverse (CC-BY 4.0): play_by_play + FTN charting + players.
 Verificación de campos: pbp trae 372 columnas y FTN 29; NINGUNO trae
 cobertura man/zone, shell (Cover 2/3/4) ni separación del receptor

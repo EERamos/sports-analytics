@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-RPO (run-pass option) FTN: valor y mezcla — NFL 2022-2026.
+RPO (run-pass option) FTN: valor y mezcla, NFL 2022-2026.
 
 Datos: nflverse pbp + FTN charting (CC-BY 4.0), EPA modelo nflfastR.
 2026 en curso (semanas 1-14 en caché); FTN empieza en 2022.

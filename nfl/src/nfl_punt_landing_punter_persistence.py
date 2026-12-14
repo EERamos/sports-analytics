@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Persistencia de la zona de caída POR PUNTER — NFL 2021-2026.
+Persistencia de la zona de caída POR PUNTER, NFL 2021-2026.
 Datos: nflverse (CC-BY 4.0) play_by_play, REG.
 Verificación/pivote: la pieza 214 declaró el hueco de hang time (cero
 columnas) y perfiló la caída proxy agregada, con tabla de punters 100+ en

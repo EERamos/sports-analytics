@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Huella de estilo ATP por cohorte de ENTRADA al cuadro — dura 2016-2026.
+Huella de estilo ATP por cohorte de ENTRADA al cuadro, dura 2016-2026.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte 2026-05-25.
 Verificación/pivote: entrada al cuadro (65) midió RESULTADO (victorias vs
 esperado Elo) por tipo de entrada; huella 177/181/185/189/193/197/201/205/209

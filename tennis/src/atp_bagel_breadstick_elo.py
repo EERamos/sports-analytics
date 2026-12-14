@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Bagels y breadsticks por brecha Elo — ATP.
+Bagels y breadsticks por brecha Elo, ATP.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte
 2026-05-25. Score por sets + Elo propio pre-partido (mismo sistema pieza 6:
 inicio 1500, K=32, orden tourney_date/id/match_num, 2015-2026).

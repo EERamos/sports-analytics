@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Ángulo de aproximación vertical (VAA) proxy y daño — MLB 2026.
+Ángulo de aproximación vertical (VAA) proxy y daño, MLB 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026 (124,611 filas;
 vx0/vy0/vz0 y ax/ay/az presentes en 124,551, verificado).
 Verificación/pivote: movimiento pfx (167) fue desplazamiento, spin

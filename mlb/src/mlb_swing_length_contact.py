@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Longitud del swing vs calidad de contacto — MLB 2026.
+Longitud del swing vs calidad de contacto, MLB 2026.
 Datos: Statcast BIP cache (solo bolas en juego, solo 2026).
 Verificación: swing_length (~97% cobertura en BIP), bat_speed, launch_speed,
 launch_angle, attack_angle, estimated_woba_using_speedangle,

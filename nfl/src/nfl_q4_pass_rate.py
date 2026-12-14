@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Cuarto cuarto: tasa de pase y guion de remontada — NFL 2021-2026.
+Cuarto cuarto: tasa de pase y guion de remontada, NFL 2021-2026.
 Datos: nflverse open data (CC-BY). EPA/WP/xpass son modelos nflfastR.
 Verificación: qtr, score_differential, game_seconds_remaining, play_type,
 epa, wp, xpass/pass_oe presentes en pbp 2021-2026.

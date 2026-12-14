@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Caída del despeje: RONDA DE PLAYOFF x ORIGEN — NFL 2021-2025.
+Caída del despeje: RONDA DE PLAYOFF x ORIGEN, NFL 2021-2025.
 Datos: nflverse (CC-BY 4.0) play_by_play.
 Verificación/pivote: 278 agregó POST contra REG; aquí se abre POST por
 ronda usando week (verificado: POST solo semanas 19-22, 6/4/2/1 partidos

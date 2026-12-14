@@ -1,4 +1,4 @@
-# NBA — 2026-27 (BoxScore Lab) + shot chart pendiente
+# NBA, 2026-27 (BoxScore Lab) + shot chart pendiente
 
 **Estado: publicado.** `docs/nba/index.html` trae net rating, TS%,
 anotadores y tendencia del triple con CSV de BoxScore Lab (CC BY 4.0,

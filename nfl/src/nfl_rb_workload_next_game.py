@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Carga del RB (touches) y EPA del partido siguiente — NFL 2021-2026.
+Carga del RB (touches) y EPA del partido siguiente, NFL 2021-2026.
 Datos: nflverse (CC-BY 4.0): play_by_play + players.
 Verificación de fechas: game_date presente en el 100% de jugadas REG
 2021-2026 (55/54/56/58/57/43 fechas por temporada; 2026 hasta

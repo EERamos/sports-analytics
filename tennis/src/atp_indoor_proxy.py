@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Bajo techo vs aire libre (proxy por nombre de torneo) — ATP 2016-2026.
+Bajo techo vs aire libre (proxy por nombre de torneo), ATP 2016-2026.
 
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo con
 corte 2026-05-25. Solo agregados.

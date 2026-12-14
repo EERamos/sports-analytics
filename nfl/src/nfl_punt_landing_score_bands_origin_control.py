@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Caída del despeje por BANDA DE DIFERENCIAL con control de origen — NFL.
+Caída del despeje por BANDA DE DIFERENCIAL con control de origen, NFL.
 Datos: nflverse (CC-BY 4.0) play_by_play, REG 2021-2026.
 Verificación/pivote: 226 fue cubetas de marcador con cruce origen grueso
 (≤50/51+) y titular perdiendo-15 gross; 234 fue curva marginal por origen.

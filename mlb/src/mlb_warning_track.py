@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Warning track: outs cerca del jonrón por parque — MLB 2026.
+Warning track: outs cerca del jonrón por parque, MLB 2026.
 
 Datos: Baseball Savant / Statcast, caché BIP 2026 (solo contacto).
 Enlace editorial: pieza de jonrones y parques (docs/jonrones.html).
@@ -12,7 +12,7 @@ dimensiones de barda: parque = home_team (proxy, como pieza jonrones;
 juegos neutrales quedan en el local nominal). «Warning track» es
 umbral editorial declarado sobre distancia: fly out de 380+ pies
 (sensibilidad 370/390), no una medición de dónde cayó respecto a la
-barda de cada parque — por eso la comparación entre parques es de
+barda de cada parque, por eso la comparación entre parques es de
 distribución de distancia, no de «casi jonrón» literal.
 
 Método (propio, declarado)

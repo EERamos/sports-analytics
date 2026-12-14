@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Carga/fatiga vs expectativa Elo — ATP 2016-2026.
+Carga/fatiga vs expectativa Elo, ATP 2016-2026.
 
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo con
 corte 2026-05-25. Solo agregados.

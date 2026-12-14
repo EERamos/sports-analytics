@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Presión al QB (proxy qb_hit/sack) — NFL 2021-2026 (nflverse, CC-BY 4.0).
+Presión al QB (proxy qb_hit/sack), NFL 2021-2026 (nflverse, CC-BY 4.0).
 
 Verificación de campos: pbp trae qb_hit y sack por jugada; NO trae
 presión charting (hurries) ni throwaway como campo propio en el pbp
@@ -15,7 +15,7 @@ Método (propio, declarado)
   distancia; tasa de golpe+sack por QB y residuo de EPA al ser golpeado
   vs esperado por su mezcla down×distancia (encogido prior 100
   dropbacks golpeados). Selección rotulada: que te golpeen depende de
-  línea, esquema, rival y de cuánto aguantas el balón — no es solo QB.
+  línea, esquema, rival y de cuánto aguantas el balón, no es solo QB.
 - Persistencia split por temporada de la tasa de golpe+sack (QB vs
   equipo), pares consecutivos mín. 200 dropbacks.
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía de la mezcla: MES x CONTEO x MITAD DE ENTRADA, BIP — 2026.
+Entropía de la mezcla: MES x CONTEO x MITAD DE ENTRADA, BIP, 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026 (plate_x/plate_z
 existen en la caché; no hay columnas de día/noche).
 Verificación/pivote: mes x conteo ya existía, mes x mitad de entrada

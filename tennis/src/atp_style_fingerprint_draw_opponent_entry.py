@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Huella de estilo ATP: TAMAÑO DE CUADRO x ENTRADA DEL RIVAL — 2016-2026.
+Huella de estilo ATP: TAMAÑO DE CUADRO x ENTRADA DEL RIVAL, 2016-2026.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte 2026-05-25.
 Verificación/pivote: draw_size verificado (2-128, bandas de 221/249);
 249 fue entrada PROPIA x cuadro y 309 ronda x entrada del rival; aquí pool

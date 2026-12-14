@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Caída del despeje: AÑO DE TEMPORADA x ORIGEN (tendencia) — NFL 2021-2026.
+Caída del despeje: AÑO DE TEMPORADA x ORIGEN (tendencia), NFL 2021-2026.
 Datos: nflverse (CC-BY 4.0) play_by_play, REG.
 Verificación/pivote: 234 curva de origen, 242/246/250/254/258/262/266/270
 origen x viento/temperatura/precipitación/superficie/techo/divisional/

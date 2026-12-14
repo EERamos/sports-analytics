@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Long snapper / holder: chequeo de campos y proxy de continuidad — NFL 2021-2026.
+Long snapper / holder: chequeo de campos y proxy de continuidad, NFL 2021-2026.
 Datos: nflverse (CC-BY 4.0) play_by_play, REG.
 Verificación/pivote: equipos especiales (190) kicker/punter carga, retornador
 (194), gunner proxy (198). Chequeo: las 372 columnas pbp NO traen long

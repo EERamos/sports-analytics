@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Shotgun contra bajo centro en TODAS las jugadas: EPA y selección — NFL 2021-2026.
+Shotgun contra bajo centro en TODAS las jugadas: EPA y selección, NFL 2021-2026.
 Datos: nflverse play-by-play (CC-BY 4.0); EPA de nflfastR.
 Verificación: shotgun (0/1) verificado en caché 2021-2026 junto a play_type
 pass/run, down/ydstogo, yardline_100, score_differential, qtr, posteam.
@@ -12,7 +12,7 @@ formación x tipo, down, distancia (1-3/4-6/7-10/11+), down x distancia en
 3er down, zona (propia/medio/roja), guion (marcador), cuarto, temporada y
 equipo (cuota shotgun y EPA por formación, mín. 500 por rama). Ajuste simple:
 EPA residual contra la media de su celda down x distancia x zona.
-Límites: SELECCIÓN declarada — shotgun se elige en pase y desventaja; bajo
+Límites: SELECCIÓN declarada, shotgun se elige en pase y desventaja; bajo
 centro en corto yardaje y ventaja. El residual ajusta down/distancia/zona,
 no personal, rival ni QB. Sin personnel en pbp abierto. 2026 en curso.
 Uso: python3 nfl/src/nfl_shotgun_under_center.py

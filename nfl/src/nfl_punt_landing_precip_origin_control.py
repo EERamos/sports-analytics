@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Caída del despeje: PRECIPITACIÓN (texto weather) x ORIGEN, control bajo
-techo — NFL 2021-2026. Datos: nflverse (CC-BY 4.0) play_by_play, REG.
+techo, NFL 2021-2026. Datos: nflverse (CC-BY 4.0) play_by_play, REG.
 Verificación de campos/pivote: NO hay columna numérica de precipitación en
 las 372 columnas del pbp (cero columnas precip/rain/snow/hang); solo existe
 `weather`, texto libre del partido ("Rain Temp: 51° F, Humidity: 92%, ...").

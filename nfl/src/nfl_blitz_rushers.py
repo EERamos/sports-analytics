@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Blitz y número de pass rushers (FTN) — NFL 2022-2026.
+Blitz y número de pass rushers (FTN), NFL 2022-2026.
 
 Datos: nflverse pbp (CC-BY 4.0) + FTN charting 2022-2026. EPA es
 modelo nflfastR. 2026 en curso (semanas 1-14 en caché).

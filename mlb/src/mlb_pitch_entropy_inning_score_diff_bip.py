@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía de la mezcla: FASE DE ENTRADA x DIFERENCIA DE MARCADOR, BIP — 2026.
+Entropía de la mezcla: FASE DE ENTRADA x DIFERENCIA DE MARCADOR, BIP, 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026.
 Verificación/pivote: inning y bat_score_diff en las 119 columnas (inning
 1-13, extras 10+ con 1,464 BIP); 213 entrada marginal, 219 marcador

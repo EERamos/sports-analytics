@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía de la mezcla por LEVERAGE PROXY (marcador×entrada×outs), BIP — MLB 2026.
+Entropía de la mezcla por LEVERAGE PROXY (marcador×entrada×outs), BIP, MLB 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026 + leaderboard arsenal.
 Verificación/pivote: entropía 207 entrada, 211 bases, 215 outs, 219 marcador
 (marginales); bullpen/leverage (23) fue rol del relevista, no entropía. Aquí un

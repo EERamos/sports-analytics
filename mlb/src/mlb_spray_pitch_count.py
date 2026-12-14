@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Spray / ángulo pull por tipo de lanzamiento y conteo — MLB 2026.
+Spray / ángulo pull por tipo de lanzamiento y conteo, MLB 2026.
 Datos: Statcast BIP cache (solo bolas en juego, solo 2026).
 Verificación: hc_x/hc_y, stand, pitch_type, balls/strikes, bb_type,
 launch_speed/angle, estimated_woba verificados en caché BIP. Spray por

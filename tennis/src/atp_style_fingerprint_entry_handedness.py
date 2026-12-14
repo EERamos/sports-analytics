@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Huella de estilo ATP: ENTRADA x MANO (zurdo/diestro) — 2016-2026.
+Huella de estilo ATP: ENTRADA x MANO (zurdo/diestro), 2016-2026.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte 2026-05-25.
 Verificación/pivote: huella por mano marginal en dura (pieza 197,
 winner_hand/loser_hand R/L); 237/241/245/249/253/257/261 entrada x

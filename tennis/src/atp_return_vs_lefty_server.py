@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Resto contra sacador zurdo, agregado — ATP.
+Resto contra sacador zurdo, agregado, ATP.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte
 2026-05-25. Solo agregados por partido.
 Verificación/pivote: la posición de resto y la dirección del saque NO

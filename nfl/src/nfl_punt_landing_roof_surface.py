@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Caída del despeje: TECHO/ESTADIO x SUPERFICIE — NFL 2021-2026.
+Caída del despeje: TECHO/ESTADIO x SUPERFICIE, NFL 2021-2026.
 Datos: nflverse (CC-BY 4.0) play_by_play, REG.
 Verificación de campo: `stadium`, `stadium_id`, `game_stadium`, `roof` y
 `surface` existen en las 372 columnas del pbp (45 estadios con despejes).

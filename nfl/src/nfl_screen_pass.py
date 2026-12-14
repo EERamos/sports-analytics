@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-El pase pantalla: valor, YAC y contra quién funciona — NFL 2022-2026.
+El pase pantalla: valor, YAC y contra quién funciona, NFL 2022-2026.
 
 Datos: nflverse pbp (CC-BY 4.0) + FTN charting 2022-2026. EPA es
 modelo nflfastR. 2026 en curso (semanas 1-14 en caché).

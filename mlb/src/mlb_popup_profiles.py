@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Popup / infield fly: perfiles y persistencia — MLB 2026 (Statcast BIP).
+Popup / infield fly: perfiles y persistencia, MLB 2026 (Statcast BIP).
 
 Verificación de campos: la caché BIP trae bb_type (popup = elevado
 casi vertical, ángulo medio ~66°), launch_angle/speed,

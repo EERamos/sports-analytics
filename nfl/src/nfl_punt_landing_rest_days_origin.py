@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Caída del despeje: DÍA DE SEMANA (proxy derivado) x ORIGEN — NFL REG 2021-2025.
+Caída del despeje: DÍA DE SEMANA (proxy derivado) x ORIGEN, NFL REG 2021-2025.
 Datos: nflverse (CC-BY 4.0) play_by_play.
 Verificación de campo/pivote: NO hay columna weekday/primetime/gametime en las
 372 columnas (286 usó start_time >=19:00 ET como primetime proxy y dejó el día

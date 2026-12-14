@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Carga del TE (targets) y partido siguiente — NFL 2021-2026.
+Carga del TE (targets) y partido siguiente, NFL 2021-2026.
 Datos: nflverse (CC-BY 4.0): play_by_play + players.
 Verificación/pivote: carga RB (158) touches, WR (162) targets, QB
 (166) dropbacks; targets zona roja (110) fue cuota TE/WR, no carga.

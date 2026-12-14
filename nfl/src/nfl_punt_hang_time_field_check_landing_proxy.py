@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Hang time del despeje: VERIFICACIÓN DE CAMPOS y pivote — NFL 2021-2026.
+Hang time del despeje: VERIFICACIÓN DE CAMPOS y pivote, NFL 2021-2026.
 Datos: nflverse (CC-BY 4.0) play_by_play, REG.
 Verificación/pivote: se buscaron columnas de hang time/tiempo de vuelo en
 las 372 columnas del pbp (hang, flight, air_time, punt_time...): CERO.

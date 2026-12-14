@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Huella de estilo ATP: ENTRADA x COHORTE DE ALTURA — 2016-2026.
+Huella de estilo ATP: ENTRADA x COHORTE DE ALTURA, 2016-2026.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte 2026-05-25.
 Verificación/pivote: huella por altura marginal en dura (pieza 193, cohortes
 <180/180-185/186-190/191-195/196+ cm, reutilizadas aquí); 237/241/245/249/

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía de la mezcla: DIFERENCIA DE MARCADOR x OUTS, BIP — MLB 2026.
+Entropía de la mezcla: DIFERENCIA DE MARCADOR x OUTS, BIP, MLB 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026.
 Verificación/pivote: bat_score_diff/outs_when_up en las 119 columnas;
 219 marcador marginal (bandas <=-5..>=+5, perspectiva del bateo),

@@ -1,6 +1,6 @@
 """NBA con BoxScore Lab (CSV CC BY 4.0, sin cuenta ni llave).
 
-Fuente: https://www.boxscorelab.com/downloads/ — 15 CSV, temporadas
+Fuente: https://www.boxscorelab.com/downloads/, 15 CSV, temporadas
 2022-23 a 2026-27, CC BY 4.0 con atribución, datos a través del
 2026-12-13 (build 20261213T1601), estadísticas originadas en NBA Stats.
 BALLDONTLIE exige API key incluso en el tier gratuito ($0, 5 req/min,

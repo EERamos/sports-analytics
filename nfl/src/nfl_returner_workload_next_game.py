@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Carga del retornador (punt/kickoff) y partido siguiente — NFL 2021-2026.
+Carga del retornador (punt/kickoff) y partido siguiente, NFL 2021-2026.
 Datos: nflverse (CC-BY 4.0) play_by_play, REG.
 Verificación/pivote: equipos especiales (190) fue kicker/punter; despejes (50)
 decisiones. Aquí CARGA del retornador: retornos con punt_returner_player_id /

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Mezcla de lanzamientos por estado exacto del conteo, al contacto — MLB 2026.
+Mezcla de lanzamientos por estado exacto del conteo, al contacto, MLB 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026 (124,611 filas, 119 cols).
 Verificación/pivote: tipo x conteo agrupado ya midió DAÑO (xwOBA) por grupo de
 conteo, y profundidad x tipo (183) el cambio de mezcla con pitch_number. Aquí

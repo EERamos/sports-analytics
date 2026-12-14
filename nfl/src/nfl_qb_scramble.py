@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Scramble del QB contra carrera diseñada — NFL 2021-2026.
+Scramble del QB contra carrera diseñada, NFL 2021-2026.
 
 Datos: nflverse pbp (CC-BY 4.0), EPA modelo nflfastR. 2026 en curso
 (semanas 1-14 en caché).
@@ -15,7 +15,7 @@ corto/goal-line); «diseñada no-QB» = resto (RB/WR/TE). Los snaps
 abortados (desc con «Aborted», 554 carreras) se excluyen: no son
 carrera diseñada y contaminaban el grupo QB con fumbles de snap. NO hay campo de
 intención: scramble es etiqueta de la fuente sobre jugada rota, con
-selección enorme (cobertura, presión, espacio) — el residuo ajusta
+selección enorme (cobertura, presión, espacio), el residuo ajusta
 solo down x distancia x zona, no la causa del scramble.
 
 Método (propio, declarado)

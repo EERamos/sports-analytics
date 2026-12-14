@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Movimiento del lanzamiento (pfx) y daño al contacto — MLB 2026.
+Movimiento del lanzamiento (pfx) y daño al contacto, MLB 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026 (solo bolas en
 juego; 124,611 filas, pfx_x/pfx_z presentes en 124,551).
 Verificación/pivote: spin (163) fue el giro, no el movimiento

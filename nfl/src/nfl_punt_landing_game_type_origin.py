@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Caída del despeje: TIPO DE PARTIDO (regular/playoff) x ORIGEN — NFL 2021-2025.
+Caída del despeje: TIPO DE PARTIDO (regular/playoff) x ORIGEN, NFL 2021-2025.
 Datos: nflverse (CC-BY 4.0) play_by_play.
 Verificación/pivote: todas las piezas de caída previas (234/242/246/250/
 254/258/262/266/270/274) filtraron season_type=REG; aquí se verifica el

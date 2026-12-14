@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Zurdo contra zurdo, agregado por tipo de duelo — ATP.
+Zurdo contra zurdo, agregado por tipo de duelo, ATP.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte
 2026-05-25. Solo agregados por partido (49 columnas, sin punto a punto
 ni dirección del saque).

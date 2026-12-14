@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Fly jalado (pulled fly ball): valor y persistencia — MLB 2026.
+Fly jalado (pulled fly ball): valor y persistencia, MLB 2026.
 
 Datos: Baseball Savant / Statcast, caché BIP 2026 (solo contacto).
 

@@ -5,7 +5,7 @@ Valor por tipo de lanzamiento y conteo, AL CONTACTO (MLB 2026, Statcast).
 Verificación de campos: la caché BIP trae pitch_type, balls, strikes,
 launch_speed y estimated_woba_using_speedangle (xwOBA). Caché SOLO bolas
 en juego y SOLO 2026: sin ponches/bases/whiffs, así que todo es
-condicional a contacto — un slider que nadie toca no aparece. Rotulado.
+condicional a contacto, un slider que nadie toca no aparece. Rotulado.
 El valor total por tipo (con whiff) vive en la pieza 16 (arsenal).
 
 Método (propio, declarado)
@@ -14,7 +14,7 @@ Método (propio, declarado)
   conteo (balls-strikes, 12 celdas), y matriz tipo x conteo agrupado
   (adelante bateador / parejo / adelante lanzador / dos strikes).
 - Residuo por tipo dentro de conteo: xwOBA del tipo menos media de liga
-  en ese grupo de conteo, ponderado — separa mezcla de conteos de daño
+  en ese grupo de conteo, ponderado, separa mezcla de conteos de daño
   al contacto.
 Límites: condicional a contacto; selección (el lanzador elige tipo según
 conteo/bateador); una temporada; xwOBA de Savant, no propio.

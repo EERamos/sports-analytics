@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía de la mezcla: DÍA DE SEMANA x FASE DE ENTRADA, BIP — 2026.
+Entropía de la mezcla: DÍA DE SEMANA x FASE DE ENTRADA, BIP, 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026.
 Verificación/pivote: 235 día de semana marginal (sin campo día/noche en
 las 119 columnas: pivote declarado ahí), 207 entrada marginal, 271

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Calibración de win probability y remontadas — NFL 2021-2026.
+Calibración de win probability y remontadas, NFL 2021-2026.
 Datos: nflverse pbp (CC-BY 4.0). WP de nflfastR (wp/home_wp/vegas_wp),
 result = margen local final.
 Verificación: wp (equipo con balón), home_wp, vegas_home_wp, score_differential,

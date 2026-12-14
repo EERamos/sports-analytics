@@ -146,7 +146,7 @@ def main():
       "excluded":dict(excluded),"weeks_2026":weeks_2026,
       "persistence":persist,
       "split_half_off":split_half("off"),"split_half_def":split_half("def"),
-      "limit_label":"Umbral declarado (pase 20+, carrera 10+ yardas ganadas): explosión realizada, no intento — el pase profundo incompleto no cuenta. Sin ajuste por rival/calendario ni por guion de partido. Persistencia solo en temporadas completas 2021-2025; 2026 va parcial y aparte. EPA de nflfastR.",
+      "limit_label":"Umbral declarado (pase 20+, carrera 10+ yardas ganadas): explosión realizada, no intento, el pase profundo incompleto no cuenta. Sin ajuste por rival/calendario ni por guion de partido. Persistencia solo en temporadas completas 2021-2025; 2026 va parcial y aparte. EPA de nflfastR.",
       "method":"Tasa explosiva ofensiva y permitida por equipo-temporada (total/pase/carrera), persistencia año->siguiente y split-half por paridad de semana, quintiles, peso en yardas/EPA y tabla 2026 parcial."},
       "league_by_year":league,"kinds":kinds,
       "quintiles_off":quintiles("off_rate"),

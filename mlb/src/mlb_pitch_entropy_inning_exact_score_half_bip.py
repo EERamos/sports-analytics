@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía de la mezcla: ENTRADA EXACTA x MARCADOR x MITAD (triple), BIP — 2026.
+Entropía de la mezcla: ENTRADA EXACTA x MARCADOR x MITAD (triple), BIP, 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026.
 Verificación/pivote: 371 conteo x mitad, 367 bases x mitad, 363 outs x mitad,
 355 conteo x marcador, 351 conteo x outs, 347 bases x marcador, 343 marcador
@@ -11,7 +11,7 @@ baja Bot), con brecha ganando/perdiendo 5+ menos cerrado por mitad y brecha
 baja menos alta por marcador, no existía.
 SELECCIÓN DECLARADA: la baja de la 9ª no se juega si el local va ganando y
 termina al tomar ventaja (walk-off), así que baja 9/extras es muestra
-seleccionada por marcador — aquí el marcador es el eje, así que celdas
+seleccionada por marcador, aquí el marcador es el eje, así que celdas
 ganando en baja 9/extras pueden ser chicas o ausentes por construcción;
 mitad mezcla local/visitante que batea y bullpen; extras con ghost runner.
 Límites: BIP-condicional (sin tomas/whiffs/K/BB; marcador extremo mezcla

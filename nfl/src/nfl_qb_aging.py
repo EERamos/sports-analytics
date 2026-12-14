@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-NFL: envejecimiento del QB — EPA por dropback según edad, 2021-2026.
+NFL: envejecimiento del QB, EPA por dropback según edad, 2021-2026.
 
 Datos: nflverse open data (releases pbp 2021-2026 + players para fecha
 de nacimiento y draft). Descarga directa equivalente a nflreadpy;

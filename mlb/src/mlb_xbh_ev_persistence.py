@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Extra-base hits por banda de EV y persistencia — MLB 2026.
+Extra-base hits por banda de EV y persistencia, MLB 2026.
 Datos: Statcast BIP cache (solo bolas en juego, solo 2026).
 Verificación: events (single/double/triple/home_run), launch_speed (EV),
 launch_angle, batter, xwOBA verificados en caché BIP.

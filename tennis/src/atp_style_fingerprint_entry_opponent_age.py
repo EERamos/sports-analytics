@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Huella de estilo ATP: ENTRADA x EDAD DEL RIVAL — 2016-2026.
+Huella de estilo ATP: ENTRADA x EDAD DEL RIVAL, 2016-2026.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte 2026-05-25.
 Verificación/pivote: 257 entrada x edad PROPIA (<21/21-24/25-28/29-32/33+),
 277 entrada x ranking del rival, 189 edad marginal; aquí entrada propia

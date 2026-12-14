@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Caída de exit velocity con dos strikes / swing protector proxy — MLB 2026.
+Caída de exit velocity con dos strikes / swing protector proxy, MLB 2026.
 Datos: Statcast BIP cache (solo bolas en juego, solo 2026).
 Verificación: balls/strikes, launch_speed, launch_angle, bat_speed y
 swing_length (cobertura ~96%), launch_speed_angle (6=barrel),

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Squared-up (proxy): ratio EV/bat speed y su persistencia — MLB 2026.
+Squared-up (proxy): ratio EV/bat speed y su persistencia, MLB 2026.
 Datos: Statcast BIP cache (solo bolas en juego, solo 2026).
 Verificación: bat_speed, launch_speed (EV), release_speed, batter,
 player_name (bateador en esta caché BIP), xwOBA, launch_speed_angle.

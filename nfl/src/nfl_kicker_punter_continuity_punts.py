@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Continuidad kicker-punter en DESPEJES — NFL 2021-2026.
+Continuidad kicker-punter en DESPEJES, NFL 2021-2026.
 Datos: nflverse (CC-BY 4.0) play_by_play, REG.
 Verificación/pivote: snapper/holder proxy (202) midió FG% por continuidad
 de la pareja; carga equipos especiales (190) fue carga. Aquí el resultado

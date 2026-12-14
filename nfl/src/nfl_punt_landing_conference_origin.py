@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Caída del despeje: CONFERENCIA (AFC/NFC) x ORIGEN — NFL 2021-2026.
+Caída del despeje: CONFERENCIA (AFC/NFC) x ORIGEN, NFL 2021-2026.
 Datos: nflverse (CC-BY 4.0) play_by_play, REG.
 Verificación de campo: en las 372 columnas del pbp NO hay columna de
 conferencia/división (búsqueda por 'conf','division': cero); sí hay

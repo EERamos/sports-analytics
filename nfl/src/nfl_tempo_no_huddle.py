@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Tempo y no-huddle: EPA y segundos entre jugadas (proxy) — NFL.
+Tempo y no-huddle: EPA y segundos entre jugadas (proxy), NFL.
 
 Datos: nflverse pbp (CC-BY 4.0), EPA modelo nflfastR. 2026 en curso
 (semanas 1-14 en caché).

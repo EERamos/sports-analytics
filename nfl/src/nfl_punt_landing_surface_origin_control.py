@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Caída del despeje: SUPERFICIE (grass/artificial) x ORIGEN — NFL 2021-2026.
+Caída del despeje: SUPERFICIE (grass/artificial) x ORIGEN, NFL 2021-2026.
 Datos: nflverse (CC-BY 4.0) play_by_play, REG.
 Verificación de campo: `surface` SÍ existe en las 372 columnas del pbp
 (grass 5,802; fieldturf 2,610; matrixturf 892; sportturf 624; astroturf

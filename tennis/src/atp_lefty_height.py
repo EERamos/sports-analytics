@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Zurdos y altura en profundidad — ATP Sackmann 2015-2026.
+Zurdos y altura en profundidad, ATP Sackmann 2015-2026.
 
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0 (atribución, no
 comercial, compartir igual). Misma caché que piezas 6/10/14/18/21/25;

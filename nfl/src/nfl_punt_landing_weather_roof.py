@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Zona de caída del despeje por TECHO y CLIMA — NFL 2021-2026.
+Zona de caída del despeje por TECHO y CLIMA, NFL 2021-2026.
 Datos: nflverse (CC-BY 4.0) play_by_play, REG.
 Verificación/pivote: 214 perfiló la caída proxy agregada (hueco de hang time
 declarado), 218 su persistencia por punter; techo/clima (138) fue EPA general,

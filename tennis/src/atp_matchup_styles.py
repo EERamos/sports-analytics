@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Estilos y enfrentamientos (matchups) ATP — Sackmann 2015-2026.
+Estilos y enfrentamientos (matchups) ATP, Sackmann 2015-2026.
 
 Datos: Jeff Sackmann / Tennis Abstract, dataset ATP, CC BY-NC-SA 4.0
 (atribución, no comercial, compartir igual). Misma caché que 6/10/14/18/21.

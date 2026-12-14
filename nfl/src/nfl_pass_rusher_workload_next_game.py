@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Carga del pass rusher (sacks + QB hits, proxy) y partido siguiente — NFL.
+Carga del pass rusher (sacks + QB hits, proxy) y partido siguiente, NFL.
 Datos: nflverse (CC-BY 4.0) play_by_play + players, REG 2021-2026.
 Verificación/pivote: carga defensiva (174) fue créditos de TACKLE; blitz
 (74/150) fue equipo. Aquí créditos de presión individual: sack_player (1.0),

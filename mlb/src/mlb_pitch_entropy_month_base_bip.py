@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía de la mezcla: MES x ESTADO DE BASES, BIP — 2026.
+Entropía de la mezcla: MES x ESTADO DE BASES, BIP, 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026.
 Verificación/pivote: 239 mes marginal, 211 bases marginal, 271 entrada x
 bases, 279 mes x entrada; aquí mes (game_date, marzo-septiembre en la

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía de la mezcla: DÍA DE SEMANA x MARCADOR, BIP — 2026.
+Entropía de la mezcla: DÍA DE SEMANA x MARCADOR, BIP, 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026.
 Verificación/pivote: marcador x outs (251), entrada x marcador (255),
 bases x marcador (259), conteo x marcador (263) y día x entrada/bases/

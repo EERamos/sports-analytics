@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía de la mezcla por DÍA DE SEMANA, BIP — MLB 2026 (pivote día/noche).
+Entropía de la mezcla por DÍA DE SEMANA, BIP, MLB 2026 (pivote día/noche).
 Datos: Baseball Savant / Statcast, caché BIP-only 2026.
 Verificación de campos/pivote: se buscaron columnas día/noche/hora de
 inicio en las 119 columnas del caché (day, night, start_time, game_time,

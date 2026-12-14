@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Techo, superficie y clima: EPA — NFL 2021-2026.
+Techo, superficie y clima: EPA, NFL 2021-2026.
 Datos: nflverse play-by-play (CC-BY 4.0); EPA de nflfastR.
 Verificación: roof (outdoors/dome/closed/open), surface, temp y wind
 verificados en caché 2021-2026. temp/wind vienen vacíos bajo techo (2 anomalías anuladas) y faltan en
@@ -13,7 +13,7 @@ intercepciones por jugada de pase (si los campos están). Grupos: roof,
 superficie agrupada (grass vs artificial), temp por bandas y wind por
 bandas (solo outdoors), cruce frío+viento, temporada. Equipos en domo
 contra exterior (mín. 15 en cada rama) como tabla de selección.
-Límites: nada es aleatorio — domo concentra ciertos equipos/ciudades y
+Límites: nada es aleatorio, domo concentra ciertos equipos/ciudades y
 el frío concentra diciembre/enero y el norte; temp/wind son del kickoff
 reportado, no por jugada; superficie cambia por estadio y año; 2026 en
 curso; descripción con controles, no causalidad.
