@@ -15,6 +15,9 @@ Comprueba en las canónicas:
   svg con role="img" y aria-label.
 - Navegación: cada canónica enlaza a todas las demás canónicas (grafo
   completo) y marca aria-current="page" exactamente una vez, en sí misma.
+Páginas sueltas de la raíz (STANDALONE, p. ej. actualizacion.html): las
+mismas comprobaciones que una canónica salvo la nav completa y
+aria-current; deben enlazar al inicio.
 Comprueba en los stubs: lang, title, meta refresh y rel=canonical al
 mismo destino canónico existente, y enlace visible a ese destino.
 - Scripts referenciados existen; los fetch(...) de cada JS (recursivo)
@@ -33,6 +36,10 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[1]
 DOCS = REPO / "docs"
 SPORTS = ("futbol", "nfl", "mlb", "tenis", "f1", "nba", "ufc")
+# Páginas reales en la raíz que no son stubs ni forman parte del grafo de
+# navegación completo (se enlazan desde el inicio): reciben todas las
+# comprobaciones de página canónica salvo nav completa y aria-current.
+STANDALONE = ("actualizacion.html",)
 
 
 class Page(HTMLParser):
@@ -114,10 +121,12 @@ def main():
     strict = "--strict" in sys.argv
     canonical = ["index.html", "elo-registro.html"] + sorted(
         f"{s}/{p.name}" for s in SPORTS for p in (DOCS / s).glob("*.html"))
-    stubs = sorted(p.name for p in DOCS.glob("*.html") if p.name not in ("index.html", "elo-registro.html"))
+    standalone = [p for p in STANDALONE if (DOCS / p).exists()]
+    stubs = sorted(p.name for p in DOCS.glob("*.html")
+                   if p.name not in ("index.html", "elo-registro.html", *standalone))
     errors, warnings = [], []
     parsed = {}
-    for rel in canonical + stubs:
+    for rel in canonical + standalone + stubs:
         pg = Page(); pg.feed((DOCS / rel).read_text(encoding="utf-8"))
         parsed[rel] = pg
         if pg.lang != "es":
@@ -129,7 +138,7 @@ def main():
         if pg.h1 != 1:
             errors.append(f"{rel}: {pg.h1} <h1>, esperado 1")
     canon_set = set(canonical)
-    for rel in canonical:
+    for rel in canonical + standalone:
         pg = parsed[rel]
         dup = {i for i in pg.ids if pg.ids.count(i) > 1}
         if dup:
@@ -144,7 +153,7 @@ def main():
             if role != "img" or not (label or "").strip():
                 errors.append(f"{rel}: svg sin role=img/aria-label ({role!r})")
         current = [resolve(rel, h) for h in pg.aria_current]
-        if current != [rel]:
+        if rel in canon_set and current != [rel]:
             errors.append(f"{rel}: aria-current={current}, esperado [{rel!r}]")
         if pg.tables > pg.tables_caption:
             warnings.append(f"{rel}: {pg.tables - pg.tables_caption} tabla(s) sin caption/aria-label")
@@ -158,6 +167,10 @@ def main():
                 errors.append(f"{rel}: ancla sin destino -> {href}")
         linked = {resolve(rel, h) for h in pg.links
                   if not h.startswith(("http://", "https://", "mailto:", "#"))}
+        if rel not in canon_set:
+            if "index.html" not in linked:
+                errors.append(f"{rel}: página suelta sin enlace al inicio")
+            continue
         missing = [q for q in canonical if q not in linked]
         if missing:
             errors.append(f"{rel}: nav no enlaza a {missing}")
@@ -193,7 +206,7 @@ def main():
         wanted |= set(re.findall(r'(?:bars|scatter|sortable)\("#([a-z][a-z0-9-]*)"', text))
         created = set(re.findall(r'id="([a-z][a-z0-9-]*)"', text))
         wanted -= created
-        loaders = [rel for rel in canonical
+        loaders = [rel for rel in canonical + standalone
                    if js_rel in {resolve(rel, s) for s in parsed[rel].scripts}]
         for rel in loaders:
             have = set(parsed[rel].ids)
@@ -204,7 +217,7 @@ def main():
         print("AVISO:", w)
     for e in errors:
         print("ERROR:", e)
-    print(f"{len(canonical)} páginas canónicas + {len(stubs)} stubs, "
+    print(f"{len(canonical)} páginas canónicas + {len(standalone)} sueltas + {len(stubs)} stubs, "
           f"{len(errors)} errores, {len(warnings)} avisos"
           + (" (strict)" if strict else ""))
     return 1 if errors or (strict and warnings) else 0
