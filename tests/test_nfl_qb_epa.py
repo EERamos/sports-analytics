@@ -13,8 +13,9 @@ def test_meta_coverage():
     meta = DATA["meta"]
     assert meta["season"] == 2026
     assert meta["weeks_included"] == list(range(1, 15))
-    assert meta["games"] == 194
-    assert meta["last_game_date"] == "2026-12-10"
+    # Refresco del 2026-12-13 (scripts/refresh_nfl_epa.py): semana 14 parcial.
+    assert meta["games"] == 203
+    assert meta["last_game_date"] == "2026-12-13"
 
 
 def test_qbs_consistent_and_sorted():
@@ -34,7 +35,17 @@ def test_headline_qbs():
     assert qualified[0]["name"] == "Brock Purdy"
     assert qualified[0]["epa_per_dropback"] == 0.346
     assert qualified[1]["name"] == "Joe Burrow"
+    assert qualified[1]["epa_per_dropback"] == 0.186
+    assert max(qualified, key=lambda q: q["cpoe"])["name"] == "Joe Burrow"
     assert qualified[-1]["name"] == "Daniel Jones"
+
+
+def test_page_text_matches_data():
+    """Las cifras fijas del texto de la página deben coincidir con el JSON."""
+    page = (Path(__file__).resolve().parents[1] / "docs/nfl/nfl.html").read_text(encoding="utf-8")
+    qualified = [q for q in DATA["qbs"] if q["dropbacks"] >= 200]
+    assert f"+{qualified[1]['epa_per_dropback']:.3f}" in page
+    assert f"{DATA['meta']['games']} partidos" in page
 
 
 def test_teams_and_fourth_down():

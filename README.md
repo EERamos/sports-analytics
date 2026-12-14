@@ -64,7 +64,7 @@ torneo entero. Página: `docs/pases.html`. Código:
 
 ### 4. EPA por dropback (NFL 2026, semanas 1–14)
 Brock Purdy +0.346 EPA/dropback; el segundo QB cualificado (≥200
-dropbacks), Joe Burrow, +0.203. Ranking, CPOE, equipos y cuarto down.
+dropbacks), Joe Burrow, +0.186. Ranking, CPOE, equipos y cuarto down.
 Página: `docs/nfl.html`. Código: `nfl/src/nfl_qb_epa.py` →
 `docs/data/nfl_qb_epa.json`. Datos: nflverse/nflfastR.
 
