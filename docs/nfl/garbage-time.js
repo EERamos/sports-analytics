@@ -27,8 +27,8 @@ function render(){const v=document.querySelector('input[name="gt-view"]:checked'
 function renderTable(rows){document.querySelector("#gt-table tbody").innerHTML=rows.map(r=>`<tr>
  <td class="player">${r.qb}</td><td class="num">${r.dropbacks}</td>
  <td class="num">${sgn(r.epa_per,3)}</td><td class="num">${pct(r.garbage_yards_share)}</td>
- <td class="num">${r.epa_neutral==null?"—":sgn(r.epa_neutral,3)}</td>
- <td class="num">${r.epa_losing_big==null?"—":sgn(r.epa_losing_big,3)}</td></tr>`).join("");}
+ <td class="num">${r.epa_neutral==null?"-":sgn(r.epa_neutral,3)}</td>
+ <td class="num">${r.epa_losing_big==null?"-":sgn(r.epa_losing_big,3)}</td></tr>`).join("");}
 fetch("../data/nfl_garbage_time.json").then(r=>r.json()).then(d=>{DATA=d;render();
  sortable("#gt-table",d.qbs,renderTable,"garbage_yards_share");
  document.querySelectorAll('input[name="gt-view"]').forEach(el=>el.addEventListener("change",render));

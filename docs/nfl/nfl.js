@@ -100,7 +100,7 @@ function renderTable() {
     `<tr><td class="player">${q.name}</td><td class="team-cell">${q.teams.join("/")}</td>
      <td class="num">${q.dropbacks}</td><td class="num">${signed(q.epa_per_dropback)}</td>
      <td class="num">${(100 * q.success_rate).toFixed(1)}%</td>
-     <td class="num">${q.cpoe === null ? "—" : signed(q.cpoe, 1)}</td>
+     <td class="num">${q.cpoe === null ? "-" : signed(q.cpoe, 1)}</td>
      <td class="num">${q.pass_td}</td><td class="num">${q.interceptions}</td>
      <td class="num">${q.sacks}</td></tr>`).join("");
 }

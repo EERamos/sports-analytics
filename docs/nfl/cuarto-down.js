@@ -66,7 +66,7 @@ function renderComponents() {
   const fgTxt = fg.filter((f) => [25, 40, 50, 55].includes(f.distance_band))
     .map((f) => `${f.distance_band}–${f.distance_band + 4} yd: ${(100 * f.rate).toFixed(1)}%`).join(" · ");
   $("#components-note").textContent =
-    `Barra = conversión real; marca vertical = curva logística del modelo. Gol de campo real — ${fgTxt}.`;
+    `Barra = conversión real; marca vertical = curva logística del modelo. Gol de campo real, ${fgTxt}.`;
 }
 
 function renderSeasons() {

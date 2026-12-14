@@ -26,7 +26,7 @@ function render(){const v=document.querySelector('input[name="dp-view"]:checked'
  else if(v==="time")bars("#dp-bars",DATA.by_time,"attempt_rate",x=>pct(x,1),r=>r.group,
    r=>`${r.two_attempts}/${r.opportunities} · éxito ${pct(r.two_success_rate)}`);
  else bars("#dp-bars",DATA.by_diff,"attempt_rate",x=>pct(x,1),r=>r.group,
-   r=>`${r.two_attempts}/${r.opportunities} · éxito ${r.two_rate==null?"—":pct(r.two_rate)}`);
+   r=>`${r.two_attempts}/${r.opportunities} · éxito ${r.two_rate==null?"-":pct(r.two_rate)}`);
  document.querySelector("#dp-view-note").textContent=VIEWS[v];}
 function renderTable(rows){document.querySelector("#dp-table tbody").innerHTML=rows.map(r=>`<tr>
  <td class="player">${r.team}</td><td class="num">${r.attempts}</td>
