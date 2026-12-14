@@ -21,13 +21,15 @@ meta refresh + canonical) a la URL nueva: ningún enlace externo se rompe.
 | NFL | `nfl/src/` · `nfl/README.md` | `docs/nfl/index.html` · /nfl/ | nflverse (CC-BY 4.0) |
 | MLB | `mlb/src/` · `mlb/README.md` | `docs/mlb/index.html` · /mlb/ | Baseball Savant / Statcast |
 | Tenis | `tennis/src/` · `tennis/README.md` | `docs/tenis/index.html` · /tenis/ | Sackmann (CC BY-NC-SA 4.0) |
-| F1 | `f1/src/` · `f1/README.md` | `docs/f1/index.html` · /f1/ | FastF1 (bloqueado: credenciales) |
-| NBA | `nba/` · `nba/README.md` | `docs/nba/index.html` · /nba/ | bloqueado por red, cero números |
+| F1 | `f1/build_f1.py` · `f1/src/` · `f1/README.md` | `docs/f1/index.html` · /f1/ | Jolpica-F1 (CC BY-NC-SA 4.0); ritmo corregido con FastF1 sin números (requiere autenticación) |
+| NBA | `nba/build_nba.py` · `nba/README.md` | `docs/nba/index.html` · /nba/ | BoxScore Lab (CC BY 4.0) |
+| UFC | falta en el repo: `ufc/build_ufc.py` y `docs/ufc/ufc-data.js` | `docs/ufc/index.html` · /ufc/ | Cage Nightly (CC BY 4.0) |
 
 Mapa de URLs (wave 106): raíz `/` = home con catálogo buscable;
-`/futbol/` 106 análisis, `/nfl/` 105, `/mlb/` 102, `/tenis/` 104, `/f1/` 1
-(método), `/nba/` 0 (bloqueado declarado); 425 páginas canónicas en
-total. Cada URL plana vieja (`/pases.html`, `/seccion-futbol.html`, …,
+`/futbol/` 107 análisis, `/nfl/` 106, `/mlb/` 102, `/tenis/` 104, `/f1/`
+temporada 2026 y 1 método, `/nba/` temporada 2026-27 y Elo, `/ufc/` edad y
+finalización y Elo; 431 páginas canónicas en total (con la raíz y el
+registro Elo). Cada URL plana vieja (`/pases.html`, `/seccion-futbol.html`, …,
 423 en total) redirige a su canónica (`/futbol/pases.html`,
 `/futbol/`, …). El análisis Nº 1, que vivía en la raíz, ahora es
 `/futbol/xg-final.html`; la raíz enlaza a él desde el catálogo. Las
