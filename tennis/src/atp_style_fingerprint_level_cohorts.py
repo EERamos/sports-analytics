@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Huella de estilo ATP por cohorte de NIVEL de torneo — 2016-2026.
+Huella de estilo ATP por cohorte de NIVEL de torneo, 2016-2026.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte 2026-05-25.
 Verificación/pivote: el trimestre de temporada pedido es agregación directa
 del mes de inicio declarado de 229 (mismos partidos, bandas más gruesas):

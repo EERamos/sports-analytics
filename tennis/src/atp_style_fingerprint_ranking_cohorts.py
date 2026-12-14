@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Huella de estilo ATP por cohorte de RANKING — dura 2016-2026.
+Huella de estilo ATP por cohorte de RANKING, dura 2016-2026.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte 2026-05-25.
 Verificación/pivote: huella 177 superficie, 181 split-half, 185 era, 189 edad,
 193 altura, 197 mano, 201 transición; ranking vs Elo fue predicción, no

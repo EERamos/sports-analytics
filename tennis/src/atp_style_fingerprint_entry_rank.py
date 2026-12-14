@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Huella de estilo ATP: ENTRADA x COHORTE DE RANKING — 2016-2026.
+Huella de estilo ATP: ENTRADA x COHORTE DE RANKING, 2016-2026.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte 2026-05-25.
 Verificación/pivote: huella por ranking marginal en dura (pieza 205:
 Top10/11-32/33-64/65-100/101+); 237/241/245/249/253/257/261/265 entrada x

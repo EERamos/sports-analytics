@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Huella de estilo ATP: ENTRADA x TEMPORADA DEL AÑO (mes de inicio) — 2016-2026.
+Huella de estilo ATP: ENTRADA x TEMPORADA DEL AÑO (mes de inicio), 2016-2026.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte 2026-05-25.
 Verificación/pivote: mes marginal en huella-mes (225 aprox., mes de inicio
 declarado tourney_date, sin fecha por partido); 237/241/245/249 entrada x

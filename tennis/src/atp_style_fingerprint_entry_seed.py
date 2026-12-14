@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Huella de estilo ATP: ENTRADA x COHORTE DE SIEMBRA (seed) — 2016-2026.
+Huella de estilo ATP: ENTRADA x COHORTE DE SIEMBRA (seed), 2016-2026.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte 2026-05-25.
 Verificación/pivote: huella por siembra marginal en dura (pieza 209:
 1-4/5-8/9-16/17-32/sin) y entrada x ranking (269) + 237/241/245/249/253/

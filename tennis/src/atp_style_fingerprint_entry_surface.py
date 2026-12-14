@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Huella de estilo ATP: ENTRADA × SUPERFICIE — 2016-2026.
+Huella de estilo ATP: ENTRADA × SUPERFICIE, 2016-2026.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte 2026-05-25.
 Verificación/pivote: la huella por entrada previa fue solo dura (con contraste
 Q/WC por superficie sin LL ni brechas completas) y la de superficie fue

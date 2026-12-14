@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Huella de estilo ATP por cohorte de SIEMBRA (seed) — dura 2016-2026.
+Huella de estilo ATP por cohorte de SIEMBRA (seed), dura 2016-2026.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte 2026-05-25.
 Verificación/pivote: huella por ranking al partido (205) y semillas/upsets
 (133: resultado por siembra); huella 177/181/185/189/193/197/201 otros ejes.

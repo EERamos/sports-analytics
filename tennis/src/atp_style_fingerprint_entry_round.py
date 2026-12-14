@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Huella de estilo ATP: ENTRADA x RONDA (temprana/tardía) — 2016-2026.
+Huella de estilo ATP: ENTRADA x RONDA (temprana/tardía), 2016-2026.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte 2026-05-25.
 Verificación/pivote: round R128/R64/R32/R16/QF/SF/F (+RR/BR excluidos y
 contados); 237 entrada x superficie, 241 entrada x nivel, ronda marginal

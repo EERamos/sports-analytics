@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Huella de estilo ATP: ENTRADA x ENTRADA DEL RIVAL — 2016-2026.
+Huella de estilo ATP: ENTRADA x ENTRADA DEL RIVAL, 2016-2026.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte 2026-05-25.
 Verificación/pivote: 257 entrada propia marginal, 277 ranking, 281 edad, 285
 altura, 289 mano y 293 siembra del rival; aquí entrada propia (directa/Q/WC/LL)

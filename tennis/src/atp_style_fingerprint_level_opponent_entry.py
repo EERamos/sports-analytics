@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Huella de estilo ATP: NIVEL DE TORNEO x ENTRADA DEL RIVAL — 2016-2026.
+Huella de estilo ATP: NIVEL DE TORNEO x ENTRADA DEL RIVAL, 2016-2026.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte 2026-05-25.
 Verificación/pivote: 241 entrada propia x nivel, 301 superficie x entrada
 del rival, 297 entrada propia x entrada del rival; aquí tourney_level

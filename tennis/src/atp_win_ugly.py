@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-«Win ugly»: % de puntos ganados contra % de partidos ganados — ATP.
+«Win ugly»: % de puntos ganados contra % de partidos ganados, ATP.
 
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo con
 corte 2026-05-25. Solo agregados por partido.

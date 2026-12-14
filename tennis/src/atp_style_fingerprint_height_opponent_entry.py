@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Huella de estilo ATP: ALTURA PROPIA x ENTRADA DEL RIVAL — 2016-2026.
+Huella de estilo ATP: ALTURA PROPIA x ENTRADA DEL RIVAL, 2016-2026.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte 2026-05-25.
 Verificación/pivote: 261 fue entrada propia x altura propia, 285 entrada
 propia x altura del rival y 297-321 superficie/nivel/ronda/cuadro/

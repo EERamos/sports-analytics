@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Huella de estilo ATP por cohorte de MES — 2016-2026, todas las superficies.
+Huella de estilo ATP por cohorte de MES, 2016-2026, todas las superficies.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte 2026-05-25.
 Verificación/pivote: huellas 177-225 fueron superficie/split-half/era/edad/
 altura/mano/transición/ranking/siembra/entrada/ronda/cuadro/indoor-proxy;

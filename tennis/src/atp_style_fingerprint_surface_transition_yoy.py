@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Huella de estilo ATP: transición de superficie año a año — 2016-2026.
+Huella de estilo ATP: transición de superficie año a año, 2016-2026.
 Datos: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0, espejo corte 2026-05-25.
 Verificación/pivote: huella 177 superficie agrupada, 181 split-half, 185 era,
 189/193/197 cohortes. Aquí perfiles jugador-año-superficie (mín. 400 pts de
