@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Matriz origen->destino del pase — Mundial 2022.
+Matriz origen->destino del pase, Mundial 2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: zona receptor (200) fue marginal de destino 3x3 y zona
 origen (204) marginal de origen 3x3; ninguna cruzó ambas. Aquí la matriz

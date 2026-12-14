@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Contacto duro permitido por tipo de lanzamiento: perfiles — MLB 2026.
+Contacto duro permitido por tipo de lanzamiento: perfiles, MLB 2026.
 
 Datos: Baseball Savant / Statcast, caché BIP 2026 (solo contacto).
 

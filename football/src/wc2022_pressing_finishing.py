@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Presión (PPDA) y definición vs xG — Mundial 2022 completo (64 partidos).
+Presión (PPDA) y definición vs xG, Mundial 2022 completo (64 partidos).
 
 Datos: StatsBomb open data (licencia no comercial, con atribución).
   https://github.com/statsbomb/open-data
@@ -29,7 +29,7 @@ equipo del evento atacando hacia x=120, cancha 120x80)
 
 Límites: 3-7 partidos por equipo (muestra corta, rival y marcador
 condicionan la presión); PPDA no ve la altura del bloque sin acción;
-la definición en un torneo es mayormente varianza — esa es la tesis.
+la definición en un torneo es mayormente varianza, esa es la tesis.
 
 Uso: python3 football/src/wc2022_pressing_finishing.py [--refresh]
 Salida: docs/data/wc2022_pressing.json · Caché: football/cache/ (gitignored)
@@ -225,7 +225,7 @@ def main() -> int:
 
     out = {
         "meta": {
-            "source": "StatsBomb open data — https://github.com/statsbomb/open-data",
+            "source": "StatsBomb open data, https://github.com/statsbomb/open-data",
             "license": "uso no comercial con atribución. Data: StatsBomb open data.",
             "competition": "FIFA World Cup 2022 (43/106), 64 partidos",
             "ppda_definition": "pases rivales iniciados en su 60% defensivo (x<=72) / acciones defensivas propias en esa zona (x>=48): entradas + intercepciones + faltas + bloqueos. PPDA bajo = más presión.",

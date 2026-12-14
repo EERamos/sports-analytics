@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Tiro libre directo contra indirecto a nivel tiro — Mundial 2022.
+Tiro libre directo contra indirecto a nivel tiro, Mundial 2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación: shot.type Free Kick (46 directos), play_pattern From Free Kick
 con shot.type Open Play (239 indirectos) y freeze_frame en 1,431/1,453 tiros

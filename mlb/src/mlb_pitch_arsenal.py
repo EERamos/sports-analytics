@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-MLB: arsenal y whiff por lanzamiento — Statcast 2026.
+MLB: arsenal y whiff por lanzamiento, Statcast 2026.
 
 Datos: Baseball Savant / Statcast (MLB, con atribución).
   https://baseballsavant.mlb.com/leaderboard/pitch-arsenal-stats

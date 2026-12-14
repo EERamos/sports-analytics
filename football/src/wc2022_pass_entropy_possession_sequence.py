@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por POSICIÓN EN LA POSESIÓN y longitud — WC2022.
+Entropía del pase por POSICIÓN EN LA POSESIÓN y longitud, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación: possession/possession_team en cada evento; 228 estado, 232
 minuto, 236 interacción: ninguno usa la secuencia dentro de la posesión.

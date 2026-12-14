@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Formaciones — Mundial 2022 completo (64 partidos, StatsBomb open data).
+Formaciones, Mundial 2022 completo (64 partidos, StatsBomb open data).
 
 Datos: StatsBomb open data (licencia no comercial, con atribución).
 Data: StatsBomb open data. Caché: football/cache/ (64 partidos).

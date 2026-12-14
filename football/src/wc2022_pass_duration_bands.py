@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Bandas de duración del pase (duration cruda) — Mundial 2022.
+Bandas de duración del pase (duration cruda), Mundial 2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: velocidad proxy (192) fue longitud/duración (un cociente
 dominado por la longitud) y longitud (188) la distancia. Aquí la variable es

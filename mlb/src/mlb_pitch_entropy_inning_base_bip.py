@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía de la mezcla: FASE DE ENTRADA x ESTADO DE BASES, BIP — 2026.
+Entropía de la mezcla: FASE DE ENTRADA x ESTADO DE BASES, BIP, 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026.
 Verificación/pivote: 207 entrada marginal, 211 bases marginal, 247 bases x
 outs, 255 entrada x marcador, 259 bases x marcador, 267 bases x conteo;

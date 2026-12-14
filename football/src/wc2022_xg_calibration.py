@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Calibración del xG de StatsBomb — Mundial 2022 completo (64 partidos).
+Calibración del xG de StatsBomb, Mundial 2022 completo (64 partidos).
 
 Datos: StatsBomb open data (licencia no comercial, con atribución).
 Data: StatsBomb open data. Eventos cacheados en football/cache/

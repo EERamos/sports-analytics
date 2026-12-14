@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Pase por bandas de longitud, denominador completo — Mundial 2022.
+Pase por bandas de longitud, denominador completo, Mundial 2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: diagonal larga (172) fue longitud+dirección diagonal;
 switch (168) tercio a tercio; ángulo (184) dirección de los adelante. Aquí

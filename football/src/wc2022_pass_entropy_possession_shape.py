@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por FORMA DE LA POSESIÓN (ancho/profundidad) — WC2022.
+Entropía del pase por FORMA DE LA POSESIÓN (ancho/profundidad), WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 264 ancho, 268 profundidad, 272 área, 276 área/pase,
 280 perímetro 2*(ancho+profundidad); aquí la FORMA = razón ancho/profundidad

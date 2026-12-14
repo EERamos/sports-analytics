@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por NÚMERO DE SWITCHES de la posesión — WC2022.
+Entropía del pase por NÚMERO DE SWITCHES de la posesión, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 60 switch |Δy|>=30 y 168 switch estricto (tercio lateral
 a tercio lateral opuesto) fueron a nivel pase; 300 fue transición de canal

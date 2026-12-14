@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía de la mezcla LOCAL vs VISITANTE (lado que lanza), BIP — MLB 2026.
+Entropía de la mezcla LOCAL vs VISITANTE (lado que lanza), BIP, MLB 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026.
 Verificación/pivote: entropía 191/195 global, 199/203 conteo, 207/211/215/
 219/223 marginales de estado, 227 parque proxy (home_team como sede). Aquí el

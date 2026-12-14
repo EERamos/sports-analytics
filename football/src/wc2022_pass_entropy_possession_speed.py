@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por VELOCIDAD DE LA POSESIÓN (pases/segundo) — WC2022.
+Entropía del pase por VELOCIDAD DE LA POSESIÓN (pases/segundo), WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 240 ordinal/longitud, 244 nacimiento, 248 desenlace,
 252 duración total; aquí velocidad = pases de la posesión / duración total

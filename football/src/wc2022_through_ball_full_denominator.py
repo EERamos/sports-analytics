@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Pase filtrado con denominador completo — Mundial 2022.
+Pase filtrado con denominador completo, Mundial 2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5
 (tanda) excluido.
 Verificación/pivote: pase clave (76) condicionó al tiro asistido y su

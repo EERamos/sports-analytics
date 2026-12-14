@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Pases progresivos y distancia progresiva (proxy rompelíneas) — Mundial 2022.
+Pases progresivos y distancia progresiva (proxy rompelíneas), Mundial 2022.
 
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5
 excluido.

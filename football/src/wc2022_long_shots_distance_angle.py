@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Tiros lejanos por distancia x ángulo, denominador completo — WC2022.
+Tiros lejanos por distancia x ángulo, denominador completo, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: calibración xG (44) agrupó por xG, colocación (92)
 condicionó a tiros al arco proyectados, cabezazos (112) a cabeza y pie

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por ZONA DE ORIGEN DE LA POSESIÓN — WC2022.
+Entropía del pase por ZONA DE ORIGEN DE LA POSESIÓN, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: zona-origen anterior era el origen de CADA pase y 240 el
 ordinal dentro de la posesión; aquí cada pase hereda la zona (tercio x canal

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por DESVIACIÓN ESTÁNDAR DEL INTERVALO de la posesión — WC2022.
+Entropía del pase por DESVIACIÓN ESTÁNDAR DEL INTERVALO de la posesión, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 384 cubrió la VARIANZA del intervalo entre pases
 (bandas <1/[1,4)/[4,9)/≥9 s²), 408 su IQR, 404 su rango, 388 su media,

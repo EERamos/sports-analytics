@@ -89,7 +89,7 @@ def main() -> int:
                  "matches_covered": len(relevant),
                  "source": "Data: StatsBomb open data",
                  "source_url": "https://github.com/statsbomb/open-data",
-                 "license": "StatsBomb open data — uso no comercial con atribución.",
+                 "license": "StatsBomb open data, uso no comercial con atribución.",
                  "note": "Tandas de penales (periodo 5) excluidas."},
         "players": top,
         "team_matches": team_match,

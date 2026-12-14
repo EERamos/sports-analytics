@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase: INTERACCIÓN diferencial × banda de minuto — WC2022.
+Entropía del pase: INTERACCIÓN diferencial × banda de minuto, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 228 fue marginal por estado (cruce fase gruesa) y 232
 marginal por minuto; ninguno estima la interacción. Aquí cada pase lleva el

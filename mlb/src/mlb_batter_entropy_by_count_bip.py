@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía enfrentada por bateador según el conteo, al contacto (BIP) — MLB 2026.
+Entropía enfrentada por bateador según el conteo, al contacto (BIP), MLB 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026.
 Verificación/pivote: entropía por bateador (195) fue global por bateador;
 mezcla por conteo (187) entropía de liga por estado exacto. Aquí la entropía

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-MLB: bullpen y leverage (proxy) sobre bolas en juego — Statcast 2026.
+MLB: bullpen y leverage (proxy) sobre bolas en juego, Statcast 2026.
 
 Datos: Baseball Savant / Statcast (MLB), caché local de la pieza 5
 (mlb/cache/statcast_2026-*.csv.gz, gitignored) + nombres desde la caché

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase POR ESTADO DEL MARCADOR StatsBomb — Mundial 2022.
+Entropía del pase POR ESTADO DEL MARCADOR StatsBomb, Mundial 2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: estado del marcador (pieza de tiros/xG) midió volumen y
 calidad de tiro por diferencial, no el mapa de pase; entropía 212/216/220/224

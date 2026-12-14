@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Field tilt por estado del marcador — Mundial 2022.
+Field tilt por estado del marcador, Mundial 2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación: location en Pass/Carry (x 0-120), tiros con xG/outcome, goles
 por tiro + Own Goal For. Counter-press/PPDA ya cubiertos (piezas 9/24/108):

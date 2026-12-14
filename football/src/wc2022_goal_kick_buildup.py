@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Distribución del portero desde saque de meta: retención y territorio — WC2022.
+Distribución del portero desde saque de meta: retención y territorio, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación: pass.type Goal Kick (1,002) con pass.length/end_location/height/
 outcome/recipient, possession/possession_team y timestamp verificados en caché

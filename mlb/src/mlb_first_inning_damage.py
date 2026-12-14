@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Daño en la primera entrada (condicional a contacto) — MLB 2026.
+Daño en la primera entrada (condicional a contacto), MLB 2026.
 
 Datos: Baseball Savant / Statcast, caché BIP 2026 (solo contacto).
 

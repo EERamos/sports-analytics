@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Perfil rodado vs elevado del lanzador — MLB 2026 (Statcast BIP).
+Perfil rodado vs elevado del lanzador, MLB 2026 (Statcast BIP).
 
 Verificación de campos: la caché BIP trae bb_type (ground_ball /
 fly_ball / line_drive / popup), pitcher (id), launch_angle/speed,

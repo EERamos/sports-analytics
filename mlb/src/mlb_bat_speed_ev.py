@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Bat speed vs exit velocity: el trade-off al contacto — MLB 2026.
+Bat speed vs exit velocity: el trade-off al contacto, MLB 2026.
 Datos: Statcast BIP cache (solo bolas en juego, solo 2026).
 Verificación: bat_speed/swing_length (~96% cobertura), launch_speed,
 launch_angle, attack_angle, estimated_woba_using_speedangle,
@@ -10,7 +10,7 @@ Método: tramos de bat_speed (2 mph) -> EV medio/mediano, EV-bat_speed
 tramos de swing_length; cuadrantes bat_speed x swing_length (medianas);
 correlaciones; por tipo de lanzamiento (bat_speed medio y EV por mph de
 bat_speed vía pendiente simple dentro del tipo). Condicional a contacto:
-quien abanica más rápido y falla no aparece — el trade-off whiff queda fuera.
+quien abanica más rápido y falla no aparece, el trade-off whiff queda fuera.
 Límites: BIP-only 2026; selección de lanzamientos; xwOBA de Savant.
 Uso: python3 mlb/src/mlb_bat_speed_ev.py
 Salida: docs/data/mlb_bat_speed_ev.json · Solo biblioteca estándar.

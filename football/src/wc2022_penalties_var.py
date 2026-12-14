@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Penales (y el hueco del VAR) — Mundial 2022 completo (64 partidos).
+Penales (y el hueco del VAR), Mundial 2022 completo (64 partidos).
 
 Datos: StatsBomb open data (licencia no comercial, con atribución).
 Data: StatsBomb open data. Competencia 43, temporada 106; eventos

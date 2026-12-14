@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Remontadas y puntos desde posiciones perdedoras — Mundial 2022.
+Remontadas y puntos desde posiciones perdedoras, Mundial 2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación: Shot Goal + Own Goal For dan secuencia/minuto; statsbomb_xg
 por tiro con estado del marcador previo al tiro. Primer gol (124) y estado

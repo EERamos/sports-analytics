@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía de la mezcla: ENTRADA EXACTA x CONTEO x MITAD (triple), BIP — 2026.
+Entropía de la mezcla: ENTRADA EXACTA x CONTEO x MITAD (triple), BIP, 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026.
 Verificación/pivote: 367 bases x mitad, 363 outs x mitad, 359 bases x conteo,
 355 conteo x marcador, 351 conteo x outs (triples), 335 entrada exacta x

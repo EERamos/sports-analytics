@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por DESENLACE DE LA POSESIÓN (tiro / sin tiro) — WC2022.
+Entropía del pase por DESENLACE DE LA POSESIÓN (tiro / sin tiro), WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 240 ordinal/longitud y 244 zona de nacimiento de la
 posesión; aquí cada pase hereda el desenlace FUTURO de su posesión (¿terminó

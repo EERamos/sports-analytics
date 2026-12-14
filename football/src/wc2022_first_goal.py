@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Primer gol e importancia — Mundial 2022.
+Primer gol e importancia, Mundial 2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación: Shot outcome Goal + Own Goal For dan la secuencia de goles con
 minuto; statsbomb_xg por tiro (penales incluidos/excluidos). Estado del

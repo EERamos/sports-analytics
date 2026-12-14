@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía de la mezcla: CONTEO x DIFERENCIA DE MARCADOR, BIP — 2026.
+Entropía de la mezcla: CONTEO x DIFERENCIA DE MARCADOR, BIP, 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026.
 Verificación/pivote: conteo x outs ya existe (243; 247 bases x outs,
 251 marcador x outs, 255 entrada x marcador, 259 bases x marcador); aquí

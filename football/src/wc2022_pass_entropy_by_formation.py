@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase POR FORMACIÓN activa StatsBomb — Mundial 2022.
+Entropía del pase POR FORMACIÓN activa StatsBomb, Mundial 2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 28 fue formaciones (minutos/xG), 212 entropía por equipo,
 216 jugador, 220 posición exacta. Aquí cada pase se atribuye a la formación

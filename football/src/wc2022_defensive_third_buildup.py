@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Salida desde el tercio propio y resistencia a la presión — Mundial 2022.
+Salida desde el tercio propio y resistencia a la presión, Mundial 2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación: Pass location/end_location 120x80, outcome ausente=completo,
 under_pressure presente en Pass/Carry/Miscontrol/Dispossessed; Error es

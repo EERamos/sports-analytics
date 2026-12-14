@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por ANCHO DE LA POSESIÓN (dispersión lateral) — WC2022.
+Entropía del pase por ANCHO DE LA POSESIÓN (dispersión lateral), WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 240 ordinal/longitud, 244 nacimiento, 248 desenlace,
 252 duración, 256 velocidad, 260 directividad (progresión neta/pase). Aquí

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por ÁREA DE LA POSESIÓN (ancho x profundidad) — WC2022.
+Entropía del pase por ÁREA DE LA POSESIÓN (ancho x profundidad), WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 264 ancho lateral (max y − min y) y 268 profundidad
 (max x − min x) por separado; aquí área del rectángulo envolvente de los

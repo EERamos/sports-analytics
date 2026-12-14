@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía de la mezcla: CONTEO × OUTS, BIP — MLB 2026.
+Entropía de la mezcla: CONTEO × OUTS, BIP, MLB 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026.
 Verificación: balls/strikes/outs_when_up en las 119 columnas; la entropía
 por conteo (lanzador/bateador) y por outs (215) fueron marginales. Aquí la

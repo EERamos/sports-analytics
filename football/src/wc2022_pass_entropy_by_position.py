@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase POR POSICIÓN exacta StatsBomb — Mundial 2022.
+Entropía del pase POR POSICIÓN exacta StatsBomb, Mundial 2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 212 fue equipo, 216 jugador (exceso vs equipo) y su
 agregado por línea solo tenía 4 líneas (posición modal). Aquí el objeto es la

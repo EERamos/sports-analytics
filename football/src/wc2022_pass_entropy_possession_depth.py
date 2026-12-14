@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por PROFUNDIDAD DE LA POSESIÓN (rango vertical) — WC2022.
+Entropía del pase por PROFUNDIDAD DE LA POSESIÓN (rango vertical), WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 260 directividad (progresión neta/pase), 264 ancho
 (dispersión lateral max y − min y). Aquí profundidad = max(x) − min(x) sobre

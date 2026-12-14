@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por COEFICIENTE DE VARIACIÓN (CV) DEL INTERVALO de la posesión — WC2022.
+Entropía del pase por COEFICIENTE DE VARIACIÓN (CV) DEL INTERVALO de la posesión, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 412 cubrió la DE del intervalo (segundos), 384 su
 varianza, 408 su IQR, 404 su rango, 388 su media, 392 su mediana, 396 su

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Expected Threat (xT) — Mundial 2022 completo (64 partidos).
+Expected Threat (xT), Mundial 2022 completo (64 partidos).
 
 Datos: StatsBomb open data (licencia no comercial, con atribución).
   https://github.com/statsbomb/open-data

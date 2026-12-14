@@ -6,7 +6,7 @@ Verificación de campos: la caché BIP trae launch_speed (EV),
 launch_angle, estimated_woba_using_speedangle (xwOBA), batter y
 player_name por bola en juego. Caché SOLO 2026 y SOLO contacto:
 envejecimiento imposible (una temporada) y todo condicional a
-contacto — rotulado. Se pivota a forma de la distribución de EV.
+contacto, rotulado. Se pivota a forma de la distribución de EV.
 
 Método (propio, declarado)
 --------------------------

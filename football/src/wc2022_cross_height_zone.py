@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Centros por altura x zona de destino, denominador completo — WC2022.
+Centros por altura x zona de destino, denominador completo, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: cabezazos (pieza 112) condicionó a 252 tiros de cabeza
 y entradas al área (148) a todo pase con destino en el área. Esta usa TODOS

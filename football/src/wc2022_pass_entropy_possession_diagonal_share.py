@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por CUOTA DIAGONAL de la posesión — WC2022.
+Entropía del pase por CUOTA DIAGONAL de la posesión, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 172 fue diagonal larga a nivel pase (≥35, |Δy| 20–29),
 180 lateral dominante, 312/316/320 cuotas atrás/adelante/lateral DE LA

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por COMPACTEZ DE LA POSESIÓN (área por pase) — WC2022.
+Entropía del pase por COMPACTEZ DE LA POSESIÓN (área por pase), WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 272 área total (ancho x profundidad), 264 ancho, 268
 profundidad, 240 ordinal/longitud; aquí compactez = área del rectángulo

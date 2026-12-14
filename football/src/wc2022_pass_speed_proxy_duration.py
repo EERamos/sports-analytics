@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Velocidad de pase proxy (longitud/duración) — Mundial 2022.
+Velocidad de pase proxy (longitud/duración), Mundial 2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: longitud (188) fue distancia; construcción (pieza de
 velocidad de posesión) fue duración de la posesión completa. Aquí velocidad

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por DURACIÓN TOTAL DE LA POSESIÓN (bandas) — WC2022.
+Entropía del pase por DURACIÓN TOTAL DE LA POSESIÓN (bandas), WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 240 ordinal/longitud en pases, 244 nacimiento, 248
 desenlace; aquí la banda es el tiempo total de la posesión (primer a último

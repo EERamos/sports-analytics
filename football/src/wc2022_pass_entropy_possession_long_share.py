@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por CUOTA LARGA de la posesión — WC2022.
+Entropía del pase por CUOTA LARGA de la posesión, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: longitud 30+ a nivel pase ya existía (bandas de longitud,
 12,774 pases) y 312/316/320/324 cuotas atrás/adelante/lateral/long DE LA

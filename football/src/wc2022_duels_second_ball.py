@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Duelos aéreos, 50/50 y segunda jugada — Mundial 2022 (64 partidos).
+Duelos aéreos, 50/50 y segunda jugada, Mundial 2022 (64 partidos).
 
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5
 (tanda) excluido.

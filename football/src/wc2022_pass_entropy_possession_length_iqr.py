@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por RANGO INTERCUARTÍLICO (IQR) de longitud de la posesión — WC2022.
+Entropía del pase por RANGO INTERCUARTÍLICO (IQR) de longitud de la posesión, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 356 mínimo, 352 máximo, 348 mediana, 344 media, 340
 varianza y 328/332/336 cuotas ya existían; el IQR (p75-p25, cuantiles
-inclusivos) de pass.length por posesión — dispersión central, robusta a un
-solo pase extremo — no existía.
+inclusivos) de pass.length por posesión, dispersión central, robusta a un
+solo pase extremo, no existía.
 Bandas <4 / [4,9) / [9,14) / ≥14 (cuartiles aprox. 3.74/9.21/14.40).
 SELECCIÓN/MECÁNICA DECLARADA: el IQR solo se conoce al final (look-ahead);
 posesión de 1 pase tiene IQR=0 por construcción e infla la banda baja

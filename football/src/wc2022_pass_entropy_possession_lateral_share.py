@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por CUOTA LATERAL de la posesión — WC2022.
+Entropía del pase por CUOTA LATERAL de la posesión, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 312 cuota atrás (Δx<0), 316 cuota adelante (Δx>0) y
 180 pase lateral dominante a nivel pase; cuota lateral DE LA POSESIÓN no

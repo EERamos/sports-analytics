@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Cambio de orientación estricto, denominador completo — Mundial 2022.
+Cambio de orientación estricto, denominador completo, Mundial 2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5
 (tanda) excluido. Reusa la rejilla xT de la pieza 7 (16x12).
 Verificación/pivote: cambio de orientación (60) definió switch como

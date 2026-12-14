@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Compactez defensiva (proxy de freeze frame) — Mundial 2022 (64 partidos).
+Compactez defensiva (proxy de freeze frame), Mundial 2022 (64 partidos).
 
 Datos: StatsBomb open data (no comercial, con atribución).
 Data: StatsBomb open data.

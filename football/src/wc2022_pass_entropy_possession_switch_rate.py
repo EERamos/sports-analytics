@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por TASA DE SWITCHES de la posesión — WC2022.
+Entropía del pase por TASA DE SWITCHES de la posesión, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 304 fue el CONTEO de switches estrictos por posesión
 (0/1/2+); aquí la TASA = switches estrictos / pases de la posesión, en bandas

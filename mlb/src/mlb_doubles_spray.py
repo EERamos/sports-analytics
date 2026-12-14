@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Dobles por sector de spray — MLB 2026.
+Dobles por sector de spray, MLB 2026.
 Datos: Statcast BIP cache (solo bolas en juego, solo 2026). Triples/
 velocidad de corredor imposibles sin sprint speed en caché: pivote a
 dobles por spray, declarado.

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Banquillo tardío y cuota de xG — Mundial 2022.
+Banquillo tardío y cuota de xG, Mundial 2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación: Starting XI trae lineup con ids; Substitution trae replacement;
 Shot trae player id, statsbomb_xg, outcome y type (Penalty). La pieza 20 ya

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía de la mezcla: ESTADO DE BASES x OUTS, BIP — MLB 2026.
+Entropía de la mezcla: ESTADO DE BASES x OUTS, BIP, MLB 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026.
 Verificación/pivote: on_1b/on_2b/on_3b/outs_when_up en las 119 columnas;
 bases marginal y outs (215, cruce grueso vacías/corredores) y conteo x outs

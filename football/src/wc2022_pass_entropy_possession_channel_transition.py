@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por TRANSICIÓN DE CANAL inicio→fin de la posesión — WC2022.
+Entropía del pase por TRANSICIÓN DE CANAL inicio→fin de la posesión, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 296 transición de tercio (canal solo como sensibilidad),
 244 nacimiento, 292 zona final, 288 centroide; aquí la TRANSICIÓN DE CANAL

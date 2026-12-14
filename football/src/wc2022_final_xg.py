@@ -152,7 +152,7 @@ def make_chart(shots: list[dict], teams: list[str], path: Path) -> bool:
                    edgecolors="#c8102e" if s["goal"] else "#171512",
                    linewidths=1.6 if s["goal"] else 0.5)
     ax.set_xlim(-2, 122); ax.set_ylim(-2, 82); ax.set_aspect("equal"); ax.axis("off")
-    ax.set_title("Argentina vs Francia — tiros (tamaño = xG, borde rojo = gol)\n"
+    ax.set_title("Argentina vs Francia, tiros (tamaño = xG, borde rojo = gol)\n"
                  "Data: StatsBomb open data", fontsize=11, loc="left")
     path.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(path, dpi=160, bbox_inches="tight")
@@ -178,14 +178,14 @@ def main() -> int:
     payload = {
         "meta": {
             "match_id": match_id, "date": match["match_date"],
-            "competition": "FIFA World Cup 2022 — Final",
+            "competition": "FIFA World Cup 2022, Final",
             "stadium": match.get("stadium", {}).get("name"),
             "home": home, "away": away,
             "home_score": match["home_score"], "away_score": match["away_score"],
             "note": "Marcador tras prórroga (periodos 1-4). La tanda (periodo 5) va aparte en shootout y no entra en los totales.",
             "source": "Data: StatsBomb open data",
             "source_url": "https://github.com/statsbomb/open-data",
-            "license": "StatsBomb open data — uso no comercial con atribución.",
+            "license": "StatsBomb open data, uso no comercial con atribución.",
             "pitch": {"length": 120, "width": 80,
                       "orientation": "Ambos equipos atacan hacia x=120 en los datos."},
             "big_chance_threshold_xg": BIG_CHANCE_XG,

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por INTERVALO MEDIANO de la posesión — WC2022.
+Entropía del pase por INTERVALO MEDIANO de la posesión, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 388 cubrió la MEDIA del intervalo entre pases y 384
 su varianza; la MEDIANA del intervalo entre pases consecutivos (timestamp,

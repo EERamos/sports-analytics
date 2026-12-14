@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Pase lateral dominante, denominador completo — Mundial 2022.
+Pase lateral dominante, denominador completo, Mundial 2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: hacia atrás (176) clasificó por signo de Δx y su fila
 «lateral» fue solo 0≤Δx<5 sin mirar Δy; switch estricto (168) tercio a

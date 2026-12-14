@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Red de pases y progresión — Mundial 2022 (Argentina y Francia).
+Red de pases y progresión, Mundial 2022 (Argentina y Francia).
 
 Datos: StatsBomb open data (licencia no comercial, con atribución).
   https://github.com/statsbomb/open-data
@@ -297,7 +297,7 @@ def main() -> int:
             "matches_covered": len(team_matches),
             "source": "Data: StatsBomb open data",
             "source_url": "https://github.com/statsbomb/open-data",
-            "license": "StatsBomb open data — uso no comercial con atribución.",
+            "license": "StatsBomb open data, uso no comercial con atribución.",
             "pitch": {"length": 120, "width": 80,
                       "orientation": "Ambos equipos atacan hacia x=120 en los datos."},
             "definitions": {

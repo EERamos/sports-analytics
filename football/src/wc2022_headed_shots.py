@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """
-Cabezazos y xG según el centro que los alimenta — Mundial 2022.
+Cabezazos y xG según el centro que los alimenta, Mundial 2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: shot.body_part=Head (252); shot.key_pass_id enlaza al
 pase clave (233/252). pass.height existe pero casi sin varianza en cabezazos
-con pase clave: High Pass 228, Low Pass 5, Ground 0 — la altura NO separa.
+con pase clave: High Pass 228, Low Pass 5, Ground 0, la altura NO separa.
 Pivote declarado: origen del centro (centro juego abierto / córner / falta /
 otro pase clave / sin pase clave), técnica inswinging/outswinging/straight
 cuando el codificador la marca, longitud del pase clave y distancia del tiro.

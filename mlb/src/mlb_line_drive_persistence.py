@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Persistencia de la línea (line drive) — MLB 2026.
+Persistencia de la línea (line drive), MLB 2026.
 
 Datos: Baseball Savant / Statcast, caché BIP 2026 (solo contacto).
 

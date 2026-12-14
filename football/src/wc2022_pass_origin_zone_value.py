@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Valor por zona de ORIGEN del pase — Mundial 2022.
+Valor por zona de ORIGEN del pase, Mundial 2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: zona del receptor (200) fue destino 3x3; área (148),
 último tercio, xT (7), red de pases. Aquí el denominador completo de

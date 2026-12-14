@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Colocación del tiro y dificultad de atajada (proxy) — Mundial 2022.
+Colocación del tiro y dificultad de atajada (proxy), Mundial 2022.
 
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5
 (tanda) y penales excluidos. Enlace: porteros/PSxG (pieza 13).

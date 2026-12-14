@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por CUOTA HACIA ATRÁS de la posesión — WC2022.
+Entropía del pase por CUOTA HACIA ATRÁS de la posesión, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 176 clasificó el pase hacia atrás (Δx<0) a nivel pase y
 304/308 fueron switches (conteo/tasa); aquí la CUOTA de pases hacia atrás

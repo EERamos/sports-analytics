@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-MLB: velocidad de salida (exit velocity) y resultados — Statcast.
+MLB: velocidad de salida (exit velocity) y resultados, Statcast.
 
 Datos: Baseball Savant / Statcast (MLB), CSV público de Statcast Search.
   https://baseballsavant.mlb.com/statcast_search

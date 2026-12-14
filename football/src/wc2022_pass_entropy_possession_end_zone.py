@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por ZONA DEL CENTROIDE DE LA POSESIÓN — WC2022.
+Entropía del pase por ZONA DEL CENTROIDE DE LA POSESIÓN, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 244 origen (nacimiento), 264 ancho, 268 profundidad,
 272 área, 276 área/pase, 280 perímetro, 284 forma; aquí el CENTROIDE medio

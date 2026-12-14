@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía de la matriz de pase POR EQUIPO — Mundial 2022.
+Entropía de la matriz de pase POR EQUIPO, Mundial 2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: matriz (208) fue la conjunta 9x9 de LIGA y entropía
 condicional por origen de liga; su tabla de equipos solo traía entropía

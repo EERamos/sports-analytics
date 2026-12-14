@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase POR BANDA DE MINUTO StatsBomb — Mundial 2022.
+Entropía del pase POR BANDA DE MINUTO StatsBomb, Mundial 2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: entropía 212/216/220/224/228 fue equipo/jugador/
 posición/formación/estado (228 cruzó estado x fase gruesa 0-30/30-60/60-75/

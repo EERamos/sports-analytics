@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Jonrón y exit velocity por zona del plato (plate_x/plate_z) — MLB 2026.
+Jonrón y exit velocity por zona del plato (plate_x/plate_z), MLB 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026 (solo bolas en juego).
 Verificación: plate_x/plate_z SÍ están en la caché (124,551/124,611 filas;
 corrección de la nota de wave 35, ya registrada en la pieza 143), con

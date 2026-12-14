@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Superficie de probabilidad de hit EV x ángulo: modelo logístico
-propio con calibración honesta — MLB 2026 (Statcast BIP).
+propio con calibración honesta, MLB 2026 (Statcast BIP).
 
 Verificación de campos: la caché BIP trae launch_speed (EV),
 launch_angle, events, bb_type, batter, game_date. NO trae secuencia

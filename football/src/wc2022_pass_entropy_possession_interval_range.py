@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por RANGO DEL INTERVALO de la posesión — WC2022.
+Entropía del pase por RANGO DEL INTERVALO de la posesión, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 388 cubrió la MEDIA del intervalo entre pases, 392
 su mediana, 384 su varianza, 396 su máximo y 400 su mínimo; el RANGO

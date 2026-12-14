@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por DESVIACIÓN ESTÁNDAR (DE) de longitud de la posesión — WC2022.
+Entropía del pase por DESVIACIÓN ESTÁNDAR (DE) de longitud de la posesión, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 364 rango, 360 IQR, 356 mínimo, 352 máximo, 348 mediana,
 344 media y 340 varianza ya existían; la DE poblacional (raíz de la varianza)

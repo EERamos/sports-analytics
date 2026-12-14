@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por PERÍMETRO PROXY DE LA POSESIÓN — WC2022.
+Entropía del pase por PERÍMETRO PROXY DE LA POSESIÓN, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 264 ancho, 268 profundidad, 272 área (ancho x
 profundidad), 276 área/pase; aquí perímetro proxy = 2*(ancho+profundidad)

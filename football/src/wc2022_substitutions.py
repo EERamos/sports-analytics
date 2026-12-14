@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-Cambios (sustituciones) e impacto — Mundial 2022 completo (64 partidos).
+Cambios (sustituciones) e impacto, Mundial 2022 completo (64 partidos).
 
 Datos: StatsBomb open data (licencia no comercial, con atribución).
-  https://github.com/statsbomb/open-data — competencia 43, temporada 106.
+  https://github.com/statsbomb/open-data, competencia 43, temporada 106.
 Data: StatsBomb open data.
 
 Método (propio, declarado)

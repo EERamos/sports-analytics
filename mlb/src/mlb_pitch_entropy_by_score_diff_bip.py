@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía de la mezcla por DIFERENCIA DE MARCADOR, al contacto (BIP) — MLB 2026.
+Entropía de la mezcla por DIFERENCIA DE MARCADOR, al contacto (BIP), MLB 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026 + leaderboard arsenal.
 Verificación/pivote: entropía 191/195 global, 199/203 conteo, 207 entrada,
 211 bases, 215 outs. Campos verificados en caché (119 columnas):

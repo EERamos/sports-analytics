@@ -1,4 +1,4 @@
-# MLB — sub-proyecto del monorepo Sports Analytics
+# MLB, sub-proyecto del monorepo Sports Analytics
 
 - **Código:** `mlb/src/` (un script por pieza, solo biblioteca estándar).
 - **Datos:** Baseball Savant / Statcast; caché local en `mlb/cache/`

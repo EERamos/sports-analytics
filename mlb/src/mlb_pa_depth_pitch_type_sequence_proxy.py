@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Profundidad del turno por tipo de lanzamiento (secuencia: proxy) — MLB 2026.
+Profundidad del turno por tipo de lanzamiento (secuencia: proxy), MLB 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026 (124,611 filas, 119 cols).
 Verificación/pivote: BIP-only = solo el pitcheo de CONTACTO; la secuencia
 del turno (pitcheo anterior, tunneling) NO está y no se fabrica. Proxy

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Extensión y ángulo del brazo contra daño al contacto — MLB 2026.
+Extensión y ángulo del brazo contra daño al contacto, MLB 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026 (solo bolas en juego).
 Verificación/pivote: punto de suelta (155) midió DISPERSIÓN del release
 y declaró tunneling no observable; velocidad x ubicación (151) y ángulo

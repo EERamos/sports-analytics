@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por DIRECTIVIDAD DE LA POSESIÓN (progresión neta/pase) — WC2022.
+Entropía del pase por DIRECTIVIDAD DE LA POSESIÓN (progresión neta/pase), WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: la pieza 68 midió directness por EQUIPO como avance/
 segundo (mediana por selección); 240 ordinal/longitud, 244 nacimiento,

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía de la mezcla por OUTS, al contacto (BIP) — MLB 2026.
+Entropía de la mezcla por OUTS, al contacto (BIP), MLB 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026 + leaderboard arsenal.
 Verificación/pivote: entropía lanzador (191) global, bateador (195), por
 conteo (199/203), por entrada (207), por bases (211); run expectancy por

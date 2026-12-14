@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
-Sencillo al campo opuesto y spray por conteo — MLB 2026.
+Sencillo al campo opuesto y spray por conteo, MLB 2026.
 
 Datos: Baseball Savant / Statcast, caché BIP 2026 (solo contacto).
 
 Verificación de campos / pivote: la caché es BIP-only: no hay
 lanzamientos tomados ni swings sin contacto, así que el «chase»
-(perseguir fuera de zona) es imposible — no existe denominador de
+(perseguir fuera de zona) es imposible, no existe denominador de
 decisiones. Pivote declarado a spray condicional a contacto:
 hc_x/hc_y (punto de caída), stand, balls/strikes del conteo en el
 contacto, events, bb_type, launch_speed/angle y xwOBA. Ángulo spray

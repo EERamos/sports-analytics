@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por RANGO (máx−mín) de longitud de la posesión — WC2022.
+Entropía del pase por RANGO (máx−mín) de longitud de la posesión, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 360 IQR, 356 mínimo, 352 máximo, 348 mediana, 344
 media, 340 varianza y 328/332/336 cuotas ya existían; el RANGO total
-(máx−mín) de pass.length por posesión — dispersión extrema, dominada por
-los dos pases límite, a diferencia del IQR central de 360 — no existía.
+(máx−mín) de pass.length por posesión, dispersión extrema, dominada por
+los dos pases límite, a diferencia del IQR central de 360, no existía.
 Bandas <10 / [10,25) / [25,40) / ≥40 (cuartiles aprox. 9.15/25.67/41.19).
 SELECCIÓN/MECÁNICA DECLARADA: el rango solo se conoce al final
 (look-ahead); posesión de 1 pase tiene rango=0 por construcción e infla

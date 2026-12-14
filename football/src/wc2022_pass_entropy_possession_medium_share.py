@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por CUOTA MEDIA (10–<30) de la posesión — WC2022.
+Entropía del pase por CUOTA MEDIA (10–<30) de la posesión, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 328 cuota larga (30+) y 332 cuota corta (<10) DE LA
 POSESIÓN ya existían, igual que 312/316/320/324; la cuota MEDIA (pases de

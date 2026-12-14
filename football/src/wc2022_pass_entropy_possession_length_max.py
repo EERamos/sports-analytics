@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por LONGITUD MÁXIMA de la posesión — WC2022.
+Entropía del pase por LONGITUD MÁXIMA de la posesión, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 348 mediana, 344 media, 340 varianza y 328/332/336
 cuotas ya existían; el MÁXIMO de pass.length por posesión (el pase más

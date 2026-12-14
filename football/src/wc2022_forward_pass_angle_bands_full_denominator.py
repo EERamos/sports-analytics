@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Pase hacia adelante por bandas de ángulo, denominador completo — Mundial 2022.
+Pase hacia adelante por bandas de ángulo, denominador completo, Mundial 2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: lateral dominante (180) fue |Δy|>|Δx| en ambas direcciones;
 atrás (176) signo de Δx; progresivos (104) dx>=10 completos de juego abierto.

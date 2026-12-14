@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por LONGITUD MEDIA de la posesión — WC2022.
+Entropía del pase por LONGITUD MEDIA de la posesión, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 328/332/336 fueron cuotas larga/corta/media, 340 la
 varianza de longitud (dispersión) y 312/316/320/324 otras cuotas; la media

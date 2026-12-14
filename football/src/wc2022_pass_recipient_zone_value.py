@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Valor por zona del receptor del pase — Mundial 2022.
+Valor por zona del receptor del pase, Mundial 2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: entradas al área (148) destino área, último tercio
 entradas, xT (7) rejilla, red de pases conexiones. Aquí el denominador

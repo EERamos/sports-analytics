@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Altura de la línea defensiva / línea de fuera de juego proxy — WC2022.
+Altura de la línea defensiva / línea de fuera de juego proxy, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación: shot.freeze_frame existe en 1,431 tiros (1,430 sin penal en
 periodos 1-4; compactez usó 1,424 al exigir 3+ defensores de campo); pass.freeze_frame NO existe (0 pases), así que

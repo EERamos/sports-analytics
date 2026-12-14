@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Portero escoba y salidas por alto (proxy de valor) — Mundial 2022.
+Portero escoba y salidas por alto (proxy de valor), Mundial 2022.
 
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5
 excluido.

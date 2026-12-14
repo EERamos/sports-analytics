@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía de la mezcla por PARQUE (proxy home_team), BIP — MLB 2026.
+Entropía de la mezcla por PARQUE (proxy home_team), BIP, MLB 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026.
 Verificación/pivote: entropía 191/195 global, 199/203 conteo, 207/211/215/219/
 223 marginales de estado; parques fue jonrones (39) y distancia (143), no

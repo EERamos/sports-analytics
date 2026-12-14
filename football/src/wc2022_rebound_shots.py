@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Rebote / segunda ocasión dentro de la posesión — Mundial 2022.
+Rebote / segunda ocasión dentro de la posesión, Mundial 2022.
 
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5
 (tanda) y penales excluidos.

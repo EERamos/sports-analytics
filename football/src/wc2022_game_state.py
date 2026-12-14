@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Efectos de estado del marcador — Mundial 2022 (64 partidos).
+Efectos de estado del marcador, Mundial 2022 (64 partidos).
 
 Datos: StatsBomb open data (no comercial, con atribución).
 Data: StatsBomb open data.

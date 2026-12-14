@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Transición / contraataque — Mundial 2022 completo (64 partidos).
+Transición / contraataque, Mundial 2022 completo (64 partidos).
 
 Datos: StatsBomb open data (licencia no comercial, con atribución).
 Data: StatsBomb open data. Eventos cacheados en football/cache/

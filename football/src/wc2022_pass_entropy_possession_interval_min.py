@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por INTERVALO MÍNIMO de la posesión — WC2022.
+Entropía del pase por INTERVALO MÍNIMO de la posesión, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 388 cubrió la MEDIA del intervalo entre pases, 392
 su mediana, 384 su varianza y 396 su máximo; el MÍNIMO intervalo entre

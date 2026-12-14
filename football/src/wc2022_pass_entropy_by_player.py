@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase POR JUGADOR (exceso vs equipo + split-half) — Mundial 2022.
+Entropía del pase POR JUGADOR (exceso vs equipo + split-half), Mundial 2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: la pieza 212 fue entropía de matriz por EQUIPO y su tabla
 de pasadores 300+ solo ordenaba la conjunta cruda. Aquí el jugador es el

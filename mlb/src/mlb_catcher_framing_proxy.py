@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-MLB: proxies de framing del catcher — Statcast 2026 (caché BIP).
+MLB: proxies de framing del catcher, Statcast 2026 (caché BIP).
 
 Datos: Baseball Savant / Statcast (MLB), caché local de la pieza 5
 (mlb/cache/statcast_2026-*.csv.gz, gitignored).

@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """
-Cambio de orientación y conducciones con xT añadido — Mundial 2022 (64 partidos).
+Cambio de orientación y conducciones con xT añadido, Mundial 2022 (64 partidos).
 
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5
 (tanda) excluido. Reusa la rejilla xT de la pieza 7
-(docs/data/wc2022_xt.json, 16x12) — no recalcula el modelo.
+(docs/data/wc2022_xt.json, 16x12), no recalcula el modelo.
 
 Verificación de campos: Pass trae location, pass.end_location, length,
 angle, outcome (ausente = completado), type (Kick Off/Corner/Free Kick/
@@ -19,8 +19,7 @@ Método (propio, declarado)
   unidades (cancha 120x80; cruza de un tercio lateral al opuesto o casi).
   Diagonal larga = longitud >= 35 y |Δy| >= 20. Comparación: resto.
 - Por categoría: intentos, % completado, xT añadido por intento
-  (completado: xT(destino)-xT(origen); no completado: 0, declarado —
-  no resta la pérdida, así que es cota optimista para el pase arriesgado)
+  (completado: xT(destino)-xT(origen); no completado: 0, declarado, no resta la pérdida, así que es cota optimista para el pase arriesgado)
   y por completado, Δx medio, y % de posesiones que acaban en tiro del
   mismo equipo tras el pase (misma possession, tiro posterior, sin penal).
 - Cubetas por |Δy|: 0-9/10-19/20-29/30+ con las mismas métricas.

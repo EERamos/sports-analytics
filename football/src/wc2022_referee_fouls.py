@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Árbitros, faltas y tarjetas — Mundial 2022 completo (64 partidos).
+Árbitros, faltas y tarjetas, Mundial 2022 completo (64 partidos).
 
 Datos: StatsBomb open data (licencia no comercial, con atribución).
 Data: StatsBomb open data. Competencia 43, temporada 106. La identidad
@@ -220,7 +220,7 @@ def main():
     out = {
         "meta": {
             "piece": 32, "sport": "football", "competition": "FIFA World Cup 2022",
-            "source": "StatsBomb open data — https://github.com/statsbomb/open-data",
+            "source": "StatsBomb open data, https://github.com/statsbomb/open-data",
             "source_url": "https://github.com/statsbomb/open-data",
             "license": "uso no comercial, con atribución. Data: StatsBomb open data.",
             "matches": n, "referees_named": len(referees),

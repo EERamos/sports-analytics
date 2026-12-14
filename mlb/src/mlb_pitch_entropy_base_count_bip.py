@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía de la mezcla: ESTADO DE BASES x CONTEO, BIP — 2026.
+Entropía de la mezcla: ESTADO DE BASES x CONTEO, BIP, 2026.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026.
 Verificación/pivote: bases x outs ya existe (247; 243 conteo x outs,
 251 marcador x outs, 259 bases x marcador, 263 conteo x marcador); aquí

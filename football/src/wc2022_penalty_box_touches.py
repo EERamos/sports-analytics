@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Toques en el área y su valor (proxy de eventos) — Mundial 2022.
+Toques en el área y su valor (proxy de eventos), Mundial 2022.
 
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5
 excluido.

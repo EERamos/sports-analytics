@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Reinicios más allá del córner: saques de banda, tiros libres, saques de
-meta y de centro — Mundial 2022 completo (64 partidos).
+meta y de centro, Mundial 2022 completo (64 partidos).
 
 Datos: StatsBomb open data (licencia no comercial, con atribución).
 Data: StatsBomb open data.

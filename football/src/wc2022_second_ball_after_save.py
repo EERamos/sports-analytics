@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Segunda bola tras atajada — Mundial 2022.
+Segunda bola tras atajada, Mundial 2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5
 (tanda) y penales excluidos.
 Verificación/pivote: rebote (88) midió el tiro de orden 2+ dentro de la

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Ángulo de salida por tipo de lanzamiento — MLB 2026.
+Ángulo de salida por tipo de lanzamiento, MLB 2026.
 Datos: Statcast BIP cache (solo bolas en juego, solo 2026). Jonrón por
 ubicación del pitcheo imposible sin plate_x/plate_z en la caché BIP y
 EV por mano ya en platoon (pieza 51): pivote a ángulo por tipo, declarado.

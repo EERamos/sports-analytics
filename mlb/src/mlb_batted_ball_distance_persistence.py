@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Persistencia de la distancia del batazo — MLB 2026 (caché BIP).
+Persistencia de la distancia del batazo, MLB 2026 (caché BIP).
 Datos: Baseball Savant / Statcast, caché BIP-only 2026 (solo bolas en juego).
 Verificación: hit_distance_sc presente en 124,091/124,611 filas BIP, con
 bb_type, launch_speed/angle, batter/pitcher, home_team. Nota de auditoría:

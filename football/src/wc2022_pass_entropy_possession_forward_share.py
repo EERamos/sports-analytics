@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por CUOTA HACIA ADELANTE de la posesión — WC2022.
+Entropía del pase por CUOTA HACIA ADELANTE de la posesión, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: 312 fue cuota hacia atrás (Δx<0); NO es espejo exacto:
 608 pases laterales Δx=0 (0.89%) rompen la simetría y las bandas difieren

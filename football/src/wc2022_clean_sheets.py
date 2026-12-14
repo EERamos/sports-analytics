@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Portería a cero y sobre-rendimiento defensivo (xGA) — Mundial 2022.
+Portería a cero y sobre-rendimiento defensivo (xGA), Mundial 2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación: Starting XI con position Goalkeeper (portero titular),
 Shot statsbomb_xg/outcome/type y Own Goal For verificados; solo 2 cambios

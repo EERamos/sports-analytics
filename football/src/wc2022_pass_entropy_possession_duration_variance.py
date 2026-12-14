@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía del pase por VARIANZA DE DURACIÓN de la posesión — WC2022.
+Entropía del pase por VARIANZA DE DURACIÓN de la posesión, WC2022.
 Datos: StatsBomb open data (no comercial, con atribución). Periodo 5 excluido.
 Verificación/pivote: la entropía por longitud del pase ya existía (340
 varianza, 344 media, 348 mediana, 352 máximo, 356 mínimo, 360 IQR, 364

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Entropía de la mezcla por MES, BIP — MLB 2026 + persistencia equipo-mes.
+Entropía de la mezcla por MES, BIP, MLB 2026 + persistencia equipo-mes.
 Datos: Baseball Savant / Statcast, caché BIP-only 2026 (game_date verificado).
 Verificación/pivote: 235 fue día de semana y 213 entrada; el mes de game_date
 no se había usado como eje de entropía. Aquí H(tipo) al contacto por mes
