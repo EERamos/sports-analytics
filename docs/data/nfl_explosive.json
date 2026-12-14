@@ -45,7 +45,7 @@
    "pairs": 160,
    "r": 0.248
   },
-  "limit_label": "Umbral declarado (pase 20+, carrera 10+ yardas ganadas): explosión realizada, no intento — el pase profundo incompleto no cuenta. Sin ajuste por rival/calendario ni por guion de partido. Persistencia solo en temporadas completas 2021-2025; 2026 va parcial y aparte. EPA de nflfastR.",
+  "limit_label": "Umbral declarado (pase 20+, carrera 10+ yardas ganadas): explosión realizada, no intento, el pase profundo incompleto no cuenta. Sin ajuste por rival/calendario ni por guion de partido. Persistencia solo en temporadas completas 2021-2025; 2026 va parcial y aparte. EPA de nflfastR.",
   "method": "Tasa explosiva ofensiva y permitida por equipo-temporada (total/pase/carrera), persistencia año->siguiente y split-half por paridad de semana, quintiles, peso en yardas/EPA y tabla 2026 parcial."
  },
  "league_by_year": [

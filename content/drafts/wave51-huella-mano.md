@@ -1,4 +1,4 @@
-# Borrador social — Huella ATP por mano (NO publicar sin aprobación de Eduardo)
+# Borrador social, Huella ATP por mano (NO publicar sin aprobación de Eduardo)
 
 El zurdo no saca más fuerte, saca distinto: ace 7.90% contra 8.94% del diestro en dura, pero segundo saque ganado +0.48 pp y primer saque dentro +0.81 pp.
 

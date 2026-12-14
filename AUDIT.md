@@ -1,10 +1,10 @@
-# AUDIT — sports-analytics
+# AUDIT, sports-analytics
 
 Fecha de corte: 2026-12-13. Todo local; sin push (lo hace el coordinador).
 Sin gasto: solo datos abiertos/gratuitos. Sin publicación social.
 
 ## Pieza 1: final Mundial 2022 (xG)
-- Fuente: StatsBomb open data — https://github.com/statsbomb/open-data
+- Fuente: StatsBomb open data, https://github.com/statsbomb/open-data
   (uso no comercial, con atribución en sitio, README y aquí).
   Data: StatsBomb open data.
 - Ruta: `matches/43/106.json` (competición 43, temporada 106) → stage
@@ -45,10 +45,10 @@ Sin gasto: solo datos abiertos/gratuitos. Sin publicación social.
   publicados.** Desbloqueo: cuenta F1 gratuita de Eduardo vía flujo seguro.
 
 ## Tests ejecutados (todos PASS)
-- `python3 tests/test_wc2022_final.py` — tiros > 0, xG ∈ [0,1],
+- `python3 tests/test_wc2022_final.py`, tiros > 0, xG ∈ [0,1],
   ubicaciones en cancha 120×80, goles 3–3 y tanda 4–2 desde los datos,
   resumen y tiradores recalculados de forma independiente.
-- `python3 tests/test_wc2022_tournament.py` — cobertura 13 partidos/7 por
+- `python3 tests/test_wc2022_tournament.py`, cobertura 13 partidos/7 por
   equipo, goles conocidos Messi 7 / Mbappé 8, goles por equipo = marcadores.
 - `node --check docs/app.js` OK. Servidor local: `/` y JSON → HTTP 200.
   IDs referenciados en JS presentes en HTML (salvo cursor/overlay del
@@ -75,7 +75,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 2 (2026-12-13)
+# AUDIT, Wave 2 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social, sin datos fabricados. F1: ver sección propia.
@@ -97,7 +97,7 @@ publicación social, sin datos fabricados. F1: ver sección propia.
 - Torneo (7 partidos c/u): ARG 3,939 completados, 1,249 acciones
   progresivas (178.4/partido), 249 entradas último tercio.
   FRA 3,291, 1,133 (161.9), 265. Líder acciones progresivas: Otamendi 192
-  (152 pases + 40 conducciones) — ojo: progresar desde el área propia
+  (152 pases + 40 conducciones), ojo: progresar desde el área propia
   cuenta igual con esta definición; se compensa mostrando entradas al
   último tercio (líder Enzo Fernández 44, Tchouaméni 43).
 
@@ -126,7 +126,7 @@ publicación social, sin datos fabricados. F1: ver sección propia.
 
 ## Pieza 5: MLB exit velocity (Statcast)
 - Fuente: Baseball Savant / Statcast (MLB), CSV público de Statcast
-  Search — la misma fuente que consulta pybaseball; se pidió directo
+  Search, la misma fuente que consulta pybaseball; se pidió directo
   para no depender de la librería. Temporada regular 2026 completa.
 - Comando: `python3 mlb/src/mlb_exit_velocity.py --season 2026` →
   `docs/data/mlb_exit_velocity.json`. Descarga por ventanas de medio mes
@@ -186,12 +186,12 @@ publicación social, sin datos fabricados. F1: ver sección propia.
 - Cifras duras del HTML contrastadas contra los JSON generados.
 
 ## Tests ejecutados wave 2 (todos PASS)
-- `python3 tests/test_wc2022_pass_network.py` — red recalculada pase a
+- `python3 tests/test_wc2022_pass_network.py`, red recalculada pase a
   pase (nodos, aristas, posiciones medias), totales conocidos 560/434.
-- `python3 tests/test_nfl_qb_epa.py` — cobertura semanas 1–14/194
+- `python3 tests/test_nfl_qb_epa.py`, cobertura semanas 1–14/194
   partidos, EPA/db consistente, titulares Purdy/Burrow/Jones, 32 equipos,
   cuarto down suma.
-- `python3 tests/test_mlb_exit_velocity.py` — tramos suman 123,430,
+- `python3 tests/test_mlb_exit_velocity.py`, tramos suman 123,430,
   AVG/SLG recalculados, ángulo, titulares Wood/119.0.
 - Tests wave 1 siguen pasando. `node --check` OK en app/pases/nfl/mlb.js.
 - Sin captura visual (sin Chrome/Chromium en la VM); revisión visual
@@ -208,7 +208,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 3 (2026-12-13)
+# AUDIT, Wave 3 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social, sin datos fabricados. F1 y NBA siguen bloqueados
@@ -227,7 +227,7 @@ publicación social, sin datos fabricados. F1 y NBA siguen bloqueados
   `docs/data/atp_elo.json` (caché en `tennis/cache/`, gitignored).
 - Cobertura: 31,860 partidos tour-level 2015–2026, 205 walkovers
   excluidos; **corte 2026-05-25** (último tourney_date; foto de ese
-  momento, no ranking actual — declarado en la página).
+  momento, no ranking actual, declarado en la página).
 - Método propio: Elo inicio 1500, K=32; Elo por superficie separado.
   Saque/resto últimos 365 días de datos, mín. 800+800 puntos (126
   jugadores).
@@ -297,11 +297,11 @@ publicación social, sin datos fabricados. F1 y NBA siguen bloqueados
   pendiente del coordinador/Eduardo.
 
 ## Tests ejecutados wave 3 (todos PASS)
-- `python3 tests/test_atp_elo.py` — licencia/corte, ranking ordenado,
+- `python3 tests/test_atp_elo.py`, licencia/corte, ranking ordenado,
   Sinner/Alcaraz, saque-resto consistente, validación > baseline.
-- `python3 tests/test_wc2022_xt.py` — 64 partidos, rejilla 16×12,
+- `python3 tests/test_wc2022_xt.py`, 64 partidos, rejilla 16×12,
   gradiente creciente por columna, conteos suman, Alemania/Griezmann.
-- `python3 tests/test_nfl_fourth_down.py` — cobertura 2021–2026,
+- `python3 tests/test_nfl_fourth_down.py`, cobertura 2021–2026,
   componentes sanos, best = máximo en cada celda, titular de
   comportamiento, 32 equipos.
 - Tests waves 1–2 siguen pasando (suite completa abajo).
@@ -319,7 +319,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 4 (2026-12-13)
+# AUDIT, Wave 4 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social, sin datos fabricados. F1 y NBA siguen bloqueados.
@@ -379,7 +379,7 @@ publicación social, sin datos fabricados. F1 y NBA siguen bloqueados.
 
 ## Pieza 12: F1 método + simulador ilustrativo (SIN datos F1)
 - Página `docs/f1-ritmo.html` + `f1-ritmo.js`: explica el método y un
-  simulador con entradas del lector, rotulado «Ilustrativo — sin datos
+  simulador con entradas del lector, rotulado «Ilustrativo, sin datos
   de F1» en aviso, gráfico y metodología. Cero números F1 reales.
 - **Bug encontrado y corregido en auditoría:** la corrección de
   combustible sumaba el efecto (`+0.03 x vueltas restantes`) en vez de
@@ -411,13 +411,13 @@ publicación social, sin datos fabricados. F1 y NBA siguen bloqueados.
 - 4 tarjetas nuevas en `docs/index.html` («Más análisis»).
 
 ## Tests ejecutados wave 4 (todos PASS)
-- `python3 tests/test_wc2022_pressing.py` — 32 equipos, totales
+- `python3 tests/test_wc2022_pressing.py`, 32 equipos, totales
   1,430/152, PPDA recalculado, titulares México/Costa Rica/Países Bajos.
-- `python3 tests/test_atp_age_surface.py` — residuo joven/veterano,
+- `python3 tests/test_atp_age_surface.py`, residuo joven/veterano,
   saque vs resto, pico 28.2, espejo Darderi.
-- `python3 tests/test_nfl_qb_aging.py` — cobertura, scramble por edad,
+- `python3 tests/test_nfl_qb_aging.py`, cobertura, scramble por edad,
   salto intra-QB a los 23, draft.
-- `python3 tests/test_f1_corrected_pace.py` — sintético: brecha 0.4 s
+- `python3 tests/test_f1_corrected_pace.py`, sintético: brecha 0.4 s
   recuperada, signo de combustible.
 - Suite completa waves 1–4 + `node --check` en los 12 JS (incl.
   `common.js`); servidor local: 11 páginas y JSON nuevos → HTTP 200;
@@ -435,7 +435,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 5 (2026-12-13)
+# AUDIT, Wave 5 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social (3 borradores en `content/drafts/wave5-*.md`), sin
@@ -450,7 +450,7 @@ hay pieza de odds (términos no aclarados).
   `docs/data/wc2022_goalkeepers.json`.
 - Definición: tiro al arco (Goal/Saved/Saved to Post) sin penal, periodos
   1–4: 486 tiros, 152 goles (31.3%). Penales (23, 17 goles) y tandas
-  excluidos y declarados — por eso Dibu Martínez sale −1.24 y Bounou −0.10.
+  excluidos y declarados, por eso Dibu Martínez sale −1.24 y Bounou −0.10.
 - **Fuga detectada y corregida en auditoría:** en tiros parados,
   `end_location` es el punto de la atajada (x media 117.3) y no el cruce
   de línea (120.0 en goles); usar |y destino − y portero| crudo daba
@@ -536,13 +536,13 @@ hay pieza de odds (términos no aclarados).
   pendiente del coordinador/Eduardo.
 
 ## Tests ejecutados wave 5 (todos PASS)
-- `python3 tests/test_wc2022_goalkeepers.py` — 486/152, validación mejor
+- `python3 tests/test_wc2022_goalkeepers.py`, 486/152, validación mejor
   que baselines y sin fuga (Brier > 0.09), Livaković/Dibu, sumas.
-- `python3 tests/test_atp_clutch.py` — cobertura/corte, Djokovic/Alcaraz/
+- `python3 tests/test_atp_clutch.py`, cobertura/corte, Djokovic/Alcaraz/
   Karlovic, delta consistente, persistencia.
-- `python3 tests/test_nfl_rb_aging.py` — 67,997 acarreos, acantilado a
+- `python3 tests/test_nfl_rb_aging.py`, 67,997 acarreos, acantilado a
   los 28, Gibbs, intra-RB y carga.
-- `python3 tests/test_mlb_pitch_arsenal.py` — 711,586 lanzamientos suman,
+- `python3 tests/test_mlb_pitch_arsenal.py`, 711,586 lanzamientos suman,
   Miller/splitter/sinker, entropía Lugo y correlación.
 - Suite completa waves 1–5 + `node --check` en los 16 JS; servidor local:
   15 páginas y 4 JSON nuevos → HTTP 200; IDs JS presentes en HTML;
@@ -561,7 +561,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 6 (2026-12-13)
+# AUDIT, Wave 6 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social (3 borradores en `content/drafts/wave6-*.md`), sin
@@ -595,7 +595,7 @@ rotulado como metodología/bloqueo, cero números inventados.
   `docs/data/atp_second_serve.json`. 30,437 partidos con estadísticas de
   saque 2015-2026; corte con estadísticas 2026-05-17 (1,628 excluidos
   entre walkovers y sin stats). **Posición del restador: SIN DATOS en
-  Sackmann** — rotulado en página/JSON; se mide resultado del punto.
+  Sackmann**, rotulado en página/JSON; se mide resultado del punto.
 - Definición: puntos de segundo = svpt - 1stIn (dobles incluidas);
   ataque = 1 - % ganado al segundo del rival; shrinkage prior 300.
 - Resultados: liga sacador 50.8% / restador 49.2% sobre 1,873,461 puntos;
@@ -651,13 +651,13 @@ rotulado como metodología/bloqueo, cero números inventados.
   VM); revisión visual pendiente del coordinador/Eduardo.
 
 ## Tests ejecutados wave 6 (todos PASS)
-- `python3 tests/test_wc2022_set_pieces.py` — 569/14, sensibilidad
+- `python3 tests/test_wc2022_set_pieces.py`, 569/14, sensibilidad
   monótona, cortes suman, outswing>inswing, corto<área, Francia.
-- `python3 tests/test_atp_second_serve.py` — 30,437/corte, liga suma 1,
+- `python3 tests/test_atp_second_serve.py`, 30,437/corte, liga suma 1,
   Djokovic/Federer/Sinner, riesgo negativo, persistencia, bloqueo rotulado.
-- `python3 tests/test_nfl_wr_target_share.py` — 58,573, profundidad suma,
+- `python3 tests/test_nfl_wr_target_share.py`, 58,573, profundidad suma,
   Smith-Njigba 36.0%, Higgins, persistencia cuota>eficiencia.
-- `python3 tests/test_site_audit.py` — audit --strict 0/0.
+- `python3 tests/test_site_audit.py`, audit --strict 0/0.
 - Suite completa waves 1-6: 20 archivos de test PASS; `node --check` en
   los 19 JS; servidor local: 3 páginas y 3 JSON nuevos + index → HTTP 200.
 
@@ -674,7 +674,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 7 (2026-12-13)
+# AUDIT, Wave 7 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social (3 borradores en `content/drafts/wave7-*.md`), sin
@@ -761,14 +761,14 @@ Baseball Savant/Statcast.
   pendiente del coordinador/Eduardo.
 
 ## Tests ejecutados wave 7 (todos PASS)
-- `python3 tests/test_wc2022_substitutions.py` — 587/64, estados y
+- `python3 tests/test_wc2022_substitutions.py`, 587/64, estados y
   franjas suman, exceso 0.05–0.10 en los tres estados, base con signo
   de efecto marcador, 30/169, Lautaro.
-- `python3 tests/test_atp_first_serve.py` — identidad p·W1+(1−p)·W2,
+- `python3 tests/test_atp_first_serve.py`, identidad p·W1+(1−p)·W2,
   equilibrio, quintiles planos, intra-jugador, Karlovic/Sinner, bloqueo.
-- `python3 tests/test_nfl_oline_sack_rate.py` — 115,748/7,485, coste
+- `python3 tests/test_nfl_oline_sack_rate.py`, 115,748/7,485, coste
   sack, contexto 3º/4º y 7+, BUF/NYG obs/esp, persistencia QB>equipo.
-- `python3 tests/test_mlb_bullpen_leverage.py` — 123,929 BIP suman por
+- `python3 tests/test_mlb_bullpen_leverage.py`, 123,929 BIP suman por
   rol, bullpen alta < abridor, Rogers, SD/TOR, cuota por inning, límite.
 - Suite completa waves 1–7: 24 archivos de test PASS; `node --check`
   en los 23 JS; `python3 scripts/audit_site.py --strict`: 22 páginas,
@@ -787,7 +787,7 @@ python3 scripts/audit_site.py --strict
 python3 -m http.server --directory docs
 ```
 
-# AUDIT — Wave 8 (2026-12-13)
+# AUDIT, Wave 8 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social (3 borradores en `content/drafts/wave8-*.md`), sin
@@ -877,13 +877,13 @@ Baseball Savant/Statcast.
   pendiente del coordinador/Eduardo.
 
 ## Tests ejecutados wave 8 (todos PASS)
-- `python3 tests/test_wc2022_defensive.py` — 25,180/64, tipos y zonas
+- `python3 tests/test_wc2022_defensive.py`, 25,180/64, tipos y zonas
   suman, 379/1,430, pase presionado < libre, España/Dinamarca/Alemania.
-- `python3 tests/test_atp_matchup_styles.py` — 293/25,983, espejos de
+- `python3 tests/test_atp_matchup_styles.py`, 293/25,983, espejos de
   pares suman 1, restador>0, zurdo<0, altura>2, persistencia ace>0.9.
-- `python3 tests/test_nfl_red_zone.py` — bandas/downs suman 29,023,
+- `python3 tests/test_nfl_red_zone.py`, bandas/downs suman 29,023,
   pase gana 11–15, carrera gana 1–5/goal-to-go, drives 10,110, SF/Burrow.
-- `python3 tests/test_mlb_catcher_framing_proxy.py` — 0 tomados,
+- `python3 tests/test_mlb_catcher_framing_proxy.py`, 0 tomados,
   localizaciones suman 123,869, corazón>borde>fuera, persistencia <0.2.
 - Suite completa waves 1–8: 28 archivos de test PASS; `node --check`
   en los 27 JS; `python3 scripts/audit_site.py --strict`: 26 páginas,
@@ -902,7 +902,7 @@ python3 scripts/audit_site.py --strict
 python3 -m http.server --directory docs
 ```
 
-# AUDIT — Wave 9 (2026-12-13)
+# AUDIT, Wave 9 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social (4 borradores en `content/drafts/wave9-*.md`), sin
@@ -1001,16 +1001,16 @@ nflfastR), Baseball Savant/Statcast.
   pendiente del coordinador/Eduardo.
 
 ## Tests ejecutados wave 9 (todos PASS)
-- `python3 tests/test_wc2022_formations.py` — 128 salidas, 243/90
+- `python3 tests/test_wc2022_formations.py`, 128 salidas, 243/90
   shifts, 4-2-3-1 > 4-3-3 > 0 > 4-4-2, línea 3<0<4, duelo espejo,
   España 100%, Argentina modal <40%.
-- `python3 tests/test_atp_lefty_height.py` — 31,870/corte, zurdo
+- `python3 tests/test_atp_lefty_height.py`, 31,870/corte, zurdo
   −0.59 y espejo, control R-R ≈ 0, eras, bandas altura espejo,
   ace% 193+ > 2× <183, modelo zurdo ≈ 0 y altura×superficie.
-- `python3 tests/test_nfl_play_action.py` — 90,163/join 100%,
+- `python3 tests/test_nfl_play_action.py`, 90,163/join 100%,
   PA +0.086 vs −0.015, ajuste +0.037 vs −0.010, downs suman,
   shotgun PA > 0 > sin engaño, ATL/Purdy.
-- `python3 tests/test_mlb_run_expectancy.py` — 123,929 BIP, 0 robos,
+- `python3 tests/test_mlb_run_expectancy.py`, 123,929 BIP, 0 robos,
   matriz suma y baja con outs, break-evens 70/92/97 y fórmula.
 - Suite completa waves 1–9: 32 archivos de test PASS; `node --check`
   en los 31 JS; `python3 scripts/audit_site.py --strict`: 30 páginas,
@@ -1029,7 +1029,7 @@ python3 scripts/audit_site.py --strict
 python3 -m http.server --directory docs
 ```
 
-# AUDIT — Wave 10 (2026-12-13)
+# AUDIT, Wave 10 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social (4 borradores en `content/drafts/wave10-*.md`), sin
@@ -1133,16 +1133,16 @@ Baseball Savant/Statcast.
   pendiente del coordinador/Eduardo.
 
 ## Tests ejecutados wave 10 (todos PASS)
-- `python3 tests/test_wc2022_referee_fouls.py` — 1,775/224 suman en
+- `python3 tests/test_wc2022_referee_fouls.py`, 1,775/224 suman en
   partidos/zonas/minutos, Oliver > Mateu encogido, NED-ARG 59/13,
   propio > rival en tarjetas/100, 1 sin árbitro.
-- `python3 tests/test_atp_retirements.py` — 32,065/31,870, RET/W/O
+- `python3 tests/test_atp_retirements.py`, 32,065/31,870, RET/W/O
   denominadores, G>A>D, estado de sets suma 877, beneficiario <50%,
   edad 29-32 > 21-24.
-- `python3 tests/test_nfl_two_minute.py` — ventana 22,517, drill
+- `python3 tests/test_nfl_two_minute.py`, ventana 22,517, drill
   3,707, carrera > pase, último medio minuto negativo, drives 810
   suman 100%, Prescott primero.
-- `python3 tests/test_mlb_launch_angle.py` — 123,430 BIP suman en
+- `python3 tests/test_mlb_launch_angle.py`, 123,430 BIP suman en
   bandas, sweet > 3× fuera, pico 12-14°, óptimo EV cambia de banda,
   split-half en rango.
 - Suite completa waves 1-10: 36 archivos de test PASS; `node
@@ -1162,7 +1162,7 @@ python3 scripts/audit_site.py --strict
 python3 -m http.server --directory docs
 ```
 
-# AUDIT — Wave 11 (2026-12-13)
+# AUDIT, Wave 11 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social (4 borradores en `content/drafts/wave11-*.md`), sin
@@ -1239,13 +1239,13 @@ Baseball Savant/Statcast.
   pendiente del coordinador/Eduardo.
 
 ## Tests ejecutados wave 11 (todos PASS)
-- `python3 tests/test_wc2022_penalties.py` — 23/17/172, espera
+- `python3 tests/test_wc2022_penalties.py`, 23/17/172, espera
   13/13 vs 4/10, Argentina neto +3, tanda 41/26, sin tipo VAR.
-- `python3 tests/test_atp_deciding_momentum.py` — 10,036, residuo
+- `python3 tests/test_atp_deciding_momentum.py`, 10,036, residuo
   +2.67, margen 6-2 > tiebreak, dura > arcilla, favorito <0< no fav.
-- `python3 tests/test_nfl_overtime.py` — 102, 60-37-5, TD 22/23,
+- `python3 tests/test_nfl_overtime.py`, 102, 60-37-5, TD 22/23,
   walk-off por era, sin columna moneda.
-- `python3 tests/test_mlb_hr_parks.py` — 5,570 HR suman por parque,
+- `python3 tests/test_mlb_hr_parks.py`, 5,570 HR suman por parque,
   ATH/HOU/COL/STL, direcciones, corr ≈0.
 - Suite completa waves 1–11: 40 archivos de test PASS; `node
   --check` en los 39 JS; `python3 scripts/audit_site.py --strict`:
@@ -1283,7 +1283,7 @@ python3 -m http.server --directory docs
   `docs/data/atp_break_points.json`. Corte 2026-05-25, espejo de
   archivo CC BY-NC-SA 4.0. **Campos verificados:** bpSaved/bpFaced
   agregados por partido; NO hay punto a punto ni estado del juego
-  (15-40/30-40) ni tipo de saque en el break point — rotulado en
+  (15-40/30-40) ni tipo de saque en el break point, rotulado en
   página/JSON, cero afirmaciones de ese tipo. Sin RET/W/O.
 - 29,582 partidos, 400,702 BP: salvados 61.1% vs 64.0% saque no-BP
   (−2.86/100), conversión +2.86. Superficie cambia nivel, no brecha
@@ -1335,13 +1335,13 @@ python3 -m http.server --directory docs
   pendiente del coordinador/Eduardo.
 
 ## Tests ejecutados wave 12 (todos PASS)
-- `python3 tests/test_wc2022_transitions.py` — 4,032 recuperaciones,
+- `python3 tests/test_wc2022_transitions.py`, 4,032 recuperaciones,
   109/15 transición, zonas suman, Inglaterra/Canadá.
-- `python3 tests/test_atp_break_points.py` — 400,702 BP, −2.86,
+- `python3 tests/test_atp_break_points.py`, 400,702 BP, −2.86,
   superficie/era suman, Sinner/Kyrgios, sin estado del juego.
-- `python3 tests/test_nfl_field_goals.py` — 6,412/5,466, pred
+- `python3 tests/test_nfl_field_goals.py`, 6,412/5,466, pred
   50/60, buckets/temporadas suman, Dicker/Moody, clima 3,316.
-- `python3 tests/test_mlb_tto.py` — 123,430 BIP, xwOBA por vuelta,
+- `python3 tests/test_mlb_tto.py`, 123,430 BIP, xwOBA por vuelta,
   pareado 3,977, límite condicional.
 - Suite completa waves 1–12, `node --check`, audit --strict y HTTP
   local: ver reporte de la wave (42 páginas).
@@ -1426,13 +1426,13 @@ python3 -m http.server --directory docs
   pendiente del coordinador/Eduardo.
 
 ## Tests ejecutados wave 13 (todos PASS)
-- `python3 tests/test_wc2022_xg_calibration.py` — 169+3=172, 152 vs
+- `python3 tests/test_wc2022_xg_calibration.py`, 169+3=172, 152 vs
   137.88, Brier skill, deciles suman, Países Bajos/Bélgica/Mbappé.
-- `python3 tests/test_atp_surface_specialization.py` — 31,793,
+- `python3 tests/test_atp_surface_specialization.py`, 31,793,
   Darderi/Medvedev/Mannarino, split-half, Djere/Humbert.
-- `python3 tests/test_nfl_two_point.py` — 782/377, EV, carrera vs
+- `python3 tests/test_nfl_two_point.py`, 782/377, EV, carrera vs
   pase, abajo 2/arriba 1/abajo 1, FG 33 yd.
-- `python3 tests/test_mlb_platoon.py` — 123,382 BIP, +0.017, celdas
+- `python3 tests/test_mlb_platoon.py`, 123,382 BIP, +0.017, celdas
   suman, 44 ambidiestros, Mayo, límite condicional.
 - Suite completa waves 1–13: 48 archivos de test PASS; `node
   --check` en los 47 JS; `python3 scripts/audit_site.py --strict`:
@@ -1453,7 +1453,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 14 (2026-12-13)
+# AUDIT, Wave 14 (2026-12-13)
 
 Todo local; sin push (remoto sigue en Wave 2; piezas 40–51 «En curso ·
 push en cola»). Sin gasto, sin publicación social (4 borradores
@@ -1541,7 +1541,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 15 (2026-12-13)
+# AUDIT, Wave 15 (2026-12-13)
 
 Todo local; sin push (remoto sigue en Wave 2; piezas 40–55 «En curso ·
 push en cola»). Sin gasto, sin publicación social (4 borradores
@@ -1624,7 +1624,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 16 (2026-12-13)
+# AUDIT, Wave 16 (2026-12-13)
 
 Todo local; sin push (remoto sigue en Wave 2; piezas 40–59 «En curso ·
 push en cola»). Sin gasto, sin publicación social (4 borradores
@@ -1706,7 +1706,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 17 (2026-12-13)
+# AUDIT, Wave 17 (2026-12-13)
 
 Todo local; sin push (remoto sigue en Wave 2; piezas 40–63 «En curso ·
 push en cola»). Sin gasto, sin publicación social (4 borradores
@@ -1797,7 +1797,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 18 (2026-12-13)
+# AUDIT, Wave 18 (2026-12-13)
 
 Todo local; sin push (remoto sigue en Wave 2; piezas 40–67 «En curso ·
 push en cola»). Sin gasto, sin publicación social (4 borradores
@@ -1884,7 +1884,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 19 (2026-12-13)
+# AUDIT, Wave 19 (2026-12-13)
 
 Todo local; sin push (remoto sigue en Wave 2; piezas 40–71 «En curso ·
 push en cola»). Sin gasto, sin publicación social (4 borradores
@@ -1893,7 +1893,7 @@ push en cola»). Sin gasto, sin publicación social (4 borradores
 ## Verificación de campos (antes de construir)
 - Fútbol: possession/possession_team/timestamp/location por evento;
   play_pattern separa origen; xG sin penal separable. Sin tracking.
-- Tenis: NO hay fecha exacta de partido — tourney_date es inicio del
+- Tenis: NO hay fecha exacta de partido, tourney_date es inicio del
   torneo (2024: 33/55 fechas únicas en lunes) y match_num ordena
   rondas; minutes falta en 9.8%. Carga 7/14 = proxy por semana de
   torneo declarado; carga/minutos en torneo exactos.
@@ -1978,7 +1978,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 20 (2026-12-13)
+# AUDIT, Wave 20 (2026-12-13)
 
 Todo local; sin push (remoto sigue en Wave 2; piezas 40–75 «En curso ·
 push en cola»). Sin gasto, sin publicación social (4 borradores
@@ -2074,7 +2074,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 21 (2026-12-13)
+# AUDIT, Wave 21 (2026-12-13)
 
 Todo local; sin push (remoto sigue en Wave 2; piezas 40–79 «En curso ·
 push en cola»). Sin gasto, sin publicación social (4 borradores
@@ -2167,7 +2167,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 22 (2026-12-13)
+# AUDIT, Wave 22 (2026-12-13)
 
 Todo local; sin push (remoto sigue en Wave 2; piezas 40–83 «En curso ·
 push en cola»). Sin gasto, sin publicación social (4 borradores
@@ -2265,7 +2265,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 23 (2026-12-13)
+# AUDIT, Wave 23 (2026-12-13)
 
 Todo local; sin push (remoto sigue en Wave 2; piezas 40–87 «En curso ·
 push en cola»). Sin gasto, sin publicación social (4 borradores
@@ -2362,7 +2362,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 24 (2026-12-13)
+# AUDIT, Wave 24 (2026-12-13)
 
 Todo local; sin push (remoto sigue en Wave 2; piezas 40–91 «En curso ·
 push en cola»). Sin gasto, sin publicación social (4 borradores
@@ -2466,7 +2466,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 25 (2026-12-13)
+# AUDIT, Wave 25 (2026-12-13)
 
 Todo local; sin push (remoto sigue en Wave 2; piezas 40–95 «En curso ·
 push en cola»). Sin gasto, sin publicación social (4 borradores
@@ -2652,7 +2652,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 27 (2026-12-13)
+# AUDIT, Wave 27 (2026-12-13)
 
 Todo local; sin push (remoto sigue en Wave 2; piezas 40–103 «En curso ·
 push en cola»). Sin gasto, sin publicación social (4 borradores
@@ -3551,7 +3551,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 37 (2026-12-13)
+# AUDIT, Wave 37 (2026-12-13)
 
 Todo local; sin push (remoto en Wave 2, lo hace el coordinador). Sin gasto,
 sin publicación social (borradores), sin datos fabricados.
@@ -3644,7 +3644,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 38 (2026-12-13)
+# AUDIT, Wave 38 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social (solo borradores), sin datos fabricados.
@@ -3746,7 +3746,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 39 (2026-12-13)
+# AUDIT, Wave 39 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social (solo borradores), sin datos fabricados.
@@ -3839,7 +3839,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 40 (2026-12-13)
+# AUDIT, Wave 40 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social (solo borradores), sin datos fabricados.
@@ -3942,7 +3942,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 41 (2026-12-13)
+# AUDIT, Wave 41 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social (solo borradores), sin datos fabricados.
@@ -4035,7 +4035,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 42 (2026-12-13)
+# AUDIT, Wave 42 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social (solo borradores), sin datos fabricados.
@@ -4122,7 +4122,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 43 (2026-12-13)
+# AUDIT, Wave 43 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social (solo borradores), sin datos fabricados.
@@ -5469,7 +5469,7 @@ python3 -m http.server --directory docs
   75–89 5.268, prórroga 2 5.159 (733); banda vs entropía r=0.865 (7);
   España brecha tardía +0.206, México −0.189.
 
-## Pieza 233: huella por nivel de torneo (tenis, CC BY-NC-SA) — pivote
+## Pieza 233: huella por nivel de torneo (tenis, CC BY-NC-SA), pivote
 - Verificación/pivote: trimestre de temporada = agregación del mes de
   inicio declarado de 229, duplicado rechazado. Pivote a tourney_level
   verificado (G/M/A/D/F/O); corte 2026-05-25.
@@ -5489,7 +5489,7 @@ python3 -m http.server --directory docs
   31–40 dentro 53.81% pero touchback 25.11% y final 26.6 (223);
   81–100 gross 50.5, final 43.2; origen ≤20 sin despejes, 21–30 n=3.
 
-## Pieza 235: entropía por día de semana, BIP (MLB, Statcast) — pivote
+## Pieza 235: entropía por día de semana, BIP (MLB, Statcast), pivote
 - Verificación de campos: cero columnas día/noche/hora de inicio en las
   119 del caché (solo game_date); hueco declarado, pivote a día de
   semana de game_date. BIP-condicional.
@@ -5800,7 +5800,7 @@ python3 -m http.server --directory docs
 - 27,055 partidos, corte 2026-05-25. Q hold -3.26 pp (24-32) -> -4.13
   (96-128), interacción -0.87; WC +0.05 plano; LL peor 48-64 (-6.51, n=202).
 
-## Pieza 250: caída precipitación textual × origen (NFL, CC-BY) — pivote
+## Pieza 250: caída precipitación textual × origen (NFL, CC-BY), pivote
 - Verificación de campos: cero columnas de precipitación/hang en las 372
   del pbp; solo `weather` texto libre del partido. Pivote declarado:
   clasificar condición previa a " Temp:" (lluvia/nieve/niebla/amenaza/
@@ -6061,8 +6061,8 @@ python3 -m http.server --directory docs
   en 196+ (interacción -1.98; solo dura -4.22); WC -3.80 -> -2.52;
   LL -5.84 a 191-195. Composición declarada.
 
-## Pieza 262: caída divisional × origen (NFL, CC-BY) — pivote de altitud
-- Verificación de campo: altitud NO soportada — cero columnas de
+## Pieza 262: caída divisional × origen (NFL, CC-BY), pivote de altitud
+- Verificación de campo: altitud NO soportada, cero columnas de
   altitud/elevación/latitud/longitud/coordenadas en las 372 del pbp
   (`altitude_columns_found: []`); hay stadium sin coordenadas y no se
   inventa tabla externa. Pivote a `div_game` x origen (pin/medio/bombazo).
@@ -6901,7 +6901,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 77 (2026-12-13)
+# AUDIT, Wave 77 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social, sin datos fabricados. F1: ver bloqueos.
@@ -7003,7 +7003,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 78 (2026-12-13)
+# AUDIT, Wave 78 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social, sin datos fabricados. F1: ver bloqueos.
@@ -7186,7 +7186,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 80 (2026-12-13)
+# AUDIT, Wave 80 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social, sin datos fabricados. F1: ver bloqueos.
@@ -7288,7 +7288,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 81 (2026-12-13)
+# AUDIT, Wave 81 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social, sin datos fabricados. F1: ver bloqueos.
@@ -7389,7 +7389,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 82 (2026-12-13)
+# AUDIT, Wave 82 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social, sin datos fabricados. F1: ver bloqueos.
@@ -7485,7 +7485,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 83 (2026-12-13)
+# AUDIT, Wave 83 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social, sin datos fabricados. F1: ver bloqueos.
@@ -7586,7 +7586,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 84 (2026-12-13)
+# AUDIT, Wave 84 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social, sin datos fabricados. F1: ver bloqueos.
@@ -7686,7 +7686,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 85 (2026-12-13)
+# AUDIT, Wave 85 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social, sin datos fabricados. F1: ver bloqueos.
@@ -7786,7 +7786,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 86 (2026-12-13)
+# AUDIT, Wave 86 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social, sin datos fabricados. F1: ver bloqueos.
@@ -7983,7 +7983,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 88 (2026-12-13)
+# AUDIT, Wave 88 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social, sin datos fabricados. F1: ver bloqueos.
@@ -8090,7 +8090,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Wave 89 (2026-12-13)
+# AUDIT, Wave 89 (2026-12-13)
 
 Todo local; sin push (lo hace el coordinador una vez). Sin gasto, sin
 publicación social, sin datos fabricados. F1: ver bloqueos.
@@ -8206,7 +8206,7 @@ python3 scripts/audit_site.py --strict
 python3 -m http.server --directory docs
 ```
 
-# AUDIT — Wave 90 (2026-12-13)
+# AUDIT, Wave 90 (2026-12-13)
 
 ## Pieza 352: entropía por longitud máxima de la posesión (fútbol)
 - Verificación/pivote: 348 mediana, 344 media, 340 varianza y 328/332/336
@@ -8314,7 +8314,7 @@ python3 scripts/audit_site.py --strict
 python3 -m http.server --directory docs
 ```
 
-# AUDIT — Wave 91 (2026-12-13)
+# AUDIT, Wave 91 (2026-12-13)
 
 ## Pieza 356: entropía por longitud mínima de la posesión (fútbol)
 - Verificación/pivote: 352 máximo, 348 mediana, 344 media, 340 varianza y
@@ -8423,7 +8423,7 @@ python3 scripts/audit_site.py --strict
 python3 -m http.server --directory docs
 ```
 
-# AUDIT — Wave 92 (2026-12-13)
+# AUDIT, Wave 92 (2026-12-13)
 
 ## Pieza 360: entropía por IQR de longitud de la posesión (fútbol)
 - Verificación/pivote: 356 mínimo, 352 máximo, 348 mediana, 344 media, 340
@@ -8534,7 +8534,7 @@ python3 scripts/audit_site.py --strict
 python3 -m http.server --directory docs
 ```
 
-# AUDIT — Wave 93 (2026-12-13)
+# AUDIT, Wave 93 (2026-12-13)
 
 ## Pieza 364: entropía por rango de longitud de la posesión (fútbol)
 - Verificación/pivote: 360 IQR, 356 mínimo, 352 máximo, 348 mediana, 344
@@ -8775,7 +8775,7 @@ python3 -m http.server --directory docs
   de mano propia 369; designado×superficie distinto de superficie 346;
   marcador×mitad distinto de conteo/bases/outs×mitad), sin pivote.
 - URLs limpias (steer Eduardo 2026-12-13): cada deporte en su subruta
-  con landing/catálogo en su `index.html` — Fútbol 95 análisis, NFL 94,
+  con landing/catálogo en su `index.html`, Fútbol 95 análisis, NFL 94,
   MLB 91, Tenis 93, F1 1 (método), NBA 0 (bloqueado declarado); raíz
   `docs/index.html` = home con hero, secciones y catálogo buscable;
   análisis Nº 1 en `docs/futbol/xg-final.html` (JS `futbol/app.js`).
@@ -9549,7 +9549,7 @@ python3 scripts/audit_site.py --strict
 python3 -m http.server --directory docs
 ```
 
-## Wave 102 — piezas 400-403 (2026-12-13, local, sin push)
+## Wave 102, piezas 400-403 (2026-12-13, local, sin push)
 - 400 fútbol entropía intervalo mínimo posesión: bandas <1/[1,2)/
   [2,3)/≥3 s; ≥3 s 5.418 bits, acierto 65.93%, tiro 11.86%;
   [2,3) 5.424 bits; <1 s 5.166 bits con mecánica de 1 pase
@@ -9640,7 +9640,7 @@ python3 scripts/audit_site.py --strict
 python3 -m http.server --directory docs
 ```
 
-## Wave 103 — piezas 404-407 (2026-12-13, local, sin push)
+## Wave 103, piezas 404-407 (2026-12-13, local, sin push)
 - 404 fútbol entropía rango del intervalo posesión (máx−mín):
   bandas <1/[1,3)/[3,6)/≥6 s; ≥6 s 5.240 bits, acierto 86.49%,
   tiro 18.93%; <1 s 5.163 bits con mecánica de 1 y 2 pases
@@ -9736,7 +9736,7 @@ python3 scripts/audit_site.py --strict
 python3 -m http.server --directory docs
 ```
 
-## Wave 104 — piezas 408-411 (2026-12-13, local, sin push)
+## Wave 104, piezas 408-411 (2026-12-13, local, sin push)
 - 408 fútbol entropía IQR del intervalo posesión (Q3−Q1): bandas
   <0.5/[0.5,1.5)/[1.5,3)/≥3 s; ≥3 s 5.312 bits, acierto 81.16%,
   tiro 18.46%; <0.5 s 5.179 bits con mecánica de 1 y 2 pases
@@ -9838,7 +9838,7 @@ python3 -m http.server --directory docs
 
 ---
 
-## Wave 105 — piezas 412-415 (2026-12-13, local, sin push)
+## Wave 105, piezas 412-415 (2026-12-13, local, sin push)
 - 412 fútbol entropía DE del intervalo posesión (raíz de la
   varianza, segundos): bandas <0.75/[0.75,1.5)/[1.5,2.5)/≥2.5 s,
   cortes no equivalentes a los de la varianza (384) porque la DE es
@@ -9946,7 +9946,7 @@ python3 -m http.server --directory docs
 
 ---
 
-## Wave 106 — piezas 416-419 (2026-12-13, local, sin push)
+## Wave 106, piezas 416-419 (2026-12-13, local, sin push)
 - 416 fútbol entropía CV del intervalo posesión (DE/media,
   adimensional): bandas <0.25/[0.25,0.5)/[0.5,0.75)/≥0.75; la
   entropía dibuja una U (5.280/5.260/5.177/5.256 bits) y el tiro
@@ -10068,7 +10068,7 @@ python3 -m http.server --directory docs
 
 ---
 
-# AUDIT — Elo propio NFL/NBA/UFC + registro público (2026-12-13)
+# AUDIT, Elo propio NFL/NBA/UFC + registro público (2026-12-13)
 
 - Builder: `scripts/elo_models.py` (stdlib) → `docs/data/elo.json`,
   `docs/data/elo_registry.json`, `docs/elo-data.js`. Páginas:

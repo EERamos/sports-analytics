@@ -1,4 +1,4 @@
-# Borrador social — El ranking absorbe la entrada; solo el lucky loser paga. (NO publicar sin aprobación de Eduardo)
+# Borrador social, El ranking absorbe la entrada; solo el lucky loser paga. (NO publicar sin aprobación de Eduardo)
 
 Q 101+ +0.52 pp de hold vs directo de su cohorte; WC +0.17; LL −1.82 (ATP, corte 2026-05-25).
 

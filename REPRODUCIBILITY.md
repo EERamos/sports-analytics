@@ -1,4 +1,4 @@
-# Reproducibilidad — índice, comandos y diccionario de datos
+# Reproducibilidad, índice, comandos y diccionario de datos
 
 Regla del proyecto: si no se puede reproducir, no se publica. Este índice
 cubre las 35 piezas (la Nº 12 es método F1 sin datos, rotulada). Todo el
@@ -23,7 +23,7 @@ fuerza re-descarga.
 | 9 | Presión y definición | `docs/presion.html` | `football/src/wc2022_pressing_finishing.py` | `wc2022_pressing.json` | StatsBomb WC2022 |
 | 10 | Edad y superficie ATP | `docs/tenis-edad.html` | `tennis/src/atp_age_surface.py` | `atp_age_surface.json` | Sackmann, corte 25 may 2026 |
 | 11 | Edad del QB | `docs/qb-edad.html` | `nfl/src/nfl_qb_aging.py` | `nfl_qb_aging.json` | nflverse 2021–2026 |
-| 12 | F1 método (sin datos) | `docs/f1-ritmo.html` | `f1/src/corrected_pace.py` | — (simulador ilustrativo) | **Bloqueado**: credenciales F1 |
+| 12 | F1 método (sin datos) | `docs/f1-ritmo.html` | `f1/src/corrected_pace.py` |, (simulador ilustrativo) | **Bloqueado**: credenciales F1 |
 | 13 | Porteros PSxG propio | `docs/porteros.html` | `football/src/wc2022_goalkeepers.py` | `wc2022_goalkeepers.json` | StatsBomb WC2022 |
 | 14 | Clutch ATP | `docs/clutch.html` | `tennis/src/atp_clutch.py` | `atp_clutch.json` | Sackmann, corte 25 may 2026 |
 | 15 | Edad del RB | `docs/rb-edad.html` | `nfl/src/nfl_rb_aging.py` | `nfl_rb_aging.json` | nflverse 2021–2026 |
@@ -160,15 +160,14 @@ python3 -m http.server --directory docs           # sitio en localhost:8000
 
 ## Fuentes y licencias
 
-- **StatsBomb open data** — https://github.com/statsbomb/open-data —
-  uso no comercial con atribución. En cada página de fútbol: «Data: StatsBomb open data».
-- **nflverse/nflfastR** — datos abiertos (play-by-play + players).
-- **Baseball Savant/Statcast (MLB)** — con atribución; el CSV de Search
+- **StatsBomb open data**, https://github.com/statsbomb/open-data, uso no comercial con atribución. En cada página de fútbol: «Data: StatsBomb open data».
+- **nflverse/nflfastR**, datos abiertos (play-by-play + players).
+- **Baseball Savant/Statcast (MLB)**, con atribución; el CSV de Search
   corta en 25,000 filas/petición (verificado wave 5).
-- **Jeff Sackmann / Tennis Abstract** — CC BY-NC-SA 4.0 (atribución, no
+- **Jeff Sackmann / Tennis Abstract**, CC BY-NC-SA 4.0 (atribución, no
   comercial, compartir igual). Original con 404 en wave 3: se usa el
   espejo de archivo declarado en cada JSON (`sources_used`).
-- **FastF1** — no oficial; sin números publicados (bloqueo abajo).
+- **FastF1**, no oficial; sin números publicados (bloqueo abajo).
 - Ningún dato de pago; nada de odds (términos no aclarados).
 
 ## Bloqueos (metodología rotulada, cero números inventados)

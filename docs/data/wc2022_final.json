@@ -2,7 +2,7 @@
  "meta": {
   "match_id": 3869685,
   "date": "2022-12-18",
-  "competition": "FIFA World Cup 2022 — Final",
+  "competition": "FIFA World Cup 2022, Final",
   "stadium": "Lusail Stadium",
   "home": "Argentina",
   "away": "France",
@@ -11,7 +11,7 @@
   "note": "Marcador tras prórroga (periodos 1-4). La tanda (periodo 5) va aparte en shootout y no entra en los totales.",
   "source": "Data: StatsBomb open data",
   "source_url": "https://github.com/statsbomb/open-data",
-  "license": "StatsBomb open data — uso no comercial con atribución.",
+  "license": "StatsBomb open data, uso no comercial con atribución.",
   "pitch": {
    "length": 120,
    "width": 80,

@@ -1,4 +1,4 @@
-# Borrador social — Al wild card el zurdo le cobra en dura; en arcilla, no. (NO publicar sin aprobación de Eduardo)
+# Borrador social, Al wild card el zurdo le cobra en dura; en arcilla, no. (NO publicar sin aprobación de Eduardo)
 
 WC contra rival zurdo: −5.14 pp de hold en dura, −3.55 en arcilla (ATP 2016–2026). La penalización zurda es de dura.
 

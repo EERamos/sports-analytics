@@ -1,4 +1,4 @@
-# Borrador social — Huella ATP: al clasificado alto le cobran más el hold. (NO publicar sin aprobación de Eduardo)
+# Borrador social, Huella ATP: al clasificado alto le cobran más el hold. (NO publicar sin aprobación de Eduardo)
 
 Q en Masters 1000: −0.81 pp de hold con <186 cm y −3.56 con 191+ contra entrada directa. Ser alto no alivia la brecha del clasificado.
 

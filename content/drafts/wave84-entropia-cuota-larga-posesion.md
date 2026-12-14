@@ -1,4 +1,4 @@
-# Borrador social — La posesión larga abre el mapa; la que nunca pasa largo, lo cierra. (NO publicar sin aprobación de Eduardo)
+# Borrador social, La posesión larga abre el mapa; la que nunca pasa largo, lo cierra. (NO publicar sin aprobación de Eduardo)
 
 Cuota larga 30+ de la posesión: cuota 0 = 4.752 bits, >40% = 5.588 (Mundial 2022). El precio: acierto 59.72%.
 

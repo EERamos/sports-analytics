@@ -1,4 +1,4 @@
-# Borrador social — MLB: agosto abre la mitad baja en conteo de bateador. (NO publicar sin aprobación de Eduardo)
+# Borrador social, MLB: agosto abre la mitad baja en conteo de bateador. (NO publicar sin aprobación de Eduardo)
 
 Baja menos alta en conteo de bateador: −0.056 bits en primera mitad y +0.076 en segunda (BIP); agosto marca +0.140. Marzo parcial declarado.
 

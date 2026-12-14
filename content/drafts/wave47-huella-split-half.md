@@ -1,4 +1,4 @@
-# Borrador social — Huella split-half ATP (NO publicar sin aprobación de Eduardo)
+# Borrador social, Huella split-half ATP (NO publicar sin aprobación de Eduardo)
 
 La huella persiste, el clutch no: split-half en dura, ace% r=0.957 y 1º dentro r=0.903, pero BP salvados r=0.382 (arcilla 0.069).
 

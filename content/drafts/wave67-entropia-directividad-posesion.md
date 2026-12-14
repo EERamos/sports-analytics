@@ -1,4 +1,4 @@
-# Borrador social — Avanzar abre el mapa; retroceder lo ordena. (NO publicar sin aprobación de Eduardo)
+# Borrador social, Avanzar abre el mapa; retroceder lo ordena. (NO publicar sin aprobación de Eduardo)
 
 6+ u/pase: 5.347 bits; retroceder (<0): 5.168 (WC2022, selección ex post declarada).
 

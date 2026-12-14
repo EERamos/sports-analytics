@@ -1,4 +1,4 @@
-# Borrador social — Subir dos tercios abre; nacer arriba cierra. (NO publicar sin aprobación de Eduardo)
+# Borrador social, Subir dos tercios abre; nacer arriba cierra. (NO publicar sin aprobación de Eduardo)
 
 Transición tercio inicial→final: defensivo→ataque 5.328 bits; ataque→ataque 4.618 (WC2022, look-ahead declarado).
 

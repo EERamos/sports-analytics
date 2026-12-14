@@ -1,4 +1,4 @@
-# Borrador social — Huella ATP transición de superficie (NO publicar sin aprobación de Eduardo)
+# Borrador social, Huella ATP transición de superficie (NO publicar sin aprobación de Eduardo)
 
 El ace% persiste año a año en Hard (r=0.887), pero la brecha Hard−Clay de ace solo r=0.368. Ser «de dura» es del año.
 

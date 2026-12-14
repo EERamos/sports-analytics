@@ -1,4 +1,4 @@
-# Borrador social — Arsenal MLB 2026 (NO publicar sin aprobación de Eduardo)
+# Borrador social, Arsenal MLB 2026 (NO publicar sin aprobación de Eduardo)
 
 El slider de Mason Miller hizo fallar el 56.3% de los swings en 2026 (571 lanzamientos, mínimo 300). Y aun así su run value de arsenal fue +1.69 por 100: whiff no es valor.
 

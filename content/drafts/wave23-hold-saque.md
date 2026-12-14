@@ -1,4 +1,4 @@
-# Borrador social — Hold ATP (NO publicar sin aprobación de Eduardo)
+# Borrador social, Hold ATP (NO publicar sin aprobación de Eduardo)
 
 El partido largo no desgasta el saque en el agregado: hold 80.0% en Bo3 a 3 sets contra 79.0% a 2. Es paridad, no frescura. Break-back: imposible sin secuencia, declarado.
 

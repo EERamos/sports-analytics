@@ -1,4 +1,4 @@
-# Borrador social — Entropía local contra visitante MLB (NO publicar sin aprobación de Eduardo)
+# Borrador social, Entropía local contra visitante MLB (NO publicar sin aprobación de Eduardo)
 
 En casa o fuera, la mezcla al contacto es la misma: 2.852 contra 2.859 bits (BIP).
 

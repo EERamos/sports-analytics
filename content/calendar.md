@@ -1,4 +1,4 @@
-# Editorial calendar — Sports
+# Editorial calendar, Sports
 
 1 post/week at launch. Nothing publishes without Eduardo's approval.
 
@@ -7,7 +7,7 @@
 1. F1: true race pace corrected for tyre and traffic, latest GP.
 2. Football: xG map of the 2022 World Cup final.
 3. NBA: star shot chart vs real efficiency by zone.
-4. NFL: EPA/play — most efficient QBs this season.
+4. NFL: EPA/play, most efficient QBs this season.
 5. F1: tyre degradation cost per extra lap.
 6. MLB: exit velocity vs outcomes.
 
@@ -782,7 +782,7 @@
 
 ## Wave 88 (2026-12-13, sin publicar en social; pendiente aprobación · push en cola)
 - Football pass entropy by possession pass-length mean bands WC2022 (StatsBomb; 328/332/336 shares and 340 variance distinct, look-ahead/mechanical declared; mean <14 4.363 bits, [14,19) 5.004, ≥25 5.612 complete 68.31%, period 5 excluded): DONE (`docs/entropia-media-longitud-posesion.html`).
-- Tennis style fingerprint own-entry × surface × own-hand ATP (Sackmann, CC BY-NC-SA 4.0; own-entry × opponent-surface verified duplicate — surface is match-level — pivoted to own-hand triple; Q lefty −1.57 pp hold hard vs Q righty −3.57, WC lefty −5.11 vs −2.92, 7/24 small cells, cutoff 2026-05-25): DONE (`docs/huella-entrada-superficie-mano-propia.html`).
+- Tennis style fingerprint own-entry × surface × own-hand ATP (Sackmann, CC BY-NC-SA 4.0; own-entry × opponent-surface verified duplicate, surface is match-level, pivoted to own-hand triple; Q lefty −1.57 pp hold hard vs Q righty −3.57, WC lefty −5.11 vs −2.92, 7/24 small cells, cutoff 2026-05-25): DONE (`docs/huella-entrada-superficie-mano-propia.html`).
 - NFL punt landing/final international proxy × surface × origin REG 2021-2025 (nflverse CC-BY 4.0; surface-total and 314–342 intl distinct; intl grass 110/13 games −1.66 yd vs Home, sin dato 87/11 −5.85 missingness not surface, artificial absent, no hang time): DONE (`docs/caida-internacional-superficie-origen.html`).
 - MLB pitch entropy exact inning × bases × score triple BIP 2026 (Statcast BIP cache; 323/331 pairs and 339/343 triples distinct; 7–9 winning 5+ gap +0.316/+0.304/+0.409 bits by bases interaction +0.093, early −0.155, 69/148 cells <500, 2 absent): DONE (`docs/entropia-entrada-exacta-bases-marcador.html`).
 - Polish round 85 (346 páginas): se mantiene el estándar de la 84 (hero con contadores y ticker reales, catálogo buscable/filtrable/ordenable con sparklines, visual lead con idea en una frase y cifras grandes, metodología plegable, tema claro/oscuro, nav fija con progreso, tooltip, filtro de barras, pasar vistas, CSV/PNG) y se añade botón «↑ Arriba» tras lectura larga, con foco visible, móvil y prefers-reduced-motion. Copy humanizado (skill humanizer): dato primero, sin muletillas; cifras/fuentes sin tocar.

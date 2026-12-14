@@ -1,4 +1,4 @@
-# Borrador social — Tenis: al Q veterano le cobran en cuadro grande. (NO publicar sin aprobación de Eduardo)
+# Borrador social, Tenis: al Q veterano le cobran en cuadro grande. (NO publicar sin aprobación de Eduardo)
 
 Directa 30+ menos <25: −1.38 pp de hold en cuadro chico y −0.79 en grande; Q 30+ en cuadro grande pierde −5.85 pp contra directa (n=252).
 

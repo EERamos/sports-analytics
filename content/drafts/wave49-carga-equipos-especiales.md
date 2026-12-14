@@ -1,4 +1,4 @@
-# Borrador social — Carga de equipos especiales NFL (NO publicar sin aprobación de Eduardo)
+# Borrador social, Carga de equipos especiales NFL (NO publicar sin aprobación de Eduardo)
 
 La pierna cargada no falla más: tras 12+ patadas, FG siguiente 84.96%. El descanso corto tras carga sí castiga: 80.49%.
 

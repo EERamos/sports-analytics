@@ -1,4 +1,4 @@
-# Borrador social — El jueves termina atrás; el lunes, adelante. (NO publicar sin aprobación de Eduardo)
+# Borrador social, El jueves termina atrás; el lunes, adelante. (NO publicar sin aprobación de Eduardo)
 
 Día de semana × origen REG 2021–2025: jueves final residual −0.86 yd contra domingo, lunes +0.67. Sin hang time.
 

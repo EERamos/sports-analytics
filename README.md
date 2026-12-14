@@ -1,6 +1,6 @@
 # Sports Analytics
 
-Ciencia de datos deportiva por **Eduardo Ramos, CFA** — métodos cuantitativos
+Ciencia de datos deportiva por **Eduardo Ramos, CFA**, métodos cuantitativos
 aplicados a fútbol, Fórmula 1, NBA, NFL, MLB y tenis. Cada análisis es reproducible:
 datos, código, gráficos y fecha de corte incluidos. Si no se puede reproducir,
 no se publica.
@@ -1171,7 +1171,7 @@ observable. Página: `docs/centros-altura.html`. Código:
 
 ### 153. Segundo saque por estado del marcador, proxy (tenis ATP 2016–2026) · En curso · push en cola
 54,030 filas: 2º ganado rutina 49.54%, con tiebreak 52.40%, decisivo
-50.93% — selección, no clutch: ganador 57.57%→53.07% y perdedor
+50.93%, selección, no clutch: ganador 57.57%→53.07% y perdedor
 42.45%→48.87% hacia el decisivo. Sin velocidad ni punto a punto (49
 columnas). Página: `docs/segundo-marcador.html`. Código:
 `tennis/src/atp_second_serve_score_state_proxy.py` →
@@ -3204,7 +3204,7 @@ Página `docs/f1-ritmo.html`: explica el ritmo corregido y trae un
 simulador con entradas del lector, rotulado ilustrativo. Cero números
 F1 publicados hasta autenticar el timing oficial (ver abajo).
 
-### F1: ritmo corregido — método listo, falta inyectar credenciales
+### F1: ritmo corregido, método listo, falta inyectar credenciales
 `f1/src/corrected_pace.py` implementa el ritmo corregido por combustible y
 neumático con FastF1. La cuenta F1 gratuita ya existe y está verificada
 (contraseña en Secure Vault), pero sin credenciales inyectadas en el
@@ -3215,8 +3215,7 @@ proceso no hay sesión ni números. Paso exacto en `f1/README.md`.
 sin números inventados. Detalle en `nba/README.md`.
 
 ## Datos y licencia
-Data: StatsBomb open data — https://github.com/statsbomb/open-data —
-licencia de **uso no comercial con atribución**. NFL: nflverse/nflfastR
+Data: StatsBomb open data, https://github.com/statsbomb/open-data, licencia de **uso no comercial con atribución**. NFL: nflverse/nflfastR
 (datos abiertos). MLB: Baseball Savant/Statcast (MLB, con atribución).
 FastF1 es no oficial. Tenis: Jeff Sackmann / Tennis Abstract,
 CC BY-NC-SA 4.0 (atribución, no comercial, compartir igual). Ningún

@@ -1,4 +1,4 @@
-# Borrador social — Al rival WC se le cobra más desde abajo. (NO publicar sin aprobación de Eduardo)
+# Borrador social, Al rival WC se le cobra más desde abajo. (NO publicar sin aprobación de Eduardo)
 
 Brecha de hold contra rival WC: +4.78 pp con <180 cm contra +3.03 pp con 196+ (ATP 2016–2026; composición declarada).
 

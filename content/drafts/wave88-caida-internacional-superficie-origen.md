@@ -1,4 +1,4 @@
-# Borrador social — Caída NFL: el internacional trae grass registrado o sin dato; artificial no aparece. (NO publicar sin aprobación de Eduardo)
+# Borrador social, Caída NFL: el internacional trae grass registrado o sin dato; artificial no aparece. (NO publicar sin aprobación de Eduardo)
 
 Internacional × superficie: 110 despejes en grass (−1.66 yd contra Home) y 87 sin dato; artificial ausente.
 

@@ -1,4 +1,4 @@
-# Borrador social — Huella ATP por nivel (NO publicar sin aprobación de Eduardo)
+# Borrador social, Huella ATP por nivel (NO publicar sin aprobación de Eduardo)
 
 Grand Slam y Masters sostienen igual (hold 79.32%); Davis resta (77.18%).
 

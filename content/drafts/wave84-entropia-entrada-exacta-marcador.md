@@ -1,4 +1,4 @@
-# Borrador social — Ganando por 5+ en la 8ª y 9ª, la mezcla se abre. (NO publicar sin aprobación de Eduardo)
+# Borrador social, Ganando por 5+ en la 8ª y 9ª, la mezcla se abre. (NO publicar sin aprobación de Eduardo)
 
 Ganando por 5+ − cerrado: −0.005 bits en la 1ª entrada, +0.433 en la 8ª (MLB 2026, BIP-condicional). Es el eephus del jugador de posición.
 
