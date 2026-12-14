@@ -1,6 +1,6 @@
 # Sports Analytics
 
-Ciencia de datos deportiva por **Eduardo Ramos, CFA**, métodos cuantitativos
+Ciencia de datos deportiva por **Eduardo Ramos**, métodos cuantitativos
 aplicados a fútbol, Fórmula 1, NBA, NFL, MLB y tenis. Cada análisis es reproducible:
 datos, código, gráficos y fecha de corte incluidos. Si no se puede reproducir,
 no se publica.
