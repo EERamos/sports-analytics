@@ -56,8 +56,8 @@ th:first-child,td:first-child{text-align:left}th{font-size:12px;letter-spacing:.
 </header>
 <main id="contenido">
 <h1 class="tool-h1">Del xG al <em>marcador</em></h1>
-<p class="def"><strong>En simple:</strong> el xG (goles esperados) suma la calidad de cada tiro: un penal vale ~0,76 y un tiro lejano ~0,03. Si un equipo termina con 2,00 xG, creó ocasiones para meter unos dos goles… pero el fútbol no paga en promedio: a veces mete 0 y a veces 4. Esta herramienta reparte ese promedio entre todos los marcadores posibles.</p>
-<p class="note">Ejemplo de la casa: la final del Mundial 2022, <strong>Argentina 2,76 xG vs Francia 2,27 xG</strong> (StatsBomb, sin la tanda de penales). Ojo: esos totales <strong>incluyen penales</strong> —cada penal suma ~0,76 xG— así que inflan el ritmo de gol frente a un partido “normal”. Aun así sirven para ver la idea: ni con más xG había un ganador seguro.</p>
+<p class="def"><strong>En simple:</strong> el xG (goles esperados) suma la calidad de cada tiro: un penal vale ~0,78 en StatsBomb y un tiro lejano ~0,03. Si un equipo termina con 2,00 xG, creó ocasiones para meter unos dos goles… pero el fútbol no paga en promedio: a veces mete 0 y a veces 4. Esta herramienta reparte ese promedio entre todos los marcadores posibles.</p>
+<p class="note">Ejemplo de la casa: la final del Mundial 2022, <strong>Argentina 2,76 xG vs Francia 2,27 xG</strong> (StatsBomb, sin la tanda de penales). Ojo: esos totales <strong>incluyen penales</strong> (cada penal suma ~0,78 xG en StatsBomb), así que inflan el ritmo de gol frente a un partido “normal”. Aun así sirven para ver la idea: ni con más xG había un ganador seguro.</p>
 
 <div class="grid">
 <section class="card" aria-label="Datos de entrada">
@@ -125,7 +125,7 @@ function simular(la,lb){const pa=poisson(la),pb=poisson(lb);
 function leerURL(){const q=new URLSearchParams(location.search);
   for(const k of['nameA','xgA','nameB','xgB']) if(q.has(k)) $(k).value=q.get(k);}
 function actualizar(){
-  const la=Math.max(0,parseFloat($('xgA').value)||0),lb=Math.max(0,parseFloat($('xgB').value)||0);
+  const la=Math.min(6,Math.max(0,parseFloat($('xgA').value)||0)),lb=Math.min(6,Math.max(0,parseFloat($('xgB').value)||0));
   $('sliderA').value=Math.min(4,la);$('sliderB').value=Math.min(4,lb);
   const r=simular(la,lb),na=$('nameA').value||'A',nb=$('nameB').value||'B';
   $('labA').textContent='Gana '+na;$('labB').textContent='Gana '+nb;
