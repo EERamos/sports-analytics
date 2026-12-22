@@ -1,36 +1,46 @@
-MIT License
+LICENCIA RESTRICTIVA / RESTRICTIVE LICENSE
 
-Copyright (c) 2026 Eduardo Ramos
+Copyright (c) 2026 Eduardo Ramos — Deporte con Datos (@deportecondatos).
+Todos los derechos reservados / All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+El código, los textos, las gráficas y demás materiales originales de este
+repositorio son propiedad de Eduardo Ramos. Esta licencia sustituye a la
+licencia MIT que regía este repositorio hasta el 21 de diciembre de 2026.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+SE PERMITE, sin permiso previo:
+- Ver y descargar este repositorio.
+- Ejecutar el código en tu propio equipo, únicamente para verificar y
+  reproducir los resultados publicados por Deporte con Datos.
+- Citar cifras y resultados concretos, nombrando a Deporte con Datos y
+  enlazando a este repositorio.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+NO SE PERMITE, sin permiso escrito previo de Eduardo Ramos:
+- Copiar, republicar, redistribuir o vender el código, los textos, las
+  gráficas o las páginas de este repositorio, en todo o en parte.
+- Usarlos en otra cuenta, canal, sitio, proyecto o producto, comercial
+  o no comercial.
+- Crear obras derivadas a partir de ellos para publicarlas como propias.
+- Usar el nombre, el logo o la identidad visual de Deporte con Datos.
+
+DATOS Y HECHOS:
+- Esta licencia no reclama propiedad sobre los hechos ni sobre las cifras
+  en sí, ni sobre los datos de terceros. Cada fuente manda con sus propios
+  términos (ver la sección de atribuciones abajo), que siguen aplicando
+  tal cual.
 
 ---
 
 Third-party data and attributions (see each page's footer for the
 source of that analysis):
+
 - StatsBomb open data: non-commercial use, with attribution.
 - nflverse: CC-BY 4.0. BoxScore Lab (NBA): CC BY 4.0.
   Cage Nightly (UFC): CC BY 4.0.
 - Jeff Sackmann / Tennis Abstract (ATP): CC BY-NC-SA 4.0.
   Jolpica-F1: CC BY-NC-SA 4.0. OpenF1: CC BY-NC-SA (cited, not used).
 - Baseball Savant / Statcast: cited as source; see its terms of use.
-The MIT license above covers this repository's own code and text; it
-does not relicense third-party data. Adaptations of CC BY-NC-SA
-sources are shared under CC BY-NC-SA 4.0 (share-alike), and
+
+The restrictive license above covers this repository's own code, text
+and graphics; it does not relicense third-party data. Adaptations of
+CC BY-NC-SA sources are shared under CC BY-NC-SA 4.0 (share-alike), and
 non-commercial restrictions of the original sources still apply.
