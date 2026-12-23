@@ -1,4 +1,13 @@
-# Sports Analytics
+<p align="center"><img src="docs/logo-simbolo-claro.svg" alt="Deporte con Datos" width="110"></p>
+
+# Deporte con Datos
+
+**Deporte explicado con datos y modelos matemáticos. No recomendamos apuestas**
+
+Este repositorio es el brazo de cálculos de **Deporte con Datos**: aquí viven
+los datos, el código y los gráficos que alimentan la cuenta y su sitio.
+Si un número no se puede reproducir desde aquí, no se publica.
+
 
 Ciencia de datos deportiva por **Eduardo Ramos**, métodos cuantitativos
 aplicados a fútbol, Fórmula 1, NBA, NFL, MLB y tenis. Cada análisis es reproducible:

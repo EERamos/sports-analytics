@@ -1,22 +1,22 @@
 <!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>xG a puntos esperados: la tabla que merecías | Sports Analytics</title><meta name="description" content="Convierte xG a favor y en contra en probabilidades y puntos esperados por partido con Poisson, y proyecta la tabla. Educación, no apuestas.">
+<title>xG a puntos esperados: la tabla que merecías | Deporte con Datos</title><meta name="description" content="Convierte xG a favor y en contra en probabilidades y puntos esperados por partido con Poisson, y proyecta la tabla. Educación, no apuestas.">
 <link rel="canonical" href="https://eeramos.github.io/sports-analytics/herramientas/xg-puntos-esperados.html"><meta property="og:type" content="website"><meta property="og:locale" content="es_MX">
 <meta property="og:title" content="xG a puntos esperados: la tabla que merecías"><meta property="og:description" content="Convierte xG a favor y en contra en probabilidades y puntos esperados por partido con Poisson, y proyecta la tabla. Educación, no apuestas."><meta property="og:url" content="https://eeramos.github.io/sports-analytics/herramientas/xg-puntos-esperados.html">
-<meta name="theme-color" content="#f4efe3">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="herramientas.css"><style>.calc-grid{display:grid;grid-template-columns:330px 1fr;gap:36px;align-items:start;margin:26px 0}
+<meta name="theme-color" content="#4A22C9">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&amp;family=Barlow:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="herramientas.css"><style>.calc-grid{display:grid;grid-template-columns:330px 1fr;gap:36px;align-items:start;margin:26px 0}
 .calc-controls{border-top:3px solid var(--ink);padding-top:14px}
-.calc-controls label{display:block;font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:700;margin:16px 0 4px}
-.calc-controls input,.calc-controls select{width:100%;font-family:"IBM Plex Mono",monospace;font-size:15px;padding:8px;border:1.5px solid var(--ink);background:transparent;color:var(--ink)}
-.share-btn{font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:700;margin-top:22px;padding:10px 14px;border:1.5px solid var(--ink);background:var(--terra);color:#f4efe3;cursor:pointer}
-.readout-line{font-family:"IBM Plex Mono",monospace;font-size:13.5px;color:var(--ink-soft)}
+.calc-controls label{display:block;font-family:"Barlow",sans-serif;font-size:13px;font-weight:700;margin:16px 0 4px}
+.calc-controls input,.calc-controls select{width:100%;font-family:"Barlow",sans-serif;font-size:15px;padding:8px;border:1.5px solid var(--ink);background:transparent;color:var(--ink)}
+.share-btn{font-family:"Barlow",sans-serif;font-size:13px;font-weight:700;margin-top:22px;padding:10px 14px;border:1.5px solid var(--ink);background:var(--terra);color:#FFFFFF;cursor:pointer}
+.readout-line{font-family:"Barlow",sans-serif;font-size:13.5px;color:var(--ink-soft)}
 .help{font-size:15px;color:var(--ink-soft);margin:4px 0 0}
 .big-numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin:26px 0}
-.big-numbers dd{font-family:Fraunces,serif;font-weight:900;font-size:clamp(28px,4vw,42px);margin:0;color:var(--terra)}
-.big-numbers dt{font-family:"IBM Plex Mono",monospace;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-soft)}
+.big-numbers dd{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:900;font-size:clamp(28px,4vw,42px);margin:0;color:var(--terra)}
+.big-numbers dt{font-family:"Barlow",sans-serif;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-soft)}
 .chart-wrap{height:190px}.chart-wrap canvas{width:100%;height:100%}
 @media(max-width:900px){.calc-grid{grid-template-columns:1fr}}</style></head><body>
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
-<header class="masthead"><div class="mast-row"><p class="mast-name">Sports&nbsp;Analytics</p><p class="mast-meta">Eduardo Ramos</p><p class="mast-meta">Herramientas</p></div>
+<header class="masthead"><div class="mast-row"><p class="mast-name"><img class="mast-logo" src="logo-simbolo.svg" alt="" aria-hidden="true">Deporte con Datos</p><p class="mast-meta">Eduardo Ramos</p><p class="mast-meta">Herramientas</p></div>
 <nav class="mast-nav" aria-label="Secciones"><a href="../index.html">Inicio</a><a href="index.html">Herramientas</a></nav></header>
 <main id="contenido"><h1 class="tool-h1">Puntos esperados, <em>no puntos soñados.</em></h1><p class="def"><strong>En simple:</strong> el xG (goles esperados) dice qué tan buenas fueron las ocasiones. Si un equipo genera 1.8 xG y concede 1.1 cada partido, no gana siempre, pero a la larga suma puntos a un ritmo predecible: eso son los puntos esperados.</p><p class="note">Ejemplo: con 1.8 xG a favor y 1.1 en contra, el modelo da cerca de 54% de victoria, 23% de empate y unos 1.84 puntos esperados por partido.</p><dl class="big-numbers" aria-live="polite"><div><dd id="bn0">—</dd><dt>puntos esperados / partido</dt></div><div><dd id="bn1">—</dd><dt>prob. de ganar</dt></div><div><dd id="bn2">—</dd><dt>prob. de empatar</dt></div><div><dd id="bn3">—</dd><dt>proyección de puntos</dt></div></dl>
 <section class="section" id="calculadora"><h2>La calculadora</h2>
@@ -33,7 +33,7 @@
 <div class="cols two"><div><h3>Lo que este modelo no sabe</h3><p>El modelo supone goles independientes y un xG constante: no sabe de lesiones, calendario, ni de que un equipo que va ganando defiende distinto. Sirve para comparar ritmos, no para adivinar el domingo.</p></div>
 <div><h3>Supuestos y fuentes</h3><p>Modelo Poisson estándar sobre xG; los xG son supuestos editables tuyos, sin datos de ningún proveedor. En este sitio hay un simulador xG de un partido y análisis con datos abiertos de StatsBomb.</p></div></div>
 <p class="disclaimer"><strong>Aviso:</strong> educación y simulación, no consejo de apuestas ni plan médico o de entrenamiento. Las probabilidades son de un modelo con supuestos editables, no predicciones seguras.</p></section></main>
-<footer><p class="foot-name">Sports Analytics</p><nav><a href="../index.html">Inicio</a><a href="index.html">Herramientas</a></nav>
+<footer><p class="foot-name">Deporte con Datos</p><nav><a href="../index.html">Inicio</a><a href="index.html">Herramientas</a></nav>
 <p class="foot-note">Análisis y educación, no asesoramiento. Eduardo Ramos.</p></footer>
 <script>
 /*CALC-BEGIN*/
@@ -50,7 +50,7 @@ function calcXpts(xgFavor,xgContra,partidos,puntos){
   var xpts=3*gana+empata;
   return {gana:gana*100,empata:empata*100,pierde:pierde*100,xpts:xpts,
     proyeccion:puntos+xpts*partidos,top:marcadores.slice(0,5),
-    barras:[["Gana",gana*100,"#b5502a"],["Empata",empata*100,"#3d7ea6"],["Pierde",pierde*100,"#8c2f1b"]]};
+    barras:[["Gana",gana*100,"#A78BFA"],["Empata",empata*100,"#4A22C9"],["Pierde",pierde*100,"#5C37D6"]]};
 }
 /*CALC-END*/
 (function(){"use strict";
@@ -67,9 +67,9 @@ function dibujar(barras){
   var cv=$("grafica"),dpr=window.devicePixelRatio||1,W=cv.clientWidth||600,H=cv.clientHeight||190;
   cv.width=W*dpr;cv.height=H*dpr;var x=cv.getContext("2d");x.scale(dpr,dpr);
   var max=Math.max.apply(null,barras.map(function(b){return Math.abs(b[1])}).concat([1]));
-  var bh=Math.min(38,(H-30)/barras.length-14),y=14;x.font="12.5px IBM Plex Mono";
+  var bh=Math.min(38,(H-30)/barras.length-14),y=14;x.font="12.5px Barlow";
   barras.forEach(function(b){var w=Math.max(2,Math.abs(b[1])/max*(W-250));
-    x.fillStyle=b[2];x.fillRect(0,y,w,bh);x.fillStyle="#191d17";
+    x.fillStyle=b[2];x.fillRect(0,y,w,bh);x.fillStyle="#1C1140";
     x.fillText(b[0]+" · "+b[3],w+10,y+bh/2+4);y+=bh+16;});
 }
 function pintar(){

@@ -1,22 +1,22 @@
 <!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Conversor natación y ciclismo: ritmos y tiempos | Sports Analytics</title><meta name="description" content="Convierte ritmo de natación (por 100 m) y velocidad de ciclismo en tiempos para distancias de triatlón. Educación, no plan de entrenamiento.">
+<title>Conversor natación y ciclismo: ritmos y tiempos | Deporte con Datos</title><meta name="description" content="Convierte ritmo de natación (por 100 m) y velocidad de ciclismo en tiempos para distancias de triatlón. Educación, no plan de entrenamiento.">
 <link rel="canonical" href="https://eeramos.github.io/sports-analytics/herramientas/conversor-natacion-ciclismo.html"><meta property="og:type" content="website"><meta property="og:locale" content="es_MX">
 <meta property="og:title" content="Conversor natación y ciclismo: ritmos y tiempos"><meta property="og:description" content="Convierte ritmo de natación (por 100 m) y velocidad de ciclismo en tiempos para distancias de triatlón. Educación, no plan de entrenamiento."><meta property="og:url" content="https://eeramos.github.io/sports-analytics/herramientas/conversor-natacion-ciclismo.html">
-<meta name="theme-color" content="#f4efe3">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="herramientas.css"><style>.calc-grid{display:grid;grid-template-columns:330px 1fr;gap:36px;align-items:start;margin:26px 0}
+<meta name="theme-color" content="#4A22C9">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&amp;family=Barlow:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="herramientas.css"><style>.calc-grid{display:grid;grid-template-columns:330px 1fr;gap:36px;align-items:start;margin:26px 0}
 .calc-controls{border-top:3px solid var(--ink);padding-top:14px}
-.calc-controls label{display:block;font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:700;margin:16px 0 4px}
-.calc-controls input,.calc-controls select{width:100%;font-family:"IBM Plex Mono",monospace;font-size:15px;padding:8px;border:1.5px solid var(--ink);background:transparent;color:var(--ink)}
-.share-btn{font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:700;margin-top:22px;padding:10px 14px;border:1.5px solid var(--ink);background:var(--terra);color:#f4efe3;cursor:pointer}
-.readout-line{font-family:"IBM Plex Mono",monospace;font-size:13.5px;color:var(--ink-soft)}
+.calc-controls label{display:block;font-family:"Barlow",sans-serif;font-size:13px;font-weight:700;margin:16px 0 4px}
+.calc-controls input,.calc-controls select{width:100%;font-family:"Barlow",sans-serif;font-size:15px;padding:8px;border:1.5px solid var(--ink);background:transparent;color:var(--ink)}
+.share-btn{font-family:"Barlow",sans-serif;font-size:13px;font-weight:700;margin-top:22px;padding:10px 14px;border:1.5px solid var(--ink);background:var(--terra);color:#FFFFFF;cursor:pointer}
+.readout-line{font-family:"Barlow",sans-serif;font-size:13.5px;color:var(--ink-soft)}
 .help{font-size:15px;color:var(--ink-soft);margin:4px 0 0}
 .big-numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin:26px 0}
-.big-numbers dd{font-family:Fraunces,serif;font-weight:900;font-size:clamp(28px,4vw,42px);margin:0;color:var(--terra)}
-.big-numbers dt{font-family:"IBM Plex Mono",monospace;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-soft)}
+.big-numbers dd{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:900;font-size:clamp(28px,4vw,42px);margin:0;color:var(--terra)}
+.big-numbers dt{font-family:"Barlow",sans-serif;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-soft)}
 .chart-wrap{height:190px}.chart-wrap canvas{width:100%;height:100%}
 @media(max-width:900px){.calc-grid{grid-template-columns:1fr}}</style></head><body>
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
-<header class="masthead"><div class="mast-row"><p class="mast-name">Sports&nbsp;Analytics</p><p class="mast-meta">Eduardo Ramos</p><p class="mast-meta">Herramientas</p></div>
+<header class="masthead"><div class="mast-row"><p class="mast-name"><img class="mast-logo" src="logo-simbolo.svg" alt="" aria-hidden="true">Deporte con Datos</p><p class="mast-meta">Eduardo Ramos</p><p class="mast-meta">Herramientas</p></div>
 <nav class="mast-nav" aria-label="Secciones"><a href="../index.html">Inicio</a><a href="index.html">Herramientas</a></nav></header>
 <main id="contenido"><h1 class="tool-h1">Del ritmo en el agua <em>al reloj en la bici.</em></h1><p class="def"><strong>En simple:</strong> en natación el ritmo se mide por cada 100 metros y en ciclismo por kilómetros por hora. Con tu ritmo y la distancia, el tiempo es una multiplicación; esta herramienta la hace por ti para las distancias típicas de triatlón.</p><p class="note">Ejemplo: nadar a 2:00 por 100 m son 3 km/h y 30:00 en los 1,500 m olímpicos; rodar 40 km a 30 km/h toma 1:20:00. Juntos, 1:50:00 sin transiciones ni carrera.</p><dl class="big-numbers" aria-live="polite"><div><dd id="bn0">—</dd><dt>tiempo de nado</dt></div><div><dd id="bn1">—</dd><dt>velocidad de nado</dt></div><div><dd id="bn2">—</dd><dt>tiempo en bici</dt></div><div><dd id="bn3">—</dd><dt>nado + bici</dt></div></dl>
 <section class="section" id="calculadora"><h2>La calculadora</h2>
@@ -33,7 +33,7 @@
 <div class="cols two"><div><h3>Lo que este modelo no sabe</h3><p>No incluye transiciones, corrientes, viento, desnivel ni fatiga: nadie sostiene en 90 km el ritmo de una salida corta. Úsalo como referencia de ritmo, no como predicción de carrera.</p></div>
 <div><h3>Supuestos y fuentes</h3><p>Distancias estándar de formatos sprint, olímpico y 70.3; ritmo y velocidad son supuestos editables tuyos.</p></div></div>
 <p class="disclaimer"><strong>Aviso:</strong> educación y simulación, no consejo de apuestas ni plan médico o de entrenamiento. Las probabilidades son de un modelo con supuestos editables, no predicciones seguras.</p></section></main>
-<footer><p class="foot-name">Sports Analytics</p><nav><a href="../index.html">Inicio</a><a href="index.html">Herramientas</a></nav>
+<footer><p class="foot-name">Deporte con Datos</p><nav><a href="../index.html">Inicio</a><a href="index.html">Herramientas</a></nav>
 <p class="foot-note">Análisis y educación, no asesoramiento. Eduardo Ramos.</p></footer>
 <script>
 /*CALC-BEGIN*/
@@ -45,7 +45,7 @@ function calcTri(ritmoNat,distNat,velBici,distBici){
   return {tNat:tNat,velNat:velNat,tBici:tBici,total:tNat+tBici,
     formatos:formatos.map(function(f){var n=ritmoNat*f[1]/100;
       var b=velBici>0?f[2]/velBici*3600:0;return [f[0],f[1],f[2],n,b,n+b];}),
-    barras:[["Nado (min)",tNat/60,"#3d7ea6"],["Bici (min)",tBici/60,"#b5502a"]]};
+    barras:[["Nado (min)",tNat/60,"#4A22C9"],["Bici (min)",tBici/60,"#A78BFA"]]};
 }
 /*CALC-END*/
 (function(){"use strict";
@@ -62,9 +62,9 @@ function dibujar(barras){
   var cv=$("grafica"),dpr=window.devicePixelRatio||1,W=cv.clientWidth||600,H=cv.clientHeight||190;
   cv.width=W*dpr;cv.height=H*dpr;var x=cv.getContext("2d");x.scale(dpr,dpr);
   var max=Math.max.apply(null,barras.map(function(b){return Math.abs(b[1])}).concat([1]));
-  var bh=Math.min(38,(H-30)/barras.length-14),y=14;x.font="12.5px IBM Plex Mono";
+  var bh=Math.min(38,(H-30)/barras.length-14),y=14;x.font="12.5px Barlow";
   barras.forEach(function(b){var w=Math.max(2,Math.abs(b[1])/max*(W-250));
-    x.fillStyle=b[2];x.fillRect(0,y,w,bh);x.fillStyle="#191d17";
+    x.fillStyle=b[2];x.fillRect(0,y,w,bh);x.fillStyle="#1C1140";
     x.fillText(b[0]+" · "+b[3],w+10,y+bh/2+4);y+=bh+16;});
 }
 function pintar(){

@@ -1,18 +1,18 @@
 <!DOCTYPE html>
 <html lang="es"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Comparador de jugadores (radar) · Herramientas · Sports Analytics</title>
+<title>Comparador de jugadores (radar) · Herramientas · Deporte con Datos</title>
 <meta name="description" content="Compara dos jugadores en seis métricas de 0 a 100 con un radar editable y enlace compartible. Presets de ejemplo. Educación, no apuestas.">
-<meta name="theme-color" content="#f4efe3">
+<meta name="theme-color" content="#4A22C9">
 <meta property="og:title" content="Comparador de jugadores (radar)"><meta property="og:type" content="website">
 <meta property="og:description" content="Dos jugadores, seis métricas, un radar: quién gana en qué, de un vistazo.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&amp;family=Barlow:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="herramientas.css">
 </head><body>
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
 <header class="masthead">
-<div class="mast-row"><p class="mast-name">Sports&nbsp;Analytics</p><p class="mast-meta">Eduardo Ramos · Datos reproducibles</p></div>
+<div class="mast-row"><p class="mast-name"><img class="mast-logo" src="../logo-simbolo.svg" alt="" aria-hidden="true">Deporte con Datos</p><p class="mast-meta">Eduardo Ramos · Datos reproducibles</p></div>
 <div class="rule-double" aria-hidden="true"></div>
 <p class="dateline">Herramientas · Jugadores · radar</p>
 <nav class="tools-nav" aria-label="Herramientas"><a href="../index.html">★ Inicio</a><a href="index.html">Todas</a><a href="elo-probabilidad.html">Elo → probabilidad</a><a href="xg-simulador.html">Simulador xG</a><a href="kelly-deportivo.html">Kelly deportivo</a><a href="conversor-momios.html">Momios</a><a href="escenarios-clasificacion.html">Clasificación</a><a href="comparador-jugadores.html" aria-current="page">Radar</a><a href="conversor-ritmo.html">Ritmo</a><a href="tabla-posiciones.html">Tabla</a></nav>
@@ -41,7 +41,7 @@
 </section>
 
 <section aria-label="Radar">
-<h2 style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);margin:0">2 · El radar</h2>
+<h2 style="font-family:'Barlow',monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);margin:0">2 · El radar</h2>
 <div class="radar-wrap"><svg id="radar" viewBox="0 0 560 500" role="img" aria-label="Gráfico radar de los dos jugadores"></svg></div>
 <div class="legend"><span id="legA"></span><span id="legB"></span></div>
 <p class="note" id="lectura"></p>
@@ -52,7 +52,7 @@
 
 <div class="disclaimer"><strong>Aviso:</strong> herramienta de educación y visualización, no consejo de apuestas ni de fichajes. Los presets son ejemplos inventados; los números que importan son los que tú pongas.</div>
 </main>
-<footer><p class="mast-meta">Sports Analytics · Herramientas · <a href="xg-simulador.html">Simulador xG</a></p></footer>
+<footer><p class="mast-meta">Deporte con Datos · Herramientas · <a href="xg-simulador.html">Simulador xG</a></p></footer>
 <script src="herramientas.js"></script>
 <script>
 const $=id=>document.getElementById(id), H=window.Herramientas;
@@ -97,20 +97,20 @@ function dibujar(){
   let svg='';
   for(const nivel of[25,50,75,100]){
     const pts=H.poligonoRadar(cx,cy,radio,Array(n).fill(nivel));
-    svg+=`<polygon points="${pts}" fill="none" stroke="#c9bfa5" stroke-width="1"/>`;
-    svg+=`<text x="${cx+4}" y="${cy-radio*nivel/100+12}" font-family="IBM Plex Mono" font-size="11" fill="#4a4335">${nivel}</text>`;
+    svg+=`<polygon points="${pts}" fill="none" stroke="#D9CFFF" stroke-width="1"/>`;
+    svg+=`<text x="${cx+4}" y="${cy-radio*nivel/100+12}" font-family="Barlow" font-size="11" fill="#34255F">${nivel}</text>`;
   }
   estado.metricas.forEach((m,i)=>{
     const borde=H.puntoRadar(cx,cy,radio,100,i,n);
     const etiqueta=H.puntoRadar(cx,cy,radio+38,100,i,n);
     const ancla=etiqueta.x<cx-12?'end':etiqueta.x>cx+12?'start':'middle';
-    svg+=`<line x1="${cx}" y1="${cy}" x2="${borde.x}" y2="${borde.y}" stroke="#c9bfa5"/>`;
-    svg+=`<text x="${etiqueta.x}" y="${etiqueta.y}" text-anchor="${ancla}" font-family="IBM Plex Mono" font-size="14" fill="#1a1712">${escapar(m)}</text>`;
+    svg+=`<line x1="${cx}" y1="${cy}" x2="${borde.x}" y2="${borde.y}" stroke="#D9CFFF"/>`;
+    svg+=`<text x="${etiqueta.x}" y="${etiqueta.y}" text-anchor="${ancla}" font-family="Barlow" font-size="14" fill="#1C1140">${escapar(m)}</text>`;
   });
-  svg+=`<polygon points="${H.poligonoRadar(cx,cy,radio,estado.vb)}" fill="rgba(61,126,166,.28)" stroke="#3d7ea6" stroke-width="2.5"/>`;
-  svg+=`<polygon points="${H.poligonoRadar(cx,cy,radio,estado.va)}" fill="rgba(181,80,42,.30)" stroke="#b5502a" stroke-width="2.5"/>`;
-  estado.va.forEach((v,i)=>{const p=H.puntoRadar(cx,cy,radio,v,i,n);svg+=`<circle cx="${p.x}" cy="${p.y}" r="4.5" fill="#b5502a"/>`;});
-  estado.vb.forEach((v,i)=>{const p=H.puntoRadar(cx,cy,radio,v,i,n);svg+=`<circle cx="${p.x}" cy="${p.y}" r="4.5" fill="#3d7ea6"/>`;});
+  svg+=`<polygon points="${H.poligonoRadar(cx,cy,radio,estado.vb)}" fill="rgba(74,34,201,.28)" stroke="#4A22C9" stroke-width="2.5"/>`;
+  svg+=`<polygon points="${H.poligonoRadar(cx,cy,radio,estado.va)}" fill="rgba(167,139,250,.30)" stroke="#A78BFA" stroke-width="2.5"/>`;
+  estado.va.forEach((v,i)=>{const p=H.puntoRadar(cx,cy,radio,v,i,n);svg+=`<circle cx="${p.x}" cy="${p.y}" r="4.5" fill="#A78BFA"/>`;});
+  estado.vb.forEach((v,i)=>{const p=H.puntoRadar(cx,cy,radio,v,i,n);svg+=`<circle cx="${p.x}" cy="${p.y}" r="4.5" fill="#4A22C9"/>`;});
   $('radar').innerHTML=svg;
 }
 function actualizar(){
@@ -119,8 +119,8 @@ function actualizar(){
   const promA=H.promedio(estado.va),promB=H.promedio(estado.vb);
   const ganadores=H.ganadoresPorMetrica(estado.va,estado.vb);
   const ganaA=ganadores.filter(g=>g==='A').length,ganaB=ganadores.filter(g=>g==='B').length;
-  $('legA').innerHTML='<span style="color:#b5502a">■</span> '+escapar(estado.a)+' · promedio '+promA.toFixed(1).replace('.',',');
-  $('legB').innerHTML='<span style="color:#3d7ea6">■</span> '+escapar(estado.b)+' · promedio '+promB.toFixed(1).replace('.',',');
+  $('legA').innerHTML='<span style="color:#A78BFA">■</span> '+escapar(estado.a)+' · promedio '+promA.toFixed(1).replace('.',',');
+  $('legB').innerHTML='<span style="color:#4A22C9">■</span> '+escapar(estado.b)+' · promedio '+promB.toFixed(1).replace('.',',');
   $('thA').textContent=estado.a;$('thB').textContent=estado.b;
   $('lectura').textContent=estado.a+' gana en '+ganaA+' de 6 métricas y '+estado.b+' en '+ganaB+
     '. En promedio: '+promA.toFixed(1).replace('.',',')+' contra '+promB.toFixed(1).replace('.',',')+'.';

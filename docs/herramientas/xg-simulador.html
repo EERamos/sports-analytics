@@ -1,55 +1,55 @@
 <!DOCTYPE html>
 <html lang="es"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Simulador xG → marcadores (Poisson) · Herramientas · Sports Analytics</title>
+<title>Simulador xG → marcadores (Poisson) · Herramientas · Deporte con Datos</title>
 <meta name="description" content="De los goles esperados (xG) de cada equipo a probabilidades de victoria, empate, derrota y marcadores más probables, con el modelo de Poisson.">
-<meta name="theme-color" content="#f4efe3">
+<meta name="theme-color" content="#4A22C9">
 <meta property="og:title" content="Simulador xG → marcadores">
 <meta property="og:description" content="Argentina 2,76 xG vs Francia 2,27 xG: ¿qué tan seguido gana cada uno?">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&amp;family=Barlow:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../style.css">
 <style>
-:root{--terra:#b5502a;--terra-soft:#e8c9b8;--olive:#6b6a3f}
-.tool-h1{font-family:Fraunces,serif;font-weight:900;letter-spacing:-.025em;font-size:clamp(40px,7vw,76px);line-height:.98;margin:30px 0 18px;max-width:15ch}
+:root{--terra:#4A22C9;--terra-soft:#D9CFFF;--olive:#FF7AB0}
+.tool-h1{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:900;letter-spacing:-.025em;font-size:clamp(40px,7vw,76px);line-height:.98;margin:30px 0 18px;max-width:15ch}
 .tool-h1 em{font-style:italic;font-weight:400;color:var(--terra)}
 .def{font-size:clamp(20px,2.4vw,25px);line-height:1.45;max-width:62ch;margin:0 0 8px}
-.def::first-letter{font-family:Fraunces,serif;font-weight:900;font-size:3em;float:left;line-height:.82;padding:6px 10px 0 0;color:var(--terra)}
+.def::first-letter{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:900;font-size:3em;float:left;line-height:.82;padding:6px 10px 0 0;color:var(--terra)}
 .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,56px);align-items:start;margin:34px 0}
 @media(max-width:820px){.grid{grid-template-columns:1fr}}
 .card{background:var(--paper-2);border:1px solid var(--ink);border-top:4px solid var(--terra);padding:22px}
-.card h2,.sec h2{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);margin:0 0 16px}
-label{display:block;font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin:16px 0 6px}
+.card h2,.sec h2{font-family:"Barlow",sans-serif;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);margin:0 0 16px}
+label{display:block;font-family:"Barlow",sans-serif;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin:16px 0 6px}
 label:first-of-type{margin-top:0}
-input[type=number],input[type=text]{width:100%;font-family:"IBM Plex Mono",monospace;font-size:20px;padding:10px 12px;background:var(--paper);border:1px solid var(--ink);color:var(--ink)}
+input[type=number],input[type=text]{width:100%;font-family:"Barlow",sans-serif;font-size:20px;padding:10px 12px;background:var(--paper);border:1px solid var(--ink);color:var(--ink)}
 input[type=range]{width:100%;accent-color:var(--terra);height:32px}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .presets{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
-button{font-family:"IBM Plex Mono",monospace;font-size:13px;padding:9px 13px;background:transparent;border:1px solid var(--ink);color:var(--ink);cursor:pointer}
+button{font-family:"Barlow",sans-serif;font-size:13px;padding:9px 13px;background:transparent;border:1px solid var(--ink);color:var(--ink);cursor:pointer}
 button:hover{background:var(--terra);border-color:var(--terra);color:var(--paper)}
 .tres{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;text-align:center}
-.tres .num{font-family:Fraunces,serif;font-weight:900;font-size:clamp(38px,6vw,62px);line-height:1;margin:4px 0;font-variant-numeric:tabular-nums}
-.tres .lab{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+.tres .num{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:900;font-size:clamp(38px,6vw,62px);line-height:1;margin:4px 0;font-variant-numeric:tabular-nums}
+.tres .lab{font-family:"Barlow",sans-serif;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
 .cA{color:var(--terra)} .cX{color:var(--olive)} .cB{color:var(--fra)}
 .bar{height:22px;border:1px solid var(--ink);display:flex;overflow:hidden;margin:16px 0 8px;background:var(--paper)}
 .bar i{display:block;height:100%;transition:width .25s}
 #barA{background:var(--terra)}#barX{background:var(--olive);opacity:.55}#barB{background:var(--fra)}
-.formula{font-family:"IBM Plex Mono",monospace;font-size:15px;background:var(--paper);border-left:4px solid var(--terra);padding:12px 16px;overflow-x:auto;white-space:nowrap}
-table{width:100%;border-collapse:collapse;font-family:"IBM Plex Mono",monospace;font-size:15px}
-th,td{padding:8px 10px;border-bottom:1px solid #c9bfa5;text-align:right;font-variant-numeric:tabular-nums}
+.formula{font-family:"Barlow",sans-serif;font-size:15px;background:var(--paper);border-left:4px solid var(--terra);padding:12px 16px;overflow-x:auto;white-space:nowrap}
+table{width:100%;border-collapse:collapse;font-family:"Barlow",sans-serif;font-size:15px}
+th,td{padding:8px 10px;border-bottom:1px solid #D9CFFF;text-align:right;font-variant-numeric:tabular-nums}
 th:first-child,td:first-child{text-align:left}th{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
 .mini-bar{height:10px;background:var(--terra);display:inline-block;vertical-align:middle}
 .sec{margin:44px 0}.note{color:var(--ink-soft);font-size:17px;max-width:68ch}
 .disclaimer{border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);padding:14px 0;margin:48px 0 30px;font-size:16px;color:var(--ink-soft)}
-.tools-nav{display:flex;gap:18px;flex-wrap:wrap;font-family:"IBM Plex Mono",monospace;font-size:13.5px;margin:18px 0 0}
+.tools-nav{display:flex;gap:18px;flex-wrap:wrap;font-family:"Barlow",sans-serif;font-size:13.5px;margin:18px 0 0}
 .kpis{display:flex;gap:28px;flex-wrap:wrap;margin-top:18px}
-.kpis b{font-family:Fraunces,serif;font-size:30px;display:block}
-.kpis span{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+.kpis b{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:30px;display:block}
+.kpis span{font-family:"Barlow",sans-serif;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
 </style></head><body>
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
 <header class="masthead">
-<div class="mast-row"><p class="mast-name">Sports&nbsp;Analytics</p><p class="mast-meta">Eduardo Ramos · Datos reproducibles</p></div>
+<div class="mast-row"><p class="mast-name"><img class="mast-logo" src="../logo-simbolo.svg" alt="" aria-hidden="true">Deporte con Datos</p><p class="mast-meta">Eduardo Ramos · Datos reproducibles</p></div>
 <div class="rule-double" aria-hidden="true"></div>
 <p class="dateline">Herramientas · xG · simulador de marcadores</p>
 <nav class="tools-nav" aria-label="Herramientas"><a href="../index.html">★ Inicio</a><a href="elo-probabilidad.html">Elo → probabilidad</a><a href="xg-simulador.html" aria-current="page">Simulador xG</a><a href="kelly-deportivo.html">Kelly deportivo</a></nav>
@@ -80,7 +80,7 @@ th:first-child,td:first-child{text-align:left}th{font-size:12px;letter-spacing:.
 </section>
 
 <section aria-label="Resultado">
-<h2 style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);margin:0 0 8px">2 · Si se jugara 100 veces…</h2>
+<h2 style="font-family:'Barlow',monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);margin:0 0 8px">2 · Si se jugara 100 veces…</h2>
 <div class="tres">
 <div><p class="lab" id="labA">Gana A</p><p class="num cA" id="pWin">—</p></div>
 <div><p class="lab">Empate</p><p class="num cX" id="pDraw">—</p></div>
@@ -108,7 +108,7 @@ th:first-child,td:first-child{text-align:left}th{font-size:12px;letter-spacing:.
 
 <div class="disclaimer"><strong>Aviso:</strong> herramienta educativa y de simulación, con datos de ejemplo de StatsBomb open data. No predice partidos ni es consejo de apuestas.</div>
 </main>
-<footer><p class="mast-meta">Sports Analytics · Herramientas · <a href="../futbol/xg-final.html">El xG de la final 2022</a></p></footer>
+<footer><p class="mast-meta">Deporte con Datos · Herramientas · <a href="../futbol/xg-final.html">El xG de la final 2022</a></p></footer>
 <script>
 const $=id=>document.getElementById(id);
 const pct=p=>(p*100).toFixed(1).replace('.',',')+'%';
