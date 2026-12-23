@@ -8,11 +8,11 @@ const $ = (s) => document.querySelector(s);
 let DATA = null;
 
 function pitchSVG(team) {
-  const L = "#1C1140";
+  const L = "#D9CFFF";
   const box = (x, y, w, h) =>
     `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="${L}" stroke-width="2"/>`;
   return `
-    <rect x="0" y="0" width="1200" height="800" fill="#EFEAFB"/>
+    <rect x="0" y="0" width="1200" height="800" fill="#34255F"/>
     ${box(10, 10, 1180, 780)}
     <line x1="600" y1="10" x2="600" y2="790" stroke="${L}" stroke-width="2"/>
     <circle cx="600" cy="400" r="91.5" fill="none" stroke="${L}" stroke-width="2"/>
@@ -77,7 +77,7 @@ function renderNetwork() {
         fill-opacity="0.82" stroke="#1C1140" stroke-width="1.6"/>
       <text x="${X(n.avg_x)}" y="${Y(n.avg_y) - r - 7}" text-anchor="middle"
         font-family="Barlow,sans-serif" font-size="19" font-weight="700"
-        fill="#1C1140">${n.display}</text></g>`;
+        fill="#EFEAFB">${n.display}</text></g>`;
   });
   const svg = $("#network");
   svg.innerHTML = html;

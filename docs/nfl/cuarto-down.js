@@ -12,17 +12,17 @@ function renderGrid() {
   const svg = $("#fourth-grid"), tip = $("#fourth-tooltip");
   const W = 1200, H = 760, L = 110, T = 56;
   const cw = (W - L - 30) / 10, ch = (H - T - 30) / DATA.grid.length;
-  let html = `<rect width="${W}" height="${H}" fill="#EFEAFB"/>`;
+  let html = `<rect width="${W}" height="${H}" fill="#D9CFFF"/>`;
   for (let d = 1; d <= 10; d++) {
     html += `<text x="${L + (d - 0.5) * cw}" y="${T - 18}" text-anchor="middle"
-      font-family="Barlow,sans-serif" font-size="19" font-weight="700" fill="#1C1140">${d}</text>`;
+      font-family="Barlow,sans-serif" font-size="19" font-weight="700" fill="#EFEAFB">${d}</text>`;
   }
   html += `<text x="${L + 5 * cw}" y="24" text-anchor="middle" font-family="Barlow,sans-serif"
-    font-size="17" fill="#34255F">YARDAS POR AVANZAR →</text>`;
+    font-size="17" fill="#D9CFFF">YARDAS POR AVANZAR →</text>`;
   DATA.grid.forEach((row, ri) => {
     const y = T + ri * ch;
     html += `<text x="${L - 14}" y="${y + ch / 2 + 6}" text-anchor="end"
-      font-family="Barlow,sans-serif" font-size="18" fill="#1C1140">${row.yardline_100}</text>`;
+      font-family="Barlow,sans-serif" font-size="18" fill="#EFEAFB">${row.yardline_100}</text>`;
     row.cells.forEach((cell, ci) => {
       html += `<g class="pt" tabindex="0" role="img" data-r="${ri}" data-c="${ci}"
         aria-label="A ${row.yardline_100} yardas, cuarta y ${cell.ydstogo}: ${LABELS[cell.best]}">
@@ -32,7 +32,7 @@ function renderGrid() {
   });
   html += `<text x="30" y="${T + (H - T) / 2}" text-anchor="middle"
     transform="rotate(-90 30 ${T + (H - T) / 2})" font-family="Barlow,sans-serif"
-    font-size="17" fill="#34255F">YARDAS HASTA LA END ZONE RIVAL</text>`;
+    font-size="17" fill="#D9CFFF">YARDAS HASTA LA END ZONE RIVAL</text>`;
   svg.innerHTML = html;
   svg.querySelectorAll(".pt").forEach((g) => {
     const row = DATA.grid[Number(g.dataset.r)];

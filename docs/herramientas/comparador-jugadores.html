@@ -98,19 +98,19 @@ function dibujar(){
   for(const nivel of[25,50,75,100]){
     const pts=H.poligonoRadar(cx,cy,radio,Array(n).fill(nivel));
     svg+=`<polygon points="${pts}" fill="none" stroke="#D9CFFF" stroke-width="1"/>`;
-    svg+=`<text x="${cx+4}" y="${cy-radio*nivel/100+12}" font-family="Barlow" font-size="11" fill="#34255F">${nivel}</text>`;
+    svg+=`<text x="${cx+4}" y="${cy-radio*nivel/100+12}" font-family="Barlow" font-size="11" fill="#D9CFFF">${nivel}</text>`;
   }
   estado.metricas.forEach((m,i)=>{
     const borde=H.puntoRadar(cx,cy,radio,100,i,n);
     const etiqueta=H.puntoRadar(cx,cy,radio+38,100,i,n);
     const ancla=etiqueta.x<cx-12?'end':etiqueta.x>cx+12?'start':'middle';
     svg+=`<line x1="${cx}" y1="${cy}" x2="${borde.x}" y2="${borde.y}" stroke="#D9CFFF"/>`;
-    svg+=`<text x="${etiqueta.x}" y="${etiqueta.y}" text-anchor="${ancla}" font-family="Barlow" font-size="14" fill="#1C1140">${escapar(m)}</text>`;
+    svg+=`<text x="${etiqueta.x}" y="${etiqueta.y}" text-anchor="${ancla}" font-family="Barlow" font-size="14" fill="#EFEAFB">${escapar(m)}</text>`;
   });
-  svg+=`<polygon points="${H.poligonoRadar(cx,cy,radio,estado.vb)}" fill="rgba(74,34,201,.28)" stroke="#4A22C9" stroke-width="2.5"/>`;
+  svg+=`<polygon points="${H.poligonoRadar(cx,cy,radio,estado.vb)}" fill="rgba(92,55,214,.28)" stroke="#5C37D6" stroke-width="2.5"/>`;
   svg+=`<polygon points="${H.poligonoRadar(cx,cy,radio,estado.va)}" fill="rgba(167,139,250,.30)" stroke="#A78BFA" stroke-width="2.5"/>`;
   estado.va.forEach((v,i)=>{const p=H.puntoRadar(cx,cy,radio,v,i,n);svg+=`<circle cx="${p.x}" cy="${p.y}" r="4.5" fill="#A78BFA"/>`;});
-  estado.vb.forEach((v,i)=>{const p=H.puntoRadar(cx,cy,radio,v,i,n);svg+=`<circle cx="${p.x}" cy="${p.y}" r="4.5" fill="#4A22C9"/>`;});
+  estado.vb.forEach((v,i)=>{const p=H.puntoRadar(cx,cy,radio,v,i,n);svg+=`<circle cx="${p.x}" cy="${p.y}" r="4.5" fill="#5C37D6"/>`;});
   $('radar').innerHTML=svg;
 }
 function actualizar(){

@@ -504,20 +504,20 @@
 <script src="f1-data.js"></script>
 <script>
 const D=window.F1_DATA;
-const colors=['#4A22C9','#A78BFA','#1C1140','#FF7AB0','#5C37D6'];
+const colors=['#4A22C9','#A78BFA','#FFD43B','#FF7AB0','#5C37D6'];
 (function(){
  const c=document.getElementById('evo'),x=c.getContext('2d'),W=c.width,H=c.height,p=56;
  const names=Object.keys(D.evolution),max=Math.max(...names.flatMap(n=>D.evolution[n]));
  const X=i=>p+i/(D.rounds-1)*(W-2*p),Y=v=>H-p-v/max*(H-2*p);
- x.strokeStyle='#34255F';x.fillStyle='#1C1140';x.font='15px Barlow';
+ x.strokeStyle='#5C37D6';x.fillStyle='#EFEAFB';x.font='15px Barlow';
  x.beginPath();x.moveTo(p,p/2);x.lineTo(p,H-p);x.lineTo(W-p,H-p);x.stroke();
- [0,max/2,max].forEach(v=>{x.fillText(Math.round(v),8,Y(v)+5);x.beginPath();x.moveTo(p,Y(v));x.lineTo(W-p,Y(v));x.strokeStyle='#D9CFFF';x.stroke();x.strokeStyle='#34255F';});
+ [0,max/2,max].forEach(v=>{x.fillText(Math.round(v),8,Y(v)+5);x.beginPath();x.moveTo(p,Y(v));x.lineTo(W-p,Y(v));x.strokeStyle='#D9CFFF';x.stroke();x.strokeStyle='#5C37D6';});
  names.forEach((n,k)=>{
   x.beginPath();D.evolution[n].forEach((v,i)=>i?x.lineTo(X(i),Y(v)):x.moveTo(X(i),Y(v)));
   x.strokeStyle=colors[k];x.lineWidth=3;x.stroke();x.lineWidth=1;
   x.fillStyle=colors[k];x.fillText(n.split(' ').pop()+' '+D.evolution[n][D.rounds-1],X(D.rounds-1)-118,Y(D.evolution[n][D.rounds-1])-8);
  });
- x.fillStyle='#1C1140';x.fillText('R1',X(0)-8,H-p+24);x.fillText('R'+D.rounds,X(D.rounds-1)-14,H-p+24);
+ x.fillStyle='#EFEAFB';x.fillText('R1',X(0)-8,H-p+24);x.fillText('R'+D.rounds,X(D.rounds-1)-14,H-p+24);
 })();
 document.getElementById('standings').innerHTML='<table><thead><tr><th>#</th><th>Piloto</th><th>Equipo</th><th>Puntos</th><th>Victorias</th></tr></thead><tbody>'+
  D.standings.slice(0,10).map(s=>`<tr><td>${s.pos}</td><td>${s.name}</td><td>${s.team}</td><td>${s.points}</td><td>${s.wins}</td></tr>`).join('')+'</tbody></table>'+

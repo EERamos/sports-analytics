@@ -513,13 +513,13 @@ document.getElementById('ts').innerHTML='<table><thead><tr><th>Jugador</th><th>E
  const pts=D.trend.map(t=>[t.season,t.three_rate*100]);
  const c=document.getElementById('trend'),x=c.getContext('2d'),W=c.width,H=c.height,p=56;
  const X=i=>p+i/(pts.length-1)*(W-2*p),Y=v=>H-p-(v-36)/(45-36)*(H-2*p);
- x.strokeStyle='#34255F';x.fillStyle='#1C1140';x.font='15px Barlow';
+ x.strokeStyle='#5C37D6';x.fillStyle='#EFEAFB';x.font='15px Barlow';
  x.beginPath();x.moveTo(p,p/2);x.lineTo(p,H-p);x.lineTo(W-p,H-p);x.stroke();
- [36,40.5,45].forEach(v=>{x.fillText(v+'%',8,Y(v)+5);x.beginPath();x.moveTo(p,Y(v));x.lineTo(W-p,Y(v));x.strokeStyle='#D9CFFF';x.stroke();x.strokeStyle='#34255F';});
+ [36,40.5,45].forEach(v=>{x.fillText(v+'%',8,Y(v)+5);x.beginPath();x.moveTo(p,Y(v));x.lineTo(W-p,Y(v));x.strokeStyle='#D9CFFF';x.stroke();x.strokeStyle='#5C37D6';});
  x.beginPath();pts.forEach((q,i)=>i?x.lineTo(X(i),Y(q[1])):x.moveTo(X(i),Y(q[1])));
- x.strokeStyle='#4A22C9';x.lineWidth=3;x.stroke();x.lineWidth=1;
+ x.strokeStyle='#A78BFA';x.lineWidth=3;x.stroke();x.lineWidth=1;
  pts.forEach((q,i)=>{x.beginPath();x.arc(X(i),Y(q[1]),4,0,7);x.fillStyle='#A78BFA';x.fill();
-  x.fillStyle='#1C1140';x.fillText(q[1].toFixed(1)+'%',X(i)-22,Y(q[1])-12);x.fillText(q[0],X(i)-26,H-p+24);});
+  x.fillStyle='#EFEAFB';x.fillText(q[1].toFixed(1)+'%',X(i)-22,Y(q[1])-12);x.fillText(q[0],X(i)-26,H-p+24);});
 })();
 </script>
 </body></html>

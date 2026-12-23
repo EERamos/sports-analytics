@@ -28,16 +28,16 @@ function renderScatter() {
   const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
   const X = (v) => L + ((v - x0 + 0.4) / (x1 - x0 + 0.8)) * (W - L - R);
   const Y = (v) => H - B - ((v - y0 + 1) / (y1 - y0 + 2)) * (H - T - B);
-  let html = `<rect width="${W}" height="${H}" fill="#EFEAFB"/>`;
+  let html = `<rect width="${W}" height="${H}" fill="#D9CFFF"/>`;
   for (let i = 0; i <= 4; i++) {
     const xv = x0 + (i / 4) * (x1 - x0), yv = y0 + (i / 4) * (y1 - y0);
     html += `<line x1="${X(xv)}" x2="${X(xv)}" y1="${T}" y2="${H - B}" stroke="#D9CFFF"/>
       <line x1="${L}" x2="${W - R}" y1="${Y(yv)}" y2="${Y(yv)}" stroke="#D9CFFF"/>
-      <text x="${X(xv)}" y="${H - B + 28}" text-anchor="middle" font-family="Barlow,sans-serif" font-size="16" fill="#34255F">${xv.toFixed(1)}</text>
-      <text x="${L - 12}" y="${Y(yv) + 5}" text-anchor="end" font-family="Barlow,sans-serif" font-size="16" fill="#34255F">${yv.toFixed(0)}%</text>`;
+      <text x="${X(xv)}" y="${H - B + 28}" text-anchor="middle" font-family="Barlow,sans-serif" font-size="16" fill="#D9CFFF">${xv.toFixed(1)}</text>
+      <text x="${L - 12}" y="${Y(yv) + 5}" text-anchor="end" font-family="Barlow,sans-serif" font-size="16" fill="#D9CFFF">${yv.toFixed(0)}%</text>`;
   }
-  html += `<text x="${(L + W - R) / 2}" y="${H - 14}" text-anchor="middle" font-family="Barlow,sans-serif" font-size="17" fill="#1C1140">Velocidad media (mph) →</text>
-    <text x="26" y="${(T + H - B) / 2}" text-anchor="middle" transform="rotate(-90 26 ${(T + H - B) / 2})" font-family="Barlow,sans-serif" font-size="17" fill="#1C1140">Barrels % →</text>`;
+  html += `<text x="${(L + W - R) / 2}" y="${H - 14}" text-anchor="middle" font-family="Barlow,sans-serif" font-size="17" fill="#EFEAFB">Velocidad media (mph) →</text>
+    <text x="26" y="${(T + H - B) / 2}" text-anchor="middle" transform="rotate(-90 26 ${(T + H - B) / 2})" font-family="Barlow,sans-serif" font-size="17" fill="#EFEAFB">Barrels % →</text>`;
   // Etiqueta solo para los extremos, para no saturar.
   const labelled = new Set([...pts].sort((a, b) => b.avg_ev - a.avg_ev).slice(0, 5)
     .concat([...pts].sort((a, b) => b.barrel_pct - a.barrel_pct).slice(0, 3))
@@ -46,7 +46,7 @@ function renderScatter() {
     html += `<g class="pt" tabindex="0" role="button" data-i="${i}" aria-label="${p.name}">
       <circle cx="${X(p.avg_ev)}" cy="${Y(p.barrel_pct)}" r="9" fill="#5C37D6" fill-opacity="0.72" stroke="#1C1140" stroke-width="1.3"/>
       ${labelled.has(p.player_id)
-        ? `<text x="${X(p.avg_ev) + 13}" y="${Y(p.barrel_pct) + 5}" font-family="Barlow,sans-serif" font-size="16" font-weight="700" fill="#1C1140">${p.name.split(" ").at(-1)}</text>`
+        ? `<text x="${X(p.avg_ev) + 13}" y="${Y(p.barrel_pct) + 5}" font-family="Barlow,sans-serif" font-size="16" font-weight="700" fill="#EFEAFB">${p.name.split(" ").at(-1)}</text>`
         : ""}</g>`;
   });
   svg.innerHTML = html;

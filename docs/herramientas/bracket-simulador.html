@@ -64,7 +64,7 @@ function dibujar(barras){
   var max=Math.max.apply(null,barras.map(function(b){return Math.abs(b[1])}).concat([1]));
   var bh=Math.min(38,(H-30)/barras.length-14),y=14;x.font="12.5px Barlow";
   barras.forEach(function(b){var w=Math.max(2,Math.abs(b[1])/max*(W-250));
-    x.fillStyle=b[2];x.fillRect(0,y,w,bh);x.fillStyle="#1C1140";
+    x.fillStyle=b[2];x.fillRect(0,y,w,bh);x.fillStyle="#EFEAFB";
     x.fillText(b[0]+" · "+b[3],w+10,y+bh/2+4);y+=bh+16;});
 }
 function pintar(){

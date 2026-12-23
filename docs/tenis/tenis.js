@@ -41,22 +41,22 @@ function renderScatter() {
   const y0 = Math.floor(Math.min(...ys)) - 1, y1 = Math.ceil(Math.max(...ys)) + 1;
   const X = (v) => L + ((v - x0) / (x1 - x0)) * (W - L - R);
   const Y = (v) => H - B - ((v - y0) / (y1 - y0)) * (H - T - B);
-  let html = `<rect width="${W}" height="${H}" fill="#EFEAFB"/>`;
+  let html = `<rect width="${W}" height="${H}" fill="#D9CFFF"/>`;
   for (let i = 0; i <= 4; i++) {
     const xv = x0 + (i / 4) * (x1 - x0), yv = y0 + (i / 4) * (y1 - y0);
     html += `<line x1="${X(xv)}" x2="${X(xv)}" y1="${T}" y2="${H - B}" stroke="#D9CFFF"/>
       <line x1="${L}" x2="${W - R}" y1="${Y(yv)}" y2="${Y(yv)}" stroke="#D9CFFF"/>
-      <text x="${X(xv)}" y="${H - B + 28}" text-anchor="middle" font-family="Barlow,sans-serif" font-size="16" fill="#34255F">${xv.toFixed(0)}%</text>
-      <text x="${L - 12}" y="${Y(yv) + 5}" text-anchor="end" font-family="Barlow,sans-serif" font-size="16" fill="#34255F">${yv.toFixed(0)}%</text>`;
+      <text x="${X(xv)}" y="${H - B + 28}" text-anchor="middle" font-family="Barlow,sans-serif" font-size="16" fill="#D9CFFF">${xv.toFixed(0)}%</text>
+      <text x="${L - 12}" y="${Y(yv) + 5}" text-anchor="end" font-family="Barlow,sans-serif" font-size="16" fill="#D9CFFF">${yv.toFixed(0)}%</text>`;
   }
-  html += `<text x="${(L + W - R) / 2}" y="${H - 14}" text-anchor="middle" font-family="Barlow,sans-serif" font-size="17" fill="#1C1140">Puntos ganados con el saque %</text>
-    <text x="26" y="${(T + H - B) / 2}" text-anchor="middle" transform="rotate(-90 26 ${(T + H - B) / 2})" font-family="Barlow,sans-serif" font-size="17" fill="#1C1140">Puntos ganados restando %</text>`;
+  html += `<text x="${(L + W - R) / 2}" y="${H - 14}" text-anchor="middle" font-family="Barlow,sans-serif" font-size="17" fill="#EFEAFB">Puntos ganados con el saque %</text>
+    <text x="26" y="${(T + H - B) / 2}" text-anchor="middle" transform="rotate(-90 26 ${(T + H - B) / 2})" font-family="Barlow,sans-serif" font-size="17" fill="#EFEAFB">Puntos ganados restando %</text>`;
   pts.forEach((p, i) => {
     const top = p.name === "Jannik Sinner" || p.name === "Carlos Alcaraz";
     html += `<g class="pt" tabindex="0" role="img" data-i="${i}" aria-label="${p.name}">
       <circle cx="${X(p.serve_pct)}" cy="${Y(p.return_pct)}" r="${top ? 11 : 7}"
         fill="${top ? "#4A22C9" : "#5C37D6"}" fill-opacity="0.78" stroke="#1C1140" stroke-width="1.4"/>
-      ${top ? `<text x="${X(p.serve_pct) + 15}" y="${Y(p.return_pct) + 5}" font-family="Barlow,sans-serif" font-size="17" font-weight="700" fill="#1C1140">${p.name.split(" ").at(-1)}</text>` : ""}</g>`;
+      ${top ? `<text x="${X(p.serve_pct) + 15}" y="${Y(p.return_pct) + 5}" font-family="Barlow,sans-serif" font-size="17" font-weight="700" fill="#EFEAFB">${p.name.split(" ").at(-1)}</text>` : ""}</g>`;
   });
   svg.innerHTML = html;
   svg.querySelectorAll(".pt").forEach((g) => {
