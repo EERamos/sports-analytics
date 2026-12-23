@@ -20,17 +20,17 @@ function renderCurve() {
   const pad = (y1 - y0) * 0.12 || 1; y0 -= pad; y1 += pad;
   const X = (a) => m.l + ((a - 17) / (40 - 17)) * (W - m.l - m.r);
   const Y = (v) => H - m.b - ((v - y0) / (y1 - y0)) * (H - m.t - m.b);
-  let html = `<text x="${m.l}" y="30" font-family="IBM Plex Mono,monospace" font-size="18">${meta.label}</text>
-    <text x="${W - m.r}" y="${H - 24}" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="17">edad →</text>`;
-  if (meta.zero) html += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="#1a1712" stroke-width="1.5"/>`;
-  html += `<polyline fill="none" stroke="#c8102e" stroke-width="3.5" points="${
+  let html = `<text x="${m.l}" y="30" font-family="Barlow,sans-serif" font-size="18">${meta.label}</text>
+    <text x="${W - m.r}" y="${H - 24}" text-anchor="end" font-family="Barlow,sans-serif" font-size="17">edad →</text>`;
+  if (meta.zero) html += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="#1C1140" stroke-width="1.5"/>`;
+  html += `<polyline fill="none" stroke="#4A22C9" stroke-width="3.5" points="${
     rows.map((r) => `${X(r.age)},${Y(r[key])}`).join(" ")}"/>`;
   rows.forEach((r, i) => {
     html += `<g class="pt" tabindex="0" role="img" data-i="${i}"
       aria-label="${r.age} años: ${meta.fmt(r[key])}, ${r.player_matches} observaciones">
       <circle cx="${X(r.age)}" cy="${Y(r[key])}" r="${5 + Math.min(9, r.player_matches / 500)}"
-        fill="#f4efe3" stroke="#c8102e" stroke-width="3"/></g>
-      ${r.age % 4 === 2 ? `<text x="${X(r.age)}" y="${H - 48}" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="16">${r.age}</text>` : ""}`;
+        fill="#FFFFFF" stroke="#4A22C9" stroke-width="3"/></g>
+      ${r.age % 4 === 2 ? `<text x="${X(r.age)}" y="${H - 48}" text-anchor="middle" font-family="Barlow,sans-serif" font-size="16">${r.age}</text>` : ""}`;
   });
   svg.innerHTML = html;
   svg.querySelectorAll(".pt").forEach((g) => {
