@@ -3,8 +3,11 @@
   /* Deporte con Datos — tokens de marca (identidad aprobada 17 dic 2026) */
   --violeta:#4A22C9; --noche:#1C1140; --amarillo:#FFD43B; --lila:#A78BFA;
   --rosa:#FF7AB0; --gris-lila:#D9CFFF; --riel:#34255F; --dibujo:#5C37D6;
-  --paper:#FFFFFF; --paper-2:#EFEAFB; --ink:#1C1140; --ink-soft:#34255F;
-  --accent:#4A22C9; --arg:#4A22C9; --fra:#5C37D6; --rule:#1C1140;
+  /* Modo oscuro único (decisión de Eduardo, 23 dic 2026): la base ES noche. */
+  --paper:#1C1140; --paper-2:#34255F; --ink:#EFEAFB; --ink-soft:#D9CFFF;
+  --accent:#FFD43B; --accent-dark:#FFD43B; --focus:#FFD43B; --arg:#A78BFA; --fra:#D9CFFF; --rule:#EFEAFB;
+  --line:#5C37D6; --line-soft:#34255F; --shadow:0 14px 34px rgba(0,0,0,.5);
+  color-scheme:dark;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -81,7 +84,7 @@ section{margin-top:56px}
 .tooltip{position:absolute;pointer-events:none;background:var(--ink);color:var(--paper);
   font-family:"Barlow",sans-serif;font-size:13px;line-height:1.5;
   padding:9px 12px;max-width:280px;z-index:3}
-.tooltip strong{color:#fff}
+.tooltip strong{color:var(--paper)}
 .legend{display:flex;gap:26px;flex-wrap:wrap;list-style:none;margin:14px 0 0;padding:0;
   font-family:"Barlow",sans-serif;font-size:13.5px;align-items:center}
 .dot{display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:-2px;margin-right:7px}
@@ -985,14 +988,13 @@ th.sortable{cursor:pointer}
 @media (max-width:560px){.kpi-strip{grid-template-columns:1fr 1fr}}
 
 /* ---------- Polish round 84 (wave 87): interactivo editorial ---------- */
-:root{--paper:#FFFFFF;--paper-2:#EFEAFB;--ink:#1C1140;--ink-soft:#34255F;--accent:#4A22C9;--rule:#1C1140;--line:#D9CFFF;--line-soft:#D9CFFF}
-html[data-theme="dark"]{--paper:#1C1140;--paper-2:#34255F;--ink:#EFEAFB;--ink-soft:#D9CFFF;--accent:#FFD43B;--accent-dark:#FFD43B;--focus:#FFD43B;--rule:#EFEAFB;--line:#5C37D6;--line-soft:#34255F;--fra:#D9CFFF;--arg:#A78BFA;--shadow:0 14px 34px rgba(0,0,0,.5)}
-html[data-theme="dark"] body{background:var(--paper);color:var(--ink)}
-html[data-theme="dark"] tbody td,html[data-theme="dark"] .method li{border-bottom-color:var(--line)}
-html[data-theme="dark"] .bar-track{border-color:var(--line)}
-html[data-theme="dark"] .bar-row,html[data-theme="dark"] .nav-panel a{border-bottom-color:var(--line-soft)}
-html[data-theme="dark"] .analysis-card{border-right-color:var(--line)}
-html[data-theme="dark"] .controls select,html[data-theme="dark"] .catalog-tools input,html[data-theme="dark"] .catalog-tools select{background:var(--paper-2);color:var(--ink);border-color:var(--ink)}
+:root{--paper:#1C1140;--paper-2:#34255F;--ink:#EFEAFB;--ink-soft:#D9CFFF;--accent:#FFD43B;--rule:#EFEAFB;--line:#5C37D6;--line-soft:#34255F}
+/* Ajustes que antes solo aplicaban con data-theme="dark": ahora son la única presentación. */
+tbody td,.method li{border-bottom-color:var(--line)}
+.bar-track{border-color:var(--line)}
+.bar-row,.nav-panel a{border-bottom-color:var(--line-soft)}
+.analysis-card{border-right-color:var(--line)}
+.controls select,.catalog-tools input,.catalog-tools select{background:var(--paper-2);color:var(--ink);border-color:var(--ink)}
 body{transition:background .25s ease-out,color .25s ease-out}
 /* progreso de lectura + nav fija */
 .reading-progress{position:fixed;inset:0 auto auto 0;height:4px;width:0;background:var(--accent);z-index:60}
@@ -1070,7 +1072,7 @@ section{scroll-margin-top:84px}
 @media (prefers-reduced-motion:reduce){.visual-lead-fill{animation:none}}
 
 /* Polish round 85 (wave 88, 346 páginas): volver arriba + foco visible */
-.back-to-top{position:fixed;right:1rem;bottom:1rem;z-index:40;padding:.45rem .8rem;border:1px solid var(--border,#D9CFFF);border-radius:999px;background:var(--surface,#FFFFFF);color:var(--text,#34255F);font:600 .85rem/1.2 inherit;cursor:pointer;box-shadow:0 4px 16px rgba(34,28,18,.18)}
+.back-to-top{position:fixed;right:1rem;bottom:1rem;z-index:40;padding:.45rem .8rem;border:1px solid var(--border,#5C37D6);border-radius:999px;background:var(--surface,#34255F);color:var(--text,#EFEAFB);font:600 .85rem/1.2 inherit;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.4)}
 .back-to-top:hover{border-color:var(--accent,#4A22C9)}
 .back-to-top:focus-visible{outline:3px solid var(--accent,#4A22C9);outline-offset:2px}
 @media (max-width:640px){.back-to-top{right:.6rem;bottom:.6rem;padding:.4rem .65rem;font-size:.8rem}}

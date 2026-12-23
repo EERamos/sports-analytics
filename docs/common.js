@@ -614,29 +614,11 @@ document.querySelectorAll(".bar-row:not([title])").forEach((row) => {
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
 
-  /* Tema claro/oscuro */
-  try {
-    var saved = localStorage.getItem("sa-theme");
-    if (saved) document.documentElement.dataset.theme = saved;
-    else if (window.matchMedia("(prefers-color-scheme: dark)").matches) document.documentElement.dataset.theme = "dark";
-  } catch (e) {}
-  var mast = $(".mast-row");
-  if (mast && !$(".theme-toggle")) {
-    var btn = document.createElement("button");
-    btn.type = "button"; btn.className = "theme-toggle";
-    var syncBtn = function () {
-      var dark = document.documentElement.dataset.theme === "dark";
-      btn.textContent = dark ? "Tema claro" : "Tema oscuro";
-      btn.setAttribute("aria-pressed", dark ? "true" : "false");
-    };
-    btn.addEventListener("click", function () {
-      var dark = document.documentElement.dataset.theme !== "dark";
-      document.documentElement.dataset.theme = dark ? "dark" : "light";
-      try { localStorage.setItem("sa-theme", dark ? "dark" : "light"); } catch (e) {}
-      syncBtn();
-    });
-    mast.appendChild(btn); syncBtn();
-  }
+  /* Tema: SOLO oscuro (decisión de Eduardo, 23 dic 2026). Sin tema claro,
+     sin toggle y sin herencia de localStorage ni de prefers-color-scheme:
+     data-theme queda fijo en "dark" (lo lee el exportador PNG). */
+  document.documentElement.dataset.theme = "dark";
+  try { localStorage.removeItem("sa-theme"); } catch (e) {}
 
   /* Progreso de lectura */
   var prog = document.createElement("div");

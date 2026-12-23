@@ -17,7 +17,7 @@ input[type=range]{width:100%;accent-color:var(--terra);height:30px}
 @media(max-width:560px){.row3{grid-template-columns:1fr}}
 .presets{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
 button{font-family:"Barlow",sans-serif;font-size:13px;padding:9px 13px;background:transparent;border:1px solid var(--ink);color:var(--ink);cursor:pointer}
-button:hover{background:var(--terra);border-color:var(--terra);color:var(--paper)}
+button:hover{background:var(--terra);border-color:var(--terra);color:#FFFFFF}
 .big{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:900;font-size:clamp(56px,10vw,104px);line-height:.92;margin:6px 0;color:var(--terra);font-variant-numeric:tabular-nums}
 .bar{height:22px;border:1px solid var(--ink);display:flex;overflow:hidden;margin:14px 0 8px;background:var(--paper)}
 .bar i{display:block;height:100%;background:var(--terra);transition:width .25s}
@@ -29,7 +29,7 @@ table{width:100%;border-collapse:collapse;font-family:"Barlow",sans-serif;font-s
 th,td{padding:8px 10px;border-bottom:1px solid #D9CFFF;text-align:right;font-variant-numeric:tabular-nums}
 th:first-child,td:first-child{text-align:left}
 th{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
-tr.hl td{background:var(--terra-soft);font-weight:700}
+tr.hl td{background:#34255F;font-weight:700}
 .sec{margin:44px 0}.note{color:var(--ink-soft);font-size:17px;max-width:68ch}
 .disclaimer{border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);padding:14px 0;margin:48px 0 30px;font-size:16px;color:var(--ink-soft)}
 .tools-nav{display:flex;gap:14px 18px;flex-wrap:wrap;font-family:"Barlow",sans-serif;font-size:13.5px;margin:18px 0 0}
