@@ -47,16 +47,16 @@ function renderScatter() {
   const y0 = Math.min(...ys) - 0.3, y1 = Math.max(...ys) + 0.3;
   const X = (v) => m.l + ((v - x0) / (x1 - x0)) * (W - m.l - m.r);
   const Y = (v) => H - m.b - ((v - y0) / (y1 - y0)) * (H - m.t - m.b);
-  let html = `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="#1a1712" stroke-width="1.5"/>
-    <text x="${W - m.r}" y="${H - 24}" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="17">PPDA → (menos presión)</text>
-    <text x="26" y="${m.t}" font-family="IBM Plex Mono,monospace" font-size="17">xG dif./partido</text>`;
+  let html = `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="#1C1140" stroke-width="1.5"/>
+    <text x="${W - m.r}" y="${H - 24}" text-anchor="end" font-family="Barlow,sans-serif" font-size="17">PPDA → (menos presión)</text>
+    <text x="26" y="${m.t}" font-family="Barlow,sans-serif" font-size="17">xG dif./partido</text>`;
   DATA.teams_by_ppda.forEach((r, i) => {
     html += `<g class="pt" tabindex="0" role="img" data-i="${i}"
       aria-label="${es(r.team)}: PPDA ${r.ppda}, diferencia de xG ${r.xg_diff_per_match} por partido">
       <circle cx="${X(r.ppda)}" cy="${Y(r.xg_diff_per_match)}" r="${7 + r.matches}"
-        fill="${r.xg_diff_per_match >= 0 ? "#c8102e" : "#20365e"}" fill-opacity="0.82" stroke="#1a1712"/>
+        fill="${r.xg_diff_per_match >= 0 ? "#4A22C9" : "#5C37D6"}" fill-opacity="0.82" stroke="#1C1140"/>
       <text x="${X(r.ppda) + 14}" y="${Y(r.xg_diff_per_match) + 5}" font-size="16.5"
-        font-family="Newsreader,serif">${es(r.team)}</text></g>`;
+        font-family="Barlow,serif">${es(r.team)}</text></g>`;
   });
   svg.innerHTML = html;
   svg.querySelectorAll(".pt").forEach((g) => {

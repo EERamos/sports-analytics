@@ -23,18 +23,18 @@ function renderGrid() {
       html += `<g class="pt" tabindex="0" role="img" data-r="${r}" data-c="${c}"
         aria-label="Celda columna ${c + 1} fila ${r + 1}, xT ${v}">
         <rect x="${c * cw}" y="${r * ch}" width="${cw}" height="${ch}"
-          fill="${color(v, max)}" stroke="#1a1712" stroke-opacity="0.25"/>
+          fill="${color(v, max)}" stroke="#1C1140" stroke-opacity="0.25"/>
         ${v >= 0.05 ? `<text x="${c * cw + cw / 2}" y="${r * ch + ch / 2 + 6}" text-anchor="middle"
-          font-family="IBM Plex Mono,monospace" font-size="19" font-weight="700"
-          fill="${v > 0.16 ? "#f4efe3" : "#1a1712"}">${v.toFixed(2)}</text>` : ""}
+          font-family="Barlow,sans-serif" font-size="19" font-weight="700"
+          fill="${v > 0.16 ? "#FFFFFF" : "#1C1140"}">${v.toFixed(2)}</text>` : ""}
       </g>`;
     });
   });
   // líneas de cancha mínimas: borde, medio campo, áreas
-  html += `<rect x="2" y="2" width="${W - 4}" height="${H - 4}" fill="none" stroke="#1a1712" stroke-width="3"/>
-    <line x1="${W / 2}" x2="${W / 2}" y1="0" y2="${H}" stroke="#1a1712" stroke-width="2" opacity="0.55"/>
-    <rect x="0" y="${H * 0.21}" width="${W * 0.15}" height="${H * 0.58}" fill="none" stroke="#1a1712" stroke-width="2" opacity="0.55"/>
-    <rect x="${W * 0.85}" y="${H * 0.21}" width="${W * 0.15}" height="${H * 0.58}" fill="none" stroke="#1a1712" stroke-width="2" opacity="0.55"/>`;
+  html += `<rect x="2" y="2" width="${W - 4}" height="${H - 4}" fill="none" stroke="#1C1140" stroke-width="3"/>
+    <line x1="${W / 2}" x2="${W / 2}" y1="0" y2="${H}" stroke="#1C1140" stroke-width="2" opacity="0.55"/>
+    <rect x="0" y="${H * 0.21}" width="${W * 0.15}" height="${H * 0.58}" fill="none" stroke="#1C1140" stroke-width="2" opacity="0.55"/>
+    <rect x="${W * 0.85}" y="${H * 0.21}" width="${W * 0.15}" height="${H * 0.58}" fill="none" stroke="#1C1140" stroke-width="2" opacity="0.55"/>`;
   svg.innerHTML = html;
   svg.querySelectorAll(".pt").forEach((g) => {
     const r = Number(g.dataset.r), c = Number(g.dataset.c);
