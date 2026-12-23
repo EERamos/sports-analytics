@@ -498,17 +498,17 @@
       lo que se lanza, con 21.6% de whiff.</p>
       <aside class="verdict" aria-label="Veredicto">
         <h2>El veredicto</h2>
-        <p>Whiff no es valor: Miller lidera el whiff de arsenal (45.9% ponderado) y aun así
-        su run value es +1.69 por 100 (malo: positivo resta al lanzador). La diversidad sí
-        ayuda un poco: la entropía del arsenal correlaciona −0.24 con el run value entre
-        lanzadores de 1,000+ lanzamientos. Variar no salva a nadie; no variar, castiga.</p>
+        <p>Aquí el whiff sí viene con valor: Miller lidera el whiff de arsenal (45.9%
+        ponderado) y su run value es +1.69 por 100, el 4.º mejor de 266 lanzadores con 1,000+
+        lanzamientos (positivo = carreras evitadas). Tener más lanzamientos no ayuda por sí
+        solo: la entropía del arsenal correlaciona −0.24 con el run value. Miller vive de dos.</p>
       </aside>
     </div>
   </section>
   <dl class="kpi-strip" aria-label="Cifras clave">
     <div class="kpi"><dt>Whiff máximo (mín. 300)</dt><dd>56.3%</dd><p class="kpi-note">Slider de Mason Miller, 571 lanzamientos</p></div>
     <div class="kpi"><dt>Tipo con más whiff</dt><dd>34.4%</dd><p class="kpi-note">Splitter (3.2% de uso) · slider 33.3% (13.1%)</p></div>
-    <div class="kpi"><dt>Run value mínimo (mín. 500)</dt><dd>−2.8</dd><p class="kpi-note">Sinker de Aaron Nola y recta de Zack Littell, por 100</p></div>
+    <div class="kpi"><dt>Mejor run value (mín. 500)</dt><dd>+2.7</dd><p class="kpi-note">Sinker de Spencer Miles, por 100 · peor: −2.8, sinker de Aaron Nola y recta de Zack Littell</p></div>
     <div class="kpi"><dt>Base</dt><dd>711,586</dd><p class="kpi-note">Lanzamientos · 3,738 filas lanzador×tipo · 266 con 1,000+</p></div>
   </dl>
 
@@ -524,8 +524,10 @@
   <section>
     <div class="section-head"><h2>El repertorio de la liga</h2>
       <p>El sinker es el lanzamiento de contacto: 16.7% de uso, solo 13.6% de whiff y
-      wOBA permitido .360, el peor entre los tipos comunes junto al cutter (.360). La
-      curva, con 8.0% de uso, es el tipo común con mejor run value (−0.26 por 100).
+      wOBA permitido .360, el peor entre los tipos comunes junto al cutter (.360). Aun así
+      es el tipo común con mejor run value (+0.30 por 100): el run value cuenta todos los
+      lanzamientos y el wOBA solo los que cierran un turno. La curva, con 8.0% de uso, es
+      el tipo común con peor run value (−0.26).
       Forkball y nudillos aparecen con muestras mínimas: se muestran y se desconfía.</p></div>
     <div id="pitch-bars"></div>
   </section>
@@ -534,9 +536,10 @@
     <div class="section-head"><h2>Diversidad contra valor</h2>
       <p>Cada punto es un lanzador de 1,000+ lanzamientos: entropía del arsenal (bits;
       Seth Lugo lidera con 2.81 y 5 lanzamientos sobre el 10% de uso) contra run value
-      por 100. La nube baja a la derecha (r = −0.24): repertorio amplio acompaña a
-      mejores resultados, sin garantizarlos — los relevistas de dos lanzamientos viven
-      en la izquierda y algunos prosperan.</p></div>
+      por 100 (arriba es mejor). La nube baja a la derecha (r = −0.24): un repertorio más
+      amplio se asocia con un resultado algo peor. Es una relación débil y no dice que
+      variar haga daño: a la izquierda viven relevistas de dos lanzamientos muy buenos,
+      como Miller.</p></div>
     <div class="map-wrap">
       <svg id="arsenal-scatter" viewBox="0 0 1200 560" role="img"
         aria-label="Dispersión: entropía del arsenal contra run value por 100, lanzadores de 1000 o más lanzamientos"></svg>
@@ -566,7 +569,11 @@
     <li><strong>Datos:</strong> Baseball Savant / Statcast, leaderboard oficial
       <span class="mono">pitch-arsenal-stats</span> 2026 (min=1: 3,738 filas lanzador×tipo,
       711,586 lanzamientos). Definiciones de Savant: whiff % = swings fallados/swings;
-      run value por 100 negativo = bueno para el lanzador.</li>
+      run value por 100 positivo = carreras evitadas, bueno para el lanzador.</li>
+    <li><strong>Corrección (23 dic 2026):</strong> esta página leía al revés el signo del run
+      value. Savant define el valor positivo del lanzador como carreras evitadas, y los datos
+      coinciden: en 812 lanzamientos con 300+, a mayor run value, menor wOBA permitido
+      (r = −0.74). Las cifras no cambiaron; cambió su lectura.</li>
     <li><strong>Por qué no pitch-by-pitch completo:</strong> Statcast Search corta el CSV en
       25,000 filas por petición (verificado: una semana de septiembre devuelve exactamente
       25,000); bajar la temporada entera exigiría ~90 ventanas. Se usa el agregado oficial

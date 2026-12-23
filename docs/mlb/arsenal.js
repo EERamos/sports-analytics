@@ -70,13 +70,13 @@ const FMT = {whiff_pct_w: (v) => v.toFixed(1) + "%", share_pct: (v) => v.toFixed
 const NOTES = {
   whiff_pct_w: "Whiff % ponderado por lanzamientos: splitter 34.4%, slider 33.3%, sinker 13.6%. Forkball/nudillos: muestra mínima.",
   share_pct: "% de uso en la liga: recta de 4 costuras 30.8%, sinker 16.7%, slider 13.1%.",
-  run_value_per_100_w: "Run value por 100 (negativo = bueno para el lanzador): curva −0.26, sinker +0.30 entre tipos comunes.",
+  run_value_per_100_w: "Run value por 100 (positivo = bueno para el lanzador): sinker +0.30, curva −0.26 entre tipos comunes.",
   woba_w: "wOBA permitido ponderado por PA: splitter .260, sweeper y cambio .280, sinker y cutter .360.",
 };
 function renderLeague() {
   const key = document.querySelector('input[name="pitch-metric"]:checked').value;
   const rows = DATA.league_by_pitch.slice().sort((a, b) =>
-    key === "run_value_per_100_w" || key === "woba_w" ? a[key] - b[key] : b[key] - a[key]);
+    key === "woba_w" ? a[key] - b[key] : b[key] - a[key]);
   bars("#pitch-bars", rows, key, FMT[key],
        (r) => r.pitch_name_es, (r) => `${r.share_pct}% uso · ${r.pitches.toLocaleString("es")} lanz.`);
   document.querySelector("#pitch-note").textContent = NOTES[key];
@@ -85,9 +85,9 @@ function renderScatter() {
   const rows = DATA.arsenals_min1000_all;
   scatter("#arsenal-scatter", "#arsenal-tooltip", rows,
     (r) => r.entropy_bits, (r) => r.run_value_per_100_w, {
-      xLabel: "entropía del arsenal (bits) →", yLabel: "run value / 100",
+      xLabel: "entropía del arsenal (bits) →", yLabel: "run value / 100 (arriba = mejor)",
       yZero: true,
-      fill: (r) => r.run_value_per_100_w < 0 ? "#4A22C9" : "#5C37D6",
+      fill: (r) => r.run_value_per_100_w > 0 ? "#4A22C9" : "#5C37D6",
       radius: () => 8,
       text: (r) => ["Seth Lugo", "Mason Miller"].includes(r.pitcher) ? r.pitcher : "",
       label: (r) => `${r.pitcher}: entropía ${r.entropy_bits}, run value ${r.run_value_per_100_w}`,

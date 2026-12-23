@@ -473,7 +473,7 @@ hay pieza de odds (términos no aclarados).
   31,860 partidos 2015–2026, walkovers fuera, corte 2026-05-25.
   15,239 tiebreaks (set 7-6/6-7), 10,357 sets decisivos.
 - Resultados: tiebreak Djokovic 67.4% (178/264, mín. 60), Federer 66.0%
-  (ventana parcial), Sinner 65.1%; set decisivo Alcaraz 72.4% (71/98,
+  (ventana parcial), Mensik 65.4% (53/81), Sinner 65.1%; set decisivo Alcaraz 72.4% (71/98,
   mín. 40), Djokovic 70.5%; BP salvados Karlovic 73.5% con delta vs su
   saque +0.000 (es el saque); mayor delta con 500+ enfrentados: Gaston
   +2.9 pts (salva 61.1%, saque 58.2%). Liga: salva 61.1% de BP, saque 63.7%.
@@ -511,11 +511,13 @@ hay pieza de odds (términos no aclarados).
 - Resultados: whiff máximo (mín. 300 del tipo) slider de Mason Miller
   56.3% (571); por tipo splitter 34.4% whiff con 3.2% de uso, slider
   33.3% (13.1%), sinker 13.6% (16.7%, wOBA .360), recta 30.8% de uso y
-  21.6% whiff; curva mejor run value entre tipos comunes (−0.26/100).
-  RV mínimo (mín. 500): sinker de Nola y recta de Littell, −2.8/100.
+  21.6% whiff; sinker mejor run value entre tipos comunes (+0.30/100), curva peor (−0.26).
+  RV (mín. 500): mejor, sinker de Spencer Miles +2.7/100; peores, sinker de
+  Nola y recta de Littell, −2.8. Corregido el 23 dic 2026: el signo se leía al
+  revés (positivo = carreras evitadas; r = −0.74 con wOBA en 812 lanzamientos).
   Entropía de arsenal (Seth Lugo 2.81 bits, 5 tipos ≥10%) vs run value:
   r=−0.24 entre 266 lanzadores de 1,000+; Miller lidera whiff de arsenal
-  (45.9% ponderado) con RV +1.69: whiff ≠ valor.
+  (45.9% ponderado) con RV +1.69, 4.º de 266.
 - Límite: agregado oficial de Savant (definiciones suyas); promedios de
   liga ponderados por lanzamientos, no por swings (declarado); sin ajuste
   por conteo/rival/parque; forkball/nudillos con muestra mínima señalada.

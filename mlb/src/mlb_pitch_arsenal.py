@@ -13,7 +13,8 @@ arsenal trae el agregado por lanzador x tipo de lanzamiento de la
 temporada regular completa (min=1: 3,738 filas, 711,586 lanzamientos).
 Definiciones de Savant: whiff% = swings fallados / swings; put_away% =
 ponches / lanzamientos con 2 strikes; run_value_per_100 = valor en
-carreras por 100 lanzamientos (negativo = bueno para el lanzador).
+carreras por 100 lanzamientos (positivo = carreras evitadas, bueno para el
+lanzador; https://baseballsavant.mlb.com/leaderboard/swing-take).
 Se cruza con la caché pitch-by-pitch de bolas en juego de la pieza 5
 (mlb/cache/, solo hit_into_play) para EV/xwOBA permitidos por
 lanzador x lanzamiento, uniendo por pitcher id (player_name en esa
@@ -140,7 +141,7 @@ def main() -> int:
             "run_value_per_100_w": wmean([(p["run_value_per_100"], p["pitches"]) for p in ps]),
         })
     qualified = [a for a in arsenals if a["total_pitches"] >= 1000]
-    # correlación entropía vs run value (negativo = mejor)
+    # correlación entropía vs run value (run value positivo = mejor)
     def corr(xs, ys):
         mx, my = statistics.mean(xs), statistics.mean(ys)
         den = math.sqrt(sum((x - mx) ** 2 for x in xs) * sum((y - my) ** 2 for y in ys))
@@ -170,7 +171,7 @@ def main() -> int:
     whiff_rank = sorted([p for p in pitches if p["pitches"] >= 300],
                         key=lambda p: -(p["whiff_pct"] or 0))
     rv_rank = sorted([p for p in pitches if p["pitches"] >= 500],
-                     key=lambda p: (p["run_value_per_100"] if p["run_value_per_100"] is not None else 99))
+                     key=lambda p: (-(p["run_value_per_100"] if p["run_value_per_100"] is not None else -99), -p["pitches"]))
     out = {
         "meta": {
             "source": "Baseball Savant / Statcast (MLB), leaderboard pitch-arsenal-stats",
@@ -179,7 +180,7 @@ def main() -> int:
             "note_cap": "Statcast Search corta en 25,000 filas/petición (verificado); "
                         "por eso agregado oficial de Savant, no pitch-by-pitch completo.",
             "definitions": "whiff%=swings fallados/swings; put_away%=K/lanzamientos "
-                           "con 2 strikes; run_value_per_100 negativo=bueno p/ lanzador; "
+                           "con 2 strikes; run_value_per_100 positivo=bueno p/ lanzador; "
                            "promedios de liga ponderados por lanzamientos (declarado).",
             "bip_cache_files": len(bip_files),
             "corr_entropy_runvalue_min1000": corr_entropy_rv,
