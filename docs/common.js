@@ -799,21 +799,21 @@ document.querySelectorAll(".bar-row:not([title])").forEach((row) => {
         var W = 1100, H = 90 + rows.length * 44, canvas = document.createElement("canvas");
         canvas.width = W; canvas.height = H;
         var ctx = canvas.getContext("2d");
-        ctx.fillStyle = dark ? "#161310" : "#f4efe3"; ctx.fillRect(0, 0, W, H);
-        ctx.fillStyle = dark ? "#f0e7d3" : "#1a1712";
-        ctx.font = "700 26px Georgia, serif";
+        ctx.fillStyle = dark ? "#1C1140" : "#FFFFFF"; ctx.fillRect(0, 0, W, H);
+        ctx.fillStyle = dark ? "#EFEAFB" : "#1C1140";
+        ctx.font = "700 26px Barlow, sans-serif";
         ctx.fillText((document.title || "").split("·")[0].trim().slice(0, 64), 36, 44);
         var vals2 = rows.map(function (r) { return parseNum(($(".bar-val", r) || {}).textContent || ""); });
         var max2 = Math.max.apply(null, vals2.map(function (v) { return Math.abs(v || 0); })) || 1;
         rows.forEach(function (r, i) {
           var y = 84 + i * 44, name = (($(".bar-name", r) || {}).textContent || "").trim().slice(0, 42);
           var val = ($(".bar-val", r) || {}).textContent || "";
-          ctx.font = "17px Georgia, serif"; ctx.fillStyle = dark ? "#f0e7d3" : "#1a1712";
+          ctx.font = "17px Barlow, sans-serif"; ctx.fillStyle = dark ? "#EFEAFB" : "#1C1140";
           ctx.fillText(name, 36, y + 18);
-          ctx.fillStyle = dark ? "#3d3527" : "#ece4d0"; ctx.fillRect(430, y, 470, 20);
-          ctx.fillStyle = (vals2[i] || 0) < 0 ? "#20365e" : "#c8102e";
+          ctx.fillStyle = dark ? "#34255F" : "#EFEAFB"; ctx.fillRect(430, y, 470, 20);
+          ctx.fillStyle = (vals2[i] || 0) < 0 ? "#5C37D6" : "#4A22C9";
           ctx.fillRect(430, y, Math.max(3, Math.abs(vals2[i] || 0) / max2 * 470), 20);
-          ctx.font = "700 17px monospace"; ctx.fillStyle = dark ? "#f0e7d3" : "#1a1712";
+          ctx.font = "700 17px monospace"; ctx.fillStyle = dark ? "#EFEAFB" : "#1C1140";
           ctx.fillText(val.trim(), 916, y + 18);
         });
         canvas.toBlob(function (b) { if (b) download(slug() + ".png", b); });

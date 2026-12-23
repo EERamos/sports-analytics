@@ -2,7 +2,7 @@
 /* Mapa de tiros + carrera de xG. Datos: docs/data/wc2022_final.json
    (StatsBomb open data; generado por football/src/wc2022_final_xg.py). */
 const ARG = "Argentina", FRA = "France";
-const COLORS = { [ARG]: "#3d7ea6", [FRA]: "#20365e" };
+const COLORS = { [ARG]: "#4A22C9", [FRA]: "#5C37D6" };
 const LABELS = { [ARG]: "Argentina", [FRA]: "Francia" };
 const OUTCOMES = { Goal: "Gol", Saved: "Atajado", Blocked: "Bloqueado",
   "Off T": "Fuera", Wayward: "Muy desviado", Post: "Al poste", "Saved to Post": "Atajado al poste" };
@@ -55,11 +55,11 @@ function renderTotals() {
 
 /* ---------- Mapa de tiros (SVG, cancha 120×80 escalada ×10) ---------- */
 function pitchSVG() {
-  const L = "#1a1712";
+  const L = "#1C1140";
   const box = (x, y, w, h) =>
     `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="${L}" stroke-width="2"/>`;
   return `
-    <rect x="0" y="0" width="1200" height="800" fill="#ece4d0"/>
+    <rect x="0" y="0" width="1200" height="800" fill="#EFEAFB"/>
     ${box(10, 10, 1180, 780)}
     <line x1="600" y1="10" x2="600" y2="790" stroke="${L}" stroke-width="2"/>
     <circle cx="600" cy="400" r="91.5" fill="none" stroke="${L}" stroke-width="2"/>
@@ -69,8 +69,8 @@ function pitchSVG() {
     <circle cx="120" cy="400" r="4" fill="${L}"/><circle cx="1080" cy="400" r="4" fill="${L}"/>
     <path d="M175 330 A91.5 91.5 0 0 1 175 470" fill="none" stroke="${L}" stroke-width="2"/>
     <path d="M1025 330 A91.5 91.5 0 0 0 1025 470" fill="none" stroke="${L}" stroke-width="2"/>
-    <text x="30" y="52" font-family="IBM Plex Mono,monospace" font-size="24" fill="#20365e" font-weight="700">FRANCIA →</text>
-    <text x="1170" y="52" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="24" fill="#3d7ea6" font-weight="700">← ARGENTINA</text>`;
+    <text x="30" y="52" font-family="Barlow,sans-serif" font-size="24" fill="#5C37D6" font-weight="700">FRANCIA →</text>
+    <text x="1170" y="52" text-anchor="end" font-family="Barlow,sans-serif" font-size="24" fill="#4A22C9" font-weight="700">← ARGENTINA</text>`;
 }
 function shotXY(s) {
   /* StatsBomb: ambos atacan hacia x=120. Francia se espeja a la mitad izquierda. */
@@ -88,7 +88,7 @@ function renderMap() {
       aria-label="${shortName(s.player)}, minuto ${s.minute}, xG ${fmt(s.xg)}, ${OUTCOMES[s.outcome] || s.outcome}">
       <circle cx="${cx}" cy="${cy}" r="${r}" fill="${COLORS[s.team]}"
         fill-opacity="${s.goal ? 0.92 : 0.45}"
-        stroke="${s.goal ? "#c8102e" : "#1a1712"}" stroke-width="${s.goal ? 4 : 1.4}"/></g>`;
+        stroke="${s.goal ? "#4A22C9" : "#1C1140"}" stroke-width="${s.goal ? 4 : 1.4}"/></g>`;
   });
   svg.innerHTML = html;
   const tip = $("#tooltip");
@@ -123,17 +123,17 @@ function renderRace() {
   const maxY = Math.max(0.5, totals[ARG], totals[FRA]) * 1.12;
   const X = (m) => L + (m / maxMin) * (W - L - R);
   const Y = (v) => H - B - (v / maxY) * (H - T - B);
-  let html = `<rect width="${W}" height="${H}" fill="#ece4d0"/>`;
+  let html = `<rect width="${W}" height="${H}" fill="#EFEAFB"/>`;
   for (let v = 0; v <= maxY; v += 0.5) {
-    html += `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#c9bfa4" stroke-width="1"/>
-      <text x="${L - 10}" y="${Y(v) + 5}" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="17" fill="#4a4335">${fmt(v, 1)}</text>`;
+    html += `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#D9CFFF" stroke-width="1"/>
+      <text x="${L - 10}" y="${Y(v) + 5}" text-anchor="end" font-family="Barlow,sans-serif" font-size="17" fill="#34255F">${fmt(v, 1)}</text>`;
   }
   for (const m of [0, 15, 30, 45, 60, 75, 90, 105, 120]) {
-    html += `<text x="${X(m)}" y="${H - 18}" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="17" fill="#4a4335">${m}′</text>`;
+    html += `<text x="${X(m)}" y="${H - 18}" text-anchor="middle" font-family="Barlow,sans-serif" font-size="17" fill="#34255F">${m}′</text>`;
   }
   for (const [m, lab] of [[45, "descanso"], [90, "90′"], [105, "prórroga"]]) {
-    html += `<line x1="${X(m)}" x2="${X(m)}" y1="${T}" y2="${H - B}" stroke="#1a1712" stroke-width="1" stroke-dasharray="4 5" opacity="0.45"/>
-      <text x="${X(m) + 6}" y="${T + 4}" font-family="IBM Plex Mono,monospace" font-size="15" fill="#4a4335">${lab}</text>`;
+    html += `<line x1="${X(m)}" x2="${X(m)}" y1="${T}" y2="${H - B}" stroke="#1C1140" stroke-width="1" stroke-dasharray="4 5" opacity="0.45"/>
+      <text x="${X(m) + 6}" y="${T + 4}" font-family="Barlow,sans-serif" font-size="15" fill="#34255F">${lab}</text>`;
   }
   const series = {};
   for (const team of [ARG, FRA]) {
@@ -147,13 +147,13 @@ function renderRace() {
     const d = pts.map((p, i) => (i ? "L" : "M") + X(p[0]).toFixed(1) + " " + Y(p[1]).toFixed(1)).join(" ");
     html += `<path d="${d}" fill="none" stroke="${COLORS[team]}" stroke-width="4"/>`;
     (pts.goalMarks || []).forEach(([m, v]) => {
-      html += `<circle cx="${X(m)}" cy="${Y(v)}" r="8" fill="${COLORS[team]}" stroke="#c8102e" stroke-width="3.5"/>`;
+      html += `<circle cx="${X(m)}" cy="${Y(v)}" r="8" fill="${COLORS[team]}" stroke="#4A22C9" stroke-width="3.5"/>`;
     });
     html += `<text x="${X(maxMin) - 6}" y="${Y(cum) - 12}" text-anchor="end"
-      font-family="IBM Plex Mono,monospace" font-weight="700" font-size="21" fill="${COLORS[team]}">
+      font-family="Barlow,sans-serif" font-weight="700" font-size="21" fill="${COLORS[team]}">
       ${LABELS[team].toUpperCase()} ${fmt(cum)}</text>`;
   }
-  html += `<line id="race-cursor" y1="${T}" y2="${H - B}" stroke="#c8102e" stroke-width="2" hidden/>
+  html += `<line id="race-cursor" y1="${T}" y2="${H - B}" stroke="#4A22C9" stroke-width="2" hidden/>
     <rect id="race-overlay" x="${L}" y="${T}" width="${W - L - R}" height="${H - T - B}" fill="transparent"/>`;
   svg.innerHTML = html;
 

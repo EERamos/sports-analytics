@@ -43,17 +43,17 @@ function render() {
   const pad = (y1 - y0) * 0.15 || 1; y0 -= pad; y1 += pad;
   const X = (lap) => m.l + ((lap - 2) / Math.max(1, v.total - 2)) * (W - m.l - m.r);
   const Y = (t) => H - m.b - ((t - y0) / (y1 - y0)) * (H - m.t - m.b);
-  let html = `<text x="${m.l}" y="30" font-family="IBM Plex Mono,monospace" font-size="18" fill="#c8102e">ILUSTRATIVO, sin datos de F1</text>
-    <text x="${W - m.r}" y="${H - 22}" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="17">vuelta →</text>
-    <polyline fill="none" stroke="#20365e" stroke-width="3.5" points="${pts.map((p) => `${X(p.lap)},${Y(p.obs)}`).join(" ")}"/>
-    <polyline fill="none" stroke="#c8102e" stroke-width="3.5" stroke-dasharray="9 6" points="${pts.map((p) => `${X(p.lap)},${Y(p.corr)}`).join(" ")}"/>
-    <text x="${m.l + 6}" y="${Y(pts[0].obs) - 14}" font-family="IBM Plex Mono,monospace" font-size="17" fill="#20365e">observada</text>
-    <text x="${m.l + 6}" y="${Y(pts[0].corr) + 30}" font-family="IBM Plex Mono,monospace" font-size="17" fill="#c8102e">corregida</text>`;
+  let html = `<text x="${m.l}" y="30" font-family="Barlow,sans-serif" font-size="18" fill="#4A22C9">ILUSTRATIVO, sin datos de F1</text>
+    <text x="${W - m.r}" y="${H - 22}" text-anchor="end" font-family="Barlow,sans-serif" font-size="17">vuelta →</text>
+    <polyline fill="none" stroke="#5C37D6" stroke-width="3.5" points="${pts.map((p) => `${X(p.lap)},${Y(p.obs)}`).join(" ")}"/>
+    <polyline fill="none" stroke="#4A22C9" stroke-width="3.5" stroke-dasharray="9 6" points="${pts.map((p) => `${X(p.lap)},${Y(p.corr)}`).join(" ")}"/>
+    <text x="${m.l + 6}" y="${Y(pts[0].obs) - 14}" font-family="Barlow,sans-serif" font-size="17" fill="#5C37D6">observada</text>
+    <text x="${m.l + 6}" y="${Y(pts[0].corr) + 30}" font-family="Barlow,sans-serif" font-size="17" fill="#4A22C9">corregida</text>`;
   const cur = pts.find((p) => p.lap === v.lap) || pts[pts.length - 1];
   html += `<g class="pt" tabindex="0" role="img"
       aria-label="Vuelta ${cur.lap} ilustrativa: observada ${cur.obs.toFixed(3)} segundos, corregida ${cur.corr.toFixed(3)}">
-      <circle cx="${X(cur.lap)}" cy="${Y(cur.obs)}" r="11" fill="#20365e" stroke="#f4efe3" stroke-width="3"/>
-      <circle cx="${X(cur.lap)}" cy="${Y(cur.corr)}" r="11" fill="#c8102e" stroke="#f4efe3" stroke-width="3"/></g>`;
+      <circle cx="${X(cur.lap)}" cy="${Y(cur.obs)}" r="11" fill="#5C37D6" stroke="#FFFFFF" stroke-width="3"/>
+      <circle cx="${X(cur.lap)}" cy="${Y(cur.corr)}" r="11" fill="#4A22C9" stroke="#FFFFFF" stroke-width="3"/></g>`;
   svg.innerHTML = html;
   const g = svg.querySelector(".pt");
   const show = () => {
