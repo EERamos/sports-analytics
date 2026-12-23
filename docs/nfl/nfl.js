@@ -50,22 +50,22 @@ function scatter(svgSel, tipSel, points, xKey, yKey, xLabel, yLabel, labelKey, f
   const padX = (x1 - x0) * 0.08 || 1, padY = (y1 - y0) * 0.1 || 1;
   const X = (v) => L + ((v - (x0 - padX)) / (x1 - x0 + 2 * padX)) * (W - L - R);
   const Y = (v) => H - B - ((v - (y0 - padY)) / (y1 - y0 + 2 * padY)) * (H - T - B);
-  let html = `<rect width="${W}" height="${H}" fill="#ece4d0"/>`;
+  let html = `<rect width="${W}" height="${H}" fill="#EFEAFB"/>`;
   for (let i = 0; i <= 4; i++) {
     const xv = x0 + (i / 4) * (x1 - x0), yv = y0 + (i / 4) * (y1 - y0);
-    html += `<line x1="${X(xv)}" x2="${X(xv)}" y1="${T}" y2="${H - B}" stroke="#c9bfa4"/>
-      <line x1="${L}" x2="${W - R}" y1="${Y(yv)}" y2="${Y(yv)}" stroke="#c9bfa4"/>
-      <text x="${X(xv)}" y="${H - B + 28}" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="16" fill="#4a4335">${xv.toFixed(2)}</text>
-      <text x="${L - 12}" y="${Y(yv) + 5}" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="16" fill="#4a4335">${yv.toFixed(2)}</text>`;
+    html += `<line x1="${X(xv)}" x2="${X(xv)}" y1="${T}" y2="${H - B}" stroke="#D9CFFF"/>
+      <line x1="${L}" x2="${W - R}" y1="${Y(yv)}" y2="${Y(yv)}" stroke="#D9CFFF"/>
+      <text x="${X(xv)}" y="${H - B + 28}" text-anchor="middle" font-family="Barlow,sans-serif" font-size="16" fill="#34255F">${xv.toFixed(2)}</text>
+      <text x="${L - 12}" y="${Y(yv) + 5}" text-anchor="end" font-family="Barlow,sans-serif" font-size="16" fill="#34255F">${yv.toFixed(2)}</text>`;
   }
-  if (x0 < 0 && x1 > 0) html += `<line x1="${X(0)}" x2="${X(0)}" y1="${T}" y2="${H - B}" stroke="#1a1712" stroke-dasharray="4 5" opacity="0.5"/>`;
-  if (y0 < 0 && y1 > 0) html += `<line x1="${L}" x2="${W - R}" y1="${Y(0)}" y2="${Y(0)}" stroke="#1a1712" stroke-dasharray="4 5" opacity="0.5"/>`;
-  html += `<text x="${(L + W - R) / 2}" y="${H - 14}" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="17" fill="#1a1712">${xLabel}</text>
-    <text x="26" y="${(T + H - B) / 2}" text-anchor="middle" transform="rotate(-90 26 ${(T + H - B) / 2})" font-family="IBM Plex Mono,monospace" font-size="17" fill="#1a1712">${yLabel}</text>`;
+  if (x0 < 0 && x1 > 0) html += `<line x1="${X(0)}" x2="${X(0)}" y1="${T}" y2="${H - B}" stroke="#1C1140" stroke-dasharray="4 5" opacity="0.5"/>`;
+  if (y0 < 0 && y1 > 0) html += `<line x1="${L}" x2="${W - R}" y1="${Y(0)}" y2="${Y(0)}" stroke="#1C1140" stroke-dasharray="4 5" opacity="0.5"/>`;
+  html += `<text x="${(L + W - R) / 2}" y="${H - 14}" text-anchor="middle" font-family="Barlow,sans-serif" font-size="17" fill="#1C1140">${xLabel}</text>
+    <text x="26" y="${(T + H - B) / 2}" text-anchor="middle" transform="rotate(-90 26 ${(T + H - B) / 2})" font-family="Barlow,sans-serif" font-size="17" fill="#1C1140">${yLabel}</text>`;
   points.forEach((p, i) => {
     html += `<g class="pt" tabindex="0" role="img" data-i="${i}" aria-label="${p[labelKey]}">
-      <circle cx="${X(p[xKey])}" cy="${Y(p[yKey])}" r="10" fill="#20365e" fill-opacity="0.78" stroke="#1a1712" stroke-width="1.4"/>
-      <text x="${X(p[xKey]) + 14}" y="${Y(p[yKey]) + 5}" font-family="IBM Plex Mono,monospace" font-size="16" font-weight="700" fill="#1a1712">${p[labelKey]}</text></g>`;
+      <circle cx="${X(p[xKey])}" cy="${Y(p[yKey])}" r="10" fill="#5C37D6" fill-opacity="0.78" stroke="#1C1140" stroke-width="1.4"/>
+      <text x="${X(p[xKey]) + 14}" y="${Y(p[yKey]) + 5}" font-family="Barlow,sans-serif" font-size="16" font-weight="700" fill="#1C1140">${p[labelKey]}</text></g>`;
   });
   svg.innerHTML = html;
   svg.querySelectorAll(".pt").forEach((g) => {

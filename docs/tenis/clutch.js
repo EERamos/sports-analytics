@@ -24,14 +24,14 @@ function scatter(svgSel, tipSel, rows, xFn, yFn, opts) {
   if (opts.yZero) { y0 = Math.min(y0, 0); y1 = Math.max(y1, 0); }
   const X = (v) => m.l + ((v - x0) / (x1 - x0)) * (W - m.l - m.r);
   const Y = (v) => H - m.b - ((v - y0) / (y1 - y0)) * (H - m.t - m.b);
-  let html = `<text x="${W - m.r}" y="${H - 22}" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="17">${opts.xLabel}</text>
-    <text x="24" y="${m.t - 12}" font-family="IBM Plex Mono,monospace" font-size="17">${opts.yLabel}</text>`;
-  if (opts.yZero) html += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="#1a1712" stroke-width="1.5"/>`;
+  let html = `<text x="${W - m.r}" y="${H - 22}" text-anchor="end" font-family="Barlow,sans-serif" font-size="17">${opts.xLabel}</text>
+    <text x="24" y="${m.t - 12}" font-family="Barlow,sans-serif" font-size="17">${opts.yLabel}</text>`;
+  if (opts.yZero) html += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="#1C1140" stroke-width="1.5"/>`;
   rows.forEach((r, i) => {
     html += `<g class="pt" tabindex="0" role="img" data-i="${i}" aria-label="${opts.label(r)}">
       <circle cx="${X(xFn(r))}" cy="${Y(yFn(r))}" r="${opts.radius ? opts.radius(r) : 8}"
-        fill="${opts.fill(r)}" fill-opacity="0.78" stroke="#1a1712"/></g>`;
-    if (opts.text && opts.text(r)) html += `<text x="${X(xFn(r)) + 12}" y="${Y(yFn(r)) + 5}" font-size="16.5" font-family="Newsreader,serif">${opts.text(r)}</text>`;
+        fill="${opts.fill(r)}" fill-opacity="0.78" stroke="#1C1140"/></g>`;
+    if (opts.text && opts.text(r)) html += `<text x="${X(xFn(r)) + 12}" y="${Y(yFn(r)) + 5}" font-size="16.5" font-family="Barlow,serif">${opts.text(r)}</text>`;
   });
   svg.innerHTML = html;
   svg.querySelectorAll(".pt").forEach((g) => {

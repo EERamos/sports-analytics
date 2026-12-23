@@ -19,15 +19,15 @@ function lineChart(svgSel, tipSel, rows, xKey, yKey, meta, labelFn) {
   const pad = (y1 - y0) * 0.14 || 1; y0 -= pad; y1 += pad;
   const X = (v) => m.l + ((v - x0) / (x1 - x0)) * (W - m.l - m.r);
   const Y = (v) => H - m.b - ((v - y0) / (y1 - y0)) * (H - m.t - m.b);
-  let html = `<text x="${m.l}" y="30" font-family="IBM Plex Mono,monospace" font-size="18">${meta.label}</text>`;
-  if (meta.zero) html += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="#1a1712" stroke-width="1.5"/>`;
-  html += `<polyline fill="none" stroke="#c8102e" stroke-width="3.5" points="${
+  let html = `<text x="${m.l}" y="30" font-family="Barlow,sans-serif" font-size="18">${meta.label}</text>`;
+  if (meta.zero) html += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="#1C1140" stroke-width="1.5"/>`;
+  html += `<polyline fill="none" stroke="#4A22C9" stroke-width="3.5" points="${
     rows.map((r) => `${X(r[xKey])},${Y(r[yKey])}`).join(" ")}"/>`;
   rows.forEach((r, i) => {
     const rad = r.dropbacks ? 5 + Math.min(10, Math.sqrt(r.dropbacks) / 12) : 8;
     html += `<g class="pt" tabindex="0" role="img" data-i="${i}" aria-label="${labelFn(r)}">
-      <circle cx="${X(r[xKey])}" cy="${Y(r[yKey])}" r="${rad}" fill="#f4efe3" stroke="#c8102e" stroke-width="3"/></g>
-      <text x="${X(r[xKey])}" y="${H - 48}" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="15">${r[xKey]}</text>`;
+      <circle cx="${X(r[xKey])}" cy="${Y(r[yKey])}" r="${rad}" fill="#FFFFFF" stroke="#4A22C9" stroke-width="3"/></g>
+      <text x="${X(r[xKey])}" y="${H - 48}" text-anchor="middle" font-family="Barlow,sans-serif" font-size="15">${r[xKey]}</text>`;
   });
   svg.innerHTML = html;
   svg.querySelectorAll(".pt").forEach((g) => {

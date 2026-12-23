@@ -4,7 +4,7 @@
 const $ = (s) => document.querySelector(s);
 let DATA = null;
 let sortKey = "avg_ep_left", sortDir = 1;
-const COLORS = { go: "#c8102e", fg: "#20365e", punt: "#ece4d0" };
+const COLORS = { go: "#4A22C9", fg: "#5C37D6", punt: "#EFEAFB" };
 const LABELS = { go: "Ir por él", fg: "Gol de campo", punt: "Despeje" };
 const signed = (n) => (n >= 0 ? "+" : "−") + Math.abs(n).toFixed(2);
 
@@ -12,27 +12,27 @@ function renderGrid() {
   const svg = $("#fourth-grid"), tip = $("#fourth-tooltip");
   const W = 1200, H = 760, L = 110, T = 56;
   const cw = (W - L - 30) / 10, ch = (H - T - 30) / DATA.grid.length;
-  let html = `<rect width="${W}" height="${H}" fill="#ece4d0"/>`;
+  let html = `<rect width="${W}" height="${H}" fill="#EFEAFB"/>`;
   for (let d = 1; d <= 10; d++) {
     html += `<text x="${L + (d - 0.5) * cw}" y="${T - 18}" text-anchor="middle"
-      font-family="IBM Plex Mono,monospace" font-size="19" font-weight="700" fill="#1a1712">${d}</text>`;
+      font-family="Barlow,sans-serif" font-size="19" font-weight="700" fill="#1C1140">${d}</text>`;
   }
-  html += `<text x="${L + 5 * cw}" y="24" text-anchor="middle" font-family="IBM Plex Mono,monospace"
-    font-size="17" fill="#4a4335">YARDAS POR AVANZAR →</text>`;
+  html += `<text x="${L + 5 * cw}" y="24" text-anchor="middle" font-family="Barlow,sans-serif"
+    font-size="17" fill="#34255F">YARDAS POR AVANZAR →</text>`;
   DATA.grid.forEach((row, ri) => {
     const y = T + ri * ch;
     html += `<text x="${L - 14}" y="${y + ch / 2 + 6}" text-anchor="end"
-      font-family="IBM Plex Mono,monospace" font-size="18" fill="#1a1712">${row.yardline_100}</text>`;
+      font-family="Barlow,sans-serif" font-size="18" fill="#1C1140">${row.yardline_100}</text>`;
     row.cells.forEach((cell, ci) => {
       html += `<g class="pt" tabindex="0" role="img" data-r="${ri}" data-c="${ci}"
         aria-label="A ${row.yardline_100} yardas, cuarta y ${cell.ydstogo}: ${LABELS[cell.best]}">
         <rect x="${L + ci * cw}" y="${y}" width="${cw}" height="${ch}"
-          fill="${COLORS[cell.best]}" stroke="#1a1712" stroke-opacity="0.3"/></g>`;
+          fill="${COLORS[cell.best]}" stroke="#1C1140" stroke-opacity="0.3"/></g>`;
     });
   });
   html += `<text x="30" y="${T + (H - T) / 2}" text-anchor="middle"
-    transform="rotate(-90 30 ${T + (H - T) / 2})" font-family="IBM Plex Mono,monospace"
-    font-size="17" fill="#4a4335">YARDAS HASTA LA END ZONE RIVAL</text>`;
+    transform="rotate(-90 30 ${T + (H - T) / 2})" font-family="Barlow,sans-serif"
+    font-size="17" fill="#34255F">YARDAS HASTA LA END ZONE RIVAL</text>`;
   svg.innerHTML = html;
   svg.querySelectorAll(".pt").forEach((g) => {
     const row = DATA.grid[Number(g.dataset.r)];
