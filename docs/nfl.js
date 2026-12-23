@@ -50,7 +50,7 @@ function scatter(svgSel, tipSel, points, xKey, yKey, xLabel, yLabel, labelKey, f
   const padX = (x1 - x0) * 0.08 || 1, padY = (y1 - y0) * 0.1 || 1;
   const X = (v) => L + ((v - (x0 - padX)) / (x1 - x0 + 2 * padX)) * (W - L - R);
   const Y = (v) => H - B - ((v - (y0 - padY)) / (y1 - y0 + 2 * padY)) * (H - T - B);
-  let html = `<rect width="${W}" height="${H}" fill="#D9CFFF"/>`;
+  let html = `<rect width="${W}" height="${H}" fill="#34255F"/>`;
   for (let i = 0; i <= 4; i++) {
     const xv = x0 + (i / 4) * (x1 - x0), yv = y0 + (i / 4) * (y1 - y0);
     html += `<line x1="${X(xv)}" x2="${X(xv)}" y1="${T}" y2="${H - B}" stroke="#D9CFFF"/>

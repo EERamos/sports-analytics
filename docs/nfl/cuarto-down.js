@@ -12,7 +12,7 @@ function renderGrid() {
   const svg = $("#fourth-grid"), tip = $("#fourth-tooltip");
   const W = 1200, H = 760, L = 110, T = 56;
   const cw = (W - L - 30) / 10, ch = (H - T - 30) / DATA.grid.length;
-  let html = `<rect width="${W}" height="${H}" fill="#D9CFFF"/>`;
+  let html = `<rect width="${W}" height="${H}" fill="#34255F"/>`;
   for (let d = 1; d <= 10; d++) {
     html += `<text x="${L + (d - 0.5) * cw}" y="${T - 18}" text-anchor="middle"
       font-family="Barlow,sans-serif" font-size="19" font-weight="700" fill="#EFEAFB">${d}</text>`;

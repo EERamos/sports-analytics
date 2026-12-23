@@ -41,7 +41,7 @@ function renderScatter() {
   const y0 = Math.floor(Math.min(...ys)) - 1, y1 = Math.ceil(Math.max(...ys)) + 1;
   const X = (v) => L + ((v - x0) / (x1 - x0)) * (W - L - R);
   const Y = (v) => H - B - ((v - y0) / (y1 - y0)) * (H - T - B);
-  let html = `<rect width="${W}" height="${H}" fill="#D9CFFF"/>`;
+  let html = `<rect width="${W}" height="${H}" fill="#34255F"/>`;
   for (let i = 0; i <= 4; i++) {
     const xv = x0 + (i / 4) * (x1 - x0), yv = y0 + (i / 4) * (y1 - y0);
     html += `<line x1="${X(xv)}" x2="${X(xv)}" y1="${T}" y2="${H - B}" stroke="#D9CFFF"/>

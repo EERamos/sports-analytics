@@ -59,7 +59,7 @@ function pitchSVG() {
   const box = (x, y, w, h) =>
     `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="${L}" stroke-width="2"/>`;
   return `
-    <rect x="0" y="0" width="1200" height="800" fill="#D9CFFF"/>
+    <rect x="0" y="0" width="1200" height="800" fill="#34255F"/>
     ${box(10, 10, 1180, 780)}
     <line x1="600" y1="10" x2="600" y2="790" stroke="${L}" stroke-width="2"/>
     <circle cx="600" cy="400" r="91.5" fill="none" stroke="${L}" stroke-width="2"/>
@@ -123,7 +123,7 @@ function renderRace() {
   const maxY = Math.max(0.5, totals[ARG], totals[FRA]) * 1.12;
   const X = (m) => L + (m / maxMin) * (W - L - R);
   const Y = (v) => H - B - (v / maxY) * (H - T - B);
-  let html = `<rect width="${W}" height="${H}" fill="#D9CFFF"/>`;
+  let html = `<rect width="${W}" height="${H}" fill="#34255F"/>`;
   for (let v = 0; v <= maxY; v += 0.5) {
     html += `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#D9CFFF" stroke-width="1"/>
       <text x="${L - 10}" y="${Y(v) + 5}" text-anchor="end" font-family="Barlow,sans-serif" font-size="17" fill="#D9CFFF">${fmt(v, 1)}</text>`;
