@@ -164,6 +164,41 @@ pagina("primera-y-diez.html", "¿Qué significa «primera y diez»?", "La regla 
                  'Historia: el cambio de tres a cuatro intentos se aprobó en 1912 para el futbol americano universitario, según <a href="https://www.thecrimson.com/article/1912/9/25/principal-changes-in-football-rules-pthe/">The Harvard Crimson</a>. La NFL todavía no existía.',
                  f'<strong>Para repetirlo:</strong> <a href="{REPO}41-primera-y-diez">calculo.py y resultado.json</a>.']))
 
+# ---------- 13. El 2-0 traicionero
+z = lee("13-dos-cero")
+X = {r["descanso"]: r for r in z["tabla"]}
+A2, A1 = X["2-0"], X["1-0"]
+EQ = {"Deportivo Guadalajara": "Chivas", "CF Monterrey": "Monterrey", "UANL Tigres": "Tigres", "CF América": "América", "CF Pachuca": "Pachuca", "Club León": "León", "Puebla FC": "Puebla",
+      "Chiapas FC": "Chiapas", "Club Tijuana": "Tijuana", "Monarcas Morelia": "Morelia", "Club Necaxa": "Necaxa", "Gallos Blancos": "Querétaro"}
+eq = lambda n: EQ.get(n, n)
+pagina("dos-cero-traicionero.html", "El 2-0 traicionero", f'En Liga MX, de {A2["partidos"]} equipos que se fueron al descanso ganando 2-0, {A2["pierde"]} perdieron. El 1-0 es mucho más frágil.',
+       "Futbol · Liga MX · 2010-11 a 2024-25",
+       lede("El 2-0 rara vez se pierde", f'Revisamos {z["partidos"]:,} partidos de quince temporadas de Liga MX. {A2["partidos"]} veces un equipo se fue al descanso ganando dos a cero: ganó {A2["gana"]}, empató {A2["empata"]} y perdió {A2["pierde"]}.',
+            f'El que sí engaña es el uno a cero. Con esa ventaja al descanso ganó {A1["gana_pct"]}% de las veces; con dos a cero, {A2["gana_pct"]}%.')
+       + kpis([("Ganó tras el 2-0", f'{A2["gana_pct"]}%', f'{A2["gana"]} de {A2["partidos"]}'), ("Perdió tras el 2-0", A2["pierde"], f'de {A2["partidos"]}'), ("Ganó tras el 1-0", f'{A1["gana_pct"]}%', f'{A1["gana"]:,} de {A1["partidos"]:,}'), ("Partidos", f'{z["partidos"]:,}', "quince temporadas")])
+       + bloque("Los 12 que lo perdieron", "El marcador va desde el equipo que ganaba 2-0 al descanso.", tabla("Ganaban 2-0 al descanso y perdieron", ["Temporada", "Ganaba", "Contra", "Final"], [[k["temporada"], eq(k["ganaba"]), eq(k["rival"]), k["final"] + (", en prórroga" if k["prorroga"] else "")] for k in reversed(z["derrotas_tras_2_0"])]))
+       + bloque("Todas las ventajas al descanso", "Solo los marcadores que se vieron 50 veces o más.", tabla("Qué pasó con el equipo que ganaba al descanso", ["Al descanso", "Partidos", "Ganó", "Empató", "Perdió", "Ganó %"], [[k["descanso"], f'{k["partidos"]:,}', f'{k["gana"]:,}', k["empata"], k["pierde"], k["gana_pct"]] for k in z["tabla"]], (1, 2, 3, 4, 5)))
+       + metodo(['<strong>Datos:</strong> <a href="https://github.com/openfootball">openfootball</a>, dominio público (CC0), con la versión fijada. Llegan hasta mayo de 2025.',
+                 "<strong>Qué cuenta:</strong> fase regular y liguilla. Incluye la prórroga y no los penales: un partido que se fue a penales cuenta como empate.",
+                 "<strong>Es por partido, no por serie:</strong> en la liguilla se mira cada partido, no el global.",
+                 "<strong>Lo que no prueba:</strong> quien va ganando por dos muchas veces ya era mejor. La ventaja no lo explica todo.",
+                 f'<strong>Para repetirlo:</strong> <a href="{REPO}13-dos-cero">calculo.py y resultado.json</a>.']))
+
+# ---------- 42. Saques fallados
+w = lee("42-saques-fallados")
+SU, FU = w["saques"]
+pagina("saques-fallados.html", "¿Por qué fallan tantos saques?", "La cuenta detrás del saque fuerte en voleibol: fallar más puede darte más puntos.",
+       "Voleibol · modelo propio con números de ejemplo",
+       lede("Fallar más puede darte más puntos", "En voleibol cada jugada da un punto: si fallas el saque, es del rival. Aun así, un saque fuerte puede convenir, porque el que entra le complica la recepción al otro.",
+            f'En nuestro ejemplo, el saque fuerte falla cuatro veces más que el suave y aun así deja {FU["puntos_por_100"]:g} puntos de cada cien, contra {SU["puntos_por_100"]:g}.')
+       + kpis([("Saque suave", f'{SU["puntos_por_100"]:g}', "puntos de cada cien saques"), ("Saque fuerte", f'{FU["puntos_por_100"]:g}', "puntos de cada cien saques"), ("Lo mínimo", f'{w["minimo_para_que_convenga"]}%', "de los que entran, para que convenga")])
+       + bloque("La cuenta", "Son números de ejemplo, no promedios de ningún equipo.", tabla("Dos formas de sacar cien veces", ["Saque", "Falla", "Entran", "Gana de los que entran %", "Puntos"], [[s["saque"], s["falla"], s["entran"], s["gana_de_los_que_entran"], f'{s["puntos_por_100"]:g}'] for s in w["saques"]], (1, 2, 3, 4)))
+       + bloque("¿Y si tu saque fuerte no incomoda tanto?", "Con veinte fallas, todo depende de cuántos puntos ganes cuando sí entra.", tabla("Saque fuerte con 20 fallas de cada cien", ["Gana de los que entran %", "Puntos", "¿Conviene?"], [[s["gana_de_los_que_entran"], f'{s["puntos_por_100"]:g}', "Sí" if s["conviene"] else "No"] for s in w["sensibilidad"]], (0, 1)))
+       + metodo(['<strong>La regla:</strong> cada jugada da un punto a alguien, también un saque fallado. <a href="https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf">Reglamento de la FIVB 2025-2028</a>, regla 6.1.',
+                 "<strong>Es un modelo nuestro con números de ejemplo.</strong> No encontramos datos abiertos con el resultado de cada tipo de saque.",
+                 "<strong>No dice que siempre convenga arriesgar.</strong> Si tu saque fuerte no incomoda, solo regalas puntos.",
+                 f'<strong>Para repetirlo:</strong> <a href="{REPO}42-saques-fallados">calculo.py y resultado.json</a>.']))
+
 # ---------- índice
 # En el orden en que salen los videos
 VIDEOS = [("Play action: engañar para lanzar", "../nfl/play-action.html", "Por qué funciona fingir la carrera en la NFL."),
@@ -174,6 +209,8 @@ VIDEOS = [("Play action: engañar para lanzar", "../nfl/play-action.html", "Por 
           ("El líder en Navidad", "lider-navidad.html", "Qué pasó con quien iba primero y con quien iba último."),
           ("Por qué el chico le gana al grande", "chico-contra-grande.html", "Qué pasaría si cayeran más goles."),
           ("¿Qué significa «primera y diez»?", "primera-y-diez.html", "La regla básica de la NFL y cuánto vale un intento más."),
+          ("El 2-0 traicionero", "dos-cero-traicionero.html", "Cuántas veces se escapa en Liga MX, y a quién se le fue."),
+          ("¿Por qué fallan tantos saques?", "saques-fallados.html", "Por qué fallar más puede darte más puntos en voleibol."),
           ("Cuarto down: ¿jugársela o patear?", "../nfl/cuarto-down.html", "Qué hacen los equipos y qué les sale.")]
 pagina("index.html", "Lo del video", "El análisis detrás de cada video de Deporte con Datos: las cifras, la fuente, el método y el código para repetirlo.", "Lo del video",
        lede("Lo del video", "Aquí está la cuenta detrás de cada video: las cifras completas, de dónde salen y qué no prueban.", "Si un número te parece raro, puedes repetirlo. El código y los datos están en cada página.")

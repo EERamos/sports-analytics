@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Por qué fallan tantos saques? · Deporte con Datos</title>
+<meta name="description" content="La cuenta detrás del saque fuerte en voleibol: fallar más puede darte más puntos.">
+<meta name="theme-color" content="#4A22C9">
+<meta property="og:title" content="¿Por qué fallan tantos saques? · Deporte con Datos">
+<meta property="og:description" content="La cuenta detrás del saque fuerte en voleibol: fallar más puede darte más puntos.">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&amp;family=Barlow:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet">
+<link rel="canonical" href="https://eeramos.github.io/sports-analytics/videos/saques-fallados.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="masthead">
+  <div class="mast-row"><p class="mast-name"><img class="mast-logo" src="../logo-simbolo.svg" alt="" aria-hidden="true">Deporte con Datos</p>
+  <p class="mast-meta">Datos reproducibles</p></div>
+  <div class="rule-double" aria-hidden="true"></div>
+  <p class="dateline">Voleibol · modelo propio con números de ejemplo · <a href="../index.html">Inicio</a> · <a href="index.html">Lo del video</a></p>
+</header>
+<main id="contenido">
+<section class="lede"><h1 class="small">Fallar más puede darte más puntos</h1><div class="lede-grid"><p class="standfirst">En voleibol cada jugada da un punto: si fallas el saque, es del rival. Aun así, un saque fuerte puede convenir, porque el que entra le complica la recepción al otro.</p>
+<aside class="verdict" aria-label="En corto"><h2>En corto</h2><p>En nuestro ejemplo, el saque fuerte falla cuatro veces más que el suave y aun así deja 36 puntos de cada cien, contra 33.25.</p></aside></div></section><dl class="kpi-strip" aria-label="Cifras clave"><div class="kpi"><dt>Saque suave</dt><dd>33.25</dd><p class="kpi-note">puntos de cada cien saques</p></div><div class="kpi"><dt>Saque fuerte</dt><dd>36</dd><p class="kpi-note">puntos de cada cien saques</p></div><div class="kpi"><dt>Lo mínimo</dt><dd>41.6%</dd><p class="kpi-note">de los que entran, para que convenga</p></div></dl><section><div class="section-head"><h2>La cuenta</h2><p>Son números de ejemplo, no promedios de ningún equipo.</p></div><div class="table-scroll" tabindex="0"><table><caption class="chart-note">Dos formas de sacar cien veces</caption><thead><tr><th scope="col">Saque</th><th scope="col" class="num">Falla</th><th scope="col" class="num">Entran</th><th scope="col" class="num">Gana de los que entran %</th><th scope="col" class="num">Puntos</th></tr></thead><tbody>
+<tr><td>Suave</td><td class="num">5</td><td class="num">95</td><td class="num">35</td><td class="num">33.25</td></tr>
+<tr><td>Fuerte</td><td class="num">20</td><td class="num">80</td><td class="num">45</td><td class="num">36</td></tr>
+</tbody></table></div></section><section><div class="section-head"><h2>¿Y si tu saque fuerte no incomoda tanto?</h2><p>Con veinte fallas, todo depende de cuántos puntos ganes cuando sí entra.</p></div><div class="table-scroll" tabindex="0"><table><caption class="chart-note">Saque fuerte con 20 fallas de cada cien</caption><thead><tr><th scope="col" class="num">Gana de los que entran %</th><th scope="col" class="num">Puntos</th><th scope="col">¿Conviene?</th></tr></thead><tbody>
+<tr><td class="num">35</td><td class="num">28</td><td>No</td></tr>
+<tr><td class="num">40</td><td class="num">32</td><td>No</td></tr>
+<tr><td class="num">42</td><td class="num">33.6</td><td>Sí</td></tr>
+<tr><td class="num">45</td><td class="num">36</td><td>Sí</td></tr>
+<tr><td class="num">50</td><td class="num">40</td><td>Sí</td></tr>
+</tbody></table></div></section><section class="method"><h2>Cómo se hizo y qué no prueba</h2><ul><li><strong>La regla:</strong> cada jugada da un punto a alguien, también un saque fallado. <a href="https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf">Reglamento de la FIVB 2025-2028</a>, regla 6.1.</li><li><strong>Es un modelo nuestro con números de ejemplo.</strong> No encontramos datos abiertos con el resultado de cada tipo de saque.</li><li><strong>No dice que siempre convenga arriesgar.</strong> Si tu saque fuerte no incomoda, solo regalas puntos.</li><li><strong>Para repetirlo:</strong> <a href="https://github.com/EERamos/sports-analytics/tree/main/videos/42-saques-fallados">calculo.py y resultado.json</a>.</li></ul></section>
+</main>
+<footer>
+  <div class="rule-double" aria-hidden="true"></div>
+  <p class="foot-name">Deporte con Datos</p>
+  <p class="foot-note">Análisis con fines educativos; no recomendamos apuestas.</p>
+</footer>
+</body>
+</html>

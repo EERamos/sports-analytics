@@ -1,0 +1,136 @@
+{
+ "pieza": "El 2-0 traicionero",
+ "fuente": "openfootball",
+ "licencia": "CC0 (dominio público)",
+ "version": "113452a16d2c081f4dc93a4e67385a5815cb1700",
+ "temporadas": "2010-11 a 2024-25",
+ "partidos": 4985,
+ "tabla": [
+  {
+   "descanso": "1-0",
+   "partidos": 1765,
+   "gana": 1154,
+   "empata": 421,
+   "pierde": 190,
+   "gana_pct": 65.4
+  },
+  {
+   "descanso": "2-0",
+   "partidos": 512,
+   "gana": 463,
+   "empata": 37,
+   "pierde": 12,
+   "gana_pct": 90.4
+  },
+  {
+   "descanso": "2-1",
+   "partidos": 329,
+   "gana": 231,
+   "empata": 64,
+   "pierde": 34,
+   "gana_pct": 70.2
+  },
+  {
+   "descanso": "3-0",
+   "partidos": 106,
+   "gana": 104,
+   "empata": 1,
+   "pierde": 1,
+   "gana_pct": 98.1
+  },
+  {
+   "descanso": "3-1",
+   "partidos": 63,
+   "gana": 58,
+   "empata": 2,
+   "pierde": 3,
+   "gana_pct": 92.1
+  }
+ ],
+ "derrotas_tras_2_0": [
+  {
+   "temporada": "2010-11",
+   "ganaba": "CF Monterrey",
+   "rival": "Deportivo Guadalajara",
+   "final": "2-3",
+   "prorroga": false
+  },
+  {
+   "temporada": "2013-14",
+   "ganaba": "Puebla FC",
+   "rival": "Chiapas FC",
+   "final": "2-3",
+   "prorroga": false
+  },
+  {
+   "temporada": "2014-15",
+   "ganaba": "Club León",
+   "rival": "Chiapas FC",
+   "final": "2-3",
+   "prorroga": false
+  },
+  {
+   "temporada": "2014-15",
+   "ganaba": "CF Pachuca",
+   "rival": "Club Tijuana",
+   "final": "2-3",
+   "prorroga": false
+  },
+  {
+   "temporada": "2016-17",
+   "ganaba": "Deportivo Guadalajara",
+   "rival": "Chiapas FC",
+   "final": "3-4",
+   "prorroga": false
+  },
+  {
+   "temporada": "2016-17",
+   "ganaba": "Puebla FC",
+   "rival": "Deportivo Guadalajara",
+   "final": "2-3",
+   "prorroga": false
+  },
+  {
+   "temporada": "2018-19",
+   "ganaba": "Monarcas Morelia",
+   "rival": "Club León",
+   "final": "2-3",
+   "prorroga": false
+  },
+  {
+   "temporada": "2019-20",
+   "ganaba": "Monarcas Morelia",
+   "rival": "Club Necaxa",
+   "final": "2-3",
+   "prorroga": false
+  },
+  {
+   "temporada": "2019-20",
+   "ganaba": "Gallos Blancos",
+   "rival": "Club Necaxa",
+   "final": "2-3",
+   "prorroga": false
+  },
+  {
+   "temporada": "2020-21",
+   "ganaba": "Puebla FC",
+   "rival": "CF América",
+   "final": "2-3",
+   "prorroga": false
+  },
+  {
+   "temporada": "2021-22",
+   "ganaba": "Deportivo Guadalajara",
+   "rival": "Puebla FC",
+   "final": "2-3",
+   "prorroga": false
+  },
+  {
+   "temporada": "2022-23",
+   "ganaba": "Deportivo Guadalajara",
+   "rival": "UANL Tigres",
+   "final": "2-3",
+   "prorroga": true
+  }
+ ]
+}

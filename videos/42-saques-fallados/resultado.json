@@ -1,0 +1,49 @@
+{
+ "pieza": "¿Por qué fallan tantos saques?",
+ "tipo": "Modelo propio con números de ejemplo",
+ "regla": "FIVB 2025-2028, regla 6.1: cada jugada da un punto",
+ "saques": [
+  {
+   "saque": "Suave",
+   "falla": 5,
+   "gana_de_los_que_entran": 35,
+   "entran": 95,
+   "puntos_por_100": 33.25
+  },
+  {
+   "saque": "Fuerte",
+   "falla": 20,
+   "gana_de_los_que_entran": 45,
+   "entran": 80,
+   "puntos_por_100": 36.0
+  }
+ ],
+ "minimo_para_que_convenga": 41.6,
+ "sensibilidad": [
+  {
+   "gana_de_los_que_entran": 35,
+   "puntos_por_100": 28.0,
+   "conviene": false
+  },
+  {
+   "gana_de_los_que_entran": 40,
+   "puntos_por_100": 32.0,
+   "conviene": false
+  },
+  {
+   "gana_de_los_que_entran": 42,
+   "puntos_por_100": 33.6,
+   "conviene": true
+  },
+  {
+   "gana_de_los_que_entran": 45,
+   "puntos_por_100": 36.0,
+   "conviene": true
+  },
+  {
+   "gana_de_los_que_entran": 50,
+   "puntos_por_100": 40.0,
+   "conviene": true
+  }
+ ]
+}
