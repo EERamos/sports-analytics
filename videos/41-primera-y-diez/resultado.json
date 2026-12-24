@@ -1,0 +1,19 @@
+{
+ "pieza": "¿Qué significa «primera y diez»?",
+ "fuente": "nflverse, 2021 a 2025",
+ "licencia": "CC BY 4.0",
+ "jugadas": 57861,
+ "con_intentos": {
+  "1": 20.3,
+  "2": 47.8,
+  "3": 68.4,
+  "4": 80.8,
+  "5": 87.6
+ },
+ "cuatro_series_seguidas": {
+  "3": 21.9,
+  "4": 42.6
+ },
+ "series_reales": 69103,
+ "renuevan_de_verdad": 71.4
+}

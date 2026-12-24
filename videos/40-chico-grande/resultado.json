@@ -1,0 +1,56 @@
+{
+ "pieza": "Por qué el chico le gana al grande",
+ "fuente": "openfootball",
+ "licencia": "CC0 (dominio público)",
+ "partidos": 25473,
+ "goles_por_partido": 2.78,
+ "empate_o_por_un_gol_pct": 62.4,
+ "ligas": {
+  "Bundesliga": {
+   "partidos": 4896,
+   "goles_por_partido": 3.03
+  },
+  "LaLiga": {
+   "partidos": 5320,
+   "goles_por_partido": 2.66
+  },
+  "Ligue 1": {
+   "partidos": 4237,
+   "goles_por_partido": 2.69
+  },
+  "Premier League": {
+   "partidos": 6080,
+   "goles_por_partido": 2.8
+  },
+  "Serie A": {
+   "partidos": 4940,
+   "goles_por_partido": 2.73
+  }
+ },
+ "modelo": {
+  "normal": {
+   "goles_fuerte": 2,
+   "goles_debil": 1,
+   "gana_fuerte": 60.6,
+   "empate": 21.2,
+   "gana_debil": 18.3,
+   "debil_gana_o_empata": 39.4
+  },
+  "diez_veces_mas_goles": {
+   "goles_fuerte": 20,
+   "goles_debil": 10,
+   "gana_fuerte": 96.1,
+   "empate": 1.4,
+   "gana_debil": 2.6,
+   "debil_gana_o_empata": 3.9
+  },
+  "cerrado": {
+   "goles_fuerte": 1,
+   "goles_debil": 0.5,
+   "gana_fuerte": 47.0,
+   "empate": 34.9,
+   "gana_debil": 18.1,
+   "debil_gana_o_empata": 53.0
+  }
+ }
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Por qué el chico le gana al grande · Deporte con Datos</title>
+<meta name="description" content="Un modelo sencillo de por qué hay tantas sorpresas en el futbol: caen pocos goles y uno solo pesa muchísimo.">
+<meta name="theme-color" content="#4A22C9">
+<meta property="og:title" content="Por qué el chico le gana al grande · Deporte con Datos">
+<meta property="og:description" content="Un modelo sencillo de por qué hay tantas sorpresas en el futbol: caen pocos goles y uno solo pesa muchísimo.">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&amp;family=Barlow:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet">
+<link rel="canonical" href="https://eeramos.github.io/sports-analytics/videos/chico-contra-grande.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="masthead">
+  <div class="mast-row"><p class="mast-name"><img class="mast-logo" src="../logo-simbolo.svg" alt="" aria-hidden="true">Deporte con Datos</p>
+  <p class="mast-meta">Datos reproducibles</p></div>
+  <div class="rule-double" aria-hidden="true"></div>
+  <p class="dateline">Futbol · cinco ligas de Europa · modelo propio · <a href="../index.html">Inicio</a> · <a href="index.html">Lo del video</a></p>
+</header>
+<main id="contenido">
+<section class="lede"><h1 class="small">El chico gana porque hay pocos goles</h1><div class="lede-grid"><p class="standfirst">En 25,473 partidos de las cinco grandes ligas de Europa cayeron 2.78 goles por partido. El 62.4% terminó empatado o por un gol.</p>
+<aside class="verdict" aria-label="En corto"><h2>En corto</h2><p>En un modelo donde el grande mete el doble, el chico gana 18.3 de cada cien. Con diez veces más goles, ganaría solo 2.6.</p></aside></div></section><dl class="kpi-strip" aria-label="Cifras clave"><div class="kpi"><dt>Goles por partido</dt><dd>2.78</dd><p class="kpi-note">promedio de cinco ligas</p></div><div class="kpi"><dt>Gana el chico</dt><dd>18.3%</dd><p class="kpi-note">modelo, 2 goles contra 1</p></div><div class="kpi"><dt>Con diez veces más goles</dt><dd>2.6%</dd><p class="kpi-note">modelo, 20 contra 10</p></div><div class="kpi"><dt>Con la mitad</dt><dd>53.0%</dd><p class="kpi-note">el chico gana o empata</p></div></dl><section><div class="section-head"><h2>Tres partidos imaginarios</h2><p>En los tres, el grande mete el doble. Solo cambia cuántos goles caen.</p></div><div class="table-scroll" tabindex="0"><table><caption class="chart-note">Qué pasa de cada cien partidos, según el modelo</caption><thead><tr><th scope="col">Partido</th><th scope="col">Goles en promedio</th><th scope="col" class="num">Gana el grande</th><th scope="col" class="num">Empate</th><th scope="col" class="num">Gana el chico</th></tr></thead><tbody>
+<tr><td>Normal</td><td>2 a 1</td><td class="num">60.6</td><td class="num">21.2</td><td class="num">18.3</td></tr>
+<tr><td>Con diez veces más goles</td><td>20 a 10</td><td class="num">96.1</td><td class="num">1.4</td><td class="num">2.6</td></tr>
+<tr><td>Cerrado, con la mitad</td><td>1 a 0.5</td><td class="num">47.0</td><td class="num">34.9</td><td class="num">18.1</td></tr>
+</tbody></table></div></section><section><div class="section-head"><h2>Qué cambia para el entrenador</h2><p>Un partido cerrado no le da más triunfos al chico: le da más empates. Gana o empata 53.0 de cada cien, contra 39.4 en el normal.</p></div></section><section><div class="section-head"><h2>Los goles de verdad</h2><p>Promedio por partido en cada liga.</p></div><div class="table-scroll" tabindex="0"><table><caption class="chart-note">Goles por partido, temporadas terminadas hasta 2025-26</caption><thead><tr><th scope="col">Liga</th><th scope="col" class="num">Partidos</th><th scope="col" class="num">Goles por partido</th></tr></thead><tbody>
+<tr><td>Bundesliga</td><td class="num">4,896</td><td class="num">3.03</td></tr>
+<tr><td>Premier League</td><td class="num">6,080</td><td class="num">2.8</td></tr>
+<tr><td>Serie A</td><td class="num">4,940</td><td class="num">2.73</td></tr>
+<tr><td>Ligue 1</td><td class="num">4,237</td><td class="num">2.69</td></tr>
+<tr><td>LaLiga</td><td class="num">5,320</td><td class="num">2.66</td></tr>
+</tbody></table></div></section><section class="method"><h2>Cómo se hizo y qué no prueba</h2><ul><li><strong>Datos:</strong> los goles son de <a href="https://github.com/openfootball">openfootball</a>, dominio público (CC0). Los porcentajes de quién gana son de un modelo nuestro, no de partidos reales.</li><li><strong>El modelo:</strong> supone que los goles caen al azar, con un promedio fijo para cada equipo (distribución de Poisson).</li><li><strong>Lo que no ve:</strong> en la cancha un gol cambia cómo juegan los dos. El modelo no lo toma en cuenta.</li><li><strong>El 2 a 1 es un ejemplo.</strong> No describe a ningún equipo.</li><li><strong>Para repetirlo:</strong> <a href="https://github.com/EERamos/sports-analytics/tree/main/videos/40-chico-grande">calculo.py y resultado.json</a>.</li></ul></section>
+</main>
+<footer>
+  <div class="rule-double" aria-hidden="true"></div>
+  <p class="foot-name">Deporte con Datos</p>
+  <p class="foot-note">Análisis con fines educativos; no recomendamos apuestas.</p>
+</footer>
+</body>
+</html>
