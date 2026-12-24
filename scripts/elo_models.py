@@ -41,7 +41,7 @@ import io
 import json
 import math
 import urllib.request
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
 
@@ -92,6 +92,20 @@ def score_backtest(rows: list[tuple[float, float]]) -> dict:
 
 
 # ---------------------------------------------------------------- NFL
+RONDAS_NFL = {"WC": "Comodines", "DIV": "Ronda divisional",
+              "CON": "Final de conferencia", "SB": "Super Bowl"}
+
+
+def proxima_semana_nfl(futuros: list[dict]) -> int | None:
+    """Semana que toca predecir, o None si ya no hay partidos.
+
+    En temporada regular exige 8 partidos o más, para dejar fuera la semana en curso.
+    En playoffs basta uno: las rondas tienen 6, 4, 2 y 1.
+    """
+    cuenta = Counter((int(g["week"]), g["game_type"] == "REG") for g in futuros)
+    return min((w for (w, regular), c in cuenta.items() if c >= 8 or not regular), default=None)
+
+
 def nfl() -> dict:
     games = fetch_csv(
         "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
@@ -140,10 +154,7 @@ def nfl() -> dict:
     # Predicciones: primera semana completa posterior a la fecha de corte.
     # La semana en curso al publicar queda fuera a propósito.
     future = [g for g in games if not g["home_score"] and g["gameday"] > TODAY]
-    # Semana en curso fuera: la próxima semana completa (>=8 partidos).
-    from collections import Counter
-    weeks = Counter(int(g["week"]) for g in future)
-    first_week = min(w for w, c in weeks.items() if c >= 8)
+    first_week = proxima_semana_nfl(future)
     preds = []
     for g in future:
         if int(g["week"]) != first_week:
@@ -153,7 +164,7 @@ def nfl() -> dict:
         p = expected(diff)
         preds.append({
             "id": f"nfl-{g['game_id']}", "sport": "NFL", "date": g["gameday"],
-            "event": f"Semana {first_week} · {g['away_team']} @ {g['home_team']}",
+            "event": f"{RONDAS_NFL.get(g['game_type'], f'Semana {first_week}')} · {g['away_team']} @ {g['home_team']}",
             "matchup": f"{NFL_TEAMS[g['away_team']]} @ {NFL_TEAMS[g['home_team']]}",
             "pick": g["home_team"] if p >= 0.5 else g["away_team"],
             "prob_pick": round(max(p, 1 - p), 4),
