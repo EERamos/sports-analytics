@@ -1,0 +1,49 @@
+{
+ "pieza": "La escalera del 15, 30, 40",
+ "tipo": "Modelo propio",
+ "reglas": "ITF, reglas 5 y 6",
+ "filas": [
+  {
+   "puntos": 50,
+   "juegos": 50.0,
+   "sets": 50.0,
+   "a_tres_sets": 50.0,
+   "a_cinco_sets": 50.0
+  },
+  {
+   "puntos": 51,
+   "juegos": 52.5,
+   "sets": 57.1,
+   "a_tres_sets": 60.6,
+   "a_cinco_sets": 63.2
+  },
+  {
+   "puntos": 52,
+   "juegos": 55.0,
+   "sets": 64.0,
+   "a_tres_sets": 70.5,
+   "a_cinco_sets": 74.9
+  },
+  {
+   "puntos": 53,
+   "juegos": 57.5,
+   "sets": 70.5,
+   "a_tres_sets": 79.0,
+   "a_cinco_sets": 84.3
+  },
+  {
+   "puntos": 55,
+   "juegos": 62.3,
+   "sets": 81.5,
+   "a_tres_sets": 91.0,
+   "a_cinco_sets": 95.3
+  },
+  {
+   "puntos": 60,
+   "juegos": 73.6,
+   "sets": 96.3,
+   "a_tres_sets": 99.6,
+   "a_cinco_sets": 100.0
+  }
+ ]
+}

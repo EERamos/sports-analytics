@@ -199,6 +199,68 @@ pagina("saques-fallados.html", "¿Por qué fallan tantos saques?", "La cuenta de
                  "<strong>No dice que siempre convenga arriesgar.</strong> Si tu saque fuerte no incomoda, solo regalas puntos.",
                  f'<strong>Para repetirlo:</strong> <a href="{REPO}42-saques-fallados">calculo.py y resultado.json</a>.']))
 
+# ---------- Cuarto down
+q = lee("cuarto-down")
+QT = q["total"]
+FALTAN = {"1": "1 yarda", "2": "2 yardas", "3": "3 yardas", "4": "4 yardas", "5+": "5 o más"}
+pagina("cuarto-down.html", "Cuarto down: ¿jugársela o patear?", f'En la NFL 2026, los equipos se la jugaron en {QT["van"]} cuartas oportunidades y lograron {QT["lo_logran"]}. Con una yarda por avanzar sale dos de cada tres veces.',
+       "NFL 2026 · semanas 1 a 14",
+       lede("Con una yarda, jugársela sale dos de cada tres veces", f'En la cuarta oportunidad puedes patear o jugártela. De {QT["decisiones"]:,} cuartas, los equipos se la jugaron en {QT["van"]} y lo lograron {QT["lo_logran"]} veces: {QT["lo_logran_pct"]}%.',
+            f'Con una yarda por avanzar lo logran {q["filas"][0]["lo_logran_pct"]}% de las veces; con cinco o más, {q["filas"][-1]["lo_logran_pct"]}%.')
+       + kpis([("Lo lograron", f'{QT["lo_logran_pct"]}%', f'{QT["lo_logran"]} de {QT["van"]}'), ("Con 1 yarda", f'{q["filas"][0]["lo_logran_pct"]}%', "lo lograron"), ("Se la jugaron", f'{QT["van_pct"]}%', f'de {QT["decisiones"]:,} cuartas'), ("Partidos", q["partidos"], "semanas 1 a 14")])
+       + bloque("Según cuánto falta", "Mientras más yardas faltan, menos se la juegan. Con cuatro yardas son solo 30 intentos: ese porcentaje puede ser casualidad.", tabla("Cuarta oportunidad, NFL 2026", ["Faltan", "Cuartas", "Se la jugaron", "Se la jugaron %", "Lo lograron", "Lo lograron %"], [[FALTAN[r["faltan"]], f'{r["decisiones"]:,}', r["van"], r["van_pct"], r["lo_logran"], r["lo_logran_pct"]] for r in q["filas"]], (1, 2, 3, 4, 5)))
+       + metodo([f"<strong>Datos:</strong> nflverse, jugada por jugada, CC BY 4.0. Corte: {q['corte']}. Es la misma foto de datos que usó el video; las cifras de hoy pueden cambiar unas décimas.",
+                 "<strong>Lo que no prueba:</strong> los equipos escogen cuándo jugársela. No quiere decir que saldría igual si lo hicieran siempre.",
+                 'El análisis largo, con un modelo de cuándo conviene y datos desde 2021, está en <a href="../nfl/cuarto-down.html">Cuarto down</a>. Usa otro periodo, por eso sus cifras son distintas.',
+                 f'<strong>Para repetirlo:</strong> <a href="{REPO}cuarto-down">calculo.py y resultado.json</a>.']))
+
+# ---------- 22. La revancha
+v = lee("22-revancha")
+R1, R2, R3, R4 = v["todas"], v["misma_cancha"], v["cambia_cancha"], v["tras_ganar_por_20"]
+pagina("revancha.html", "La revancha en cuatro días", f'Cuando dos equipos de la NBA se vuelven a ver en cuatro días o menos, el que ganó la primera repite {R1["pct"]}% de las veces.',
+       "NBA · 1993-94 a 2025-26 · temporada regular",
+       lede("Ganar por mucho no garantiza la revancha", "En enero de 2025, los Spurs le ganaron por 30 a Indiana en París. Dos días después, contra el mismo rival, perdieron por 38.",
+            f'Desde 1994, {R1["de"]:,} veces dos equipos se volvieron a ver en cuatro días o menos. El que ganó la primera repitió en {R1["repite"]}: {R1["pct"]}%, casi un volado.')
+       + kpis([("Repite el ganador", f'{R1["pct"]}%', f'{R1["repite"]} de {R1["de"]:,}'), ("En la misma cancha", f'{R2["pct"]}%', f'{R2["repite"]} de {R2["de"]}'), ("Si cambia la cancha", f'{R3["pct"]}%', f'{R3["repite"]} de {R3["de"]:,}'), ("Tras ganar por 20 o más", f'{R4["pct"]}%', f'{R4["repite"]} de {R4["de"]}')])
+       + bloque("Qué tanto cambia el marcador", f'El que gana la primera lo hace por {v["margen_promedio"]["primera"]} puntos en promedio. En la revancha, ese mismo equipo gana por {v["margen_promedio"]["segunda"]} en promedio: casi nada.',
+                tabla("¿Repite el que ganó la primera?", ["Caso", "Veces", "Repitió", "Repitió %"], [["Todas", f'{R1["de"]:,}', R1["repite"], R1["pct"]], ["Misma cancha", R2["de"], R2["repite"], R2["pct"]], ["Cambió la cancha", f'{R3["de"]:,}', R3["repite"], R3["pct"]], ["Había ganado por 20 o más", R4["de"], R4["repite"], R4["pct"]]], (1, 2, 3)))
+       + metodo(["<strong>Datos:</strong> hoopR (SportsDataverse), CC BY 4.0. Temporada regular, de 1993-94 a 2025-26.",
+                 "<strong>Qué cuenta:</strong> dos partidos entre los mismos equipos con cuatro días o menos de diferencia. A veces hubo otro partido en medio.",
+                 "<strong>Lo que no prueba:</strong> en ocho de cada diez revanchas cambió la cancha, y eso puede explicar una parte.",
+                 "<strong>No sirve para saber quién ganará</strong> un partido que no se ha jugado.",
+                 f'<strong>Para repetirlo:</strong> <a href="{REPO}22-revancha">calculo.py y resultado.json</a>.']))
+
+# ---------- 20. Puntos en la Champions
+h = lee("20-puntos-champions")
+des = lambda n: "Directo a octavos" if n <= 8 else "Repechaje" if n <= 24 else "Fuera"
+tab = lambda T: tabla(f"Champions League {T}, fase de liga", ["Lugar", "Equipo", "Puntos", "Diferencia de goles", "Destino"], [[r["lugar"], r["equipo"], r["puntos"], f'{r["diferencia"]:+d}'.replace("-", "−"), des(r["lugar"])] for r in h["temporadas"][T]], (0, 2, 3))
+pagina("puntos-champions.html", "¿Con cuántos puntos pasas en la Champions?", "En las dos temporadas del formato nuevo, 16 puntos bastaron para ir directo a octavos y 12 para no quedar fuera.",
+       "Futbol · Champions League · 2024-25 y 2025-26",
+       lede("Con 16 vas directo; con 12 no te quedas fuera", "Son ocho partidos y una sola tabla de 36 equipos. Los primeros ocho pasan directo a octavos de final. Del nueve al veinticuatro juegan un repechaje. Los demás se van.",
+            "Con 16 puntos, todos pasaron directo. Con 15, ninguno. Con 12, nadie quedó fuera. Con 11, uno sí.")
+       + kpis([("Directo a octavos", 16, "puntos, en las dos temporadas"), ("Nadie quedó fuera", 12, "puntos o más"), ("El último que entró", 9, "puntos, en 2025-26")])
+       + bloque("Qué pasó con cada cantidad de puntos", "Las dos temporadas juntas.", tabla("Destino según los puntos", ["Puntos", "Equipos", "Directo", "Repechaje", "Fuera"], [[r["puntos"], r["equipos"], r["directo"], r["repechaje"], r["fuera"]] for r in h["por_puntos"]], (0, 1, 2, 3, 4)))
+       + bloque("Temporada 2025-26", "La tabla completa.", tab("2025-26")) + bloque("Temporada 2024-25", "La tabla completa.", tab("2024-25"))
+       + metodo(['<strong>Datos:</strong> <a href="https://github.com/openfootball">openfootball</a>, dominio público (CC0), con la versión fijada. La tabla se rehizo partido por partido.',
+                 "<strong>Desempate:</strong> diferencia de goles y luego goles a favor.",
+                 "<strong>Son solo dos temporadas.</strong> Sirve de guía, no de garantía, y no dice nada de la tabla de este año.",
+                 f'<strong>Para repetirlo:</strong> <a href="{REPO}20-puntos-champions">calculo.py y resultado.json</a>.']))
+
+# ---------- 43. La escalera del tenis
+j = lee("43-escalera-tenis")
+J = next(r for r in j["filas"] if r["puntos"] == 53)
+pagina("escalera-tenis.html", "La escalera del 15, 30, 40", f'En un modelo sencillo, ganar 53 de cada 100 puntos da {J["a_cinco_sets"]} de cada 100 partidos a cinco sets.',
+       "Tenis · modelo propio",
+       lede("Ser un poquito mejor alcanza para ganar muchísimo", "Cuatro puntos hacen un juego: 15, 30, 40 y juego. Seis juegos hacen un set. En los torneos más grandes, los hombres ganan con tres sets.",
+            f'Si ganas 53 de cada cien puntos, en un modelo sencillo ganas {J["juegos"]} juegos, {J["sets"]} sets y {J["a_cinco_sets"]} partidos de cada cien. Cada escalón agranda la ventaja.')
+       + kpis([("Puntos", "53%", "apenas arriba de la mitad"), ("Juegos", f'{J["juegos"]}%', "modelo"), ("Sets", f'{J["sets"]}%', "modelo"), ("Partidos a cinco sets", f'{J["a_cinco_sets"]}%', f'a tres sets, {J["a_tres_sets"]}%')])
+       + bloque("La escalera completa", "Busca cuántos puntos ganas y lee hacia la derecha.", tabla("De puntos a partidos, en porcentaje", ["Puntos", "Juegos", "Sets", "Partido a tres sets", "Partido a cinco sets"], [[r["puntos"], r["juegos"], r["sets"], r["a_tres_sets"], r["a_cinco_sets"]] for r in j["filas"] if r["puntos"] < 60], (0, 1, 2, 3, 4)))
+       + bloque("Qué cambia por eso", "Al más débil le conviene un partido corto: hay menos escalones para que la ventaja del otro crezca.")
+       + metodo(['<strong>Es un modelo nuestro, no datos de partidos.</strong> Las cuentas son exactas, con las reglas 5 y 6 de la ITF, leídas en <a href="https://assets.tenniscanada.com/production/Rules-of-the-Court-2026.pdf">Tennis Canada</a>.',
+                 "<strong>Lo que supone:</strong> que todos los puntos son iguales. Con saque, cansancio y nervios, no lo son.",
+                 "<strong>El último set</strong> se cuenta como los demás. En los Grand Slam, su desempate es a diez puntos; casi no cambia el resultado.",
+                 f'<strong>Para repetirlo:</strong> <a href="{REPO}43-escalera-tenis">calculo.py y resultado.json</a>.']))
+
 # ---------- índice
 # En el orden en que salen los videos
 VIDEOS = [("Play action: engañar para lanzar", "../nfl/play-action.html", "Por qué funciona fingir la carrera en la NFL."),
@@ -211,7 +273,10 @@ VIDEOS = [("Play action: engañar para lanzar", "../nfl/play-action.html", "Por 
           ("¿Qué significa «primera y diez»?", "primera-y-diez.html", "La regla básica de la NFL y cuánto vale un intento más."),
           ("El 2-0 traicionero", "dos-cero-traicionero.html", "Cuántas veces se escapa en Liga MX, y a quién se le fue."),
           ("¿Por qué fallan tantos saques?", "saques-fallados.html", "Por qué fallar más puede darte más puntos en voleibol."),
-          ("Cuarto down: ¿jugársela o patear?", "../nfl/cuarto-down.html", "Qué hacen los equipos y qué les sale.")]
+          ("Cuarto down: ¿jugársela o patear?", "cuarto-down.html", "Qué hacen los equipos y qué les sale."),
+          ("La revancha en cuatro días", "revancha.html", "Si repite el que ganó la primera, en la NBA."),
+          ("¿Con cuántos puntos pasas en la Champions?", "puntos-champions.html", "Qué pasó con cada cantidad de puntos."),
+          ("La escalera del 15, 30, 40", "escalera-tenis.html", "Cómo una ventaja chica se vuelve enorme en el tenis.")]
 pagina("index.html", "Lo del video", "El análisis detrás de cada video de Deporte con Datos: las cifras, la fuente, el método y el código para repetirlo.", "Lo del video",
        lede("Lo del video", "Aquí está la cuenta detrás de cada video: las cifras completas, de dónde salen y qué no prueban.", "Si un número te parece raro, puedes repetirlo. El código y los datos están en cada página.")
        + '<section><div class="analysis-index">' + "".join(f'<article class="analysis-card"><h3><a href="{u}">{e(t)}</a></h3><p>{e(d)}</p></article>' for t, u, d in VIDEOS) + "</div></section>")

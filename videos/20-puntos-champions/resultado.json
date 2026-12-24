@@ -1,0 +1,516 @@
+{
+ "pieza": "¿Con cuántos puntos pasas en la Champions?",
+ "fuente": "openfootball",
+ "licencia": "CC0 (dominio público)",
+ "version": "abfaeddc2ee3d14f99ecc163c9ddb46cb4d67cef",
+ "temporadas": {
+  "2024-25": [
+   {
+    "lugar": 1,
+    "equipo": "Liverpool FC",
+    "puntos": 21,
+    "diferencia": 12
+   },
+   {
+    "lugar": 2,
+    "equipo": "FC Barcelona",
+    "puntos": 19,
+    "diferencia": 15
+   },
+   {
+    "lugar": 3,
+    "equipo": "Arsenal FC",
+    "puntos": 19,
+    "diferencia": 13
+   },
+   {
+    "lugar": 4,
+    "equipo": "FC Internazionale Milano",
+    "puntos": 19,
+    "diferencia": 10
+   },
+   {
+    "lugar": 5,
+    "equipo": "Club Atlético de Madrid",
+    "puntos": 18,
+    "diferencia": 8
+   },
+   {
+    "lugar": 6,
+    "equipo": "Bayer 04 Leverkusen",
+    "puntos": 16,
+    "diferencia": 8
+   },
+   {
+    "lugar": 7,
+    "equipo": "Lille OSC",
+    "puntos": 16,
+    "diferencia": 7
+   },
+   {
+    "lugar": 8,
+    "equipo": "Aston Villa FC",
+    "puntos": 16,
+    "diferencia": 7
+   },
+   {
+    "lugar": 9,
+    "equipo": "Atalanta BC",
+    "puntos": 15,
+    "diferencia": 14
+   },
+   {
+    "lugar": 10,
+    "equipo": "Borussia Dortmund",
+    "puntos": 15,
+    "diferencia": 10
+   },
+   {
+    "lugar": 11,
+    "equipo": "FC Bayern München",
+    "puntos": 15,
+    "diferencia": 8
+   },
+   {
+    "lugar": 12,
+    "equipo": "Real Madrid CF",
+    "puntos": 15,
+    "diferencia": 8
+   },
+   {
+    "lugar": 13,
+    "equipo": "AC Milan",
+    "puntos": 15,
+    "diferencia": 3
+   },
+   {
+    "lugar": 14,
+    "equipo": "PSV",
+    "puntos": 14,
+    "diferencia": 4
+   },
+   {
+    "lugar": 15,
+    "equipo": "Paris Saint-Germain FC",
+    "puntos": 13,
+    "diferencia": 5
+   },
+   {
+    "lugar": 16,
+    "equipo": "Sport Lisboa e Benfica",
+    "puntos": 13,
+    "diferencia": 4
+   },
+   {
+    "lugar": 17,
+    "equipo": "AS Monaco FC",
+    "puntos": 13,
+    "diferencia": 0
+   },
+   {
+    "lugar": 18,
+    "equipo": "Stade Brestois 29",
+    "puntos": 13,
+    "diferencia": -1
+   },
+   {
+    "lugar": 19,
+    "equipo": "Feyenoord Rotterdam",
+    "puntos": 13,
+    "diferencia": -3
+   },
+   {
+    "lugar": 20,
+    "equipo": "Juventus FC",
+    "puntos": 12,
+    "diferencia": 2
+   },
+   {
+    "lugar": 21,
+    "equipo": "Celtic FC",
+    "puntos": 12,
+    "diferencia": -1
+   },
+   {
+    "lugar": 22,
+    "equipo": "Manchester City FC",
+    "puntos": 11,
+    "diferencia": 4
+   },
+   {
+    "lugar": 23,
+    "equipo": "Sporting Clube de Portugal",
+    "puntos": 11,
+    "diferencia": 1
+   },
+   {
+    "lugar": 24,
+    "equipo": "Club Brugge KV",
+    "puntos": 11,
+    "diferencia": -4
+   },
+   {
+    "lugar": 25,
+    "equipo": "GNK Dinamo Zagreb",
+    "puntos": 11,
+    "diferencia": -7
+   },
+   {
+    "lugar": 26,
+    "equipo": "VfB Stuttgart",
+    "puntos": 10,
+    "diferencia": -4
+   },
+   {
+    "lugar": 27,
+    "equipo": "FK Shakhtar Donetsk",
+    "puntos": 7,
+    "diferencia": -8
+   },
+   {
+    "lugar": 28,
+    "equipo": "Bologna FC 1909",
+    "puntos": 6,
+    "diferencia": -5
+   },
+   {
+    "lugar": 29,
+    "equipo": "FK Crvena Zvezda",
+    "puntos": 6,
+    "diferencia": -9
+   },
+   {
+    "lugar": 30,
+    "equipo": "SK Sturm Graz",
+    "puntos": 6,
+    "diferencia": -9
+   },
+   {
+    "lugar": 31,
+    "equipo": "AC Sparta Praha",
+    "puntos": 4,
+    "diferencia": -14
+   },
+   {
+    "lugar": 32,
+    "equipo": "RB Leipzig",
+    "puntos": 3,
+    "diferencia": -7
+   },
+   {
+    "lugar": 33,
+    "equipo": "Girona FC",
+    "puntos": 3,
+    "diferencia": -8
+   },
+   {
+    "lugar": 34,
+    "equipo": "FC Red Bull Salzburg",
+    "puntos": 3,
+    "diferencia": -22
+   },
+   {
+    "lugar": 35,
+    "equipo": "ŠK Slovan Bratislava",
+    "puntos": 0,
+    "diferencia": -20
+   },
+   {
+    "lugar": 36,
+    "equipo": "BSC Young Boys",
+    "puntos": 0,
+    "diferencia": -21
+   }
+  ],
+  "2025-26": [
+   {
+    "lugar": 1,
+    "equipo": "Arsenal FC",
+    "puntos": 24,
+    "diferencia": 19
+   },
+   {
+    "lugar": 2,
+    "equipo": "FC Bayern München",
+    "puntos": 21,
+    "diferencia": 14
+   },
+   {
+    "lugar": 3,
+    "equipo": "Liverpool FC",
+    "puntos": 18,
+    "diferencia": 12
+   },
+   {
+    "lugar": 4,
+    "equipo": "Tottenham Hotspur FC",
+    "puntos": 17,
+    "diferencia": 10
+   },
+   {
+    "lugar": 5,
+    "equipo": "FC Barcelona",
+    "puntos": 16,
+    "diferencia": 8
+   },
+   {
+    "lugar": 6,
+    "equipo": "Chelsea FC",
+    "puntos": 16,
+    "diferencia": 7
+   },
+   {
+    "lugar": 7,
+    "equipo": "Sporting Clube de Portugal",
+    "puntos": 16,
+    "diferencia": 6
+   },
+   {
+    "lugar": 8,
+    "equipo": "Manchester City FC",
+    "puntos": 16,
+    "diferencia": 6
+   },
+   {
+    "lugar": 9,
+    "equipo": "Real Madrid CF",
+    "puntos": 15,
+    "diferencia": 9
+   },
+   {
+    "lugar": 10,
+    "equipo": "FC Internazionale Milano",
+    "puntos": 15,
+    "diferencia": 8
+   },
+   {
+    "lugar": 11,
+    "equipo": "Paris Saint-Germain FC",
+    "puntos": 14,
+    "diferencia": 10
+   },
+   {
+    "lugar": 12,
+    "equipo": "Newcastle United FC",
+    "puntos": 14,
+    "diferencia": 10
+   },
+   {
+    "lugar": 13,
+    "equipo": "Juventus FC",
+    "puntos": 13,
+    "diferencia": 4
+   },
+   {
+    "lugar": 14,
+    "equipo": "Club Atlético de Madrid",
+    "puntos": 13,
+    "diferencia": 2
+   },
+   {
+    "lugar": 15,
+    "equipo": "Atalanta BC",
+    "puntos": 13,
+    "diferencia": 0
+   },
+   {
+    "lugar": 16,
+    "equipo": "Bayer 04 Leverkusen",
+    "puntos": 12,
+    "diferencia": -1
+   },
+   {
+    "lugar": 17,
+    "equipo": "Borussia Dortmund",
+    "puntos": 11,
+    "diferencia": 2
+   },
+   {
+    "lugar": 18,
+    "equipo": "PAE Olympiakos SFP",
+    "puntos": 11,
+    "diferencia": -4
+   },
+   {
+    "lugar": 19,
+    "equipo": "Club Brugge KV",
+    "puntos": 10,
+    "diferencia": -2
+   },
+   {
+    "lugar": 20,
+    "equipo": "Galatasaray SK",
+    "puntos": 10,
+    "diferencia": -2
+   },
+   {
+    "lugar": 21,
+    "equipo": "AS Monaco FC",
+    "puntos": 10,
+    "diferencia": -6
+   },
+   {
+    "lugar": 22,
+    "equipo": "Qarabağ Ağdam FK",
+    "puntos": 10,
+    "diferencia": -8
+   },
+   {
+    "lugar": 23,
+    "equipo": "FK Bodø/Glimt",
+    "puntos": 9,
+    "diferencia": -1
+   },
+   {
+    "lugar": 24,
+    "equipo": "Sport Lisboa e Benfica",
+    "puntos": 9,
+    "diferencia": -2
+   },
+   {
+    "lugar": 25,
+    "equipo": "Olympique de Marseille",
+    "puntos": 9,
+    "diferencia": -3
+   },
+   {
+    "lugar": 26,
+    "equipo": "Paphos FC",
+    "puntos": 9,
+    "diferencia": -3
+   },
+   {
+    "lugar": 27,
+    "equipo": "Royale Union Saint-Gilloise",
+    "puntos": 9,
+    "diferencia": -9
+   },
+   {
+    "lugar": 28,
+    "equipo": "PSV",
+    "puntos": 8,
+    "diferencia": 0
+   },
+   {
+    "lugar": 29,
+    "equipo": "Athletic Club",
+    "puntos": 8,
+    "diferencia": -5
+   },
+   {
+    "lugar": 30,
+    "equipo": "SSC Napoli",
+    "puntos": 8,
+    "diferencia": -6
+   },
+   {
+    "lugar": 31,
+    "equipo": "FC København",
+    "puntos": 8,
+    "diferencia": -9
+   },
+   {
+    "lugar": 32,
+    "equipo": "AFC Ajax",
+    "puntos": 6,
+    "diferencia": -13
+   },
+   {
+    "lugar": 33,
+    "equipo": "Eintracht Frankfurt",
+    "puntos": 4,
+    "diferencia": -11
+   },
+   {
+    "lugar": 34,
+    "equipo": "SK Slavia Praha",
+    "puntos": 3,
+    "diferencia": -14
+   },
+   {
+    "lugar": 35,
+    "equipo": "Villarreal CF",
+    "puntos": 1,
+    "diferencia": -13
+   },
+   {
+    "lugar": 36,
+    "equipo": "FK Kairat",
+    "puntos": 1,
+    "diferencia": -15
+   }
+  ]
+ },
+ "por_puntos": [
+  {
+   "puntos": 17,
+   "equipos": 1,
+   "directo": 1,
+   "repechaje": 0,
+   "fuera": 0
+  },
+  {
+   "puntos": 16,
+   "equipos": 7,
+   "directo": 7,
+   "repechaje": 0,
+   "fuera": 0
+  },
+  {
+   "puntos": 15,
+   "equipos": 7,
+   "directo": 0,
+   "repechaje": 7,
+   "fuera": 0
+  },
+  {
+   "puntos": 14,
+   "equipos": 3,
+   "directo": 0,
+   "repechaje": 3,
+   "fuera": 0
+  },
+  {
+   "puntos": 13,
+   "equipos": 8,
+   "directo": 0,
+   "repechaje": 8,
+   "fuera": 0
+  },
+  {
+   "puntos": 12,
+   "equipos": 3,
+   "directo": 0,
+   "repechaje": 3,
+   "fuera": 0
+  },
+  {
+   "puntos": 11,
+   "equipos": 6,
+   "directo": 0,
+   "repechaje": 5,
+   "fuera": 1
+  },
+  {
+   "puntos": 10,
+   "equipos": 5,
+   "directo": 0,
+   "repechaje": 4,
+   "fuera": 1
+  },
+  {
+   "puntos": 9,
+   "equipos": 5,
+   "directo": 0,
+   "repechaje": 2,
+   "fuera": 3
+  },
+  {
+   "puntos": 8,
+   "equipos": 4,
+   "directo": 0,
+   "repechaje": 0,
+   "fuera": 4
+  }
+ ]
+}

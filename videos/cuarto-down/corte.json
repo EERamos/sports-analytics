@@ -1,0 +1,57 @@
+{
+ "corte": "13 de diciembre de 2026, semanas 1 a 14 (la 14, incompleta)",
+ "partidos": 203,
+ "fuente": "nflverse, CC BY 4.0",
+ "cuarto_down": [
+  {
+   "yards_to_go": "1",
+   "decisions": 335,
+   "go": 243,
+   "punt": 62,
+   "field_goal": 30,
+   "go_rate": 0.725,
+   "conversion_rate": 0.679,
+   "converted": 165
+  },
+  {
+   "yards_to_go": "2",
+   "decisions": 239,
+   "go": 90,
+   "punt": 102,
+   "field_goal": 47,
+   "go_rate": 0.377,
+   "conversion_rate": 0.589,
+   "converted": 53
+  },
+  {
+   "yards_to_go": "3",
+   "decisions": 206,
+   "go": 58,
+   "punt": 91,
+   "field_goal": 57,
+   "go_rate": 0.282,
+   "conversion_rate": 0.448,
+   "converted": 26
+  },
+  {
+   "yards_to_go": "4",
+   "decisions": 181,
+   "go": 30,
+   "punt": 78,
+   "field_goal": 73,
+   "go_rate": 0.166,
+   "conversion_rate": 0.567,
+   "converted": 17
+  },
+  {
+   "yards_to_go": "5+",
+   "decisions": 1944,
+   "go": 157,
+   "punt": 1205,
+   "field_goal": 582,
+   "go_rate": 0.081,
+   "conversion_rate": 0.338,
+   "converted": 53
+  }
+ ]
+}

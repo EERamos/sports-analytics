@@ -1,0 +1,35 @@
+{
+ "pieza": "La revancha en cuatro días",
+ "fuente": "hoopR (SportsDataverse)",
+ "licencia": "CC BY 4.0 sobre la compilación",
+ "version": "82b5cf01bff6820a4e71b7b3dda627d385c613a1",
+ "periodo": "1993-94 a 2025-26, temporada regular",
+ "todas": {
+  "repite": 816,
+  "de": 1496,
+  "pct": 54.5
+ },
+ "misma_cancha": {
+  "repite": 164,
+  "de": 279,
+  "pct": 58.8
+ },
+ "cambia_cancha": {
+  "repite": 652,
+  "de": 1217,
+  "pct": 53.6
+ },
+ "tras_ganar_por_20": {
+  "repite": 138,
+  "de": 224,
+  "pct": 61.6
+ },
+ "margen_promedio": {
+  "primera": 11.0,
+  "segunda": 1.2
+ },
+ "spurs_paris_2025": {
+  "primera": 30,
+  "segunda": -38
+ }
+}
