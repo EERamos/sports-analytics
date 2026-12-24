@@ -1,0 +1,276 @@
+{
+ "pieza": "México en los Grand Slam",
+ "fuente": "Cuadros de Grand Slam en Wikipedia, cuadro principal de singles, 1993 a 2026",
+ "licencia": "CC BY-SA 4.0",
+ "hombres": {
+  "ultimo_triunfo": {
+   "anio": 1993,
+   "torneo": "Wimbledon",
+   "cuadro": "hombres",
+   "ronda": 1,
+   "mexicano": "Luis Herrera",
+   "rival": "Karel Nováček",
+   "gano": true
+  },
+  "desde_entonces": [
+   {
+    "anio": 1995,
+    "torneo": "US Open",
+    "cuadro": "hombres",
+    "ronda": 1,
+    "mexicano": "Leonardo Lavalle",
+    "rival": "Jared Palmer",
+    "gano": false
+   },
+   {
+    "anio": 1997,
+    "torneo": "Wimbledon",
+    "cuadro": "hombres",
+    "ronda": 1,
+    "mexicano": "Luis Herrera",
+    "rival": "Magnus Norman",
+    "gano": false
+   },
+   {
+    "anio": 1999,
+    "torneo": "Wimbledon",
+    "cuadro": "hombres",
+    "ronda": 1,
+    "mexicano": "Alejandro Hernández",
+    "rival": "Karol Kučera",
+    "gano": false
+   },
+   {
+    "anio": 2007,
+    "torneo": "US Open",
+    "cuadro": "hombres",
+    "ronda": 1,
+    "mexicano": "Bruno Echagaray",
+    "rival": "Mardy Fish",
+    "gano": false
+   },
+   {
+    "anio": 2009,
+    "torneo": "Wimbledon",
+    "cuadro": "hombres",
+    "ronda": 1,
+    "mexicano": "Santiago González",
+    "rival": "Dudi Sela",
+    "gano": false
+   },
+   {
+    "anio": 2023,
+    "torneo": "Abierto de Australia",
+    "cuadro": "hombres",
+    "ronda": 1,
+    "mexicano": "Ernesto Escobedo",
+    "rival": "Taro Daniel",
+    "gano": false
+   }
+  ]
+ },
+ "mujeres_desde_2020": {
+  "triunfos": [
+   {
+    "anio": 2020,
+    "torneo": "Roland Garros",
+    "cuadro": "mujeres",
+    "ronda": 1,
+    "mexicano": "Renata Zarazúa",
+    "rival": "Elsa Jacquemot",
+    "gano": true
+   },
+   {
+    "anio": 2022,
+    "torneo": "Roland Garros",
+    "cuadro": "mujeres",
+    "ronda": 1,
+    "mexicano": "Fernanda Contreras Gómez",
+    "rival": "Panna Udvardy",
+    "gano": true
+   },
+   {
+    "anio": 2024,
+    "torneo": "US Open",
+    "cuadro": "mujeres",
+    "ronda": 1,
+    "mexicano": "Renata Zarazúa",
+    "rival": "Caroline Garcia",
+    "gano": true
+   },
+   {
+    "anio": 2025,
+    "torneo": "Abierto de Australia",
+    "cuadro": "mujeres",
+    "ronda": 1,
+    "mexicano": "Renata Zarazúa",
+    "rival": "Taylor Townsend",
+    "gano": true
+   },
+   {
+    "anio": 2025,
+    "torneo": "Wimbledon",
+    "cuadro": "mujeres",
+    "ronda": 1,
+    "mexicano": "Renata Zarazúa",
+    "rival": "Yanina Wickmayer",
+    "gano": true
+   },
+   {
+    "anio": 2025,
+    "torneo": "US Open",
+    "cuadro": "mujeres",
+    "ronda": 1,
+    "mexicano": "Renata Zarazúa",
+    "rival": "Madison Keys",
+    "gano": true
+   }
+  ],
+  "derrotas": [
+   {
+    "anio": 2020,
+    "torneo": "Roland Garros",
+    "cuadro": "mujeres",
+    "ronda": 2,
+    "mexicano": "Renata Zarazúa",
+    "rival": "Elina Svitolina",
+    "gano": false
+   },
+   {
+    "anio": 2022,
+    "torneo": "Roland Garros",
+    "cuadro": "mujeres",
+    "ronda": 2,
+    "mexicano": "Fernanda Contreras Gómez",
+    "rival": "Daria Kasatkina",
+    "gano": false
+   },
+   {
+    "anio": 2022,
+    "torneo": "Wimbledon",
+    "cuadro": "mujeres",
+    "ronda": 1,
+    "mexicano": "Fernanda Contreras Gómez",
+    "rival": "Magda Linette",
+    "gano": false
+   },
+   {
+    "anio": 2022,
+    "torneo": "US Open",
+    "cuadro": "mujeres",
+    "ronda": 1,
+    "mexicano": "Fernanda Contreras Gómez",
+    "rival": "Barbora Krejčíková",
+    "gano": false
+   },
+   {
+    "anio": 2024,
+    "torneo": "Abierto de Australia",
+    "cuadro": "mujeres",
+    "ronda": 1,
+    "mexicano": "Renata Zarazúa",
+    "rival": "Martina Trevisan",
+    "gano": false
+   },
+   {
+    "anio": 2024,
+    "torneo": "Roland Garros",
+    "cuadro": "mujeres",
+    "ronda": 1,
+    "mexicano": "Renata Zarazúa",
+    "rival": "Madison Keys",
+    "gano": false
+   },
+   {
+    "anio": 2024,
+    "torneo": "Wimbledon",
+    "cuadro": "mujeres",
+    "ronda": 1,
+    "mexicano": "Renata Zarazúa",
+    "rival": "Emma Raducanu",
+    "gano": false
+   },
+   {
+    "anio": 2024,
+    "torneo": "US Open",
+    "cuadro": "mujeres",
+    "ronda": 2,
+    "mexicano": "Renata Zarazúa",
+    "rival": "Caroline Wozniacki",
+    "gano": false
+   },
+   {
+    "anio": 2025,
+    "torneo": "Abierto de Australia",
+    "cuadro": "mujeres",
+    "ronda": 2,
+    "mexicano": "Renata Zarazúa",
+    "rival": "Jasmine Paolini",
+    "gano": false
+   },
+   {
+    "anio": 2025,
+    "torneo": "Roland Garros",
+    "cuadro": "mujeres",
+    "ronda": 1,
+    "mexicano": "Renata Zarazúa",
+    "rival": "Iva Jovic",
+    "gano": false
+   },
+   {
+    "anio": 2025,
+    "torneo": "Wimbledon",
+    "cuadro": "mujeres",
+    "ronda": 2,
+    "mexicano": "Renata Zarazúa",
+    "rival": "Amanda Anisimova",
+    "gano": false
+   },
+   {
+    "anio": 2025,
+    "torneo": "US Open",
+    "cuadro": "mujeres",
+    "ronda": 2,
+    "mexicano": "Renata Zarazúa",
+    "rival": "Diane Parry",
+    "gano": false
+   },
+   {
+    "anio": 2026,
+    "torneo": "Abierto de Australia",
+    "cuadro": "mujeres",
+    "ronda": 1,
+    "mexicano": "Renata Zarazúa",
+    "rival": "Marie Bouzková",
+    "gano": false
+   },
+   {
+    "anio": 2026,
+    "torneo": "Roland Garros",
+    "cuadro": "mujeres",
+    "ronda": 1,
+    "mexicano": "Renata Zarazúa",
+    "rival": "Diana Shnaider",
+    "gano": false
+   },
+   {
+    "anio": 2026,
+    "torneo": "Wimbledon",
+    "cuadro": "mujeres",
+    "ronda": 1,
+    "mexicano": "Renata Zarazúa",
+    "rival": "Alexandra Eala",
+    "gano": false
+   },
+   {
+    "anio": 2026,
+    "torneo": "US Open",
+    "cuadro": "mujeres",
+    "ronda": 1,
+    "mexicano": "Renata Zarazúa",
+    "rival": "Polina Iatcenko",
+    "gano": false
+   }
+  ]
+ }
+}

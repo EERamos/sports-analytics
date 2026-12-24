@@ -261,6 +261,137 @@ pagina("escalera-tenis.html", "La escalera del 15, 30, 40", f'En un modelo senci
                  "<strong>El último set</strong> se cuenta como los demás. En los Grand Slam, su desempate es a diez puntos; casi no cambia el resultado.",
                  f'<strong>Para repetirlo:</strong> <a href="{REPO}43-escalera-tenis">calculo.py y resultado.json</a>.']))
 
+# ---------- 44. La rodilla
+a = lee("44-rodilla")
+Z = a["segundos_que_se_queman"]
+pagina("rodilla.html", "¿Por qué se arrodillan?", f'De 2021 a 2025, el equipo que se arrodilló al final ganó {a["ganados"]} de {a["partidos"]} partidos. La clave es una resta con el reloj.',
+       "NFL · 2021 a 2025",
+       lede("Se arrodillan cuando la cuenta ya sale", "Al arrodillarte, la jugada termina, pero el reloj sigue. Y tienes 40 segundos para la siguiente. Tres veces así son más de dos minutos.",
+            f'Pasó en {a["partidos"]} partidos de cinco temporadas, y el que se arrodilló ganó todos. En {a["con_ventaja_de_8_o_menos"]} de ellos la ventaja era de ocho puntos o menos.')
+       + kpis([("Ganados", f'{a["ganados"]} de {a["partidos"]}', "2021 a 2025"), ("Si el tiempo alcanza", f'{a["alcanza"]["pct"]}%', "se arrodilla"), ("Si no alcanza", f'{a["no_alcanza"]["pct"]}%', "se arrodilla")])
+       + bloque("La resta", "Cada tiempo fuera que le queda al rival detiene el reloj y te quita 40 segundos. Sin tiempos fuera la cuenta da 128, pero la pausa de los dos minutos también detiene el reloj: por eso el tope es 120.", tabla("Cuántos segundos puedes quemar desde la primera oportunidad", ["Tiempos fuera del rival", "Segundos"], [[k, v] for k, v in Z.items()], (0, 1)))
+       + metodo(["<strong>Datos:</strong> nflverse, jugada por jugada, temporadas 2021 a 2025 con playoffs, CC BY 4.0. Cálculo propio.",
+                 "<strong>Qué partidos cuentan:</strong> aquellos en que el equipo que iba ganando se arrodilló con 2:30 o menos por jugar.",
+                 '<strong>La regla:</strong> 40 segundos entre jugadas y tres tiempos fuera por mitad. <a href="https://static.www.nfl.com/image/upload/fl_attachment/league/tqivdkzt9mu6wdgsh1ku.pdf">Reglamento de la NFL 2026</a>, reglas 4-6-1 y 4-5-1.',
+                 "<strong>Si el tiempo alcanza o no:</strong> se mide en primera oportunidad y ganando por ocho puntos o menos.",
+                 "<strong>Lo que no prueba:</strong> no ganan por arrodillarse. Lo hacen cuando el partido ya está casi resuelto.",
+                 f'<strong>Para repetirlo:</strong> <a href="{REPO}44-rodilla">calculo.py y resultado.json</a>.']))
+
+# ---------- 45. Golf
+b = lee("45-golf-negativos")
+BM = lambda n: f"{n}".replace("-", "−")
+pagina("golf-negativos.html", "Ganar con números negativos", "Qué quiere decir ir menos catorce en golf, y por qué el mejor de 150 jugadores idénticos termina cerca de ahí.",
+       "Golf · modelo propio",
+       lede("El mejor de la semana puede no ser el mejor", "Cada hoyo tiene un par: los golpes que haría un jugador muy bueno. Si el par es cuatro y lo haces en tres, llevas menos uno. Gana quien pega menos.",
+            f'Imagina 150 golfistas idénticos, todos con promedio de par. Después de {b["hoyos"]} hoyos, el mejor suele terminar en {BM(b["base"]["resultado_mediano"])}, sin ser mejor que nadie.')
+       + kpis([("El mejor de 150", BM(b["base"]["resultado_mediano"]), "golpes contra el par"), ("Hoyos", b["hoyos"], "cuatro rondas"), ("Promedio de todos", "0", "exactamente par")])
+       + bloque("Mientras más jugadores, más lejos llega el mejor", "Todos juegan igual de bien. Solo cambia cuántos son.", tabla("Resultado típico del ganador", ["Jugadores", "Golpes contra el par"], [[r["jugadores"], BM(r["resultado_mediano"])] for r in b["por_jugadores"]], (0, 1)))
+       + bloque("¿Y si los hoyos varían más o menos?", "En el ejemplo, cada hoyo sale con un golpe menos 20 de cada 100 veces y con uno más, otras 20.", tabla("Cambia el supuesto, cambia el ganador", ["Golpe menos y golpe más, de cada 100", "Resultado típico del ganador"], [[round(100 * r["prob_golpe_menos"]), BM(r["resultado_mediano"])] for r in b["sensibilidad"]], (0, 1)))
+       + metodo(["<strong>Es un modelo nuestro, no datos de torneos.</strong> No dice que menos catorce sea el promedio real de los ganadores.",
+                 "<strong>Lo que supone:</strong> jugadores idénticos, hoyos independientes y sin corte a la mitad del torneo.",
+                 "<strong>No quiere decir que ganar sea suerte.</strong> Los golfistas de verdad no son iguales. Dice que una sola semana prueba menos de lo que parece.",
+                 '<strong>La regla:</strong> gana quien completa las rondas con menos golpes. <a href="https://www.randa.org/rog/the-rules-of-golf/rule-3">R&amp;A, regla 3.3</a>. El par se define en su <a href="https://www.randa.org/roh/appendices/appendix-f">Apéndice F</a>.',
+                 f'<strong>Para repetirlo:</strong> <a href="{REPO}45-golf-negativos">calculo.py y resultado.json</a>.']))
+
+# ---------- 24. México en los Grand Slam
+s = lee("24-mexico-grand-slam")
+HU, HD, WT, WD = s["hombres"]["ultimo_triunfo"], s["hombres"]["desde_entonces"], s["mujeres_desde_2020"]["triunfos"], s["mujeres_desde_2020"]["derrotas"]
+RON = lambda n: {1: "Primera", 2: "Segunda", 3: "Tercera", 4: "Cuarta"}.get(n, n)
+pagina("mexico-grand-slam.html", "México en los Grand Slam", f'El último triunfo de un hombre mexicano en singles fue en {HU["anio"]}. Las mujeres ganaron {len(WT)} partidos de 2020 a 2026.',
+       "Tenis · cuadro principal de singles · 1993 a 2026",
+       lede("Las mujeres van por otro lado", f'El último hombre mexicano que ganó un partido de singles en un Grand Slam fue {HU["mexicano"]}, en {HU["torneo"]} de {HU["anio"]}. De ahí a 2026 hubo {len(HD)} intentos y ninguna victoria.',
+            f'De 2020 a 2026, las mexicanas ganaron {len(WT)} partidos. Cinco son de Renata Zarazúa, y uno, de Fernanda Contreras.')
+       + kpis([("Último triunfo, hombres", HU["anio"], f'{HU["mexicano"]}, {HU["torneo"]}'), ("Intentos desde entonces", len(HD), "ninguna victoria"), ("Triunfos, mujeres", len(WT), "de 2020 a 2026")])
+       + bloque("Los triunfos de las mexicanas", "Singles, cuadro principal, de 2020 a 2026.", tabla("Partidos ganados por mexicanas", ["Año", "Torneo", "Ronda", "Ganó", "A quién"], [[x["anio"], x["torneo"], RON(x["ronda"]), x["mexicano"], x["rival"]] for x in reversed(WT)]))
+       + bloque("Los intentos de los hombres", f'Después del triunfo de {HU["anio"]}.', tabla("Partidos perdidos por mexicanos", ["Año", "Torneo", "Ronda", "Jugó", "Contra"], [[x["anio"], x["torneo"], RON(x["ronda"]), x["mexicano"], x["rival"]] for x in reversed(HD)]))
+       + bloque("Los partidos que perdieron ellas", "También cuentan.", tabla("Partidos perdidos por mexicanas, 2020 a 2026", ["Año", "Torneo", "Ronda", "Jugó", "Contra"], [[x["anio"], x["torneo"], RON(x["ronda"]), x["mexicano"], x["rival"]] for x in reversed(WD)]))
+       + metodo(['<strong>Datos:</strong> cuadros de Grand Slam en <a href="https://en.wikipedia.org/wiki/Grand_Slam_(tennis)">Wikipedia</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Esta lista se comparte con la misma licencia.',
+                 "<strong>Qué cuenta:</strong> solo el cuadro principal de singles. No cuenta dobles ni la calificación. Los hombres se cuentan desde su último triunfo; las mujeres, desde 2020.",
+                 "<strong>Llega al US Open de 2026.</strong> No incluye el Abierto de Australia de 2027.",
+                 "<strong>Son pocos partidos:</strong> es un conteo, no una tendencia, y no dice por qué.",
+                 f'<strong>Para repetirlo:</strong> <a href="{REPO}24-mexico-grand-slam">datos y cálculo</a>.']))
+
+# ---------- 26. Serie del Caribe
+c2 = lee("26-serie-del-caribe")
+CA, FU2 = c2["en_casa"], c2["fuera"]
+PAIS = {"MEX": "México", "DOM": "República Dominicana", "PRI": "Puerto Rico", "VEN": "Venezuela", "CUB": "Cuba", "PAN": "Panamá", "COL": "Colombia"}
+pagina("serie-del-caribe.html", "México de local en la Serie del Caribe", f'México organizó diez Series del Caribe antes de ganar una en casa. Desde 1971 ganó {len(CA["titulos"])} de {CA["torneos"]} como sede.',
+       "Béisbol · Serie del Caribe · 1971 a 2026",
+       lede("Diez torneos en casa antes de ganar uno", f'México fue sede en {len(c2["sedes_antes_del_primero"])} Series del Caribe antes de ganar la primera en su país, en {c2["primer_titulo_en_casa"]}.',
+            f'Desde 1971 ganó {len(CA["titulos"])} de {CA["torneos"]} en casa y {len(FU2["titulos"])} de {FU2["torneos"]} fuera. Es más o menos lo mismo.')
+       + kpis([("Títulos en casa", f'{len(CA["titulos"])} de {CA["torneos"]}', ", ".join(map(str, CA["titulos"]))), ("Títulos fuera", f'{len(FU2["titulos"])} de {FU2["torneos"]}', "desde 1971"), ("Primero en casa", c2["primer_titulo_en_casa"], "después de diez intentos")])
+       + bloque("Cuando México fue sede", "Quién se llevó el título.", tabla("Series del Caribe en México", ["Año", "Campeón"], [[x["anio"], PAIS.get(x["campeon"], x["campeon"])] for x in reversed(c2["sedes_mexico"])]))
+       + bloque("¿Y los demás en su casa?", "Desde 1971. Faltan tres torneos que se jugaron en Miami.", tabla("Títulos como sede", ["País", "Veces sede", "Títulos en casa"], [["México", CA["torneos"], len(CA["titulos"])]] + [[PAIS[k], x["torneos"], x["titulos"]] for k, x in c2["otros_en_casa"].items()], (1, 2)))
+       + metodo(['<strong>Datos:</strong> Wikipedia en <a href="https://es.wikipedia.org/w/index.php?oldid=176794114">español</a> e <a href="https://en.wikipedia.org/w/index.php?oldid=1392890585">inglés</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, con las versiones fijadas. Esta lista se comparte con la misma licencia.',
+                 "<strong>Por qué desde 1971:</strong> es el año en que México empezó a participar.",
+                 "<strong>Son pocos torneos:</strong> no alcanza para decir que ser sede ayude o estorbe. En algunos hubo dos equipos mexicanos, y no todos tuvieron el mismo número de participantes.",
+                 f'<strong>Para repetirlo:</strong> <a href="{REPO}26-serie-del-caribe">datos y cálculo</a>.']))
+
+# ---------- 27. La Selección en Estados Unidos
+u = lee("27-seleccion-en-eeuu")
+UE, UM = u["desde_1990"]["estados_unidos"], u["desde_1990"]["mexico"]
+pagina("seleccion-en-estados-unidos.html", "La Selección juega de visita en su casa", f'Desde 1990, la Selección varonil jugó {UE["partidos"]} partidos en Estados Unidos y {UM["partidos"]} en México.',
+       "Futbol · Selección varonil · hasta noviembre de 2026",
+       lede("El doble de partidos allá que acá", f'Desde 1990, la Selección mexicana varonil jugó {UE["partidos"]} partidos en Estados Unidos y {UM["partidos"]} en México.',
+            "En los años setenta era al revés: 7 allá y 46 acá.")
+       + kpis([("En Estados Unidos", UE["partidos"], "desde 1990"), ("En México", UM["partidos"], "desde 1990"), ("Amistosos allá", u["estados_unidos_amistosos"], f'y {u["estados_unidos_oficiales"]} de torneos o eliminatorias')])
+       + bloque("Década por década", "Cuándo cambió.", tabla("Partidos de la Selección varonil", ["Década", "En Estados Unidos", "En México"], [[f'{x["decada"]}' + (" (hasta 2026)" if x["decada"] == 2020 else ""), x["estados_unidos"], x["mexico"]] for x in u["decadas"]], (1, 2)))
+       + bloque("Cómo le va en cada lado", "Desde 1990.", tabla("Resultados según el país", ["Dónde", "Partidos", "Ganó", "Empató", "Perdió"], [["Estados Unidos", UE["partidos"], UE["gana"], UE["empata"], UE["pierde"]], ["México", UM["partidos"], UM["gana"], UM["empata"], UM["pierde"]]], (1, 2, 3, 4)))
+       + metodo([f'<strong>Datos:</strong> <a href="https://github.com/martj42/international_results">martj42/international_results</a>, dominio público (CC0), hasta el {u["corte"][8:].lstrip("0")} de noviembre de 2026. No todas las fuentes cuentan los mismos partidos.',
+                 "<strong>Qué cuenta:</strong> partidos de la Selección mayor varonil, según el país donde se jugaron. Incluye los del Mundial de 1994, las Copas Oro y las Copas América de 2016 y 2024.",
+                 "<strong>Los penales</strong> no cuentan: un partido que se definió así aparece como empate.",
+                 "<strong>No dice por qué</strong> se juega más allá.",
+                 f'<strong>Para repetirlo:</strong> <a href="{REPO}27-seleccion-en-eeuu">calculo.py y resultado.json</a>.']))
+
+# ---------- 46. Box
+x46 = lee("46-menos-golpes")
+G4, C4, Q4 = x46["golpes"], x46["tarjeta"], x46["gana_con_menos_pct"]
+pagina("menos-golpes.html", "Ganar la pelea con menos golpes", f'En box cada asalto se califica aparte. Por eso puedes conectar {G4["tu"]} golpes contra {G4["rival"]} y ganar {C4["tu"]}-{C4["rival"]}.',
+       "Box · modelo propio",
+       lede("La tarjeta no cuenta golpes: cuenta asaltos", "Cada asalto se califica aparte. Lo normal es diez puntos para quien lo gana y nueve para el otro, aunque uno haya conectado bastante más.",
+            f'En nuestro ejemplo, tú conectas {G4["tu"]} golpes y tu rival {G4["rival"]}. Y ganas {C4["tu"]} a {C4["rival"]}.')
+       + kpis([("Tus golpes", G4["tu"], f'tu rival, {G4["rival"]}'), ("Tu tarjeta", f'{C4["tu"]}-{C4["rival"]}', "a tu favor"), ("Qué tan seguido pasa", f'{Q4["de_las_que_tienen_ganador"]}%', "modelo con dos peleadores iguales")])
+       + bloque("El ejemplo, asalto por asalto", "Siete asaltos ganados por poquito y cinco perdidos por mucho.", tabla("Doce asaltos imaginarios", ["Asaltos", "Tus golpes en cada uno", "Los de tu rival", "Quién los gana"], [[7, 12, 10, "Tú"], [5, 8, 16, "Tu rival"]], (0, 1, 2)))
+       + bloque("Qué cambia para el peleador", "Conviene repartir la energía y cerrar los asaltos parejos: ganar uno con mucha ventaja normalmente vale lo mismo que ganarlo por un golpe.")
+       + metodo(['<strong>La regla:</strong> sistema de diez puntos por asalto. <a href="https://www.abcboxing.com/wp-content/uploads/2024/08/abc-boxing-judge-manual.pdf">Manual del juez de la ABC</a>, de Estados Unidos, junio de 2024. Cada comisión puede ajustar.',
+                 f'<strong>El modelo es nuestro:</strong> dos peleadores iguales, doce asaltos y 15 golpes limpios por asalto en promedio. Gana el asalto quien conecta más; si empatan, queda 10-10, algo raro en la vida real. En el ejemplo, si un juez diera 10-8 en dos de los asaltos perdidos, la pelea quedaría empatada a 113. Si se cuentan también las peleas empatadas, el porcentaje baja a {Q4["de_todas"]}%.',
+                 "<strong>Lo que no ve:</strong> los jueces también miran la calidad del golpe, la defensa y el control. Una caída, o un asalto muy dominado, cambia la cuenta.",
+                 "<strong>No dice</strong> que una pelea real haya estado bien o mal calificada.",
+                 f'<strong>Para repetirlo:</strong> <a href="{REPO}46-menos-golpes">calculo.py y resultado.json</a>.']))
+
+# ---------- 47. MotoGP
+o = lee("47-no-se-caen")
+O = {r["inclinacion"]: r for r in o["filas"]}
+pagina("no-se-caen.html", "¿Por qué no se caen?", f'La física de una moto inclinada: en la misma curva, a 45 grados se va a {O[45]["velocidad_kmh"]} km/h y a 64 grados, a {O[64]["velocidad_kmh"]}.',
+       "MotoGP · física, modelo propio",
+       lede("La inclinación equilibra la vuelta", "Al girar, la moto tiende a irse hacia afuera. Inclinarse lo equilibra, como cuando corres en círculo y el cuerpo se te va hacia adentro.",
+            f'En una curva de cien metros de radio, con 45 grados vas a {O[45]["velocidad_kmh"]} km/h. Con 64, los de MotoGP, a {O[64]["velocidad_kmh"]}. Ahí la llanta empuja de lado con el doble del peso.')
+       + kpis([("A 45 grados", f'{O[45]["velocidad_kmh"]} km/h', "empuja de lado con todo el peso"), ("A 64 grados", f'{O[64]["velocidad_kmh"]} km/h', "empuja con el doble del peso")])
+       + bloque("Más inclinación, más velocidad", "La misma curva, de cien metros de radio.", tabla("Inclinación y velocidad", ["Grados", "Velocidad, km/h", "Empuje de lado, en veces su peso"], [[r["inclinacion"], r["velocidad_kmh"], r["empuje_en_pesos"]] for r in o["filas"]], (0, 1, 2)))
+       + bloque("Cambia la curva, cambia la velocidad", "Mientras más cerrada, más despacio.", tabla("Velocidad según el radio de la curva", ["Radio, metros", "A 45 grados, km/h", "A 64 grados, km/h"], [[r["radio_m"], r["a_45"], r["a_64"]] for r in o["otras_curvas"]], (0, 1, 2)))
+       + bloque("Por qué sacan el cuerpo", "A la misma velocidad, si el piloto se cuelga hacia adentro, la moto se inclina menos y cuida el agarre.")
+       + metodo(["<strong>Es física de una curva ideal, no la velocidad de una pista real.</strong> Supone un piso plano, una llanta delgada y nada de ayuda de los alerones.",
+                 "<strong>La cuenta:</strong> la tangente del ángulo es la velocidad al cuadrado entre la gravedad y el radio. El peso se cancela: el ángulo no depende de los kilos.",
+                 'Los grados se miden desde la vertical: cero es la moto derecha. Los 64 son el máximo que da <a href="https://www.motogp.com/en/news/2026/09/08/why-do-motogp-bikes-use-slick-tyres-the-science-behind-racing-rubber/1089039">motogp.com</a>.',
+                 "<strong>No lo intentes en la calle:</strong> con menos agarre, esa inclinación termina en el suelo.",
+                 f'<strong>Para repetirlo:</strong> <a href="{REPO}47-no-se-caen">calculo.py y resultado.json</a>.']))
+
+# ---------- 28. El superlíder
+y = lee("28-superlider")
+EQ.update({"Deportivo Toluca": "Toluca", "Pumas UNAM": "Pumas", "Atlas Guadalajara": "Atlas", "Atlético San Luis": "San Luis"})
+pagina("superlider.html", "La maldición del superlíder", f'En {y["torneos"]} torneos de Liga MX, el primer lugar fue campeón {y["lider_campeon"]} veces y perdió {y["lider_pierde_final"]} finales.',
+       "Futbol · Liga MX · Apertura 2010 a Clausura 2025",
+       lede("No hay maldición: ganar tres series es difícil", f'En {y["torneos"]} torneos, el superlíder llegó a {y["lider_en_final"]} finales. Ganó {y["lider_campeon"]} y perdió {y["lider_pierde_final"]}.',
+            "Si el título se sorteara entre los ocho de la liguilla, al primero le tocaría uno de cada ocho. Gana casi uno de cada cuatro.")
+       + kpis([("Superlíder campeón", f'{y["lider_campeon"]} de {y["torneos"]}', "torneos"), ("Finales del superlíder", y["lider_en_final"], f'perdió {y["lider_pierde_final"]}'), ("Segundo lugar campeón", y["campeon_por_puesto"]["2"], "veces"), ("Octavo lugar campeón", y["campeon_por_puesto"]["8"], "veces")])
+       + bloque("De qué lugar salió el campeón", "Puesto en la tabla de la fase regular.", tabla("Campeones según su lugar en la tabla", ["Lugar", "Títulos"], [[k, v] for k, v in y["campeon_por_puesto"].items()], (0, 1)))
+       + bloque("Torneo por torneo", "Quién fue primero y quién se llevó el título.", tabla("Superlíder y campeón", ["Torneo", "Superlíder", "¿Llegó a la final?", "Campeón", "Lugar del campeón"], [[r["torneo"], eq(r["lider"]), "Sí" if r["lider_en_final"] else "No", eq(r["campeon"]), r["puesto_campeon"]] for r in reversed(y["detalle"])], (4,)))
+       + metodo(['<strong>Datos:</strong> <a href="https://github.com/openfootball">openfootball</a>, dominio público (CC0). La tabla se rehizo partido por partido.',
+                 "<strong>Faltan los torneos más recientes:</strong> la fuente llega a mayo de 2025.",
+                 "<strong>Son 29 torneos y no 30:</strong> el Clausura 2020 se canceló y no tuvo campeón. Que el segundo lugar tenga más títulos que el primero puede ser casualidad: no quiere decir que convenga quedar segundo.",
+                 "<strong>El formato cambió:</strong> desde el Apertura 2020, todos los torneos de esta lista tuvieron repechaje o play-in antes de la liguilla.",
+                 f'<strong>Para repetirlo:</strong> <a href="{REPO}28-superlider">datos y conteo</a>.']))
+
 # ---------- índice
 # En el orden en que salen los videos
 VIDEOS = [("Play action: engañar para lanzar", "../nfl/play-action.html", "Por qué funciona fingir la carrera en la NFL."),
@@ -276,7 +407,16 @@ VIDEOS = [("Play action: engañar para lanzar", "../nfl/play-action.html", "Por 
           ("Cuarto down: ¿jugársela o patear?", "cuarto-down.html", "Qué hacen los equipos y qué les sale."),
           ("La revancha en cuatro días", "revancha.html", "Si repite el que ganó la primera, en la NBA."),
           ("¿Con cuántos puntos pasas en la Champions?", "puntos-champions.html", "Qué pasó con cada cantidad de puntos."),
-          ("La escalera del 15, 30, 40", "escalera-tenis.html", "Cómo una ventaja chica se vuelve enorme en el tenis.")]
+          ("La escalera del 15, 30, 40", "escalera-tenis.html", "Cómo una ventaja chica se vuelve enorme en el tenis."),
+          ("¿Por qué se arrodillan?", "rodilla.html", "La resta con el reloj que cierra un partido de NFL."),
+          ("Ganar con números negativos", "golf-negativos.html", "Qué es el par y qué tanto dice una semana de golf."),
+          ("México en los Grand Slam", "mexico-grand-slam.html", "Los partidos de singles, uno por uno."),
+          ("México de local en la Serie del Caribe", "serie-del-caribe.html", "Cómo le va cuando es sede."),
+          ("La Selección juega de visita en su casa", "seleccion-en-estados-unidos.html", "Cuántos partidos juega en cada país."),
+          ("Ganar la pelea con menos golpes", "menos-golpes.html", "Cómo se califica el box."),
+          ("¿Por qué no se caen?", "no-se-caen.html", "La física de una moto inclinada."),
+          ("La maldición del superlíder", "superlider.html", "De qué lugar sale el campeón de Liga MX."),
+          ("¿Por uno o por dos?", "../nfl/dos-puntos.html", "Qué conviene después de un touchdown.")]
 pagina("index.html", "Lo del video", "El análisis detrás de cada video de Deporte con Datos: las cifras, la fuente, el método y el código para repetirlo.", "Lo del video",
        lede("Lo del video", "Aquí está la cuenta detrás de cada video: las cifras completas, de dónde salen y qué no prueban.", "Si un número te parece raro, puedes repetirlo. El código y los datos están en cada página.")
        + '<section><div class="analysis-index">' + "".join(f'<article class="analysis-card"><h3><a href="{u}">{e(t)}</a></h3><p>{e(d)}</p></article>' for t, u, d in VIDEOS) + "</div></section>")

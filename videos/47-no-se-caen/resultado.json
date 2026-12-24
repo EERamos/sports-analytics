@@ -1,0 +1,49 @@
+{
+ "pieza": "¿Por qué no se caen?",
+ "tipo": "Modelo propio",
+ "radio_m": 100,
+ "filas": [
+  {
+   "inclinacion": 20,
+   "velocidad_kmh": 68,
+   "empuje_en_pesos": 0.36
+  },
+  {
+   "inclinacion": 30,
+   "velocidad_kmh": 86,
+   "empuje_en_pesos": 0.58
+  },
+  {
+   "inclinacion": 45,
+   "velocidad_kmh": 113,
+   "empuje_en_pesos": 1.0
+  },
+  {
+   "inclinacion": 55,
+   "velocidad_kmh": 135,
+   "empuje_en_pesos": 1.43
+  },
+  {
+   "inclinacion": 64,
+   "velocidad_kmh": 161,
+   "empuje_en_pesos": 2.05
+  }
+ ],
+ "otras_curvas": [
+  {
+   "radio_m": 50,
+   "a_45": 80,
+   "a_64": 114
+  },
+  {
+   "radio_m": 100,
+   "a_45": 113,
+   "a_64": 161
+  },
+  {
+   "radio_m": 200,
+   "a_45": 159,
+   "a_64": 228
+  }
+ ]
+}

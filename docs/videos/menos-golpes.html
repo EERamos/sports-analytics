@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ganar la pelea con menos golpes · Deporte con Datos</title>
+<meta name="description" content="En box cada asalto se califica aparte. Por eso puedes conectar 124 golpes contra 150 y ganar 115-113.">
+<meta name="theme-color" content="#4A22C9">
+<meta property="og:title" content="Ganar la pelea con menos golpes · Deporte con Datos">
+<meta property="og:description" content="En box cada asalto se califica aparte. Por eso puedes conectar 124 golpes contra 150 y ganar 115-113.">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&amp;family=Barlow:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet">
+<link rel="canonical" href="https://eeramos.github.io/sports-analytics/videos/menos-golpes.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="masthead">
+  <div class="mast-row"><p class="mast-name"><img class="mast-logo" src="../logo-simbolo.svg" alt="" aria-hidden="true">Deporte con Datos</p>
+  <p class="mast-meta">Datos reproducibles</p></div>
+  <div class="rule-double" aria-hidden="true"></div>
+  <p class="dateline">Box · modelo propio · <a href="../index.html">Inicio</a> · <a href="index.html">Lo del video</a></p>
+</header>
+<main id="contenido">
+<section class="lede"><h1 class="small">La tarjeta no cuenta golpes: cuenta asaltos</h1><div class="lede-grid"><p class="standfirst">Cada asalto se califica aparte. Lo normal es diez puntos para quien lo gana y nueve para el otro, aunque uno haya conectado bastante más.</p>
+<aside class="verdict" aria-label="En corto"><h2>En corto</h2><p>En nuestro ejemplo, tú conectas 124 golpes y tu rival 150. Y ganas 115 a 113.</p></aside></div></section><dl class="kpi-strip" aria-label="Cifras clave"><div class="kpi"><dt>Tus golpes</dt><dd>124</dd><p class="kpi-note">tu rival, 150</p></div><div class="kpi"><dt>Tu tarjeta</dt><dd>115-113</dd><p class="kpi-note">a tu favor</p></div><div class="kpi"><dt>Qué tan seguido pasa</dt><dd>13.5%</dd><p class="kpi-note">modelo con dos peleadores iguales</p></div></dl><section><div class="section-head"><h2>El ejemplo, asalto por asalto</h2><p>Siete asaltos ganados por poquito y cinco perdidos por mucho.</p></div><div class="table-scroll" tabindex="0"><table><caption class="chart-note">Doce asaltos imaginarios</caption><thead><tr><th scope="col" class="num">Asaltos</th><th scope="col" class="num">Tus golpes en cada uno</th><th scope="col" class="num">Los de tu rival</th><th scope="col">Quién los gana</th></tr></thead><tbody>
+<tr><td class="num">7</td><td class="num">12</td><td class="num">10</td><td>Tú</td></tr>
+<tr><td class="num">5</td><td class="num">8</td><td class="num">16</td><td>Tu rival</td></tr>
+</tbody></table></div></section><section><div class="section-head"><h2>Qué cambia para el peleador</h2><p>Conviene repartir la energía y cerrar los asaltos parejos: ganar uno con mucha ventaja normalmente vale lo mismo que ganarlo por un golpe.</p></div></section><section class="method"><h2>Cómo se hizo y qué no prueba</h2><ul><li><strong>La regla:</strong> sistema de diez puntos por asalto. <a href="https://www.abcboxing.com/wp-content/uploads/2024/08/abc-boxing-judge-manual.pdf">Manual del juez de la ABC</a>, de Estados Unidos, junio de 2024. Cada comisión puede ajustar.</li><li><strong>El modelo es nuestro:</strong> dos peleadores iguales, doce asaltos y 15 golpes limpios por asalto en promedio. Gana el asalto quien conecta más; si empatan, queda 10-10, algo raro en la vida real. En el ejemplo, si un juez diera 10-8 en dos de los asaltos perdidos, la pelea quedaría empatada a 113. Si se cuentan también las peleas empatadas, el porcentaje baja a 11.7%.</li><li><strong>Lo que no ve:</strong> los jueces también miran la calidad del golpe, la defensa y el control. Una caída, o un asalto muy dominado, cambia la cuenta.</li><li><strong>No dice</strong> que una pelea real haya estado bien o mal calificada.</li><li><strong>Para repetirlo:</strong> <a href="https://github.com/EERamos/sports-analytics/tree/main/videos/46-menos-golpes">calculo.py y resultado.json</a>.</li></ul></section>
+</main>
+<footer>
+  <div class="rule-double" aria-hidden="true"></div>
+  <p class="foot-name">Deporte con Datos</p>
+  <p class="foot-note">Análisis con fines educativos; no recomendamos apuestas.</p>
+</footer>
+</body>
+</html>

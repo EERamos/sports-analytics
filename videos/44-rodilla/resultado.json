@@ -1,0 +1,24 @@
+{
+ "pieza": "¿Por qué se arrodillan?",
+ "fuente": "nflverse, 2021 a 2025",
+ "licencia": "CC BY 4.0",
+ "partidos": 840,
+ "ganados": 840,
+ "con_ventaja_de_8_o_menos": 413,
+ "segundos_que_se_queman": {
+  "0": 120,
+  "1": 88,
+  "2": 48,
+  "3": 8
+ },
+ "alcanza": {
+  "jugadas": 406,
+  "se_arrodillan": 397,
+  "pct": 97.8
+ },
+ "no_alcanza": {
+  "jugadas": 520,
+  "se_arrodillan": 8,
+  "pct": 1.5
+ }
+}

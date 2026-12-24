@@ -1,0 +1,240 @@
+{
+ "fuente": "openfootball",
+ "licencia": "CC0 (dominio público)",
+ "version": "113452a16d2c081f4dc93a4e67385a5815cb1700",
+ "nota": "Tabla de la fase regular rehecha partido por partido; campeón según la final.",
+ "torneos": [
+  {
+   "torneo": "Apertura 2010",
+   "lider": "Cruz Azul",
+   "campeon": "CF Monterrey",
+   "puesto_campeon": 2,
+   "lider_en_final": false,
+   "campeon_cierra_en_casa": true
+  },
+  {
+   "torneo": "Clausura 2011",
+   "lider": "UANL Tigres",
+   "campeon": "Pumas UNAM",
+   "puesto_campeon": 2,
+   "lider_en_final": false,
+   "campeon_cierra_en_casa": true
+  },
+  {
+   "torneo": "Apertura 2011",
+   "lider": "Deportivo Guadalajara",
+   "campeon": "UANL Tigres",
+   "puesto_campeon": 3,
+   "lider_en_final": false,
+   "campeon_cierra_en_casa": true
+  },
+  {
+   "torneo": "Clausura 2012",
+   "lider": "Santos Laguna",
+   "campeon": "Santos Laguna",
+   "puesto_campeon": 1,
+   "lider_en_final": true,
+   "campeon_cierra_en_casa": true
+  },
+  {
+   "torneo": "Apertura 2012",
+   "lider": "Deportivo Toluca",
+   "campeon": "Club Tijuana",
+   "puesto_campeon": 2,
+   "lider_en_final": true,
+   "campeon_cierra_en_casa": false
+  },
+  {
+   "torneo": "Clausura 2013",
+   "lider": "UANL Tigres",
+   "campeon": "CF América",
+   "puesto_campeon": 2,
+   "lider_en_final": false,
+   "campeon_cierra_en_casa": true
+  },
+  {
+   "torneo": "Apertura 2013",
+   "lider": "CF América",
+   "campeon": "Club León",
+   "puesto_campeon": 3,
+   "lider_en_final": true,
+   "campeon_cierra_en_casa": false
+  },
+  {
+   "torneo": "Clausura 2014",
+   "lider": "Cruz Azul",
+   "campeon": "Club León",
+   "puesto_campeon": 8,
+   "lider_en_final": false,
+   "campeon_cierra_en_casa": false
+  },
+  {
+   "torneo": "Apertura 2014",
+   "lider": "CF América",
+   "campeon": "CF América",
+   "puesto_campeon": 1,
+   "lider_en_final": true,
+   "campeon_cierra_en_casa": true
+  },
+  {
+   "torneo": "Clausura 2015",
+   "lider": "UANL Tigres",
+   "campeon": "Santos Laguna",
+   "puesto_campeon": 8,
+   "lider_en_final": false,
+   "campeon_cierra_en_casa": false
+  },
+  {
+   "torneo": "Apertura 2015",
+   "lider": "Pumas UNAM",
+   "campeon": "UANL Tigres",
+   "puesto_campeon": 5,
+   "lider_en_final": true,
+   "campeon_cierra_en_casa": false
+  },
+  {
+   "torneo": "Clausura 2016",
+   "lider": "CF Monterrey",
+   "campeon": "CF Pachuca",
+   "puesto_campeon": 2,
+   "lider_en_final": true,
+   "campeon_cierra_en_casa": false
+  },
+  {
+   "torneo": "Apertura 2016",
+   "lider": "Club Tijuana",
+   "campeon": "UANL Tigres",
+   "puesto_campeon": 3,
+   "lider_en_final": false,
+   "campeon_cierra_en_casa": true
+  },
+  {
+   "torneo": "Clausura 2017",
+   "lider": "Club Tijuana",
+   "campeon": "Deportivo Guadalajara",
+   "puesto_campeon": 3,
+   "lider_en_final": false,
+   "campeon_cierra_en_casa": true
+  },
+  {
+   "torneo": "Apertura 2017",
+   "lider": "CF Monterrey",
+   "campeon": "UANL Tigres",
+   "puesto_campeon": 2,
+   "lider_en_final": true,
+   "campeon_cierra_en_casa": false
+  },
+  {
+   "torneo": "Clausura 2018",
+   "lider": "Deportivo Toluca",
+   "campeon": "Santos Laguna",
+   "puesto_campeon": 4,
+   "lider_en_final": true,
+   "campeon_cierra_en_casa": false
+  },
+  {
+   "torneo": "Apertura 2018",
+   "lider": "Cruz Azul",
+   "campeon": "CF América",
+   "puesto_campeon": 2,
+   "lider_en_final": true,
+   "campeon_cierra_en_casa": false
+  },
+  {
+   "torneo": "Clausura 2019",
+   "lider": "Club León",
+   "campeon": "UANL Tigres",
+   "puesto_campeon": 2,
+   "lider_en_final": true,
+   "campeon_cierra_en_casa": false
+  },
+  {
+   "torneo": "Apertura 2019",
+   "lider": "Santos Laguna",
+   "campeon": "CF Monterrey",
+   "puesto_campeon": 8,
+   "lider_en_final": false,
+   "campeon_cierra_en_casa": false
+  },
+  {
+   "torneo": "Apertura 2020",
+   "lider": "Club León",
+   "campeon": "Club León",
+   "puesto_campeon": 1,
+   "lider_en_final": true,
+   "campeon_cierra_en_casa": true
+  },
+  {
+   "torneo": "Clausura 2021",
+   "lider": "Cruz Azul",
+   "campeon": "Cruz Azul",
+   "puesto_campeon": 1,
+   "lider_en_final": true,
+   "campeon_cierra_en_casa": true
+  },
+  {
+   "torneo": "Apertura 2021",
+   "lider": "CF América",
+   "campeon": "Atlas Guadalajara",
+   "puesto_campeon": 2,
+   "lider_en_final": false,
+   "campeon_cierra_en_casa": true
+  },
+  {
+   "torneo": "Clausura 2022",
+   "lider": "CF Pachuca",
+   "campeon": "Atlas Guadalajara",
+   "puesto_campeon": 3,
+   "lider_en_final": true,
+   "campeon_cierra_en_casa": false
+  },
+  {
+   "torneo": "Apertura 2022",
+   "lider": "CF América",
+   "campeon": "CF Pachuca",
+   "puesto_campeon": 4,
+   "lider_en_final": false,
+   "campeon_cierra_en_casa": true
+  },
+  {
+   "torneo": "Clausura 2023",
+   "lider": "CF Monterrey",
+   "campeon": "UANL Tigres",
+   "puesto_campeon": 7,
+   "lider_en_final": false,
+   "campeon_cierra_en_casa": false
+  },
+  {
+   "torneo": "Apertura 2023",
+   "lider": "CF América",
+   "campeon": "CF América",
+   "puesto_campeon": 1,
+   "lider_en_final": true,
+   "campeon_cierra_en_casa": true
+  },
+  {
+   "torneo": "Clausura 2024",
+   "lider": "CF América",
+   "campeon": "CF América",
+   "puesto_campeon": 1,
+   "lider_en_final": true,
+   "campeon_cierra_en_casa": true
+  },
+  {
+   "torneo": "Apertura 2024",
+   "lider": "Cruz Azul",
+   "campeon": "CF América",
+   "puesto_campeon": 8,
+   "lider_en_final": false,
+   "campeon_cierra_en_casa": false
+  },
+  {
+   "torneo": "Clausura 2025",
+   "lider": "Deportivo Toluca",
+   "campeon": "Deportivo Toluca",
+   "puesto_campeon": 1,
+   "lider_en_final": true,
+   "campeon_cierra_en_casa": true
+  }
+ ]
+}

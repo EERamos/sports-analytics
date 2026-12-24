@@ -1,0 +1,29 @@
+{
+ "pieza": "Ganar la pelea con menos golpes",
+ "tipo": "Modelo propio",
+ "regla": "Manual del juez de la ABC, junio de 2024",
+ "ejemplo": {
+  "gana": {
+   "asaltos": 7,
+   "tu": 12,
+   "rival": 10
+  },
+  "pierde": {
+   "asaltos": 5,
+   "tu": 8,
+   "rival": 16
+  }
+ },
+ "golpes": {
+  "tu": 124,
+  "rival": 150
+ },
+ "tarjeta": {
+  "tu": 115,
+  "rival": 113
+ },
+ "gana_con_menos_pct": {
+  "de_las_que_tienen_ganador": 13.5,
+  "de_todas": 11.7
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "pieza": "México de local en la Serie del Caribe",
+ "fuente": "Wikipedia en español e inglés, revisiones fijas {'es': 176794114, 'en': 1392890585}",
+ "licencia": "CC BY-SA 4.0",
+ "en_casa": {
+  "torneos": 18,
+  "titulos": [
+   2005,
+   2013,
+   2026
+  ]
+ },
+ "fuera": {
+  "torneos": 37,
+  "titulos": [
+   1976,
+   1986,
+   1996,
+   2002,
+   2011,
+   2014,
+   2016
+  ]
+ },
+ "sedes_antes_del_primero": [
+  1974,
+  1978,
+  1982,
+  1985,
+  1987,
+  1989,
+  1992,
+  1993,
+  1997,
+  2001
+ ],
+ "primer_titulo_en_casa": 2005,
+ "otros_en_casa": {
+  "DOM": {
+   "torneos": 11,
+   "titulos": 5
+  },
+  "PRI": {
+   "torneos": 11,
+   "titulos": 2
+  },
+  "VEN": {
+   "torneos": 11,
+   "titulos": 1
+  },
+  "PAN": {
+   "torneos": 1,
+   "titulos": 1
+  }
+ },
+ "sedes_mexico": [
+  {
+   "anio": 1974,
+   "sede": "MEX",
+   "campeon": "PRI"
+  },
+  {
+   "anio": 1978,
+   "sede": "MEX",
+   "campeon": "PRI"
+  },
+  {
+   "anio": 1982,
+   "sede": "MEX",
+   "campeon": "VEN"
+  },
+  {
+   "anio": 1985,
+   "sede": "MEX",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 1987,
+   "sede": "MEX",
+   "campeon": "PRI"
+  },
+  {
+   "anio": 1989,
+   "sede": "MEX",
+   "campeon": "VEN"
+  },
+  {
+   "anio": 1992,
+   "sede": "MEX",
+   "campeon": "PRI"
+  },
+  {
+   "anio": 1993,
+   "sede": "MEX",
+   "campeon": "PRI"
+  },
+  {
+   "anio": 1997,
+   "sede": "MEX",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 2001,
+   "sede": "MEX",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 2005,
+   "sede": "MEX",
+   "campeon": "MEX"
+  },
+  {
+   "anio": 2009,
+   "sede": "MEX",
+   "campeon": "VEN"
+  },
+  {
+   "anio": 2013,
+   "sede": "MEX",
+   "campeon": "MEX"
+  },
+  {
+   "anio": 2017,
+   "sede": "MEX",
+   "campeon": "PRI"
+  },
+  {
+   "anio": 2018,
+   "sede": "MEX",
+   "campeon": "PRI"
+  },
+  {
+   "anio": 2021,
+   "sede": "MEX",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 2025,
+   "sede": "MEX",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 2026,
+   "sede": "MEX",
+   "campeon": "MEX"
+  }
+ ]
+}

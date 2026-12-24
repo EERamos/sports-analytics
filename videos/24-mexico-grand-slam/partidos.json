@@ -1,0 +1,573 @@
+{
+ "fuente": "Cuadros de Grand Slam en Wikipedia, cuadro principal de singles, 1993 a 2026",
+ "licencia": "CC BY-SA 4.0",
+ "partidos": [
+  {
+   "anio": 1993,
+   "torneo": "Abierto de Australia",
+   "cuadro": "hombres",
+   "ronda": 1,
+   "mexicano": "Luis Herrera",
+   "rival": "Marc-Kevin Goellner",
+   "gano": false
+  },
+  {
+   "anio": 1993,
+   "torneo": "Abierto de Australia",
+   "cuadro": "hombres",
+   "ronda": 1,
+   "mexicano": "Leonardo Lavalle",
+   "rival": "Stefan Edberg",
+   "gano": false
+  },
+  {
+   "anio": 1993,
+   "torneo": "Abierto de Australia",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Manuela Maleeva",
+   "gano": false
+  },
+  {
+   "anio": 1993,
+   "torneo": "Roland Garros",
+   "cuadro": "hombres",
+   "ronda": 1,
+   "mexicano": "Luis Herrera",
+   "rival": "Mario Visconti",
+   "gano": false
+  },
+  {
+   "anio": 1993,
+   "torneo": "Roland Garros",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Andrea Strnadová",
+   "gano": false
+  },
+  {
+   "anio": 1993,
+   "torneo": "Wimbledon",
+   "cuadro": "hombres",
+   "ronda": 1,
+   "mexicano": "Luis Herrera",
+   "rival": "Karel Nováček",
+   "gano": true
+  },
+  {
+   "anio": 1993,
+   "torneo": "Wimbledon",
+   "cuadro": "hombres",
+   "ronda": 2,
+   "mexicano": "Luis Herrera",
+   "rival": "Andrew Foster",
+   "gano": false
+  },
+  {
+   "anio": 1993,
+   "torneo": "Wimbledon",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Maja Živec-Škulj",
+   "gano": true
+  },
+  {
+   "anio": 1993,
+   "torneo": "Wimbledon",
+   "cuadro": "mujeres",
+   "ronda": 2,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Marianne Werdel",
+   "gano": false
+  },
+  {
+   "anio": 1993,
+   "torneo": "US Open",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Jana Novotná",
+   "gano": false
+  },
+  {
+   "anio": 1994,
+   "torneo": "Abierto de Australia",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Patricia Tarabini",
+   "gano": false
+  },
+  {
+   "anio": 1994,
+   "torneo": "Roland Garros",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Christina Singer",
+   "gano": true
+  },
+  {
+   "anio": 1994,
+   "torneo": "Roland Garros",
+   "cuadro": "mujeres",
+   "ronda": 2,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Mary Joe Fernández",
+   "gano": false
+  },
+  {
+   "anio": 1994,
+   "torneo": "Wimbledon",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Kristine Kunce",
+   "gano": false
+  },
+  {
+   "anio": 1994,
+   "torneo": "US Open",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Bettina Fulco",
+   "gano": true
+  },
+  {
+   "anio": 1994,
+   "torneo": "US Open",
+   "cuadro": "mujeres",
+   "ronda": 2,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Patricia Hy-Boulais",
+   "gano": false
+  },
+  {
+   "anio": 1995,
+   "torneo": "Abierto de Australia",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Yvette Basting",
+   "gano": true
+  },
+  {
+   "anio": 1995,
+   "torneo": "Abierto de Australia",
+   "cuadro": "mujeres",
+   "ronda": 2,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Joannette Kruger",
+   "gano": true
+  },
+  {
+   "anio": 1995,
+   "torneo": "Abierto de Australia",
+   "cuadro": "mujeres",
+   "ronda": 3,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Lori McNeil",
+   "gano": true
+  },
+  {
+   "anio": 1995,
+   "torneo": "Abierto de Australia",
+   "cuadro": "mujeres",
+   "ronda": 4,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Jana Novotná",
+   "gano": true
+  },
+  {
+   "anio": 1995,
+   "torneo": "Abierto de Australia",
+   "cuadro": "mujeres",
+   "ronda": 5,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Marianne Werdel",
+   "gano": false
+  },
+  {
+   "anio": 1995,
+   "torneo": "Roland Garros",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Veronika Martinek",
+   "gano": false
+  },
+  {
+   "anio": 1995,
+   "torneo": "Wimbledon",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Iva Majoli",
+   "gano": true
+  },
+  {
+   "anio": 1995,
+   "torneo": "Wimbledon",
+   "cuadro": "mujeres",
+   "ronda": 2,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Rosalyn Fairbank",
+   "gano": true
+  },
+  {
+   "anio": 1995,
+   "torneo": "Wimbledon",
+   "cuadro": "mujeres",
+   "ronda": 3,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Nicole Bradtke",
+   "gano": false
+  },
+  {
+   "anio": 1995,
+   "torneo": "US Open",
+   "cuadro": "hombres",
+   "ronda": 1,
+   "mexicano": "Leonardo Lavalle",
+   "rival": "Jared Palmer",
+   "gano": false
+  },
+  {
+   "anio": 1995,
+   "torneo": "US Open",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Silvia Farina Elia",
+   "gano": true
+  },
+  {
+   "anio": 1995,
+   "torneo": "US Open",
+   "cuadro": "mujeres",
+   "ronda": 2,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Jolene Watanabe",
+   "gano": true
+  },
+  {
+   "anio": 1995,
+   "torneo": "US Open",
+   "cuadro": "mujeres",
+   "ronda": 3,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Brenda Schultz-McCarthy",
+   "gano": false
+  },
+  {
+   "anio": 1996,
+   "torneo": "Abierto de Australia",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Kimiko Date",
+   "gano": false
+  },
+  {
+   "anio": 1996,
+   "torneo": "Wimbledon",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Katrina Adams",
+   "gano": false
+  },
+  {
+   "anio": 1996,
+   "torneo": "US Open",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Nathalie Tauziat",
+   "gano": false
+  },
+  {
+   "anio": 1997,
+   "torneo": "Wimbledon",
+   "cuadro": "hombres",
+   "ronda": 1,
+   "mexicano": "Luis Herrera",
+   "rival": "Magnus Norman",
+   "gano": false
+  },
+  {
+   "anio": 1997,
+   "torneo": "US Open",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Florencia Labat",
+   "gano": false
+  },
+  {
+   "anio": 1998,
+   "torneo": "Abierto de Australia",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Joannette Kruger",
+   "gano": false
+  },
+  {
+   "anio": 1999,
+   "torneo": "Wimbledon",
+   "cuadro": "hombres",
+   "ronda": 1,
+   "mexicano": "Alejandro Hernández",
+   "rival": "Karol Kučera",
+   "gano": false
+  },
+  {
+   "anio": 2000,
+   "torneo": "Abierto de Australia",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Tzipora Obziler",
+   "gano": true
+  },
+  {
+   "anio": 2000,
+   "torneo": "Abierto de Australia",
+   "cuadro": "mujeres",
+   "ronda": 2,
+   "mexicano": "Angélica Gavaldón",
+   "rival": "Sandrine Testud",
+   "gano": false
+  },
+  {
+   "anio": 2007,
+   "torneo": "US Open",
+   "cuadro": "hombres",
+   "ronda": 1,
+   "mexicano": "Bruno Echagaray",
+   "rival": "Mardy Fish",
+   "gano": false
+  },
+  {
+   "anio": 2009,
+   "torneo": "Wimbledon",
+   "cuadro": "hombres",
+   "ronda": 1,
+   "mexicano": "Santiago González",
+   "rival": "Dudi Sela",
+   "gano": false
+  },
+  {
+   "anio": 2020,
+   "torneo": "Roland Garros",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Renata Zarazúa",
+   "rival": "Elsa Jacquemot",
+   "gano": true
+  },
+  {
+   "anio": 2020,
+   "torneo": "Roland Garros",
+   "cuadro": "mujeres",
+   "ronda": 2,
+   "mexicano": "Renata Zarazúa",
+   "rival": "Elina Svitolina",
+   "gano": false
+  },
+  {
+   "anio": 2022,
+   "torneo": "Roland Garros",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Fernanda Contreras Gómez",
+   "rival": "Panna Udvardy",
+   "gano": true
+  },
+  {
+   "anio": 2022,
+   "torneo": "Roland Garros",
+   "cuadro": "mujeres",
+   "ronda": 2,
+   "mexicano": "Fernanda Contreras Gómez",
+   "rival": "Daria Kasatkina",
+   "gano": false
+  },
+  {
+   "anio": 2022,
+   "torneo": "Wimbledon",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Fernanda Contreras Gómez",
+   "rival": "Magda Linette",
+   "gano": false
+  },
+  {
+   "anio": 2022,
+   "torneo": "US Open",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Fernanda Contreras Gómez",
+   "rival": "Barbora Krejčíková",
+   "gano": false
+  },
+  {
+   "anio": 2023,
+   "torneo": "Abierto de Australia",
+   "cuadro": "hombres",
+   "ronda": 1,
+   "mexicano": "Ernesto Escobedo",
+   "rival": "Taro Daniel",
+   "gano": false
+  },
+  {
+   "anio": 2024,
+   "torneo": "Abierto de Australia",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Renata Zarazúa",
+   "rival": "Martina Trevisan",
+   "gano": false
+  },
+  {
+   "anio": 2024,
+   "torneo": "Roland Garros",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Renata Zarazúa",
+   "rival": "Madison Keys",
+   "gano": false
+  },
+  {
+   "anio": 2024,
+   "torneo": "Wimbledon",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Renata Zarazúa",
+   "rival": "Emma Raducanu",
+   "gano": false
+  },
+  {
+   "anio": 2024,
+   "torneo": "US Open",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Renata Zarazúa",
+   "rival": "Caroline Garcia",
+   "gano": true
+  },
+  {
+   "anio": 2024,
+   "torneo": "US Open",
+   "cuadro": "mujeres",
+   "ronda": 2,
+   "mexicano": "Renata Zarazúa",
+   "rival": "Caroline Wozniacki",
+   "gano": false
+  },
+  {
+   "anio": 2025,
+   "torneo": "Abierto de Australia",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Renata Zarazúa",
+   "rival": "Taylor Townsend",
+   "gano": true
+  },
+  {
+   "anio": 2025,
+   "torneo": "Abierto de Australia",
+   "cuadro": "mujeres",
+   "ronda": 2,
+   "mexicano": "Renata Zarazúa",
+   "rival": "Jasmine Paolini",
+   "gano": false
+  },
+  {
+   "anio": 2025,
+   "torneo": "Roland Garros",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Renata Zarazúa",
+   "rival": "Iva Jovic",
+   "gano": false
+  },
+  {
+   "anio": 2025,
+   "torneo": "Wimbledon",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Renata Zarazúa",
+   "rival": "Yanina Wickmayer",
+   "gano": true
+  },
+  {
+   "anio": 2025,
+   "torneo": "Wimbledon",
+   "cuadro": "mujeres",
+   "ronda": 2,
+   "mexicano": "Renata Zarazúa",
+   "rival": "Amanda Anisimova",
+   "gano": false
+  },
+  {
+   "anio": 2025,
+   "torneo": "US Open",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Renata Zarazúa",
+   "rival": "Madison Keys",
+   "gano": true
+  },
+  {
+   "anio": 2025,
+   "torneo": "US Open",
+   "cuadro": "mujeres",
+   "ronda": 2,
+   "mexicano": "Renata Zarazúa",
+   "rival": "Diane Parry",
+   "gano": false
+  },
+  {
+   "anio": 2026,
+   "torneo": "Abierto de Australia",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Renata Zarazúa",
+   "rival": "Marie Bouzková",
+   "gano": false
+  },
+  {
+   "anio": 2026,
+   "torneo": "Roland Garros",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Renata Zarazúa",
+   "rival": "Diana Shnaider",
+   "gano": false
+  },
+  {
+   "anio": 2026,
+   "torneo": "Wimbledon",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Renata Zarazúa",
+   "rival": "Alexandra Eala",
+   "gano": false
+  },
+  {
+   "anio": 2026,
+   "torneo": "US Open",
+   "cuadro": "mujeres",
+   "ronda": 1,
+   "mexicano": "Renata Zarazúa",
+   "rival": "Polina Iatcenko",
+   "gano": false
+  }
+ ]
+}

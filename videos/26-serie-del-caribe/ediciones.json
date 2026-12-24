@@ -1,0 +1,346 @@
+{
+ "fuente": "Wikipedia en español e inglés, revisiones fijas {'es': 176794114, 'en': 1392890585}",
+ "licencia": "CC BY-SA 4.0",
+ "ediciones": [
+  {
+   "anio": 1949,
+   "sede": "CUB",
+   "campeon": "CUB"
+  },
+  {
+   "anio": 1950,
+   "sede": "PRI",
+   "campeon": "PAN"
+  },
+  {
+   "anio": 1951,
+   "sede": "VEN",
+   "campeon": "PRI"
+  },
+  {
+   "anio": 1952,
+   "sede": "PAN",
+   "campeon": "CUB"
+  },
+  {
+   "anio": 1953,
+   "sede": "CUB",
+   "campeon": "PRI"
+  },
+  {
+   "anio": 1954,
+   "sede": "PRI",
+   "campeon": "PRI"
+  },
+  {
+   "anio": 1955,
+   "sede": "VEN",
+   "campeon": "PRI"
+  },
+  {
+   "anio": 1956,
+   "sede": "PAN",
+   "campeon": "CUB"
+  },
+  {
+   "anio": 1957,
+   "sede": "CUB",
+   "campeon": "CUB"
+  },
+  {
+   "anio": 1958,
+   "sede": "PRI",
+   "campeon": "CUB"
+  },
+  {
+   "anio": 1959,
+   "sede": "VEN",
+   "campeon": "CUB"
+  },
+  {
+   "anio": 1960,
+   "sede": "PAN",
+   "campeon": "CUB"
+  },
+  {
+   "anio": 1970,
+   "sede": "VEN",
+   "campeon": "VEN"
+  },
+  {
+   "anio": 1971,
+   "sede": "PRI",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 1972,
+   "sede": "DOM",
+   "campeon": "PRI"
+  },
+  {
+   "anio": 1973,
+   "sede": "VEN",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 1974,
+   "sede": "MEX",
+   "campeon": "PRI"
+  },
+  {
+   "anio": 1975,
+   "sede": "PRI",
+   "campeon": "PRI"
+  },
+  {
+   "anio": 1976,
+   "sede": "DOM",
+   "campeon": "MEX"
+  },
+  {
+   "anio": 1977,
+   "sede": "VEN",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 1978,
+   "sede": "MEX",
+   "campeon": "PRI"
+  },
+  {
+   "anio": 1979,
+   "sede": "PRI",
+   "campeon": "VEN"
+  },
+  {
+   "anio": 1980,
+   "sede": "DOM",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 1982,
+   "sede": "MEX",
+   "campeon": "VEN"
+  },
+  {
+   "anio": 1983,
+   "sede": "VEN",
+   "campeon": "PRI"
+  },
+  {
+   "anio": 1984,
+   "sede": "PRI",
+   "campeon": "VEN"
+  },
+  {
+   "anio": 1985,
+   "sede": "MEX",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 1986,
+   "sede": "VEN",
+   "campeon": "MEX"
+  },
+  {
+   "anio": 1987,
+   "sede": "MEX",
+   "campeon": "PRI"
+  },
+  {
+   "anio": 1988,
+   "sede": "DOM",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 1989,
+   "sede": "MEX",
+   "campeon": "VEN"
+  },
+  {
+   "anio": 1990,
+   "sede": "USA",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 1991,
+   "sede": "USA",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 1992,
+   "sede": "MEX",
+   "campeon": "PRI"
+  },
+  {
+   "anio": 1993,
+   "sede": "MEX",
+   "campeon": "PRI"
+  },
+  {
+   "anio": 1994,
+   "sede": "VEN",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 1995,
+   "sede": "PRI",
+   "campeon": "PRI"
+  },
+  {
+   "anio": 1996,
+   "sede": "DOM",
+   "campeon": "MEX"
+  },
+  {
+   "anio": 1997,
+   "sede": "MEX",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 1998,
+   "sede": "VEN",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 1999,
+   "sede": "PRI",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 2000,
+   "sede": "DOM",
+   "campeon": "PRI"
+  },
+  {
+   "anio": 2001,
+   "sede": "MEX",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 2002,
+   "sede": "VEN",
+   "campeon": "MEX"
+  },
+  {
+   "anio": 2003,
+   "sede": "PRI",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 2004,
+   "sede": "DOM",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 2005,
+   "sede": "MEX",
+   "campeon": "MEX"
+  },
+  {
+   "anio": 2006,
+   "sede": "VEN",
+   "campeon": "VEN"
+  },
+  {
+   "anio": 2007,
+   "sede": "PRI",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 2008,
+   "sede": "DOM",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 2009,
+   "sede": "MEX",
+   "campeon": "VEN"
+  },
+  {
+   "anio": 2010,
+   "sede": "VEN",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 2011,
+   "sede": "PRI",
+   "campeon": "MEX"
+  },
+  {
+   "anio": 2012,
+   "sede": "DOM",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 2013,
+   "sede": "MEX",
+   "campeon": "MEX"
+  },
+  {
+   "anio": 2014,
+   "sede": "VEN",
+   "campeon": "MEX"
+  },
+  {
+   "anio": 2015,
+   "sede": "PRI",
+   "campeon": "CUB"
+  },
+  {
+   "anio": 2016,
+   "sede": "DOM",
+   "campeon": "MEX"
+  },
+  {
+   "anio": 2017,
+   "sede": "MEX",
+   "campeon": "PRI"
+  },
+  {
+   "anio": 2018,
+   "sede": "MEX",
+   "campeon": "PRI"
+  },
+  {
+   "anio": 2019,
+   "sede": "PAN",
+   "campeon": "PAN"
+  },
+  {
+   "anio": 2020,
+   "sede": "PRI",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 2021,
+   "sede": "MEX",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 2022,
+   "sede": "DOM",
+   "campeon": "COL"
+  },
+  {
+   "anio": 2023,
+   "sede": "VEN",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 2024,
+   "sede": "USA",
+   "campeon": "VEN"
+  },
+  {
+   "anio": 2025,
+   "sede": "MEX",
+   "campeon": "DOM"
+  },
+  {
+   "anio": 2026,
+   "sede": "MEX",
+   "campeon": "MEX"
+  }
+ ]
+}

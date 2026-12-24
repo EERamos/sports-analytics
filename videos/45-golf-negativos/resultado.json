@@ -1,0 +1,47 @@
+{
+ "pieza": "Ganar con números negativos",
+ "tipo": "Modelo propio",
+ "regla": "R&A, regla 3.3",
+ "jugadores": 150,
+ "hoyos": 72,
+ "base": {
+  "prob_golpe_menos": 0.2,
+  "resultado_mediano": -14,
+  "promedio": -14.2
+ },
+ "sensibilidad": [
+  {
+   "prob_golpe_menos": 0.15,
+   "resultado_mediano": -12,
+   "promedio": -12.3
+  },
+  {
+   "prob_golpe_menos": 0.2,
+   "resultado_mediano": -14,
+   "promedio": -14.2
+  },
+  {
+   "prob_golpe_menos": 0.25,
+   "resultado_mediano": -16,
+   "promedio": -15.8
+  }
+ ],
+ "por_jugadores": [
+  {
+   "jugadores": 1,
+   "resultado_mediano": 0
+  },
+  {
+   "jugadores": 10,
+   "resultado_mediano": -8
+  },
+  {
+   "jugadores": 50,
+   "resultado_mediano": -12
+  },
+  {
+   "jugadores": 150,
+   "resultado_mediano": -14
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "pieza": "La Selección juega de visita en su casa",
+ "fuente": "martj42/international_results",
+ "licencia": "CC0 (dominio público)",
+ "version": "ca84241bb3eed854a1956a2fab442fe4daad40dd",
+ "corte": "2026-11-17",
+ "desde_1990": {
+  "estados_unidos": {
+   "partidos": 303,
+   "gana": 157,
+   "empata": 70,
+   "pierde": 76
+  },
+  "mexico": {
+   "partidos": 148,
+   "gana": 105,
+   "empata": 30,
+   "pierde": 13
+  }
+ },
+ "estados_unidos_amistosos": 177,
+ "estados_unidos_oficiales": 126,
+ "decadas": [
+  {
+   "decada": 1960,
+   "estados_unidos": 2,
+   "mexico": 39
+  },
+  {
+   "decada": 1970,
+   "estados_unidos": 7,
+   "mexico": 46
+  },
+  {
+   "decada": 1980,
+   "estados_unidos": 20,
+   "mexico": 33
+  },
+  {
+   "decada": 1990,
+   "estados_unidos": 67,
+   "mexico": 41
+  },
+  {
+   "decada": 2000,
+   "estados_unidos": 83,
+   "mexico": 48
+  },
+  {
+   "decada": 2010,
+   "estados_unidos": 86,
+   "mexico": 34
+  },
+  {
+   "decada": 2020,
+   "estados_unidos": 67,
+   "mexico": 25
+  }
+ ]
+}
