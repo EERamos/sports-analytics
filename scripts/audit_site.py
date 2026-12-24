@@ -15,7 +15,7 @@ Comprueba en las canónicas:
   svg con role="img" y aria-label.
 - Navegación: cada canónica enlaza a todas las demás canónicas (grafo
   completo) y marca aria-current="page" exactamente una vez, en sí misma.
-Páginas sueltas de la raíz (STANDALONE, p. ej. actualizacion.html): las
+Páginas sueltas (STANDALONE: actualizacion.html y videos/*.html): las
 mismas comprobaciones que una canónica salvo la nav completa y
 aria-current; deben enlazar al inicio.
 Comprueba en los stubs: lang, title, meta refresh y rel=canonical al
@@ -39,7 +39,7 @@ SPORTS = ("futbol", "nfl", "mlb", "tenis", "f1", "nba", "ufc")
 # Páginas reales en la raíz que no son stubs ni forman parte del grafo de
 # navegación completo (se enlazan desde el inicio): reciben todas las
 # comprobaciones de página canónica salvo nav completa y aria-current.
-STANDALONE = ("actualizacion.html",)
+STANDALONE = ("actualizacion.html", *sorted(f"videos/{p.name}" for p in (DOCS / "videos").glob("*.html")))
 
 
 class Page(HTMLParser):

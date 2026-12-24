@@ -1,0 +1,108 @@
+{
+ "pieza": "Doce goles y un 5-5",
+ "goles": 12,
+ "final": {
+  "América": 7,
+  "Rayadas": 5
+ },
+ "pasos": [
+  {
+   "partido": "ida",
+   "anota": "Diana García",
+   "equipo": "Rayadas",
+   "global_america": 0,
+   "global_rayadas": 1
+  },
+  {
+   "partido": "ida",
+   "anota": "Lucía García",
+   "equipo": "Rayadas",
+   "global_america": 0,
+   "global_rayadas": 2
+  },
+  {
+   "partido": "ida",
+   "anota": "Irene Guerrero",
+   "equipo": "América",
+   "global_america": 1,
+   "global_rayadas": 2
+  },
+  {
+   "partido": "ida",
+   "anota": "Scarlett Camberos",
+   "equipo": "América",
+   "global_america": 2,
+   "global_rayadas": 2
+  },
+  {
+   "partido": "ida",
+   "anota": "Irene Guerrero",
+   "equipo": "América",
+   "global_america": 3,
+   "global_rayadas": 2
+  },
+  {
+   "partido": "ida",
+   "anota": "Montserrat Saldívar",
+   "equipo": "América",
+   "global_america": 4,
+   "global_rayadas": 2
+  },
+  {
+   "partido": "vuelta",
+   "anota": "Geyse",
+   "equipo": "América",
+   "global_america": 5,
+   "global_rayadas": 2
+  },
+  {
+   "partido": "vuelta",
+   "anota": "Alice Soto",
+   "equipo": "Rayadas",
+   "global_america": 5,
+   "global_rayadas": 3
+  },
+  {
+   "partido": "vuelta",
+   "anota": "Alice Soto",
+   "equipo": "Rayadas",
+   "global_america": 5,
+   "global_rayadas": 4
+  },
+  {
+   "partido": "vuelta",
+   "anota": "Valeria del Campo",
+   "equipo": "Rayadas",
+   "global_america": 5,
+   "global_rayadas": 5
+  },
+  {
+   "partido": "vuelta",
+   "anota": "Scarlett Camberos",
+   "equipo": "América",
+   "global_america": 6,
+   "global_rayadas": 5
+  },
+  {
+   "partido": "vuelta",
+   "anota": "Priscila Flor da Silva",
+   "equipo": "América",
+   "global_america": 7,
+   "global_rayadas": 5
+  }
+ ],
+ "asistencia": {
+  "vuelta": 74095,
+  "record_anterior": 58156,
+  "record_anterior_partido": "América-Pachuca, vuelta de la final del Clausura 2023"
+ },
+ "aumento": 15939,
+ "aumento_pct": 27.4,
+ "fuentes": {
+  "Milenio (ida)": "https://www.milenio.com/futbol/liga-mx/rayadas-vs-america-en-vivo-hoy-final-ida-minuto-minuto-apertura-2026",
+  "Diario de Yucatán (vuelta)": "https://www.yucatan.com.mx/deportes/2026/12/23/las-aguilas-bicampeonas.html",
+  "ESPN (asistencia)": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17670188/liga-femenil-final-record-asistencia-estadio-banorte-america-rayadas",
+  "Wikipedia (1971)": "https://en.wikipedia.org/wiki/List_of_women%27s_association_football_attendance_records"
+ },
+ "licencia": "Hechos de prensa citados con su medio, sin licencia abierta de datos. Wikipedia: CC BY-SA 4.0."
+}

@@ -1,0 +1,376 @@
+{
+ "pieza": "El líder en Navidad",
+ "fuente": "openfootball",
+ "licencia": "CC0 (dominio público)",
+ "versiones": {
+  "england": "6e4993ec11ef5f5951ad0d6406f2c98eafa57c34",
+  "deutschland": "c34532ab6950aa0089ef1c736ffdb8c818c3356f"
+ },
+ "corte": "24 de diciembre de cada temporada",
+ "ligas": {
+  "Premier League": {
+   "temporadas": 34,
+   "lider_campeon": 18,
+   "ultimo_descendio": 30,
+   "detalle": [
+    {
+     "temporada": "1992-93",
+     "lider": "Norwich City",
+     "campeon": "Manchester United",
+     "ultimo": "Nottingham Forest",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "1993-94",
+     "lider": "Manchester United",
+     "campeon": "Manchester United",
+     "ultimo": "Swindon Town",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "1994-95",
+     "lider": "Blackburn Rovers",
+     "campeon": "Blackburn Rovers",
+     "ultimo": "Ipswich Town",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "1995-96",
+     "lider": "Newcastle United",
+     "campeon": "Manchester United",
+     "ultimo": "Bolton Wanderers",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "1996-97",
+     "lider": "Liverpool",
+     "campeon": "Manchester United",
+     "ultimo": "Nottingham Forest",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "1997-98",
+     "lider": "Manchester United",
+     "campeon": "Arsenal",
+     "ultimo": "Barnsley",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "1998-99",
+     "lider": "Aston Villa",
+     "campeon": "Manchester United",
+     "ultimo": "Nottingham Forest",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "1999-00",
+     "lider": "Leeds United",
+     "campeon": "Manchester United",
+     "ultimo": "Sheffield Wednesday",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2000-01",
+     "lider": "Manchester United",
+     "campeon": "Manchester United",
+     "ultimo": "Bradford City",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2001-02",
+     "lider": "Newcastle United",
+     "campeon": "Arsenal",
+     "ultimo": "Ipswich Town",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2002-03",
+     "lider": "Arsenal",
+     "campeon": "Manchester United",
+     "ultimo": "West Ham United",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2003-04",
+     "lider": "Manchester United",
+     "campeon": "Arsenal",
+     "ultimo": "Wolverhampton Wanderers",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2004-05",
+     "lider": "Chelsea",
+     "campeon": "Chelsea",
+     "ultimo": "West Bromwich Albion",
+     "ultimo_descendio": false
+    },
+    {
+     "temporada": "2005-06",
+     "lider": "Chelsea",
+     "campeon": "Chelsea",
+     "ultimo": "Sunderland",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2006-07",
+     "lider": "Manchester United",
+     "campeon": "Manchester United",
+     "ultimo": "Watford",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2007-08",
+     "lider": "Arsenal",
+     "campeon": "Manchester United",
+     "ultimo": "Derby County",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2008-09",
+     "lider": "Liverpool",
+     "campeon": "Manchester United",
+     "ultimo": "West Bromwich Albion",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2009-10",
+     "lider": "Chelsea",
+     "campeon": "Chelsea",
+     "ultimo": "Portsmouth",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2010-11",
+     "lider": "Manchester United",
+     "campeon": "Manchester United",
+     "ultimo": "West Ham United",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2011-12",
+     "lider": "Manchester City",
+     "campeon": "Manchester City",
+     "ultimo": "Blackburn Rovers",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2012-13",
+     "lider": "Manchester United",
+     "campeon": "Manchester United",
+     "ultimo": "Reading",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2013-14",
+     "lider": "Liverpool",
+     "campeon": "Manchester City",
+     "ultimo": "Sunderland",
+     "ultimo_descendio": false
+    },
+    {
+     "temporada": "2014-15",
+     "lider": "Chelsea",
+     "campeon": "Chelsea",
+     "ultimo": "Leicester City",
+     "ultimo_descendio": false
+    },
+    {
+     "temporada": "2015-16",
+     "lider": "Leicester City",
+     "campeon": "Leicester City",
+     "ultimo": "Aston Villa",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2016-17",
+     "lider": "Chelsea",
+     "campeon": "Chelsea",
+     "ultimo": "Hull City",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2017-18",
+     "lider": "Manchester City",
+     "campeon": "Manchester City",
+     "ultimo": "Swansea City",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2018-19",
+     "lider": "Liverpool",
+     "campeon": "Manchester City",
+     "ultimo": "Fulham",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2019-20",
+     "lider": "Liverpool",
+     "campeon": "Liverpool",
+     "ultimo": "Norwich City",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2020-21",
+     "lider": "Liverpool",
+     "campeon": "Manchester City",
+     "ultimo": "Sheffield United",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2021-22",
+     "lider": "Manchester City",
+     "campeon": "Manchester City",
+     "ultimo": "Norwich City",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2022-23",
+     "lider": "Arsenal",
+     "campeon": "Manchester City",
+     "ultimo": "Wolverhampton Wanderers",
+     "ultimo_descendio": false
+    },
+    {
+     "temporada": "2023-24",
+     "lider": "Arsenal",
+     "campeon": "Manchester City",
+     "ultimo": "Sheffield United",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2024-25",
+     "lider": "Liverpool",
+     "campeon": "Liverpool",
+     "ultimo": "Southampton",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2025-26",
+     "lider": "Arsenal",
+     "campeon": "Arsenal",
+     "ultimo": "Wolverhampton Wanderers",
+     "ultimo_descendio": true
+    }
+   ]
+  },
+  "Bundesliga": {
+   "temporadas": 16,
+   "lider_campeon": 13,
+   "ultimo_descendio": 12,
+   "detalle": [
+    {
+     "temporada": "2010-11",
+     "lider": "Dortmund",
+     "campeon": "Dortmund",
+     "ultimo": "Bor Mönchengladbach",
+     "ultimo_descendio": false
+    },
+    {
+     "temporada": "2011-12",
+     "lider": "Bayern München",
+     "campeon": "Dortmund",
+     "ultimo": "Freiburg",
+     "ultimo_descendio": false
+    },
+    {
+     "temporada": "2012-13",
+     "lider": "Bayern München",
+     "campeon": "Bayern München",
+     "ultimo": "Greuther Fürth",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2013-14",
+     "lider": "Bayern München",
+     "campeon": "Bayern München",
+     "ultimo": "Eintracht Braunschweig",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2014-15",
+     "lider": "Bayern München",
+     "campeon": "Bayern München",
+     "ultimo": "Freiburg",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2015-16",
+     "lider": "Bayern München",
+     "campeon": "Bayern München",
+     "ultimo": "Hoffenheim",
+     "ultimo_descendio": false
+    },
+    {
+     "temporada": "2016-17",
+     "lider": "Bayern München",
+     "campeon": "Bayern München",
+     "ultimo": "Darmstadt",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2017-18",
+     "lider": "Bayern München",
+     "campeon": "Bayern München",
+     "ultimo": "Köln",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2018-19",
+     "lider": "Dortmund",
+     "campeon": "Bayern München",
+     "ultimo": "1 Nürnberg",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2019-20",
+     "lider": "RB Leipzig",
+     "campeon": "Bayern München",
+     "ultimo": "Paderborn",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2020-21",
+     "lider": "Bayern München",
+     "campeon": "Bayern München",
+     "ultimo": "Schalke",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2021-22",
+     "lider": "Bayern München",
+     "campeon": "Bayern München",
+     "ultimo": "Greuther Fürth 1903",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2022-23",
+     "lider": "Bayern München",
+     "campeon": "Bayern München",
+     "ultimo": "Schalke",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2023-24",
+     "lider": "Bayer Leverkusen",
+     "campeon": "Bayer Leverkusen",
+     "ultimo": "Darmstadt",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2024-25",
+     "lider": "Bayern München",
+     "campeon": "Bayern München",
+     "ultimo": "Bochum 1848",
+     "ultimo_descendio": true
+    },
+    {
+     "temporada": "2025-26",
+     "lider": "Bayern München",
+     "campeon": "Bayern München",
+     "ultimo": "1 FSV Mainz",
+     "ultimo_descendio": false
+    }
+   ]
+  }
+ }
+}

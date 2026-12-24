@@ -1,0 +1,113 @@
+{
+ "pieza": "La cancha más difícil",
+ "fuente": "openfootball",
+ "licencia": "CC0 (dominio público)",
+ "versiones": {
+  "football.json": "d2e7f3a19cc33c927bc094a6206e6251475cfa20",
+  "south-america": "87c56de7a684f1de9e907e22ea09e990284a3e93",
+  "champions-league": "abfaeddc2ee3d14f99ecc163c9ddb46cb4d67cef",
+  "world": "113452a16d2c081f4dc93a4e67385a5815cb1700"
+ },
+ "partidos": 41349,
+ "torneos": [
+  {
+   "torneo": "Copa Libertadores",
+   "partidos": 2148,
+   "desde": "2012",
+   "hasta": "2026",
+   "gana_casa": 52.2,
+   "empate": 23.5,
+   "gana_visita": 24.3
+  },
+  {
+   "torneo": "Brasil",
+   "partidos": 3317,
+   "desde": "2018",
+   "hasta": "2026",
+   "gana_casa": 47.6,
+   "empate": 27.5,
+   "gana_visita": 24.9
+  },
+  {
+   "torneo": "Champions League",
+   "partidos": 1973,
+   "desde": "2011-12",
+   "hasta": "2025-26",
+   "gana_casa": 47.5,
+   "empate": 20.3,
+   "gana_visita": 32.1
+  },
+  {
+   "torneo": "Colombia",
+   "partidos": 1048,
+   "desde": "2023",
+   "hasta": "2025",
+   "gana_casa": 47.0,
+   "empate": 30.3,
+   "gana_visita": 22.6
+  },
+  {
+   "torneo": "LaLiga",
+   "partidos": 5320,
+   "desde": "2012-13",
+   "hasta": "2025-26",
+   "gana_casa": 46.1,
+   "empate": 25.4,
+   "gana_visita": 28.6
+  },
+  {
+   "torneo": "Premier League",
+   "partidos": 6080,
+   "desde": "2010-11",
+   "hasta": "2025-26",
+   "gana_casa": 44.7,
+   "empate": 24.2,
+   "gana_visita": 31.0
+  },
+  {
+   "torneo": "Bundesliga",
+   "partidos": 4896,
+   "desde": "2010-11",
+   "hasta": "2025-26",
+   "gana_casa": 44.7,
+   "empate": 24.4,
+   "gana_visita": 30.9
+  },
+  {
+   "torneo": "Liga MX",
+   "partidos": 4967,
+   "desde": "2010-11",
+   "hasta": "2024-25",
+   "gana_casa": 44.4,
+   "empate": 27.3,
+   "gana_visita": 28.3
+  },
+  {
+   "torneo": "Ligue 1",
+   "partidos": 4236,
+   "desde": "2014-15",
+   "hasta": "2025-26",
+   "gana_casa": 44.1,
+   "empate": 25.3,
+   "gana_visita": 30.5
+  },
+  {
+   "torneo": "Argentina",
+   "partidos": 2434,
+   "desde": "2018-19",
+   "hasta": "2025",
+   "gana_casa": 43.3,
+   "empate": 30.6,
+   "gana_visita": 26.1
+  },
+  {
+   "torneo": "Serie A",
+   "partidos": 4930,
+   "desde": "2013-14",
+   "hasta": "2025-26",
+   "gana_casa": 42.6,
+   "empate": 25.8,
+   "gana_visita": 31.5
+  }
+ ]
+}

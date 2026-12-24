@@ -113,6 +113,8 @@ publicación social, sin datos fabricados. F1: ver sección propia.
 - Dropback = qb_dropback con pasador + scrambles atribuidos al QB que
   corre (en los datos el scramble no trae pasador); sin spikes/kneels.
   Incluye sacks e intercepciones.
+- **Refresco del 24 dic 2026 (semana 15, 224 partidos):** Purdy +0.330 (433 db), Josh Allen +0.187, Burrow +0.176, Goff +0.174, Prescott +0.166.
+  Sin scrambles y con `qb_epa`, el segundo sería Goff (+0.189) y Allen, quinto: la página cuenta scrambles y usa `epa`. Lo de abajo es el corte del 13 dic.
 - QBs ≥200 dropbacks (29): 1º Brock Purdy (SF) +0.346 EPA/db, 363 db,
   27 TD/5 INT, CPOE +7.0. 2º Joe Burrow +0.203 (CPOE +7.9). Mahomes
   +0.184, Goff +0.177, Prescott +0.167. Último Daniel Jones −0.195.

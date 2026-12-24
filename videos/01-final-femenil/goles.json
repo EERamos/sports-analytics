@@ -1,0 +1,78 @@
+{
+ "pieza": "Doce goles y un 5-5",
+ "torneo": "Liga MX Femenil, Apertura 2026",
+ "goles": [
+  {
+   "partido": "ida",
+   "equipo": "Rayadas",
+   "anota": "Diana García"
+  },
+  {
+   "partido": "ida",
+   "equipo": "Rayadas",
+   "anota": "Lucía García"
+  },
+  {
+   "partido": "ida",
+   "equipo": "América",
+   "anota": "Irene Guerrero"
+  },
+  {
+   "partido": "ida",
+   "equipo": "América",
+   "anota": "Scarlett Camberos"
+  },
+  {
+   "partido": "ida",
+   "equipo": "América",
+   "anota": "Irene Guerrero"
+  },
+  {
+   "partido": "ida",
+   "equipo": "América",
+   "anota": "Montserrat Saldívar"
+  },
+  {
+   "partido": "vuelta",
+   "equipo": "América",
+   "anota": "Geyse"
+  },
+  {
+   "partido": "vuelta",
+   "equipo": "Rayadas",
+   "anota": "Alice Soto"
+  },
+  {
+   "partido": "vuelta",
+   "equipo": "Rayadas",
+   "anota": "Alice Soto"
+  },
+  {
+   "partido": "vuelta",
+   "equipo": "Rayadas",
+   "anota": "Valeria del Campo"
+  },
+  {
+   "partido": "vuelta",
+   "equipo": "América",
+   "anota": "Scarlett Camberos"
+  },
+  {
+   "partido": "vuelta",
+   "equipo": "América",
+   "anota": "Priscila Flor da Silva"
+  }
+ ],
+ "asistencia": {
+  "vuelta": 74095,
+  "record_anterior": 58156,
+  "record_anterior_partido": "América-Pachuca, vuelta de la final del Clausura 2023"
+ },
+ "fuentes": {
+  "Milenio (ida)": "https://www.milenio.com/futbol/liga-mx/rayadas-vs-america-en-vivo-hoy-final-ida-minuto-minuto-apertura-2026",
+  "Diario de Yucatán (vuelta)": "https://www.yucatan.com.mx/deportes/2026/12/23/las-aguilas-bicampeonas.html",
+  "ESPN (asistencia)": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17670188/liga-femenil-final-record-asistencia-estadio-banorte-america-rayadas",
+  "Wikipedia (1971)": "https://en.wikipedia.org/wiki/List_of_women%27s_association_football_attendance_records"
+ },
+ "licencia": "Hechos de prensa citados con su medio, sin licencia abierta de datos. Wikipedia: CC BY-SA 4.0."
+}

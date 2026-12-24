@@ -12,10 +12,10 @@ DATA = json.loads((Path(__file__).resolve().parents[1]
 def test_meta_coverage():
     meta = DATA["meta"]
     assert meta["season"] == 2026
-    assert meta["weeks_included"] == list(range(1, 15))
-    # Refresco del 2026-12-13 (scripts/refresh_nfl_epa.py): semana 14 parcial.
-    assert meta["games"] == 203
-    assert meta["last_game_date"] == "2026-12-13"
+    assert meta["weeks_included"] == list(range(1, 16))
+    # Refresco del 2026-12-24 (scripts/refresh_nfl_epa.py): semana 15 completa.
+    assert meta["games"] == 224
+    assert meta["last_game_date"] == "2026-12-21"
 
 
 def test_qbs_consistent_and_sorted():
@@ -33,10 +33,10 @@ def test_qbs_consistent_and_sorted():
 def test_headline_qbs():
     qualified = [q for q in DATA["qbs"] if q["dropbacks"] >= 200]
     assert qualified[0]["name"] == "Brock Purdy"
-    assert qualified[0]["epa_per_dropback"] == 0.346
-    assert qualified[1]["name"] == "Joe Burrow"
-    assert qualified[1]["epa_per_dropback"] == 0.186
-    assert max(qualified, key=lambda q: q["cpoe"])["name"] == "Joe Burrow"
+    assert qualified[0]["epa_per_dropback"] == 0.33
+    assert qualified[1]["name"] == "Josh Allen"
+    assert qualified[1]["epa_per_dropback"] == 0.187
+    assert max(qualified, key=lambda q: q["cpoe"])["name"] == "Drake Maye"
     assert qualified[-1]["name"] == "Daniel Jones"
 
 
