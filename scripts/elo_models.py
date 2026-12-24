@@ -41,9 +41,11 @@ import io
 import json
 import math
 import urllib.request
-from collections import Counter, defaultdict
-from datetime import date
+from collections import defaultdict
+from collections.abc import Iterable, Mapping
+from datetime import date, datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 REPO = Path(__file__).resolve().parents[1]
 TODAY = date.today().isoformat()
@@ -96,17 +98,34 @@ RONDAS_NFL = {"WC": "Comodines", "DIV": "Ronda divisional",
               "CON": "Final de conferencia", "SB": "Super Bowl"}
 
 
-def proxima_semana_nfl(futuros: list[dict]) -> int | None:
-    """Semana que toca predecir, o None si ya no hay partidos.
+ESTE = ZoneInfo("America/New_York")  # nflverse da los horarios en hora del Este
+DIAS_ADELANTE = 14  # el Super Bowl se juega dos semanas después de las finales de conferencia
 
-    En temporada regular exige 8 partidos o más, para dejar fuera la semana en curso.
-    En playoffs basta uno: las rondas tienen 6, 4, 2 y 1.
+
+def inicio_nfl(g: Mapping[str, str]) -> datetime:
+    """Hora de inicio del partido. Si todavía no tiene hora, cuenta desde el principio del día."""
+    return datetime.fromisoformat(f"{g['gameday']}T{g['gametime'] or '00:00'}").replace(tzinfo=ESTE)
+
+
+def proxima_jornada_nfl(juegos: Iterable[dict[str, str]], ahora: datetime) -> list[dict[str, str]]:
+    """Partidos que toca predecir: los que no han empezado de la semana más próxima.
+
+    Si la semana anterior sigue en juego no devuelve nada, porque sus resultados cambian el modelo.
+    Un partido sin marcador un día después de empezar (suspendido o sin capturar) ya no detiene al resto.
     """
-    cuenta = Counter((int(g["week"]), g["game_type"] == "REG") for g in futuros)
-    return min((w for (w, regular), c in cuenta.items() if c >= 8 or not regular), default=None)
+    sin_marcador = [g for g in juegos if not g["home_score"]]
+    limite = ahora + timedelta(days=DIAS_ADELANTE)
+    por_empezar = sorted((g for g in sin_marcador if ahora < inicio_nfl(g) <= limite), key=inicio_nfl)
+    if not por_empezar:
+        return []
+    semana = por_empezar[0]["week"]
+    en_juego = [g for g in sin_marcador if ahora - timedelta(days=1) < inicio_nfl(g) <= ahora]
+    if any(g["week"] != semana for g in en_juego):
+        return []
+    return [g for g in por_empezar if g["week"] == semana]
 
 
-def nfl() -> dict:
+def nfl(ahora: datetime) -> dict:
     games = fetch_csv(
         "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
         REPO / "nfl/cache/games.csv")
@@ -151,20 +170,15 @@ def nfl() -> dict:
           "record": "-".join(map(str, record[t][:2])) + (f"-{record[t][2]}" if record[t][2] else "")}
          for t in NFL_TEAMS),
         key=lambda r: -r["elo"])
-    # Predicciones: primera semana completa posterior a la fecha de corte.
-    # La semana en curso al publicar queda fuera a propósito.
-    future = [g for g in games if not g["home_score"] and g["gameday"] > TODAY]
-    first_week = proxima_semana_nfl(future)
+    proximos = proxima_jornada_nfl(games, ahora)
     preds = []
-    for g in future:
-        if int(g["week"]) != first_week:
-            continue
+    for g in proximos:
         hfa = 0.0 if g["location"] == "Neutral" else 48.0
         diff = elo[g["home_team"]] + hfa - elo[g["away_team"]]
         p = expected(diff)
         preds.append({
             "id": f"nfl-{g['game_id']}", "sport": "NFL", "date": g["gameday"],
-            "event": f"{RONDAS_NFL.get(g['game_type'], f'Semana {first_week}')} · {g['away_team']} @ {g['home_team']}",
+            "event": f"{RONDAS_NFL.get(g['game_type'], 'Semana ' + g['week'])} · {g['away_team']} @ {g['home_team']}",
             "matchup": f"{NFL_TEAMS[g['away_team']]} @ {NFL_TEAMS[g['home_team']]}",
             "pick": g["home_team"] if p >= 0.5 else g["away_team"],
             "prob_pick": round(max(p, 1 - p), 4),
@@ -177,7 +191,7 @@ def nfl() -> dict:
     bt["home_always_2024-2026"] = {"n": len(ha),
         "accuracy": round(sum(y for _, y in ha) / len(ha), 4)}
     return {"ratings": ratings, "backtest": bt, "predictions": preds,
-            "cutoff": last_played, "pred_week": first_week,
+            "cutoff": last_played, "pred_week": int(proximos[0]["week"]) if proximos else None,
             "params": {"initial": 1500, "k": 20, "hfa": 48,
                        "season_regression": "1/3 hacia 1500",
                        "margin": "ln(|m|+1)*2.2/(2.2+0.001*diff_ganador)"}}
@@ -267,7 +281,7 @@ def ufc() -> dict:
 
 
 def main() -> None:
-    data = {"generated": TODAY, "nfl": nfl(), "nba": nba(), "ufc": ufc()}
+    data = {"generated": TODAY, "nfl": nfl(datetime.now(ESTE)), "nba": nba(), "ufc": ufc()}
     out = REPO / "docs/data/elo.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

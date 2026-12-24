@@ -1,2 +1,3 @@
 # Refresco de datos
 - NFL EPA: `.venv/bin/python scripts/refresh_nfl_epa.py [--season AAAA]` descarga play-by-play de nflverse (release pbp), regenera `docs/data/nfl_qb_epa.json` y estampa `refrescado_utc` + fuente. El corte real sale de los datos (última semana/partido).
+- Pronósticos de la NFL: `python -X utf8 scripts/elo_nfl_publicar.py`, cada miércoles por la tarde. Anota resultados, congela la siguiente semana (`elo_nfl_semana.py`), revisa que nada guardado haya cambiado y sube solo `docs/data/elo_registry.json` y `docs/elo-data.js`. Trabaja en una copia temporal de `origin/main`, así que no sube cambios a medias. Si algo no cuadra no sube nada y sale con error; una línea `AVISO` señala pronósticos perdidos o sin guardar.
