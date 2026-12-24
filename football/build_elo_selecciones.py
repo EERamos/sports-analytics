@@ -326,7 +326,7 @@ def page_html(data):
 </main>
 <footer>
   <div class="rule-double" aria-hidden="true"></div>
-  <p class="foot-name">Sports Analytics — Eduardo Ramos</p>
+  <p class="foot-name">Deporte con Datos</p>
   <nav aria-label="Proyectos hermanos">
     <a href="https://github.com/EERamos/sports-analytics">Repositorio en GitHub</a>
     <a href="https://eeramos.github.io/sports-finance-analytics/">Sports + Finance</a>

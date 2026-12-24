@@ -1,6 +1,6 @@
 [project]
 name = "sports-analytics"
 version = "0.1.0"
-description = "Sports data science by **Eduardo Ramos, CFA**, quant methods applied to"
+description = "Sports data science by Deporte con Datos, quant methods applied to"
 requires-python = ">=3.10"
 dependencies = ["pandas","numpy","matplotlib","seaborn","scipy","scikit-learn","jupyter","fastf1","statsbombpy","mplsoccer","nba_api","nflreadpy","pybaseball"]

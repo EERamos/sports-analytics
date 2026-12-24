@@ -9,7 +9,7 @@ los datos, el código y los gráficos que alimentan la cuenta y su sitio.
 Si un número no se puede reproducir desde aquí, no se publica.
 
 
-Ciencia de datos deportiva por **Eduardo Ramos**, métodos cuantitativos
+Ciencia de datos deportiva de **Deporte con Datos**, métodos cuantitativos
 aplicados a fútbol, Fórmula 1, NBA, NFL, MLB y tenis. Cada análisis es reproducible:
 datos, código, gráficos y fecha de corte incluidos. Si no se puede reproducir,
 no se publica.
