@@ -312,27 +312,26 @@ pagina("no-se-caen.html", "¿Por qué no se caen?", f'La física de una moto inc
                  f'<strong>Para repetirlo:</strong> <a href="{REPO}47-no-se-caen">calculo.py y resultado.json</a>.']))
 
 # ---------- 28. El superlíder
-y = lee("28-superlider")
-EQ.update({"Deportivo Toluca": "Toluca", "Pumas UNAM": "Pumas", "Atlas Guadalajara": "Atlas", "Atlético San Luis": "San Luis"})
-pagina("superlider.html", "La maldición del superlíder", f'En {y["torneos"]} torneos de Liga MX, el primer lugar fue campeón {y["lider_campeon"]} veces y perdió {y["lider_pierde_final"]} finales.',
-       "Futbol · Liga MX · Apertura 2010 a Clausura 2025",
-       lede("No hay maldición: ganar tres series es difícil", f'En {y["torneos"]} torneos, el superlíder llegó a {y["lider_en_final"]} finales. Ganó {y["lider_campeon"]} y perdió {y["lider_pierde_final"]}.',
-            "Si el título se sorteara entre los ocho de la liguilla, al primero le tocaría uno de cada ocho. Gana casi uno de cada cuatro.")
-       + kpis([("Superlíder campeón", f'{y["lider_campeon"]} de {y["torneos"]}', "torneos"), ("Finales del superlíder", y["lider_en_final"], f'perdió {y["lider_pierde_final"]}'), ("Segundo lugar campeón", y["campeon_por_puesto"]["2"], "veces"), ("Octavo lugar campeón", y["campeon_por_puesto"]["8"], "veces")])
-       + bloque("De qué lugar salió el campeón", "Puesto en la tabla de la fase regular.", tabla("Campeones según su lugar en la tabla", ["Lugar", "Títulos"], [[k, v] for k, v in y["campeon_por_puesto"].items()], (0, 1)))
-       + bloque("Torneo por torneo", "Quién fue primero y quién se llevó el título.", tabla("Superlíder y campeón", ["Torneo", "Superlíder", "¿Llegó a la final?", "Campeón", "Lugar del campeón"], [[r["torneo"], eq(r["lider"]), "Sí" if r["lider_en_final"] else "No", eq(r["campeon"]), r["puesto_campeon"]] for r in reversed(y["detalle"])], (4,)))
-       + metodo(['<strong>Datos:</strong> <a href="https://github.com/openfootball">openfootball</a>, dominio público (CC0). La tabla se rehizo partido por partido.',
-                 "<strong>Faltan los torneos más recientes:</strong> la fuente llega a mayo de 2025.",
-                 "<strong>Son 29 torneos y no 30:</strong> el Clausura 2020 se canceló y no tuvo campeón. Que el segundo lugar tenga más títulos que el primero puede ser casualidad: no quiere decir que convenga quedar segundo.",
-                 "<strong>El formato cambió:</strong> desde el Apertura 2020, todos los torneos de esta lista tuvieron repechaje o play-in antes de la liguilla.",
-                 f'<strong>Para repetirlo:</strong> <a href="{REPO}28-superlider">datos y conteo</a>.']))
-
-# ---------- 60. El último cuarto de hora
 # Revisión exacta de cada artículo de Wikipedia en español: de ahí salieron los datos
 wiki = lambda r, texto: f'<a href="https://es.wikipedia.org/w/index.php?oldid={r}">{texto}</a>'
 REV = {"Apertura 2023": 176363956, "Clausura 2024": 175573377, "Apertura 2024": 176364147, "Clausura 2025": 176364021, "Apertura 2025": 176739849, "Clausura 2026": 176873953, "Apertura 2026": 176841733}
 revs = lambda *ts: ", ".join(wiki(REV[k], k) for k in (ts or REV))
 ADAPTA = "Los datos adaptados de Wikipedia se comparten con su misma licencia, CC BY-SA 4.0."
+y = lee("28-superlider")
+EQ.update({"Deportivo Toluca": "Toluca", "Pumas UNAM": "Pumas", "Atlas Guadalajara": "Atlas", "Atlético San Luis": "San Luis"})
+pagina("superlider.html", "La maldición del superlíder", f'En {y["torneos"]} torneos de Liga MX, el primer lugar fue campeón {y["lider_campeon"]} veces y perdió {y["lider_pierde_final"]} finales.',
+       "Futbol · Liga MX · Apertura 2010 a Apertura 2026",
+       lede("No hay maldición: ganar tres series es difícil", f'En {y["torneos"]} torneos, el superlíder llegó a {y["lider_en_final"]} finales. Ganó {y["lider_campeon"]} y perdió {y["lider_pierde_final"]}.',
+            "Si el título se sorteara entre los ocho de la liguilla, al primero le tocaría uno de cada ocho. Gana uno de cada cuatro.")
+       + kpis([("Superlíder campeón", f'{y["lider_campeon"]} de {y["torneos"]}', "torneos"), ("Finales del superlíder", y["lider_en_final"], f'perdió {y["lider_pierde_final"]}'), ("Segundo lugar campeón", y["campeon_por_puesto"]["2"], "veces"), ("Octavo lugar campeón", y["campeon_por_puesto"]["8"], "veces")])
+       + bloque("De qué lugar salió el campeón", "Puesto en la tabla de la fase regular.", tabla("Campeones según su lugar en la tabla", ["Lugar", "Títulos"], [[k, v] for k, v in y["campeon_por_puesto"].items()], (0, 1)))
+       + bloque("Torneo por torneo", "Quién fue primero y quién se llevó el título.", tabla("Superlíder y campeón", ["Torneo", "Superlíder", "¿Llegó a la final?", "Campeón", "Lugar del campeón"], [[r["torneo"], eq(r["lider"]), "Sí" if r["lider_en_final"] else "No", eq(r["campeon"]), r["puesto_campeon"]] for r in reversed(y["detalle"])], (4,)))
+       + metodo([f'<strong>Datos:</strong> <a href="https://github.com/openfootball">openfootball</a> (CC0) hasta el Clausura 2025; después, Wikipedia en español ({revs("Apertura 2025", "Clausura 2026", "Apertura 2026")}). La tabla se rehizo partido por partido. {ADAPTA}',
+                 "<strong>Son 32 torneos y no 33:</strong> el Clausura 2020 se canceló y no tuvo campeón. Que el segundo lugar tenga más títulos que el primero puede ser casualidad: no quiere decir que convenga quedar segundo.",
+                 "<strong>El formato cambió:</strong> del Apertura 2020 al Apertura 2025 hubo repechaje o play-in antes de la liguilla. En los dos torneos de 2026 pasaron directo los ocho primeros.",
+                 f'<strong>Para repetirlo:</strong> <a href="{REPO}28-superlider">datos y conteo</a>.']))
+
+# ---------- 60. El último cuarto de hora
 q = lee("60-ultimo-cuarto")
 LQ, WQ = q["liga_mx"], q["mundial"]
 pagina("ultimo-cuarto.html", "El último cuarto de hora no dura quince minutos", f'De {LQ["goles"]} goles del Clausura 2026 de Liga MX, {LQ["ultimo_con_agregado"]} cayeron después del minuto 75, y {LQ["agregado_final"]} de ellos en el tiempo agregado.',

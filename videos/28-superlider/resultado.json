@@ -1,16 +1,16 @@
 {
  "pieza": "La maldición del superlíder",
- "fuente": "openfootball",
- "licencia": "CC0 (dominio público)",
+ "fuente": "openfootball hasta el Clausura 2025; Wikipedia en español del Apertura 2025 al Apertura 2026",
+ "licencia": "CC0 (dominio público) y CC BY-SA 4.0",
  "version": "113452a16d2c081f4dc93a4e67385a5815cb1700",
- "torneos": 29,
- "lider_campeon": 7,
- "lider_en_final": 16,
- "lider_pierde_final": 9,
+ "torneos": 32,
+ "lider_campeon": 8,
+ "lider_en_final": 19,
+ "lider_pierde_final": 11,
  "campeon_por_puesto": {
-  "1": 7,
-  "2": 9,
-  "3": 5,
+  "1": 8,
+  "2": 10,
+  "3": 6,
   "4": 2,
   "5": 1,
   "6": 0,
@@ -249,6 +249,30 @@
    "puesto_campeon": 1,
    "lider_en_final": true,
    "campeon_cierra_en_casa": true
+  },
+  {
+   "torneo": "Apertura 2025",
+   "lider": "Toluca",
+   "campeon": "Toluca",
+   "puesto_campeon": 1,
+   "lider_en_final": true,
+   "campeon_cierra_en_casa": true
+  },
+  {
+   "torneo": "Clausura 2026",
+   "lider": "Pumas",
+   "campeon": "Cruz Azul",
+   "puesto_campeon": 3,
+   "lider_en_final": true,
+   "campeon_cierra_en_casa": false
+  },
+  {
+   "torneo": "Apertura 2026",
+   "lider": "Deportivo Guadalajara",
+   "campeon": "Cruz Azul",
+   "puesto_campeon": 2,
+   "lider_en_final": true,
+   "campeon_cierra_en_casa": false
   }
  ]
 }

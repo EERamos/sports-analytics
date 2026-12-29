@@ -1,4 +1,4 @@
-"""¿Hay maldición del superlíder? Liga MX, Apertura 2010 a Clausura 2025. Entrada: torneos.json, un renglón por torneo (openfootball, CC0)."""
+"""¿Hay maldición del superlíder? Liga MX, Apertura 2010 a Apertura 2026. Entrada: torneos.json, un renglón por torneo (openfootball, CC0, y Wikipedia, CC BY-SA 4.0)."""
 import json
 from collections import Counter
 from pathlib import Path
@@ -12,5 +12,5 @@ sal = dict(pieza="La maldición del superlíder", fuente=E["fuente"], licencia=E
            campeon_por_puesto={str(k): c[k] for k in range(1, 9)}, detalle=T)
 (A / "resultado.json").write_text(json.dumps(sal, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
 print(sal["campeon_por_puesto"], sum(c.values()))
-assert (len(T), c[1], fin, fin - c[1], c[2], c[8]) == (29, 7, 16, 9, 9, 4) and sum(c.values()) == 29
+assert (len(T), c[1], fin, fin - c[1], c[2], c[8]) == (32, 8, 19, 11, 10, 4) and sum(c.values()) == 32
 print("Todas las cifras del video coinciden")
