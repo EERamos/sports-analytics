@@ -1,0 +1,150 @@
+{
+ "torneo": "Clausura 2027",
+ "empezo": "2026-12-29",
+ "reglas": [
+  "Cada pronóstico se guarda antes de que empiece el partido y no se edita después.",
+  "Si un partido se mueve de fecha, vale el pronóstico que ya estaba guardado.",
+  "Un partido que empezó sin pronóstico se queda sin él. No se rellena hacia atrás.",
+  "Un resultado se anota cuando Wikipedia y TheSportsDB dicen lo mismo.",
+  "Si un resultado se corrige después, lo anotado se conserva y la corrección se agrega aparte. El modelo se califica con lo que se anotó primero; la prueba abierta cuenta el resultado oficial final.",
+  "El modelo no cambia durante el torneo."
+ ],
+ "sin_saber_nada": [
+  0.4392,
+  0.2722,
+  0.2886
+ ],
+ "prueba_abierta": {
+  "fijada": "2026-12-27",
+  "publicada": "2026-12-29",
+  "pregunta": "¿Se acabó la ventaja de jugar en casa en Liga MX?",
+  "triunfos_de_local_o_menos": 52,
+  "no_alcanza_hasta": 57,
+  "partidos": 153,
+  "que_cuenta": "Partidos de la fase regular que gana el equipo local, según el resultado oficial final.",
+  "si_faltan_partidos": "Se rehace la cuenta con los que se jueguen y con la misma exigencia: que por pura suerte pase en menos de 1 de cada 100 torneos."
+ },
+ "pronosticos": [
+  {
+   "id": "c2027-01-atlante-queretaro",
+   "jornada": 1,
+   "inicio": "2027-01-08T19:00:00-06:00",
+   "local": "Atlante",
+   "visita": "Querétaro",
+   "prob": [
+    0.4173,
+    0.2929,
+    0.2898
+   ],
+   "guardado": "2026-12-29T15:08-06:00"
+  },
+  {
+   "id": "c2027-01-atlas-leon",
+   "jornada": 1,
+   "inicio": "2027-01-08T21:00:00-06:00",
+   "local": "Atlas",
+   "visita": "León",
+   "prob": [
+    0.4261,
+    0.266,
+    0.3079
+   ],
+   "guardado": "2026-12-29T15:08-06:00"
+  },
+  {
+   "id": "c2027-01-juarez-cruz-azul",
+   "jornada": 1,
+   "inicio": "2027-01-08T21:00:00-06:00",
+   "local": "Juárez",
+   "visita": "Cruz Azul",
+   "prob": [
+    0.258,
+    0.2448,
+    0.4972
+   ],
+   "guardado": "2026-12-29T15:08-06:00"
+  },
+  {
+   "id": "c2027-01-san-luis-pumas",
+   "jornada": 1,
+   "inicio": "2027-01-09T17:00:00-06:00",
+   "local": "San Luis",
+   "visita": "Pumas",
+   "prob": [
+    0.3736,
+    0.2715,
+    0.3549
+   ],
+   "guardado": "2026-12-29T15:08-06:00"
+  },
+  {
+   "id": "c2027-01-america-necaxa",
+   "jornada": 1,
+   "inicio": "2027-01-09T19:00:00-06:00",
+   "local": "América",
+   "visita": "Necaxa",
+   "prob": [
+    0.6117,
+    0.2223,
+    0.166
+   ],
+   "guardado": "2026-12-29T15:08-06:00"
+  },
+  {
+   "id": "c2027-01-tigres-santos",
+   "jornada": 1,
+   "inicio": "2027-01-09T19:00:00-06:00",
+   "local": "Tigres",
+   "visita": "Santos",
+   "prob": [
+    0.5462,
+    0.2524,
+    0.2014
+   ],
+   "guardado": "2026-12-29T15:08-06:00"
+  },
+  {
+   "id": "c2027-01-tijuana-guadalajara",
+   "jornada": 1,
+   "inicio": "2027-01-09T21:00:00-06:00",
+   "local": "Tijuana",
+   "visita": "Guadalajara",
+   "prob": [
+    0.3469,
+    0.2894,
+    0.3637
+   ],
+   "guardado": "2026-12-29T15:08-06:00"
+  },
+  {
+   "id": "c2027-01-toluca-puebla",
+   "jornada": 1,
+   "inicio": "2027-01-10T18:00:00-06:00",
+   "local": "Toluca",
+   "visita": "Puebla",
+   "prob": [
+    0.6616,
+    0.2045,
+    0.1339
+   ],
+   "guardado": "2026-12-29T15:08-06:00"
+  },
+  {
+   "id": "c2027-01-pachuca-monterrey",
+   "jornada": 1,
+   "inicio": "2027-01-10T20:00:00-06:00",
+   "local": "Pachuca",
+   "visita": "Monterrey",
+   "prob": [
+    0.456,
+    0.2616,
+    0.2824
+   ],
+   "guardado": "2026-12-29T15:08-06:00"
+  }
+ ],
+ "resultados": [],
+ "correcciones": [],
+ "revision_wikipedia": 176852890,
+ "actualizado": "2026-12-29T15:08-06:00"
+}
