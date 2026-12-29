@@ -1,0 +1,37 @@
+{
+ "pieza": "El último cuarto de hora no dura quince minutos",
+ "liga_mx": {
+  "goles": 419,
+  "tramos": {
+   "1 a 15": 48,
+   "16 a 30": 49,
+   "31 a 45": 66,
+   "46 a 60": 62,
+   "61 a 75": 63,
+   "76 a 90": 69
+  },
+  "agregado_primer_tiempo": 28,
+  "agregado_final": 34,
+  "ultimo_con_agregado": 103,
+  "ultimo_pct": 24.6,
+  "agregado_final_uno_de_cada": 12.3,
+  "de_mas": 40
+ },
+ "mundial": {
+  "goles": 300,
+  "tramos": {
+   "1 a 15": 39,
+   "16 a 30": 33,
+   "31 a 45": 43,
+   "46 a 60": 51,
+   "61 a 75": 42,
+   "76 a 90": 47
+  },
+  "agregado_primer_tiempo": 11,
+  "agregado_final": 34,
+  "ultimo_con_agregado": 81,
+  "ultimo_pct": 27.0,
+  "agregado_final_uno_de_cada": 8.8,
+  "de_mas": 37
+ }
+}

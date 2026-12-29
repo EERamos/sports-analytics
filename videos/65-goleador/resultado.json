@@ -1,0 +1,278 @@
+{
+ "pieza": "¿Qué le pasa al goleador?",
+ "torneos": [
+  "A2023",
+  "C2024",
+  "A2024",
+  "C2025",
+  "A2025",
+  "C2026",
+  "A2026"
+ ],
+ "maximo_antes": 14,
+ "rondon": 17,
+ "doce_o_mas": {
+  "casos": 9,
+  "repiten": 4,
+  "detalle": [
+   {
+    "torneo": "A2024",
+    "jugador": "Paulinho",
+    "club": "Toluca",
+    "goles": 13,
+    "siguiente": 12
+   },
+   {
+    "torneo": "C2025",
+    "jugador": "Paulinho",
+    "club": "Toluca",
+    "goles": 12,
+    "siguiente": 12
+   },
+   {
+    "torneo": "C2025",
+    "jugador": "José Raúl Zúñiga",
+    "club": "Tijuana",
+    "goles": 12,
+    "siguiente": null
+   },
+   {
+    "torneo": "C2025",
+    "jugador": "Uroš Đurđević",
+    "club": "Atlas",
+    "goles": 12,
+    "siguiente": 7
+   },
+   {
+    "torneo": "A2025",
+    "jugador": "Paulinho",
+    "club": "Toluca",
+    "goles": 12,
+    "siguiente": 6
+   },
+   {
+    "torneo": "A2025",
+    "jugador": "Armando González",
+    "club": "Guadalajara",
+    "goles": 12,
+    "siguiente": 12
+   },
+   {
+    "torneo": "A2025",
+    "jugador": "João Pedro",
+    "club": "San Luis",
+    "goles": 12,
+    "siguiente": 14
+   },
+   {
+    "torneo": "C2026",
+    "jugador": "João Pedro",
+    "club": "San Luis",
+    "goles": 14,
+    "siguiente": null
+   },
+   {
+    "torneo": "C2026",
+    "jugador": "Armando González",
+    "club": "Guadalajara",
+    "goles": 12,
+    "siguiente": null
+   }
+  ]
+ },
+ "ocho_o_nueve": {
+  "casos": 23,
+  "repiten": 0,
+  "detalle": [
+   {
+    "torneo": "A2023",
+    "jugador": "André-Pierre Gignac",
+    "club": "Tigres",
+    "goles": 9,
+    "siguiente": null
+   },
+   {
+    "torneo": "A2023",
+    "jugador": "Carlos González",
+    "club": "Tijuana",
+    "goles": 9,
+    "siguiente": null
+   },
+   {
+    "torneo": "A2023",
+    "jugador": "Ángel Sepúlveda",
+    "club": "Querétaro / Cruz Azul",
+    "goles": 9,
+    "siguiente": null
+   },
+   {
+    "torneo": "A2023",
+    "jugador": "César Huerta",
+    "club": "Pumas",
+    "goles": 8,
+    "siguiente": null
+   },
+   {
+    "torneo": "A2023",
+    "jugador": "Juan Brunetta",
+    "club": "Santos",
+    "goles": 8,
+    "siguiente": 7
+   },
+   {
+    "torneo": "C2024",
+    "jugador": "Uriel Antuna",
+    "club": "Cruz Azul",
+    "goles": 8,
+    "siguiente": null
+   },
+   {
+    "torneo": "C2024",
+    "jugador": "Salomón Rondón",
+    "club": "Pachuca",
+    "goles": 8,
+    "siguiente": null
+   },
+   {
+    "torneo": "C2024",
+    "jugador": "Díber Cambindo",
+    "club": "Necaxa",
+    "goles": 8,
+    "siguiente": null
+   },
+   {
+    "torneo": "C2024",
+    "jugador": "Federico Viñas",
+    "club": "León",
+    "goles": 8,
+    "siguiente": null
+   },
+   {
+    "torneo": "A2024",
+    "jugador": "Ángel Sepúlveda",
+    "club": "Cruz Azul",
+    "goles": 9,
+    "siguiente": null
+   },
+   {
+    "torneo": "A2024",
+    "jugador": "Sergio Canales",
+    "club": "Monterrey",
+    "goles": 8,
+    "siguiente": null
+   },
+   {
+    "torneo": "A2024",
+    "jugador": "Henry Martín",
+    "club": "América",
+    "goles": 8,
+    "siguiente": null
+   },
+   {
+    "torneo": "C2025",
+    "jugador": "Alexis Vega",
+    "club": "Toluca",
+    "goles": 9,
+    "siguiente": null
+   },
+   {
+    "torneo": "C2025",
+    "jugador": "John Kennedy",
+    "club": "Pachuca",
+    "goles": 9,
+    "siguiente": null
+   },
+   {
+    "torneo": "C2025",
+    "jugador": "Salomón Rondón",
+    "club": "Pachuca",
+    "goles": 9,
+    "siguiente": null
+   },
+   {
+    "torneo": "C2025",
+    "jugador": "José Paradela",
+    "club": "Necaxa",
+    "goles": 8,
+    "siguiente": null
+   },
+   {
+    "torneo": "A2025",
+    "jugador": "Sergio Canales",
+    "club": "Monterrey",
+    "goles": 9,
+    "siguiente": null
+   },
+   {
+    "torneo": "A2025",
+    "jugador": "Germán Berterame",
+    "club": "Monterrey",
+    "goles": 9,
+    "siguiente": null
+   },
+   {
+    "torneo": "A2025",
+    "jugador": "Juan Brunetta",
+    "club": "Tigres",
+    "goles": 8,
+    "siguiente": 7
+   },
+   {
+    "torneo": "A2025",
+    "jugador": "Ángel Correa",
+    "club": "Tigres",
+    "goles": 8,
+    "siguiente": 6
+   },
+   {
+    "torneo": "A2025",
+    "jugador": "Óscar Estupiñán",
+    "club": "Juárez",
+    "goles": 8,
+    "siguiente": 6
+   },
+   {
+    "torneo": "C2026",
+    "jugador": "Robert Morales",
+    "club": "Pumas",
+    "goles": 8,
+    "siguiente": null
+   },
+   {
+    "torneo": "C2026",
+    "jugador": "Díber Cambindo",
+    "club": "León",
+    "goles": 8,
+    "siguiente": null
+   }
+  ]
+ },
+ "diez_u_once": {
+  "casos": 3,
+  "en_letra": "tres",
+  "quienes": "Harold Preciado, Guillermo Martínez y Díber Cambindo",
+  "detalle": [
+   {
+    "torneo": "A2023",
+    "jugador": "Harold Preciado",
+    "club": "Santos",
+    "goles": 11,
+    "siguiente": null
+   },
+   {
+    "torneo": "A2023",
+    "jugador": "Guillermo Martínez",
+    "club": "Puebla",
+    "goles": 10,
+    "siguiente": null
+   },
+   {
+    "torneo": "C2025",
+    "jugador": "Díber Cambindo",
+    "club": "Necaxa",
+    "goles": 11,
+    "siguiente": null
+   }
+  ]
+ }
+}

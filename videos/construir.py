@@ -392,6 +392,63 @@ pagina("superlider.html", "La maldición del superlíder", f'En {y["torneos"]} t
                  "<strong>El formato cambió:</strong> desde el Apertura 2020, todos los torneos de esta lista tuvieron repechaje o play-in antes de la liguilla.",
                  f'<strong>Para repetirlo:</strong> <a href="{REPO}28-superlider">datos y conteo</a>.']))
 
+# ---------- 60. El último cuarto de hora
+# Revisión exacta de cada artículo de Wikipedia en español: de ahí salieron los datos
+wiki = lambda r, texto: f'<a href="https://es.wikipedia.org/w/index.php?oldid={r}">{texto}</a>'
+REV = {"Apertura 2023": 176363956, "Clausura 2024": 175573377, "Apertura 2024": 176364147, "Clausura 2025": 176364021, "Apertura 2025": 176739849, "Clausura 2026": 176873953, "Apertura 2026": 176841733}
+revs = lambda *ts: ", ".join(wiki(REV[k], k) for k in (ts or REV))
+ADAPTA = "Los datos adaptados de Wikipedia se comparten con su misma licencia, CC BY-SA 4.0."
+q = lee("60-ultimo-cuarto")
+LQ, WQ = q["liga_mx"], q["mundial"]
+pagina("ultimo-cuarto.html", "El último cuarto de hora no dura quince minutos", f'De {LQ["goles"]} goles del Clausura 2026 de Liga MX, {LQ["ultimo_con_agregado"]} cayeron después del minuto 75, y {LQ["agregado_final"]} de ellos en el tiempo agregado.',
+       "Futbol · Liga MX · Clausura 2026",
+       lede("El último pedazo del partido es más largo", f'Después del minuto 75 cayeron {LQ["ultimo_con_agregado"]} de los {LQ["goles"]} goles del torneo: uno de cada cuatro. Pero ese pedazo trae también el tiempo agregado.',
+            f'Sin el agregado quedan {LQ["tramos"]["76 a 90"]} goles, casi los mismos que del minuto 31 al 45: {LQ["tramos"]["31 a 45"]}. Casi todo el salto del final es tiempo agregado.')
+       + kpis([("Del 76 en adelante", LQ["ultimo_con_agregado"], f'de {LQ["goles"]} goles'), ("En el agregado final", LQ["agregado_final"], "uno de cada doce goles"), ("Del 76 al 90, sin agregado", LQ["tramos"]["76 a 90"], "goles"), ("De más en el último tramo", LQ["de_mas"], "contra el promedio de los otros cinco")])
+       + bloque("Los goles, por pedazos de quince minutos", "El tiempo agregado va aparte. En la cifra «de más en el último tramo» sí se suma, en los dos tiempos.",
+                tabla("Goles según el minuto", ["Minuto", "Liga MX, Clausura 2026", "Mundial 2026"], [[k, LQ["tramos"][k], WQ["tramos"][k]] for k in LQ["tramos"]] + [["Agregado del primer tiempo", LQ["agregado_primer_tiempo"], WQ["agregado_primer_tiempo"]], ["Agregado del final", LQ["agregado_final"], WQ["agregado_final"]], ["Total", LQ["goles"], WQ["goles"]]], (1, 2)))
+       + metodo([f"<strong>Datos:</strong> Liga MX, {wiki(176823818, "Wikipedia en español")}, fase regular hasta el 26 de abril de 2026. Mundial, <a href=\"https://github.com/openfootball/worldcup.json\">openfootball</a> (CC0), sin contar prórrogas. {ADAPTA}",
+                 "<strong>No descarta el cansancio.</strong> Los goles van subiendo a lo largo del partido. Lo que decimos es que el brinco del final se explica casi todo por el tiempo agregado.",
+                 "<strong>Es un torneo y un Mundial.</strong> En otros, el reparto puede cambiar.",
+                 f'<strong>Para repetirlo:</strong> <a href="{REPO}60-ultimo-cuarto">datos y conteo</a>.']))
+
+# ---------- 62. Dieciocho equipos iguales
+i8 = lee("62-dieciocho-iguales")
+nt = lambda z: f'{"Apertura" if z[0] == "A" else "Clausura"} {z[1:]}'
+AH, AN = i8["ahora"], i8["antes"]
+pagina("dieciocho-iguales.html", "Dieciocho equipos iguales", f'Si los 18 equipos de Liga MX fueran idénticos, el líder terminaría con unos {i8["lider_tipico"]} puntos. Cuánto pesa la suerte en la tabla.',
+       "Futbol · Liga MX · Apertura 2010 a Apertura 2026 · Modelo propio",
+       lede("Hasta entre iguales hay un líder", f'Jugamos {i8["ligas_jugadas"]:,} veces una liga con dieciocho equipos idénticos. El primero terminó, por lo común, con {i8["lider_tipico"]} puntos.',
+            f'Es lo que hizo Chivas como líder del Apertura 2026. No dice que Chivas sea del montón: dice que {i8["lider_tipico"]} es poco para un líder. En los últimos {AH["cuantos"]} torneos, el promedio fue {AH["lider_promedio"]}.')
+       + kpis([("Líder entre iguales", i8["lider_tipico"], "puntos, lo típico"), ("Último entre iguales", i8["ultimo_tipico"], "puntos, lo típico"), ("Líder real, promedio", AH["lider_promedio"], f'últimos {AH["cuantos"]} torneos'), ("Lo que explica la suerte", f'{AH["suerte_pct"]}%', f'de las diferencias; margen, {AH["margen_95"][0]} a {AH["margen_95"][1]}')])
+       + bloque("La liga inventada y la de verdad", "A la izquierda, los puntos típicos de cada lugar si todos fueran iguales. A la derecha, la tabla del Apertura 2026. Los empates en puntos se rompen por diferencia de goles y goles a favor.",
+                tabla("Puntos por lugar en la tabla", ["Lugar", "Todos iguales", "Apertura 2026", "Equipo"], [[n + 1, a, b[1], b[0]] for n, (a, b) in enumerate(zip(i8["puesto_tipico"], i8["tabla_apertura_2026"]))], (0, 1, 2)))
+       + bloque("La suerte pesaba más antes", "Qué parte de las diferencias de puntos saldría igual con equipos idénticos.",
+                tabla("Peso de la suerte en la tabla", ["Torneos", "Suerte %", "Margen de 95%", "Puntos del líder, promedio"], [[f'{nt(z["torneos"][0])} a {nt(z["torneos"][1])}', z["suerte_pct"], f'{z["margen_95"][0]} a {z["margen_95"][1]}', z["lider_promedio"]] for z in (AN, AH)], (1, 3)))
+       + metodo([f'<strong>Datos:</strong> <a href="https://github.com/openfootball">openfootball</a> (CC0) hasta el Clausura 2025; después, Wikipedia en español ({revs("Apertura 2025", "Clausura 2026", "Apertura 2026")}). {i8["partidos"]:,} partidos de fase regular, sin el Clausura 2020, que se canceló. {ADAPTA}',
+                 "<strong>El modelo:</strong> los mismos partidos, sorteados. El de casa gana, empata o pierde tan seguido como en la liga real. Nadie es mejor que nadie.",
+                 "<strong>Qué es «la suerte» aquí:</strong> la parte de la varianza de los puntos que aparece aunque todos sean iguales.",
+                 "<strong>Es un modelo sencillo:</strong> cada partido empieza de cero, sin rachas, lesiones ni cansancio.",
+                 f'<strong>Para repetirlo:</strong> <a href="{REPO}62-dieciocho-iguales">datos y simulación</a>.']))
+
+# ---------- 65. El goleador
+g9 = lee("65-goleador")
+DM, ON = g9["doce_o_mas"], g9["ocho_o_nueve"]
+fg = lambda D: [[nt(z["torneo"]), z["jugador"], z["club"], z["goles"], z["siguiente"] if z["siguiente"] is not None else "Menos de 8, o ya no jugó"] for z in reversed(D["detalle"])]
+pagina("goleador.html", "¿Qué le pasa al goleador?", f'De {DM["casos"]} casos de doce goles o más en Liga MX, {DM["repiten"]} se repitieron al torneo siguiente. De {ON["casos"]} de ocho o nueve, ninguno volvió a llegar a ocho.',
+       "Futbol · Liga MX · Apertura 2023 a Apertura 2026",
+       lede("Después de un gran torneo, lo normal es bajar", f'Rondón metió {g9["rondon"]} goles en el Apertura 2026. En los seis torneos anteriores, nadie había pasado de {g9["maximo_antes"]}.',
+            f'De los {DM["casos"]} casos de doce goles o más, {DM["repiten"]} se repitieron al torneo siguiente. De los {ON["casos"]} de ocho o nueve, ninguno volvió a llegar a ocho.')
+       + kpis([("Rondón, Apertura 2026", g9["rondon"], "goles en fase regular"), ("El máximo anterior", g9["maximo_antes"], "goles, en seis torneos"), ("Repiten doce o más", f'{DM["repiten"]} de {DM["casos"]}', "al torneo siguiente"), ("Repiten ocho o más", f'{ON["repiten"]} de {ON["casos"]}', "los que venían de ocho o nueve")])
+       + bloque("Los de doce goles o más", "Cuántos metió cada uno en el torneo siguiente.", tabla("Goleadores de doce o más", ["Torneo", "Jugador", "Club", "Goles", "Torneo siguiente"], fg(DM), (3,)))
+       + bloque("Los de ocho o nueve", "El mismo conteo, un escalón abajo.", tabla("Goleadores de ocho o nueve", ["Torneo", "Jugador", "Club", "Goles", "Torneo siguiente"], fg(ON), (3,)))
+       + metodo([f"<strong>Datos:</strong> tablas de goleo de Wikipedia en español ({revs()}), fase regular, hasta el 22 de noviembre de 2026. {ADAPTA}",
+                 "<strong>Por qué pasa:</strong> un gran torneo junta talento y suerte. El talento se queda; la suerte no se guarda. Se llama regresión a la media.",
+                 "<strong>Son pocos casos,</strong> y algunos ya ni jugaban en la liga al torneo siguiente. La tabla de la fuente solo trae a los primeros: de los demás sabemos que no llegaron a ocho.",
+                 f'<strong>Los de diez y once:</strong> otros {g9["diez_u_once"]["en_letra"]} casos ({g9["diez_u_once"]["quienes"]}) tampoco volvieron a llegar a ocho.',
+                 "<strong>No es un pronóstico</strong> de cuántos goles hará Rondón.",
+                 f'<strong>Para repetirlo:</strong> <a href="{REPO}65-goleador">datos y conteo</a>.']))
+
 # ---------- índice
 # En el orden en que salen los videos
 VIDEOS = [("Play action: engañar para lanzar", "../nfl/play-action.html", "Por qué funciona fingir la carrera en la NFL."),
@@ -403,20 +460,23 @@ VIDEOS = [("Play action: engañar para lanzar", "../nfl/play-action.html", "Por 
           ("Por qué el chico le gana al grande", "chico-contra-grande.html", "Qué pasaría si cayeran más goles."),
           ("¿Qué significa «primera y diez»?", "primera-y-diez.html", "La regla básica de la NFL y cuánto vale un intento más."),
           ("El 2-0 traicionero", "dos-cero-traicionero.html", "Cuántas veces se escapa en Liga MX, y a quién se le fue."),
-          ("¿Por qué fallan tantos saques?", "saques-fallados.html", "Por qué fallar más puede darte más puntos en voleibol."),
+          ("¿Qué le pasa al goleador?", "goleador.html", "Qué tan seguido se repite un gran torneo en Liga MX."),
           ("Cuarto down: ¿jugársela o patear?", "cuarto-down.html", "Qué hacen los equipos y qué les sale."),
           ("La revancha en cuatro días", "revancha.html", "Si repite el que ganó la primera, en la NBA."),
           ("¿Con cuántos puntos pasas en la Champions?", "puntos-champions.html", "Qué pasó con cada cantidad de puntos."),
-          ("La escalera del 15, 30, 40", "escalera-tenis.html", "Cómo una ventaja chica se vuelve enorme en el tenis."),
+          ("Dieciocho equipos iguales", "dieciocho-iguales.html", "Cuánto pesa la suerte en la tabla de Liga MX."),
           ("¿Por qué se arrodillan?", "rodilla.html", "La resta con el reloj que cierra un partido de NFL."),
-          ("Ganar con números negativos", "golf-negativos.html", "Qué es el par y qué tanto dice una semana de golf."),
-          ("México en los Grand Slam", "mexico-grand-slam.html", "Los partidos de singles, uno por uno."),
+          ("El último cuarto de hora no dura quince minutos", "ultimo-cuarto.html", "En qué minuto caen los goles, con el agregado aparte."),
+          ("La escalera del 15, 30, 40", "escalera-tenis.html", "Cómo una ventaja chica se vuelve enorme en el tenis."),
           ("México de local en la Serie del Caribe", "serie-del-caribe.html", "Cómo le va cuando es sede."),
           ("La Selección juega de visita en su casa", "seleccion-en-estados-unidos.html", "Cuántos partidos juega en cada país."),
           ("Ganar la pelea con menos golpes", "menos-golpes.html", "Cómo se califica el box."),
           ("¿Por qué no se caen?", "no-se-caen.html", "La física de una moto inclinada."),
           ("La maldición del superlíder", "superlider.html", "De qué lugar sale el campeón de Liga MX."),
-          ("¿Por uno o por dos?", "../nfl/dos-puntos.html", "Qué conviene después de un touchdown.")]
+          ("¿Por uno o por dos?", "../nfl/dos-puntos.html", "Qué conviene después de un touchdown."),
+          ("Ganar con números negativos", "golf-negativos.html", "Qué es el par y qué tanto dice una semana de golf."),
+          ("México en los Grand Slam", "mexico-grand-slam.html", "Los partidos de singles, uno por uno."),
+          ("¿Por qué fallan tantos saques?", "saques-fallados.html", "Por qué fallar más puede darte más puntos en voleibol.")]
 pagina("index.html", "Lo del video", "El análisis detrás de cada video de Deporte con Datos: las cifras, la fuente, el método y el código para repetirlo.", "Lo del video",
        lede("Lo del video", "Aquí está la cuenta detrás de cada video: las cifras completas, de dónde salen y qué no prueban.", "Si un número te parece raro, puedes repetirlo. El código y los datos están en cada página.")
        + '<section><div class="analysis-index">' + "".join(f'<article class="analysis-card"><h3><a href="{u}">{e(t)}</a></h3><p>{e(d)}</p></article>' for t, u, d in VIDEOS) + "</div></section>")

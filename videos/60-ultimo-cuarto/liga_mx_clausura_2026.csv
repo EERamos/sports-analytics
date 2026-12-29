@@ -1,0 +1,420 @@
+jornada,local,visita,minuto
+1,Mazatlán,Juárez,35
+1,Mazatlán,Juárez,23
+1,Mazatlán,Juárez,45+2
+1,Atlas,Puebla,9
+1,Guadalajara,Pachuca,17
+1,Guadalajara,Pachuca,45+5
+1,León,Cruz Azul,45+2
+1,León,Cruz Azul,50
+1,León,Cruz Azul,90
+1,Santos,Necaxa,28
+1,Santos,Necaxa,4
+1,Santos,Necaxa,14
+1,Santos,Necaxa,90+1
+1,Monterrey,Toluca,56
+1,Pumas,Querétaro,49
+1,Pumas,Querétaro,71
+1,San Luis,Tigres,74
+1,San Luis,Tigres,49
+1,San Luis,Tigres,77
+2,Puebla,Mazatlán,2
+2,Puebla,Mazatlán,12
+2,Puebla,Mazatlán,68
+2,Necaxa,Monterrey,15
+2,Necaxa,Monterrey,31
+2,Pachuca,León,45
+2,Pachuca,León,69
+2,Pachuca,León,84
+2,Juárez,Guadalajara,90+4
+2,Cruz Azul,Atlas,8
+2,Cruz Azul,Atlas,28
+2,Querétaro,Tijuana,90
+2,Querétaro,Tijuana,48
+2,Querétaro,Tijuana,71
+2,América,San Luis,52
+2,América,San Luis,67
+2,Tigres,Pumas,23
+2,Toluca,Santos,50
+2,Toluca,Santos,53
+2,Toluca,Santos,60
+2,Toluca,Santos,21
+3,Mazatlán,Monterrey,86
+3,Mazatlán,Monterrey,8
+3,Mazatlán,Monterrey,21
+3,Mazatlán,Monterrey,25
+3,Mazatlán,Monterrey,56
+3,Mazatlán,Monterrey,66
+3,Necaxa,Atlas,43
+3,Guadalajara,Querétaro,35
+3,Guadalajara,Querétaro,61
+3,Guadalajara,Querétaro,81
+3,Cruz Azul,Puebla,78
+3,Tijuana,San Luis,18
+3,Tijuana,San Luis,90+4
+3,Pumas,León,75
+3,Pumas,León,9
+3,Santos,Juárez,26
+3,Santos,Juárez,59
+3,Santos,Juárez,55
+3,Santos,Juárez,71
+4,Pumas,Santos,12
+4,Pumas,Santos,31
+4,Pumas,Santos,21
+4,Pumas,Santos,39
+4,Juárez,Cruz Azul,45+10
+4,Juárez,Cruz Azul,90+1
+4,Juárez,Cruz Azul,81
+4,Juárez,Cruz Azul,1
+4,Juárez,Cruz Azul,7
+4,Juárez,Cruz Azul,39
+4,Juárez,Cruz Azul,51
+4,América,Necaxa,36
+4,América,Necaxa,39
+4,San Luis,Guadalajara,35
+4,San Luis,Guadalajara,46
+4,San Luis,Guadalajara,31
+4,San Luis,Guadalajara,45+3
+4,San Luis,Guadalajara,49
+4,Atlas,Mazatlán,11
+4,Monterrey,Tijuana,26
+4,Monterrey,Tijuana,79
+4,Monterrey,Tijuana,3
+4,Monterrey,Tijuana,61
+4,León,Tigres,59
+4,León,Tigres,47
+4,León,Tigres,54
+5,Tigres,Santos,40
+5,Tigres,Santos,43
+5,Tigres,Santos,62
+5,Tigres,Santos,73
+5,Tigres,Santos,79
+5,Tigres,Santos,36
+5,Necaxa,San Luis,4
+5,Necaxa,San Luis,59
+5,Necaxa,San Luis,66
+5,Necaxa,San Luis,73
+5,Necaxa,San Luis,90+1
+5,Mazatlán,Guadalajara,56
+5,Mazatlán,Guadalajara,15
+5,Mazatlán,Guadalajara,29
+5,Querétaro,León,21
+5,Querétaro,León,56
+5,Toluca,Cruz Azul,41
+5,Toluca,Cruz Azul,77
+5,Atlas,Pumas,43
+5,Atlas,Pumas,90
+5,Atlas,Pumas,35
+5,Atlas,Pumas,45+7
+5,Pachuca,Juárez,32
+5,Pachuca,Juárez,88
+5,América,Monterrey,65
+6,Puebla,Pumas,29
+6,Puebla,Pumas,41
+6,Puebla,Pumas,44
+6,Puebla,Pumas,64
+6,Puebla,Pumas,88
+6,Toluca,Tijuana,21
+6,San Luis,Querétaro,39
+6,San Luis,Querétaro,50
+6,San Luis,Querétaro,82
+6,Pachuca,Atlas,18
+6,Pachuca,Atlas,41
+6,Pachuca,Atlas,67
+6,Pachuca,Atlas,64
+6,Monterrey,León,24
+6,Juárez,Necaxa,40
+6,Juárez,Necaxa,43
+6,Juárez,Necaxa,87
+6,Guadalajara,América,41
+6,Cruz Azul,Tigres,56
+6,Cruz Azul,Tigres,60
+6,Cruz Azul,Tigres,71
+6,Santos,Mazatlán,17
+6,Santos,Mazatlán,43
+6,Santos,Mazatlán,53
+7,Tigres,Pachuca,39
+7,Tigres,Pachuca,79
+7,Tigres,Pachuca,88
+7,Puebla,América,43
+7,Puebla,América,61
+7,Puebla,América,78
+7,Puebla,América,87
+7,Atlas,San Luis,45+9
+7,Atlas,San Luis,59
+7,Atlas,San Luis,83
+7,Atlas,San Luis,3
+7,Atlas,San Luis,41
+7,León,Santos,2
+7,León,Santos,25
+7,León,Santos,40
+7,Necaxa,Toluca,79
+7,Necaxa,Toluca,83
+7,Necaxa,Toluca,90+4
+7,Cruz Azul,Guadalajara,34
+7,Cruz Azul,Guadalajara,85
+7,Cruz Azul,Guadalajara,81
+7,Tijuana,Mazatlán,9
+7,Tijuana,Mazatlán,60
+7,Pumas,Monterrey,9
+7,Pumas,Monterrey,24
+7,Querétaro,Juárez,90+1
+7,Querétaro,Juárez,90+11
+8,Querétaro,Santos,13
+8,Querétaro,Santos,30
+8,Querétaro,Santos,23
+8,Querétaro,Santos,45+6
+8,Mazatlán,Pachuca,45+2
+8,Juárez,Atlas,1
+8,Juárez,Atlas,45+5
+8,Juárez,Atlas,89
+8,Juárez,Atlas,26
+8,Tijuana,Pumas,40
+8,Tijuana,Pumas,45+4
+8,San Luis,Puebla,90
+8,Toluca,Guadalajara,5
+8,Toluca,Guadalajara,16
+8,Monterrey,Cruz Azul,19
+8,Monterrey,Cruz Azul,62
+8,León,Necaxa,65
+8,León,Necaxa,86
+8,León,Necaxa,45+2
+8,América,Tigres,69
+8,América,Tigres,4
+8,América,Tigres,90+1
+8,América,Tigres,23
+8,América,Tigres,70
+9,Pachuca,Necaxa,14
+9,Pachuca,Necaxa,33
+9,Pachuca,Necaxa,53
+9,Santos,Cruz Azul,54
+9,Santos,Cruz Azul,15
+9,Santos,Cruz Azul,78
+9,San Luis,Mazatlán,50
+9,San Luis,Mazatlán,57
+9,San Luis,Mazatlán,90
+9,San Luis,Mazatlán,79
+9,San Luis,Mazatlán,75
+9,Pumas,Toluca,29
+9,Pumas,Toluca,63
+9,Pumas,Toluca,37
+9,Pumas,Toluca,73
+9,Pumas,Toluca,78
+9,Monterrey,Querétaro,40
+9,Monterrey,Querétaro,90+1
+9,Monterrey,Querétaro,69
+9,Monterrey,Querétaro,84
+9,Puebla,Tigres,45+1
+9,Puebla,Tigres,53
+9,Puebla,Tigres,85
+9,Puebla,Tigres,68
+9,Atlas,Tijuana,50
+9,Atlas,Tijuana,65
+9,Atlas,Tijuana,90+5
+9,América,Juárez,69
+9,América,Juárez,5
+9,América,Juárez,90+3
+9,Guadalajara,León,36
+9,Guadalajara,León,46
+9,Guadalajara,León,66
+9,Guadalajara,León,90
+9,Guadalajara,León,90+9
+10,Mazatlán,León,25
+10,Mazatlán,León,38
+10,Mazatlán,León,47
+10,Mazatlán,León,69
+10,Mazatlán,León,44
+10,Mazatlán,León,90+5
+10,Necaxa,Pumas,82
+10,Cruz Azul,San Luis,16
+10,Cruz Azul,San Luis,67
+10,Cruz Azul,San Luis,71
+10,Querétaro,América,45
+10,Querétaro,América,21
+10,Querétaro,América,62
+10,Atlas,Guadalajara,12
+10,Atlas,Guadalajara,48
+10,Atlas,Guadalajara,84
+10,Pachuca,Puebla,74
+10,Pachuca,Puebla,87
+10,Pachuca,Puebla,78
+10,Tigres,Monterrey,90+1
+10,Toluca,Juárez,54
+10,Toluca,Juárez,70
+10,Toluca,Juárez,90+8
+10,Toluca,Juárez,72
+10,Tijuana,Santos,72
+10,Tijuana,Santos,53
+10,Tijuana,Santos,90+10
+11,Juárez,Monterrey,49
+11,Juárez,Monterrey,90+1
+11,Juárez,Monterrey,1
+11,Juárez,Monterrey,45+9
+11,San Luis,Pachuca,43
+11,San Luis,Pachuca,90
+11,Guadalajara,Santos,12
+11,Guadalajara,Santos,31
+11,Guadalajara,Santos,90+2
+11,León,Tijuana,5
+11,León,Tijuana,45+4
+11,León,Tijuana,20
+11,Toluca,Atlas,90+2
+11,Toluca,Atlas,90+4
+11,Pumas,Cruz Azul,61
+11,Pumas,Cruz Azul,77
+11,Pumas,Cruz Azul,35
+11,Pumas,Cruz Azul,42
+11,América,Mazatlán,43
+11,América,Mazatlán,81
+12,Necaxa,Tijuana,35
+12,Necaxa,Tijuana,56
+12,Necaxa,Tijuana,75
+12,Mazatlán,Cruz Azul,48
+12,Mazatlán,Cruz Azul,87
+12,San Luis,León,41
+12,San Luis,León,37
+12,San Luis,León,90+4
+12,Monterrey,Guadalajara,88
+12,Monterrey,Guadalajara,90+3
+12,Monterrey,Guadalajara,18
+12,Monterrey,Guadalajara,46
+12,Monterrey,Guadalajara,55
+12,Pumas,América,90+5
+12,Santos,Puebla,59
+12,Santos,Puebla,65
+12,Santos,Puebla,73
+12,Pachuca,Toluca,72
+12,Pachuca,Toluca,45+1
+12,Juárez,Tigres,20
+12,Juárez,Tigres,88
+12,Juárez,Tigres,9
+13,Puebla,Juárez,55
+13,Puebla,Juárez,77
+13,Necaxa,Mazatlán,15
+13,Necaxa,Mazatlán,56
+13,Necaxa,Mazatlán,40
+13,Tijuana,Tigres,22
+13,Monterrey,San Luis,20
+13,Monterrey,San Luis,48
+13,Monterrey,San Luis,90+8
+13,Querétaro,Toluca,76
+13,Cruz Azul,Pachuca,45+2
+13,Cruz Azul,Pachuca,5
+13,Cruz Azul,Pachuca,58
+13,León,Atlas,13
+13,León,Atlas,90+2
+13,Santos,América,83
+13,Santos,América,80
+13,Guadalajara,Pumas,70
+13,Guadalajara,Pumas,90+12
+13,Guadalajara,Pumas,21
+13,Guadalajara,Pumas,41
+14,Puebla,León,71
+14,Juárez,Tijuana,89
+14,Juárez,Tijuana,43
+14,Juárez,Tijuana,52
+14,Querétaro,Necaxa,29
+14,Querétaro,Necaxa,45+5
+14,Querétaro,Necaxa,81
+14,Querétaro,Necaxa,61
+14,Tigres,Guadalajara,16
+14,Tigres,Guadalajara,80
+14,Tigres,Guadalajara,42
+14,Tigres,Guadalajara,46
+14,Tigres,Guadalajara,25
+14,Pachuca,Santos,15
+14,Pachuca,Santos,34
+14,Pachuca,Santos,60
+14,Pachuca,Santos,72
+14,Pachuca,Santos,1
+14,Pachuca,Santos,89
+14,América,Cruz Azul,17
+14,América,Cruz Azul,45+3
+14,Pumas,Mazatlán,5
+14,Pumas,Mazatlán,15
+14,Pumas,Mazatlán,68
+14,Pumas,Mazatlán,36
+14,Toluca,San Luis,72
+14,Toluca,San Luis,90+7
+15,San Luis,Pumas,41
+15,San Luis,Pumas,87
+15,Mazatlán,Querétaro,30
+15,Mazatlán,Querétaro,41
+15,Necaxa,Tigres,34
+15,Necaxa,Tigres,90+6
+15,Cruz Azul,Tijuana,17
+15,Cruz Azul,Tijuana,25
+15,Monterrey,Pachuca,21
+15,Monterrey,Pachuca,54
+15,Monterrey,Pachuca,72
+15,Monterrey,Pachuca,83
+15,Guadalajara,Puebla,19
+15,Guadalajara,Puebla,82
+15,Guadalajara,Puebla,27
+15,Guadalajara,Puebla,51
+15,Guadalajara,Puebla,84
+15,León,Juárez,30
+15,León,Juárez,45+2
+15,León,Juárez,68
+15,León,Juárez,52
+15,América,Toluca,44
+15,América,Toluca,50
+15,América,Toluca,53
+15,Santos,Atlas,21
+16,Querétaro,Cruz Azul,45+2
+16,Querétaro,Cruz Azul,9
+16,Pumas,Juárez,66
+16,Pumas,Juárez,70
+16,Pumas,Juárez,86
+16,Pumas,Juárez,90+8
+16,Pumas,Juárez,35
+16,Pumas,Juárez,45+1
+16,Monterrey,Puebla,42
+16,Monterrey,Puebla,44
+16,Monterrey,Puebla,2
+16,León,América,36
+16,León,América,45+3
+16,León,América,3
+16,León,América,12
+16,León,América,77
+16,San Luis,Santos,86
+16,San Luis,Santos,90+6
+16,Mazatlán,Toluca,49
+16,Mazatlán,Toluca,69
+16,Mazatlán,Toluca,75
+16,Mazatlán,Toluca,88
+16,Mazatlán,Toluca,45+5
+16,Mazatlán,Toluca,54
+16,Mazatlán,Toluca,87
+16,Tijuana,Pachuca,34
+16,Tijuana,Pachuca,37
+16,Tijuana,Pachuca,82
+16,Tijuana,Pachuca,90+6
+17,Puebla,Querétaro,10
+17,Puebla,Querétaro,55
+17,Puebla,Querétaro,79
+17,Pachuca,Pumas,5
+17,Pachuca,Pumas,45+4
+17,Tigres,Mazatlán,15
+17,Tigres,Mazatlán,63
+17,Tigres,Mazatlán,58
+17,Tigres,Mazatlán,81
+17,Tigres,Mazatlán,84
+17,Tigres,Mazatlán,78
+17,Toluca,León,5
+17,Toluca,León,59
+17,Toluca,León,73
+17,Toluca,León,76
+17,Toluca,León,45+3
+17,Juárez,San Luis,12
+17,Juárez,San Luis,44
+17,Juárez,San Luis,45+5
+17,América,Atlas,90+4
+17,Santos,Monterrey,43
+17,Santos,Monterrey,45+8
+17,Santos,Monterrey,71
+17,Cruz Azul,Necaxa,52
+17,Cruz Azul,Necaxa,63
+17,Cruz Azul,Necaxa,77
+17,Cruz Azul,Necaxa,90+5
+17,Cruz Azul,Necaxa,71

@@ -1,0 +1,143 @@
+{
+ "pieza": "Dieciocho equipos iguales",
+ "ligas_jugadas": 40000,
+ "torneos": 32,
+ "partidos": 4914,
+ "lider_tipico": 33,
+ "ultimo_tipico": 14,
+ "lider_en_100": {
+  "28": 1.4,
+  "29": 4.4,
+  "30": 9.1,
+  "31": 13.6,
+  "32": 16.0,
+  "33": 15.2,
+  "34": 12.7,
+  "35": 10.0,
+  "36": 6.9,
+  "37": 4.6,
+  "38": 2.5,
+  "39": 1.6,
+  "40": 1.0
+ },
+ "puesto_tipico": [
+  33,
+  30,
+  29,
+  28,
+  27,
+  26,
+  25,
+  24,
+  23,
+  23,
+  22,
+  21,
+  20,
+  20,
+  19,
+  17,
+  16,
+  14
+ ],
+ "tabla_apertura_2026": [
+  [
+   "Guadalajara",
+   33
+  ],
+  [
+   "Cruz Azul",
+   32
+  ],
+  [
+   "América",
+   30
+  ],
+  [
+   "Atlas",
+   28
+  ],
+  [
+   "Toluca",
+   27
+  ],
+  [
+   "Monterrey",
+   27
+  ],
+  [
+   "León",
+   26
+  ],
+  [
+   "Pachuca",
+   25
+  ],
+  [
+   "Tijuana",
+   25
+  ],
+  [
+   "Santos",
+   25
+  ],
+  [
+   "Pumas",
+   21
+  ],
+  [
+   "Querétaro",
+   21
+  ],
+  [
+   "Puebla",
+   20
+  ],
+  [
+   "San Luis",
+   20
+  ],
+  [
+   "Tigres",
+   18
+  ],
+  [
+   "Necaxa",
+   14
+  ],
+  [
+   "Atlante",
+   14
+  ],
+  [
+   "Juárez",
+   12
+  ]
+ ],
+ "antes": {
+  "torneos": [
+   "A2010",
+   "C2018"
+  ],
+  "cuantos": 16,
+  "suerte_pct": 72,
+  "margen_95": [
+   61,
+   87
+  ],
+  "lider_promedio": 34.4
+ },
+ "ahora": {
+  "torneos": [
+   "A2018",
+   "A2026"
+  ],
+  "cuantos": 16,
+  "suerte_pct": 50,
+  "margen_95": [
+   44,
+   59
+  ],
+  "lider_promedio": 37.9
+ }
+}
