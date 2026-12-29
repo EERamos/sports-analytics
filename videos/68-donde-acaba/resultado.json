@@ -1,0 +1,262 @@
+{
+ "pieza": "¿Dónde acaba tu equipo?",
+ "torneo": "Clausura 2027",
+ "calculado": "2026-12-29",
+ "datos_hasta": "2026-11-22",
+ "veces": 10000,
+ "equipos": [
+  {
+   "equipo": "Toluca",
+   "entre_los_ocho": 8694,
+   "lider": 2366,
+   "ultimo": 13,
+   "lugar_medio": 4.3,
+   "ocho_de_cada_diez": [
+    1,
+    9
+   ]
+  },
+  {
+   "equipo": "América",
+   "entre_los_ocho": 8204,
+   "lider": 1779,
+   "ultimo": 15,
+   "lugar_medio": 5.0,
+   "ocho_de_cada_diez": [
+    1,
+    11
+   ]
+  },
+  {
+   "equipo": "Cruz Azul",
+   "entre_los_ocho": 7948,
+   "lider": 1571,
+   "ultimo": 22,
+   "lugar_medio": 5.3,
+   "ocho_de_cada_diez": [
+    1,
+    11
+   ]
+  },
+  {
+   "equipo": "Guadalajara",
+   "entre_los_ocho": 7470,
+   "lider": 1120,
+   "ultimo": 34,
+   "lugar_medio": 6.0,
+   "ocho_de_cada_diez": [
+    1,
+    12
+   ]
+  },
+  {
+   "equipo": "Pachuca",
+   "entre_los_ocho": 6535,
+   "lider": 709,
+   "ultimo": 76,
+   "lugar_medio": 7.1,
+   "ocho_de_cada_diez": [
+    2,
+    13
+   ]
+  },
+  {
+   "equipo": "Tigres",
+   "entre_los_ocho": 6134,
+   "lider": 621,
+   "ultimo": 106,
+   "lugar_medio": 7.5,
+   "ocho_de_cada_diez": [
+    2,
+    14
+   ]
+  },
+  {
+   "equipo": "Monterrey",
+   "entre_los_ocho": 5971,
+   "lider": 562,
+   "ultimo": 114,
+   "lugar_medio": 7.7,
+   "ocho_de_cada_diez": [
+    2,
+    14
+   ]
+  },
+  {
+   "equipo": "Pumas",
+   "entre_los_ocho": 5066,
+   "lider": 373,
+   "ultimo": 208,
+   "lugar_medio": 8.7,
+   "ocho_de_cada_diez": [
+    3,
+    15
+   ]
+  },
+  {
+   "equipo": "Tijuana",
+   "entre_los_ocho": 4637,
+   "lider": 293,
+   "ultimo": 263,
+   "lugar_medio": 9.2,
+   "ocho_de_cada_diez": [
+    3,
+    16
+   ]
+  },
+  {
+   "equipo": "León",
+   "entre_los_ocho": 3272,
+   "lider": 142,
+   "ultimo": 471,
+   "lugar_medio": 10.7,
+   "ocho_de_cada_diez": [
+    4,
+    17
+   ]
+  },
+  {
+   "equipo": "Atlas",
+   "entre_los_ocho": 2735,
+   "lider": 91,
+   "ultimo": 662,
+   "lugar_medio": 11.4,
+   "ocho_de_cada_diez": [
+    5,
+    17
+   ]
+  },
+  {
+   "equipo": "San Luis",
+   "entre_los_ocho": 2727,
+   "lider": 104,
+   "ultimo": 700,
+   "lugar_medio": 11.4,
+   "ocho_de_cada_diez": [
+    5,
+    17
+   ]
+  },
+  {
+   "equipo": "Atlante",
+   "entre_los_ocho": 2201,
+   "lider": 71,
+   "ultimo": 914,
+   "lugar_medio": 12.2,
+   "ocho_de_cada_diez": [
+    6,
+    17
+   ]
+  },
+  {
+   "equipo": "Necaxa",
+   "entre_los_ocho": 2072,
+   "lider": 67,
+   "ultimo": 1002,
+   "lugar_medio": 12.3,
+   "ocho_de_cada_diez": [
+    6,
+    18
+   ]
+  },
+  {
+   "equipo": "Querétaro",
+   "entre_los_ocho": 1952,
+   "lider": 53,
+   "ultimo": 1059,
+   "lugar_medio": 12.4,
+   "ocho_de_cada_diez": [
+    6,
+    18
+   ]
+  },
+  {
+   "equipo": "Santos",
+   "entre_los_ocho": 1818,
+   "lider": 23,
+   "ultimo": 1072,
+   "lugar_medio": 12.6,
+   "ocho_de_cada_diez": [
+    6,
+    18
+   ]
+  },
+  {
+   "equipo": "Puebla",
+   "entre_los_ocho": 1364,
+   "lider": 31,
+   "ultimo": 1538,
+   "lugar_medio": 13.4,
+   "ocho_de_cada_diez": [
+    7,
+    18
+   ]
+  },
+  {
+   "equipo": "Juárez",
+   "entre_los_ocho": 1200,
+   "lider": 24,
+   "ultimo": 1731,
+   "lugar_medio": 13.7,
+   "ocho_de_cada_diez": [
+    8,
+    18
+   ]
+  }
+ ],
+ "prueba": {
+  "torneos": 19,
+  "dijo_70_o_mas": [
+   57,
+   52
+  ],
+  "entre_los_ocho": [
+   {
+    "dijo": [
+     0,
+     0.2
+    ],
+    "casos": 54,
+    "promedio_dicho_pct": 14,
+    "paso_pct": 7
+   },
+   {
+    "dijo": [
+     0.2,
+     0.4
+    ],
+    "casos": 103,
+    "promedio_dicho_pct": 30,
+    "paso_pct": 29
+   },
+   {
+    "dijo": [
+     0.4,
+     0.6
+    ],
+    "casos": 100,
+    "promedio_dicho_pct": 50,
+    "paso_pct": 47
+   },
+   {
+    "dijo": [
+     0.6,
+     0.8
+    ],
+    "casos": 68,
+    "promedio_dicho_pct": 71,
+    "paso_pct": 78
+   },
+   {
+    "dijo": [
+     0.8,
+     1
+    ],
+    "casos": 18,
+    "promedio_dicho_pct": 86,
+    "paso_pct": 100
+   }
+  ],
+  "lugares_de_error": 3.5
+ }
+}

@@ -384,6 +384,29 @@ pagina("goleador.html", "¿Qué le pasa al goleador?", f'De {DM["casos"]} casos 
                  "<strong>No es un pronóstico</strong> de cuántos goles hará Rondón.",
                  f'<strong>Para repetirlo:</strong> <a href="{REPO}65-goleador">datos y conteo</a>.']))
 
+# ---------- 68. ¿Dónde acaba tu equipo?
+z8 = lee("68-donde-acaba")
+Z, ZP = z8["equipos"], z8["prueba"]
+cien = lambda n: round(100 * n / z8["veces"])
+lado = lambda a, b: f"{a} a {b}"
+zb = "".join(f'<div class="bar-row"><span class="bar-name">{e(x["equipo"])}</span><span class="bar-track"><span class="bar-fill" style="left:0;width:{100 * x["entre_los_ocho"] / z8["veces"]:.1f}%"></span></span><span class="bar-val">{cien(x["entre_los_ocho"])}</span></div>' for x in Z)
+pagina("donde-acaba.html", "¿Dónde acaba tu equipo?", f'Jugamos el Clausura 2027 {z8["veces"]:,} veces antes de la jornada 1: en cuántas queda cada uno de los 18 equipos entre los ocho primeros.',
+       "Futbol · Liga MX · Clausura 2027 · Calculado el 29 de diciembre de 2026 · Modelo propio",
+       lede("¿Dónde acaba tu equipo?", f'Jugamos el Clausura 2027 en la computadora {z8["veces"]:,} veces, antes de que empezara. Aquí está en cuántas queda cada equipo entre los ocho primeros, los que van a la liguilla.',
+            f'{Z[0]["equipo"]} queda entre los ocho en {cien(Z[0]["entre_los_ocho"])} de cada cien; {Z[-1]["equipo"]}, en {cien(Z[-1]["entre_los_ocho"])}. Nadie está dentro y nadie está fuera.')
+       + kpis([(Z[0]["equipo"], cien(Z[0]["entre_los_ocho"]), "de cada cien, entre los ocho"), (f'{Z[0]["equipo"]}, líder', cien(Z[0]["lider"]), "de cada cien; el que más"), (Z[-1]["equipo"], cien(Z[-1]["entre_los_ocho"]), "de cada cien, entre los ocho"), ("La prueba", f'{ZP["dijo_70_o_mas"][1]} de {ZP["dijo_70_o_mas"][0]}', "veces que dio 70 o más y sí quedó entre los ocho")])
+       + bloque("Busca a tu equipo", "De cada cien torneos, en cuántos queda entre los ocho primeros.", f"<div>{zb}</div>")
+       + bloque("La tabla completa", "«Lo más común» es el rango de lugares donde cae en al menos ocho de cada diez torneos.", tabla("Los 18 equipos, de cada cien torneos", ["Equipo", "Entre los ocho", "Líder", "Último", "Lugar promedio", "Lo más común"],
+                [[x["equipo"], cien(x["entre_los_ocho"]), cien(x["lider"]) or "Menos de 1", cien(x["ultimo"]) or "Menos de 1", x["lugar_medio"], lado(*x["ocho_de_cada_diez"])] for x in Z], (1, 2, 3, 4)))
+       + bloque("¿Se le puede creer?", f'Hicimos lo mismo con {ZP["torneos"]} torneos pasados, solo con lo que se sabía antes de empezar cada uno. Un caso es un equipo en un torneo.', tabla("Lo que dijo y lo que pasó", ["Le dio, de cada cien", "Casos", "Le dio, en promedio", "Quedó entre los ocho"],
+                [[lado(round(100 * x["dijo"][0]), round(100 * x["dijo"][1])), x["casos"], f'{x["promedio_dicho_pct"]}%', f'{x["paso_pct"]}%'] for x in ZP["entre_los_ocho"]], (1, 2, 3)))
+       + metodo(["<strong>Qué hicimos:</strong> un modelo nuestro calcula cada partido con los goles de los últimos torneos. Después se juegan los 153 partidos del calendario, una y otra vez, y se arma la tabla. El modelo no se publica; sus resultados, sí.",
+                 "<strong>Lo que no sabe:</strong> fichajes, lesiones ni técnicos nuevos.",
+                 f'<strong>Qué tanto falla:</strong> en promedio, se equivocó por {ZP["lugares_de_error"]} lugares en la tabla. A los de abajo les dio más de lo que consiguieron.',
+                 "<strong>No se edita.</strong> Se calculó antes de la jornada 1 y así se queda. Antes de cada jornada, lo que el modelo dice de cada partido se guarda en <a href=\"../ligamx/pronosticos.html\">su registro</a>.",
+                 f'<strong>Datos:</strong> <a href="https://github.com/openfootball">openfootball</a> (CC0) hasta el Clausura 2025; después, Wikipedia en español ({revs("Apertura 2025", "Clausura 2026", "Apertura 2026")}), hasta el 22 de noviembre de 2026. Calendario: {wiki(176852890, "Clausura 2027")}. {ADAPTA}',
+                 f'<strong>Para comprobarlo:</strong> <a href="{REPO}68-donde-acaba">los resultados, con su fecha</a>.']))
+
 # ---------- índice
 # En el orden en que salen los videos
 VIDEOS = [("Play action: engañar para lanzar", "../nfl/play-action.html", "Por qué funciona fingir la carrera en la NFL."),
@@ -394,7 +417,7 @@ VIDEOS = [("Play action: engañar para lanzar", "../nfl/play-action.html", "Por 
           ("El líder en Navidad", "lider-navidad.html", "Qué pasó con quien iba primero y con quien iba último."),
           ("Por qué el chico le gana al grande", "chico-contra-grande.html", "Qué pasaría si cayeran más goles."),
           ("¿Qué significa «primera y diez»?", "primera-y-diez.html", "La regla básica de la NFL y cuánto vale un intento más."),
-          ("El 2-0 traicionero", "dos-cero-traicionero.html", "Cuántas veces se escapa en Liga MX, y a quién se le fue."),
+          ("¿Dónde acaba tu equipo?", "donde-acaba.html", "El Clausura 2027 de Liga MX, jugado diez mil veces antes de empezar."),
           ("¿Qué le pasa al goleador?", "goleador.html", "Qué tan seguido se repite un gran torneo en Liga MX."),
           ("Cuarto down: ¿jugársela o patear?", "cuarto-down.html", "Qué hacen los equipos y qué les sale."),
           ("La revancha en cuatro días", "revancha.html", "Si repite el que ganó la primera, en la NBA."),
@@ -409,10 +432,11 @@ VIDEOS = [("Play action: engañar para lanzar", "../nfl/play-action.html", "Por 
           ("¿Por qué no se caen?", "no-se-caen.html", "La física de una moto inclinada."),
           ("La maldición del superlíder", "superlider.html", "De qué lugar sale el campeón de Liga MX."),
           ("¿Por uno o por dos?", "../nfl/dos-puntos.html", "Qué conviene después de un touchdown."),
+          ("El 2-0 traicionero", "dos-cero-traicionero.html", "Cuántas veces se escapa en Liga MX, y a quién se le fue."),
           ("Ganar con números negativos", "golf-negativos.html", "Qué es el par y qué tanto dice una semana de golf."),
           ("México en los Grand Slam", "mexico-grand-slam.html", "Los partidos de singles, uno por uno."),
           ("¿Por qué fallan tantos saques?", "saques-fallados.html", "Por qué fallar más puede darte más puntos en voleibol.")]
 pagina("index.html", "Lo del video", "El análisis detrás de cada video de Deporte con Datos: las cifras, la fuente, el método y el código para repetirlo.", "Lo del video",
-       lede("Lo del video", "Aquí está la cuenta detrás de cada video: las cifras completas, de dónde salen y qué no prueban.", "Si un número te parece raro, puedes repetirlo. El código y los datos están en cada página.")
+       lede("Lo del video", "Aquí está la cuenta detrás de cada video: las cifras completas, de dónde salen y qué no prueban.", "Si un número te parece raro, revísalo. Cada página trae sus datos o resultados; el código, salvo si el modelo es privado.")
        + '<section><div class="analysis-index">' + "".join(f'<article class="analysis-card"><h3><a href="{u}">{e(t)}</a></h3><p>{e(d)}</p></article>' for t, u, d in VIDEOS) + "</div></section>")
 print(len(list(SAL.glob("*.html"))), "páginas en docs/videos/")
