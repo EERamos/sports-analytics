@@ -243,8 +243,8 @@
    "prob_home": 0.3695,
    "implied_margin_home": -3.7,
    "frozen_on": "2026-12-24",
-   "result": null,
-   "correct": null
+   "result": "HOU 17, PHI 13",
+   "correct": true
   },
   {
    "id": "nfl-2026_16_BUF_DEN",
@@ -257,8 +257,8 @@
    "prob_home": 0.4327,
    "implied_margin_home": -1.9,
    "frozen_on": "2026-12-24",
-   "result": null,
-   "correct": null
+   "result": "BUF 24, DEN 20",
+   "correct": true
   },
   {
    "id": "nfl-2026_16_GB_CHI",
@@ -271,8 +271,8 @@
    "prob_home": 0.7238,
    "implied_margin_home": 6.7,
    "frozen_on": "2026-12-24",
-   "result": null,
-   "correct": null
+   "result": "GB 19, CHI 21",
+   "correct": true
   },
   {
    "id": "nfl-2026_16_LA_SEA",
@@ -285,8 +285,8 @@
    "prob_home": 0.6608,
    "implied_margin_home": 4.6,
    "frozen_on": "2026-12-24",
-   "result": null,
-   "correct": null
+   "result": "LA 13, SEA 20",
+   "correct": true
   },
   {
    "id": "nfl-2026_16_CIN_IND",
@@ -299,8 +299,8 @@
    "prob_home": 0.3408,
    "implied_margin_home": -4.6,
    "frozen_on": "2026-12-24",
-   "result": null,
-   "correct": null
+   "result": "CIN 41, IND 23",
+   "correct": true
   },
   {
    "id": "nfl-2026_16_WAS_MIN",
@@ -313,8 +313,8 @@
    "prob_home": 0.7613,
    "implied_margin_home": 8.1,
    "frozen_on": "2026-12-24",
-   "result": null,
-   "correct": null
+   "result": "WAS 17, MIN 10",
+   "correct": false
   },
   {
    "id": "nfl-2026_16_ARI_NO",
@@ -327,8 +327,8 @@
    "prob_home": 0.6717,
    "implied_margin_home": 5.0,
    "frozen_on": "2026-12-24",
-   "result": null,
-   "correct": null
+   "result": "ARI 16, NO 41",
+   "correct": true
   },
   {
    "id": "nfl-2026_16_CAR_PIT",
@@ -341,8 +341,8 @@
    "prob_home": 0.604,
    "implied_margin_home": 2.9,
    "frozen_on": "2026-12-24",
-   "result": null,
-   "correct": null
+   "result": "CAR 16, PIT 6",
+   "correct": false
   },
   {
    "id": "nfl-2026_16_CLE_BAL",
@@ -355,8 +355,8 @@
    "prob_home": 0.5085,
    "implied_margin_home": 0.2,
    "frozen_on": "2026-12-24",
-   "result": null,
-   "correct": null
+   "result": "CLE 20, BAL 23",
+   "correct": true
   },
   {
    "id": "nfl-2026_16_JAX_DAL",
@@ -369,8 +369,8 @@
    "prob_home": 0.2821,
    "implied_margin_home": -6.5,
    "frozen_on": "2026-12-24",
-   "result": null,
-   "correct": null
+   "result": "JAX 30, DAL 24",
+   "correct": true
   },
   {
    "id": "nfl-2026_16_LAC_MIA",
@@ -383,8 +383,8 @@
    "prob_home": 0.4594,
    "implied_margin_home": -1.1,
    "frozen_on": "2026-12-24",
-   "result": null,
-   "correct": null
+   "result": "LAC 22, MIA 20",
+   "correct": true
   },
   {
    "id": "nfl-2026_16_NE_NYJ",
@@ -397,8 +397,8 @@
    "prob_home": 0.3212,
    "implied_margin_home": -5.2,
    "frozen_on": "2026-12-24",
-   "result": null,
-   "correct": null
+   "result": "NE 0, NYJ 34",
+   "correct": false
   },
   {
    "id": "nfl-2026_16_SF_KC",
@@ -411,8 +411,8 @@
    "prob_home": 0.3611,
    "implied_margin_home": -4.0,
    "frozen_on": "2026-12-24",
-   "result": null,
-   "correct": null
+   "result": "SF 9, KC 20",
+   "correct": false
   },
   {
    "id": "nfl-2026_16_TB_ATL",
@@ -425,8 +425,8 @@
    "prob_home": 0.5203,
    "implied_margin_home": 0.6,
    "frozen_on": "2026-12-24",
-   "result": null,
-   "correct": null
+   "result": "TB 26, ATL 9",
+   "correct": false
   },
   {
    "id": "nfl-2026_16_TEN_LV",
@@ -439,8 +439,8 @@
    "prob_home": 0.6105,
    "implied_margin_home": 3.1,
    "frozen_on": "2026-12-24",
-   "result": null,
-   "correct": null
+   "result": "TEN 10, LV 16",
+   "correct": true
   },
   {
    "id": "nfl-2026_16_NYG_DET",
@@ -453,6 +453,230 @@
    "prob_home": 0.7592,
    "implied_margin_home": 8.0,
    "frozen_on": "2026-12-24",
+   "result": "NYG 10, DET 17",
+   "correct": true
+  },
+  {
+   "id": "nfl-2026_17_BAL_CIN",
+   "sport": "NFL",
+   "date": "2026-12-31",
+   "event": "Semana 17 · BAL @ CIN",
+   "matchup": "Baltimore Ravens @ Cincinnati Bengals",
+   "pick": "CIN",
+   "prob_pick": 0.7279,
+   "prob_home": 0.7279,
+   "implied_margin_home": 6.8,
+   "frozen_on": "2026-12-30",
+   "result": null,
+   "correct": null
+  },
+  {
+   "id": "nfl-2026_17_KC_LAC",
+   "sport": "NFL",
+   "date": "2027-01-02",
+   "event": "Semana 17 · KC @ LAC",
+   "matchup": "Kansas City Chiefs @ Los Angeles Chargers",
+   "pick": "KC",
+   "prob_pick": 0.7315,
+   "prob_home": 0.2685,
+   "implied_margin_home": -7.0,
+   "frozen_on": "2026-12-30",
+   "result": null,
+   "correct": null
+  },
+  {
+   "id": "nfl-2026_17_WAS_JAX",
+   "sport": "NFL",
+   "date": "2027-01-02",
+   "event": "Semana 17 · WAS @ JAX",
+   "matchup": "Washington Commanders @ Jacksonville Jaguars",
+   "pick": "JAX",
+   "prob_pick": 0.774,
+   "prob_home": 0.774,
+   "implied_margin_home": 8.6,
+   "frozen_on": "2026-12-30",
+   "result": null,
+   "correct": null
+  },
+  {
+   "id": "nfl-2026_17_BUF_MIA",
+   "sport": "NFL",
+   "date": "2027-01-03",
+   "event": "Semana 17 · BUF @ MIA",
+   "matchup": "Buffalo Bills @ Miami Dolphins",
+   "pick": "BUF",
+   "prob_pick": 0.9083,
+   "prob_home": 0.0917,
+   "implied_margin_home": -15.9,
+   "frozen_on": "2026-12-30",
+   "result": null,
+   "correct": null
+  },
+  {
+   "id": "nfl-2026_17_DEN_NE",
+   "sport": "NFL",
+   "date": "2027-01-03",
+   "event": "Semana 17 · DEN @ NE",
+   "matchup": "Denver Broncos @ New England Patriots",
+   "pick": "DEN",
+   "prob_pick": 0.5525,
+   "prob_home": 0.4475,
+   "implied_margin_home": -1.5,
+   "frozen_on": "2026-12-30",
+   "result": null,
+   "correct": null
+  },
+  {
+   "id": "nfl-2026_17_DET_CHI",
+   "sport": "NFL",
+   "date": "2027-01-03",
+   "event": "Semana 17 · DET @ CHI",
+   "matchup": "Detroit Lions @ Chicago Bears",
+   "pick": "CHI",
+   "prob_pick": 0.59,
+   "prob_home": 0.59,
+   "implied_margin_home": 2.5,
+   "frozen_on": "2026-12-30",
+   "result": null,
+   "correct": null
+  },
+  {
+   "id": "nfl-2026_17_IND_CLE",
+   "sport": "NFL",
+   "date": "2027-01-03",
+   "event": "Semana 17 · IND @ CLE",
+   "matchup": "Indianapolis Colts @ Cleveland Browns",
+   "pick": "CLE",
+   "prob_pick": 0.6921,
+   "prob_home": 0.6921,
+   "implied_margin_home": 5.6,
+   "frozen_on": "2026-12-30",
+   "result": null,
+   "correct": null
+  },
+  {
+   "id": "nfl-2026_17_LA_TB",
+   "sport": "NFL",
+   "date": "2027-01-03",
+   "event": "Semana 17 · LA @ TB",
+   "matchup": "Los Angeles Rams @ Tampa Bay Buccaneers",
+   "pick": "LA",
+   "prob_pick": 0.622,
+   "prob_home": 0.378,
+   "implied_margin_home": -3.5,
+   "frozen_on": "2026-12-30",
+   "result": null,
+   "correct": null
+  },
+  {
+   "id": "nfl-2026_17_LV_ARI",
+   "sport": "NFL",
+   "date": "2027-01-03",
+   "event": "Semana 17 · LV @ ARI",
+   "matchup": "Las Vegas Raiders @ Arizona Cardinals",
+   "pick": "LV",
+   "prob_pick": 0.5474,
+   "prob_home": 0.4526,
+   "implied_margin_home": -1.3,
+   "frozen_on": "2026-12-30",
+   "result": null,
+   "correct": null
+  },
+  {
+   "id": "nfl-2026_17_MIN_NYJ",
+   "sport": "NFL",
+   "date": "2027-01-03",
+   "event": "Semana 17 · MIN @ NYJ",
+   "matchup": "Minnesota Vikings @ New York Jets",
+   "pick": "MIN",
+   "prob_pick": 0.5999,
+   "prob_home": 0.4001,
+   "implied_margin_home": -2.8,
+   "frozen_on": "2026-12-30",
+   "result": null,
+   "correct": null
+  },
+  {
+   "id": "nfl-2026_17_NO_ATL",
+   "sport": "NFL",
+   "date": "2027-01-03",
+   "event": "Semana 17 · NO @ ATL",
+   "matchup": "New Orleans Saints @ Atlanta Falcons",
+   "pick": "NO",
+   "prob_pick": 0.5062,
+   "prob_home": 0.4938,
+   "implied_margin_home": -0.2,
+   "frozen_on": "2026-12-30",
+   "result": null,
+   "correct": null
+  },
+  {
+   "id": "nfl-2026_17_NYG_DAL",
+   "sport": "NFL",
+   "date": "2027-01-03",
+   "event": "Semana 17 · NYG @ DAL",
+   "matchup": "New York Giants @ Dallas Cowboys",
+   "pick": "NYG",
+   "prob_pick": 0.5196,
+   "prob_home": 0.4804,
+   "implied_margin_home": -0.5,
+   "frozen_on": "2026-12-30",
+   "result": null,
+   "correct": null
+  },
+  {
+   "id": "nfl-2026_17_PHI_SF",
+   "sport": "NFL",
+   "date": "2027-01-03",
+   "event": "Semana 17 · PHI @ SF",
+   "matchup": "Philadelphia Eagles @ San Francisco 49ers",
+   "pick": "SF",
+   "prob_pick": 0.902,
+   "prob_home": 0.902,
+   "implied_margin_home": 15.4,
+   "frozen_on": "2026-12-30",
+   "result": null,
+   "correct": null
+  },
+  {
+   "id": "nfl-2026_17_PIT_TEN",
+   "sport": "NFL",
+   "date": "2027-01-03",
+   "event": "Semana 17 · PIT @ TEN",
+   "matchup": "Pittsburgh Steelers @ Tennessee Titans",
+   "pick": "PIT",
+   "prob_pick": 0.7137,
+   "prob_home": 0.2863,
+   "implied_margin_home": -6.3,
+   "frozen_on": "2026-12-30",
+   "result": null,
+   "correct": null
+  },
+  {
+   "id": "nfl-2026_17_SEA_CAR",
+   "sport": "NFL",
+   "date": "2027-01-03",
+   "event": "Semana 17 · SEA @ CAR",
+   "matchup": "Seattle Seahawks @ Carolina Panthers",
+   "pick": "SEA",
+   "prob_pick": 0.6094,
+   "prob_home": 0.3906,
+   "implied_margin_home": -3.1,
+   "frozen_on": "2026-12-30",
+   "result": null,
+   "correct": null
+  },
+  {
+   "id": "nfl-2026_17_HOU_GB",
+   "sport": "NFL",
+   "date": "2027-01-04",
+   "event": "Semana 17 · HOU @ GB",
+   "matchup": "Houston Texans @ Green Bay Packers",
+   "pick": "GB",
+   "prob_pick": 0.6033,
+   "prob_home": 0.6033,
+   "implied_margin_home": 2.9,
+   "frozen_on": "2026-12-30",
    "result": null,
    "correct": null
   },
